@@ -2,7 +2,9 @@
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { TableBsiTads } from '@/components/TableBsiTads/TableBsiTads';
+import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
+import { CardGrid } from '@/components/CardGrid/CardGrid';
+import { InfoCard } from '@/components/InfoCard/InfoCard';
 import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
 import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
 import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
@@ -37,11 +39,12 @@ import {
 import { useClipboardCopy } from '@/hooks/useClipboardCopy';
 import { useTopicTracker } from '@/hooks/useTopicTracker';
 import { useJourneyStage } from '@/hooks/useJourneyStage';
-import { useSectionOrdering } from '@/hooks/useSectionOrdering';
+import { useSectionCoordinator } from '@/sectionCoordinator/useSectionCoordinator';
 import { JourneyStageHeader } from '@/components/JourneyStageHeader/JourneyStageHeader';
 import { SecondarySectionsToggle } from '@/components/SecondarySectionsToggle/SecondarySectionsToggle';
-import { DocSidebar, TopicItem } from '@/components/DocSidebar/DocSidebar';
+import { DocSidebar } from '@/components/DocSidebar/DocSidebar';
 import { MobileTopicPills } from '@/components/MobileTopicPills/MobileTopicPills';
+import { getPageTopics } from '@/data/contentCatalog';
 import {
   padComparisonData,
   ftInternshipProceduresData,
@@ -88,125 +91,7 @@ Atenciosamente,
 RA: [Seu RA]
 E-mail: [seu.email]@dac.unicamp.br`;
 
-const academicTopics: TopicItem[] = [
-  {
-    id: 'bsi-vs-tads',
-    title: 'BSI versus TADS',
-    subtopics: [
-      { id: 'bsi-vs-tads', title: 'Matriz Comparativa' },
-      { id: 'grade-curricular', title: 'Grades Curriculares BSI e TADS' },
-    ],
-  },
-  {
-    id: 'coeficientes-dac',
-    title: 'Coeficientes e Métricas DAC',
-    subtopics: [
-      { id: 'coeficientes-metricas', title: 'CR, CP e Vetores Horários' },
-      { id: 'coeficientes-eletivas', title: 'Eletivas do Catálogo e Livres' },
-      { id: 'cel-linguas-estrangeiras', title: 'Línguas Estrangeiras no CEL' },
-    ],
-  },
-  {
-    id: 'calendario-academico',
-    title: 'Calendario Academico e DAC',
-    subtopics: [
-      { id: 'calendario-academico', title: 'Marcos Semestrais e Fontes Canonicas' },
-    ],
-  },
-  {
-    id: 'calculo-geometria',
-    title: 'Cálculo e o Efeito Cascata de Prog 1',
-    subtopics: [
-      { id: 'alerta-prog1-tranca-tudo', title: 'Programação 1: O Cálculo da TI' },
-      { id: 'calculo-plantoes', title: 'Plantões PAD e Provas Antigas' },
-      { id: 'calculo-metodologia', title: 'Padrões de Resolução e Regra 48h' },
-      { id: 'calculo-canais', title: 'Canais do Professor Ferretto' },
-    ],
-  },
-  {
-    id: 'checklist-formatura',
-    title: 'Checklist e Formatura',
-    subtopics: [
-      { id: 'checklist-formatura', title: 'Etapas de Integralização' },
-      { id: 'cerimonia-formatura-colacao', title: 'Cerimônia e Colação de Grau' },
-    ],
-  },
-  {
-    id: 'tcc-pos-graduacao-pif',
-    title: 'TCC e Pós-Graduação PIF',
-    subtopics: [
-      { id: 'tcc-procedimentos', title: 'Regulamento e Etapas de TCC' },
-      { id: 'tcc-substituicao-artigo', title: 'Substituição por Artigo Científico' },
-      { id: 'pif-pos-graduacao', title: 'Aceleração de Mestrado via PIF' },
-      { id: 'pos-graduacao-ft-ic', title: 'Mestrado e Doutorado FT e IC' },
-      { id: 'bolsas-posgraduacao', title: 'Bolsas de Pesquisa CAPES, CNPq e FAPESP' },
-      { id: 'tcc-links-oficiais', title: 'Links Oficiais e Manuais SIGA' },
-    ],
-  },
-  {
-    id: 'monitoria-pad',
-    title: 'Monitoria PAD na FT',
-    subtopics: [
-      { id: 'pad-requisitos', title: 'Requisitos e Atribuições' },
-      { id: 'pad-comparativo', title: 'Remunerada versus Voluntária' },
-      { id: 'pad-cronograma', title: 'Ciclo Semestral e Cronograma' },
-      { id: 'pad-email', title: 'Modelo de E-mail de Contato' },
-      { id: 'mentoria-pmu', title: 'PMU Mentoria e Apoio Ingressante' },
-    ],
-  },
-  {
-    id: 'bolsas-permanencia-deape',
-    title: 'Bolsas Sociais e Permanência',
-    subtopics: [
-      { id: 'bolsas-permanencia-deape', title: 'BAS, Moradia e Isenção do RU' },
-    ],
-  },
-  {
-    id: 'horas-extensao',
-    title: 'Horas e Extensão',
-    subtopics: [
-      { id: 'horas-conceitos', title: 'Complementares versus Extensão' },
-      { id: 'horas-tabela', title: 'Tabela Comparativa de Extensão' },
-      { id: 'horas-regulamentos', title: 'Regulamentos Oficiais em PDF' },
-    ],
-  },
-  {
-    id: 'estrategia-carreira',
-    title: 'Estratégia e Estágio',
-    subtopics: [
-      { id: 'estrategia-carreira', title: 'Lei do Estágio e Formatura' },
-      { id: 'procedimentos-estagio-ft', title: 'Procedimentos de Estágio na FT' },
-    ],
-  },
-  {
-    id: 'noturno-bsi',
-    title: 'Realidade do Noturno no BSI',
-    subtopics: [
-      { id: 'noturno-bsi', title: 'Lotação TADS e 4º Ano' },
-    ],
-  },
-  {
-    id: 'iniciacao-cientifica',
-    title: 'Iniciação Científica',
-    subtopics: [
-      { id: 'ic-cronograma', title: 'Linha do Tempo Anual' },
-      { id: 'ic-modalidades', title: 'PIBIC, FAPESP e Voluntária' },
-      { id: 'ic-selecao', title: 'Critérios de Avaliação e Linha de Corte' },
-      { id: 'ic-contato', title: 'Mapeamento e Modelo de Contato' },
-    ],
-  },
-  {
-    id: 'intercambio-deri',
-    title: 'Intercâmbio e Editais DERI',
-    subtopics: [
-      { id: 'intercambio-analise-editais', title: 'Análise de Editais e Proficiência' },
-      { id: 'intercambio-fluxo', title: 'Fluxo em Seis Fases' },
-      { id: 'intercambio-diferenciais', title: 'Diferenciais para Aprovação' },
-      { id: 'intercambio-potsdam', title: 'Estudo de Caso Edital Potsdam' },
-      { id: 'intercambio-bolsas', title: 'Modalidades de Bolsas' },
-    ],
-  },
-];
+const academicTopics = getPageTopics('academico');
 
 const sectionStageMap: Record<string, { stage: JourneyStage; label: string }> = {
   'bsi-vs-tads': { stage: 'calouro', label: 'Foco: Calouro, 1º e 2º Semestres' },
@@ -243,11 +128,17 @@ const allAcademicSectionIds = [
 export default function AcademicoPage() {
   const { stage: journeyStage, selectStage: setJourneyStage } = useJourneyStage('all');
   const {
-    isSecondaryOpen,
-    setIsSecondaryOpen,
-    secondarySections,
-    getSectionStyle,
-  } = useSectionOrdering(journeyStage, sectionStageMap, allAcademicSectionIds);
+    hasSecondarySections,
+    getSectionProps,
+    priorityHeaderProps,
+    secondaryToggleProps,
+  } = useSectionCoordinator({
+    journeyStage,
+    sections: allAcademicSectionIds.map((id) => ({
+      id,
+      stage: sectionStageMap[id].stage,
+    })),
+  });
 
   const displayedTopics = journeyStage === 'all'
     ? academicTopics
@@ -338,7 +229,7 @@ export default function AcademicoPage() {
           />
 
           {journeyStage !== 'all' && (
-            <div id="trilha-prioritaria" style={{ order: 1 }}>
+            <div id="trilha-prioritaria" style={priorityHeaderProps.style}>
               <JourneyStageHeader
                 stage={journeyStage}
                 pageContext="academico"
@@ -350,11 +241,11 @@ export default function AcademicoPage() {
           {/* BSI vs TADS */}
           <section
             id="bsi-vs-tads"
-            style={getSectionStyle('bsi-vs-tads')}
+            style={getSectionProps('bsi-vs-tads').style}
             className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['bsi-vs-tads']?.stage === journeyStage ? styles.highlightStage : ''}`}
           >
             {renderStageBadge('bsi-vs-tads')}
-            <TableBsiTads />
+            <BsiTadsModule variant="academico" />
             <div id="grade-curricular" style={{ marginTop: '2.5rem' }}>
               <CurriculumGrids />
             </div>
@@ -363,7 +254,7 @@ export default function AcademicoPage() {
       {/* Regras da DAC e Coeficientes */}
       <section
         id="coeficientes-dac"
-        style={getSectionStyle('coeficientes-dac')}
+        style={getSectionProps('coeficientes-dac').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['coeficientes-dac']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('coeficientes-dac')}
@@ -420,17 +311,29 @@ export default function AcademicoPage() {
             <p className={styles.eletivasDesc}>
               Para integralizar sua graduação, o cumprimento de créditos eletivos divide-se em blocos com finalidades pedagógicas distintas:
             </p>
-            <ul className={styles.eletivasList}>
-              <li>
-                <strong>Eletivas de Bloco Específico:</strong> Disciplinas vinculadas a eixos formativos obrigatórios definidos pelo curso, abrangendo o bloco de Trabalho de Conclusão de Curso como SI912 e SI913, e o bloco de Estágio Supervisionado como SI916 em BSI ou SI917 em TADS.
-              </li>
-              <li>
-                <strong>Eletivas Livres em Qualquer Unidade da Unicamp:</strong> Matérias regulares cursadas em faculdades e institutos da Unicamp, como na FCA em Limeira, nos institutos de Barão Geraldo ou no Centro de Ensino de Línguas CEL. Devem obrigatoriamente possuir aulas teóricas ou práticas, controle de frequência e provas formais, não sendo permitido validar estágio corporativo nem atividades complementares nessa cota.
-              </li>
-              <li>
-                <strong>Disciplinas Extracurriculares Marcadas com X:</strong> Disciplinas cursadas após o preenchimento total das cotas de eletivas exigidas pelo catálogo. Elas são identificadas com a letra X na tela de integralização do e-DAC e não alteram a carga da grade regular, podendo ser aproveitadas para cumprimento de Atividades Complementares ou Atividades Complementares de Extensão caso tenham carga horária extensionista associada.
-              </li>
-            </ul>
+            <CardGrid>
+              <InfoCard
+                title="Eletivas de Bloco Específico"
+                headingLevel="h4"
+                body="Disciplinas vinculadas a eixos formativos obrigatórios definidos pelo curso."
+                detail="Abrangem o bloco de Trabalho de Conclusão de Curso como SI912 e SI913, e o bloco de Estágio Supervisionado como SI916 em BSI ou SI917 em TADS."
+                detailLabel="Ver detalhes do bloco específico"
+              />
+              <InfoCard
+                title="Eletivas Livres em Qualquer Unidade da Unicamp"
+                headingLevel="h4"
+                body="Matérias regulares cursadas em faculdades e institutos da Unicamp, como na FCA em Limeira, nos institutos de Barão Geraldo ou no Centro de Ensino de Línguas CEL."
+                detail="Devem obrigatoriamente possuir aulas teóricas ou práticas, controle de frequência e provas formais, não sendo permitido validar estágio corporativo nem atividades complementares nessa cota."
+                detailLabel="Ver regras das eletivas livres"
+              />
+              <InfoCard
+                title="Disciplinas Extracurriculares Marcadas com X"
+                headingLevel="h4"
+                body="Disciplinas cursadas após o preenchimento total das cotas de eletivas exigidas pelo catálogo."
+                detail="Elas são identificadas com a letra X na tela de integralização do e-DAC e não alteram a carga da grade regular, podendo ser aproveitadas para cumprimento de Atividades Complementares ou Atividades Complementares de Extensão caso tenham carga horária extensionista associada."
+                detailLabel="Ver uso das disciplinas marcadas com X"
+              />
+            </CardGrid>
 
             <div className={styles.gradeLinkBox}>
               <div>
@@ -546,7 +449,7 @@ export default function AcademicoPage() {
       {/* Calendario Academico e Marcos Oficiais da DAC */}
       <section
         id="calendario-academico"
-        style={getSectionStyle('calendario-academico')}
+        style={getSectionProps('calendario-academico').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['calendario-academico']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('calendario-academico')}
@@ -572,7 +475,7 @@ export default function AcademicoPage() {
       {/* Sobrevivência em Cálculo I e Geometria Analítica */}
       <section
         id="calculo-geometria"
-        style={getSectionStyle('calculo-geometria')}
+        style={getSectionProps('calculo-geometria').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['calculo-geometria']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('calculo-geometria')}
@@ -704,7 +607,7 @@ export default function AcademicoPage() {
       {/* Checklist de Formatura */}
       <section
         id="checklist-formatura"
-        style={getSectionStyle('checklist-formatura')}
+        style={getSectionProps('checklist-formatura').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['checklist-formatura']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('checklist-formatura')}
@@ -767,7 +670,7 @@ export default function AcademicoPage() {
       {/* TCC e Pós-Graduação PIF */}
       <section
         id="tcc-pos-graduacao-pif"
-        style={getSectionStyle('tcc-pos-graduacao-pif')}
+        style={getSectionProps('tcc-pos-graduacao-pif').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['tcc-pos-graduacao-pif']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('tcc-pos-graduacao-pif')}
@@ -1035,7 +938,7 @@ export default function AcademicoPage() {
       <section
         id="monitoria-pad"
         ref={padSectionRef as React.RefObject<HTMLElement>}
-        style={getSectionStyle('monitoria-pad')}
+        style={getSectionProps('monitoria-pad').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['monitoria-pad']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('monitoria-pad')}
@@ -1258,7 +1161,7 @@ export default function AcademicoPage() {
       {/* Bolsas Sociais e Permanência Estudantil DEAPE */}
       <section
         id="bolsas-permanencia-deape"
-        style={getSectionStyle('bolsas-permanencia-deape')}
+        style={getSectionProps('bolsas-permanencia-deape').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['bolsas-permanencia-deape']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('bolsas-permanencia-deape')}
@@ -1350,7 +1253,7 @@ export default function AcademicoPage() {
       {/* Horas Complementares versus Curricularização da Extensão */}
       <section
         id="horas-extensao"
-        style={getSectionStyle('horas-extensao')}
+        style={getSectionProps('horas-extensao').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['horas-extensao']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('horas-extensao')}
@@ -1549,7 +1452,7 @@ export default function AcademicoPage() {
       {/* Estratégia de Desacelerar o Curso */}
       <section
         id="estrategia-carreira"
-        style={getSectionStyle('estrategia-carreira')}
+        style={getSectionProps('estrategia-carreira').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['estrategia-carreira']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('estrategia-carreira')}
@@ -1641,7 +1544,7 @@ export default function AcademicoPage() {
       {/* Transição para o Noturno no BSI */}
       <section
         id="noturno-bsi"
-        style={getSectionStyle('noturno-bsi')}
+        style={getSectionProps('noturno-bsi').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['noturno-bsi']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('noturno-bsi')}
@@ -1712,7 +1615,7 @@ export default function AcademicoPage() {
       <section
         id="iniciacao-cientifica"
         ref={icSectionRef as React.RefObject<HTMLElement>}
-        style={getSectionStyle('iniciacao-cientifica')}
+        style={getSectionProps('iniciacao-cientifica').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['iniciacao-cientifica']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('iniciacao-cientifica')}
@@ -2037,7 +1940,7 @@ export default function AcademicoPage() {
       {/* Editais da DERI e Bolsas de Intercâmbio */}
       <section
         id="intercambio-deri"
-        style={getSectionStyle('intercambio-deri')}
+        style={getSectionProps('intercambio-deri').style}
         className={`${styles.sectionBlock} ${journeyStage !== 'all' && sectionStageMap['intercambio-deri']?.stage === journeyStage ? styles.highlightStage : ''}`}
       >
         {renderStageBadge('intercambio-deri')}
@@ -2410,11 +2313,11 @@ export default function AcademicoPage() {
         </div>
       </section>
 
-      {journeyStage !== 'all' && secondarySections.length > 0 && (
+      {journeyStage !== 'all' && hasSecondarySections && (
         <SecondarySectionsToggle
-          isOpen={isSecondaryOpen}
-          onToggle={() => setIsSecondaryOpen(!isSecondaryOpen)}
-          count={secondarySections.length}
+          isOpen={secondaryToggleProps.isOpen}
+          onToggle={secondaryToggleProps.onToggle}
+          count={secondaryToggleProps.count}
           title="Demais Tópicos da Graduação"
           subtitle="Conteúdos acadêmicos voltados para outros momentos do curso"
         />

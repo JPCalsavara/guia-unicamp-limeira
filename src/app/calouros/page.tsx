@@ -31,119 +31,19 @@ import {
   Copy,
   Check,
   Lightbulb,
+  Store,
 } from 'lucide-react';
-import { DocSidebar, TopicItem } from '@/components/DocSidebar/DocSidebar';
+import { DocSidebar } from '@/components/DocSidebar/DocSidebar';
+import { CardGrid } from '@/components/CardGrid/CardGrid';
+import { InfoCard } from '@/components/InfoCard/InfoCard';
+import { getPageTopics } from '@/data/contentCatalog';
+import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { useClipboardCopy } from '@/hooks/useClipboardCopy';
 import { geminiSyllabusPrompt } from '@/data/prompts';
 import { ShareWhatsAppButton } from '@/components/ShareWhatsAppButton/ShareWhatsAppButton';
 import styles from './calouros.module.scss';
 
-const calourosTopics: TopicItem[] = [
-  {
-    id: 'acabei-de-passar',
-    title: 'Acabei de Passar: Primeiros Passos',
-    subtopics: [
-      { id: 'acabei-de-passar', title: 'Matrícula Virtual e Confirmação' },
-      { id: 'obter-ra-carteirinha', title: 'Registro Acadêmico e Carteirinha' },
-      { id: 'senhas-email-dac', title: 'Senhas e E-mail Institucional' },
-    ],
-  },
-  {
-    id: 'unicamp-limeira-ft',
-    title: 'Unicamp Limeira: FT versus FCA',
-    subtopics: [
-      { id: 'unicamp-limeira-ft', title: 'Localização do Campus 1 FT' },
-      { id: 'diferenca-ft-fca', title: 'Diferenças Cruciais entre FT e FCA' },
-    ],
-  },
-  {
-    id: 'moradia-calouros',
-    title: 'Onde Morar: Bairros e Imobiliárias',
-    subtopics: [
-      { id: 'moradia-calouros', title: 'Bairros Próximos e Lado FT' },
-      { id: 'principais-ruas-limeira', title: 'Avenidas Cônego e Fabrício' },
-      { id: 'imobiliarias-e-contratos', title: 'Imobiliárias e Aluguel' },
-    ],
-  },
-  {
-    id: 'calourada-recepcao',
-    title: 'Calourada e Trote Solidário',
-    subtopics: [
-      { id: 'calourada-recepcao', title: 'Recepção e Integração Estudantil' },
-      { id: 'trote-solidario-regras', title: 'Trote Solidário e Proibições' },
-    ],
-  },
-  {
-    id: 'salas-aulas-ft',
-    title: 'Aulas e Espaços Físicos na FT',
-    subtopics: [
-      { id: 'salas-aulas-ft', title: 'PAs, SAs e LPs da Faculdade' },
-      { id: 'laboratorios-tic', title: 'Laboratórios de Programação' },
-      { id: 'consulta-salas-online', title: 'Consulta de Salas em Tempo Real' },
-    ],
-  },
-  {
-    id: 'ambientes-estudo',
-    title: 'Moodle, Classroom e Agenda',
-    subtopics: [
-      { id: 'ambientes-estudo', title: 'Moodle para Conteúdo das Aulas' },
-      { id: 'classroom-google-dac', title: 'Google Classroom e e-DAC' },
-      { id: 'automacao-google-calendar', title: 'Automação para o Google Calendar' },
-    ],
-  },
-  {
-    id: 'bandejao-recarga',
-    title: 'Restaurante Universitário e Saldo',
-    subtopics: [
-      { id: 'bandejao-recarga', title: 'Funcionamento do RU na FT' },
-      { id: 'compra-recarga-creditos', title: 'Como Recarregar via Pix' },
-      { id: 'catracas-app-servicos', title: 'Acesso às Catracas com App' },
-    ],
-  },
-  {
-    id: 'transporte-circular',
-    title: 'Transporte e Linhas Circulares',
-    subtopics: [
-      { id: 'transporte-circular', title: 'Circular Gratuito FT e FCA' },
-      { id: 'fretado-linha-84', title: 'Fretado Linha 84 para Campinas' },
-      { id: 'onibus-municipal-limeira', title: 'Ônibus Urbano e Passe Escolar' },
-    ],
-  },
-  {
-    id: 'apoio-monitorias-pmu',
-    title: 'Monitorias PAD e Mentoria PMU',
-    subtopics: [
-      { id: 'apoio-monitorias-pmu', title: 'Plantões de Dúvidas PAD e PED' },
-      { id: 'mentoria-pmu-ingressantes', title: 'Mentoria PMU da DEAPE' },
-      { id: 'como-ser-monitor', title: 'Como Ser Monitor no Futuro' },
-    ],
-  },
-  {
-    id: 'bolsas-sociais-deape',
-    title: 'Bolsas Sociais e Permanência',
-    subtopics: [
-      { id: 'bolsas-sociais-deape', title: 'Bolsa Auxílio-Social BAS' },
-      { id: 'moradia-alimentacao-gratis', title: 'Moradia e Refeições Gratuitas' },
-      { id: 'inscricao-sig-deape', title: 'Inscrição no Sistema SIG-DEAPE' },
-    ],
-  },
-  {
-    id: 'organizacoes-e-ic',
-    title: 'Organizações Estudantis e IC',
-    subtopics: [
-      { id: 'organizacoes-e-ic', title: 'Feira de Entidades e Inscrições' },
-      { id: 'iniciacao-cientifica-calouro', title: 'Iniciação Científica PIBIC' },
-    ],
-  },
-  {
-    id: 'beneficios-tecnologia',
-    title: 'Benefícios Digitais e Ferramentas',
-    subtopics: [
-      { id: 'beneficios-tecnologia', title: 'AWS Builder Center para Alunos' },
-      { id: 'github-pack-google', title: 'GitHub Pack e Google Workspace' },
-    ],
-  },
-];
+const calourosTopics = getPageTopics('calouros');
 
 export default function CalourosPage() {
   const { copied, copy } = useClipboardCopy();
@@ -724,34 +624,37 @@ export default function CalourosPage() {
                 </div>
               </div>
 
-              <div id="classroom-google-dac" className={styles.rulesGrid}>
-                <div className={styles.ruleCard}>
-                  <h3 className={styles.ruleTitle}>Moodle Unicamp</h3>
-                  <p className={styles.ruleText}>
-                    Ambiente virtual padrão da universidade. Cada matéria cursada no semestre ganha uma página onde os professores disponibilizam cronogramas, PDFs de aulas e fóruns de dúvidas.
-                  </p>
-                </div>
-
-                <div className={styles.ruleCard}>
-                  <h3 className={styles.ruleTitle}>Google Sala de Aula</h3>
-                  <p className={styles.ruleText}>
-                    Alguns professores adotam turmas no Google Classroom integrado ao e-mail institucional para envio de listas de exercícios, controle de entregas e avisos rápidos.
-                  </p>
-                </div>
-
-                <div className={styles.ruleCard}>
-                  <h3 className={styles.ruleTitle}>Acesso com Conta DAC</h3>
-                  <p className={styles.ruleText}>
-                    O login é sempre feito com seu usuário e senha institucional. Suas turmas são sincronizadas automaticamente após a confirmação da matrícula pela secretaria da faculdade.
-                  </p>
-                </div>
-
-                <div className={styles.ruleCard}>
-                  <h3 className={styles.ruleTitle}>Estudo Estruturado com IA</h3>
-                  <p className={styles.ruleText}>
-                    Você pode conectar as apostilas e ementas baixadas do Moodle ao Google NotebookLM para sintetizar leituras longas, gerar cartões de memorização e criar simulados pré-prova.
-                  </p>
-                </div>
+              <div id="classroom-google-dac">
+                <CardGrid>
+                  <InfoCard
+                    title="Moodle Unicamp"
+                    headingLevel="h3"
+                    body="Ambiente virtual padrão da universidade para o conteúdo das aulas."
+                    detail="Cada matéria cursada no semestre ganha uma página onde os professores disponibilizam cronogramas, PDFs de aulas e fóruns de dúvidas."
+                    detailLabel="Ver como o Moodle organiza as matérias"
+                  />
+                  <InfoCard
+                    title="Google Sala de Aula"
+                    headingLevel="h3"
+                    body="Plataforma adotada por alguns professores integrada ao e-mail institucional."
+                    detail="Serve para envio de listas de exercícios, controle de entregas e avisos rápidos aos estudantes da turma."
+                    detailLabel="Ver uso do Google Sala de Aula"
+                  />
+                  <InfoCard
+                    title="Acesso com Conta DAC"
+                    headingLevel="h3"
+                    body="O login é sempre feito com seu usuário e senha institucional."
+                    detail="Suas turmas são sincronizadas automaticamente após a confirmação da matrícula pela secretaria da faculdade."
+                    detailLabel="Ver como funciona a sincronizacao de turmas"
+                  />
+                  <InfoCard
+                    title="Estudo Estruturado com IA"
+                    headingLevel="h3"
+                    body="Conecte as apostilas e ementas baixadas do Moodle ao Google NotebookLM."
+                    detail="Assim você sintetiza leituras longas, gera cartões de memorização e cria simulados pré-prova a partir do próprio material da disciplina."
+                    detailLabel="Ver estudo estruturado com IA"
+                  />
+                </CardGrid>
               </div>
 
               {/* Automação: Planos de Desenvolvimento no Google Calendar */}
@@ -1324,6 +1227,22 @@ export default function CalourosPage() {
                   </a>
                 </div>
               </div>
+            </div>
+          </section>
+
+          {/* Vitrine de Parceiros Locais de Limeira */}
+          <section id="parceiros-locais-calouros" className={styles.sectionBlock}>
+            <div className={styles.blockCard}>
+              <div className={styles.cardHeader}>
+                <Store size={24} className={styles.headerIcon} />
+                <div>
+                  <h2 className={styles.cardTitle}>Parceiros Locais de Limeira para Calouros</h2>
+                  <p className={styles.cardSubtitle}>
+                    Restaurantes, imobiliarias e pensionatos do entorno da FT com condicoes para estudantes. Consulte sempre precos e detalhes na fonte oficial de cada parceiro
+                  </p>
+                </div>
+              </div>
+              <PartnerShowcase />
             </div>
           </section>
         </main>
