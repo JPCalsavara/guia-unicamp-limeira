@@ -11,24 +11,21 @@ Este documento define a operacao dos times, o corte de entregas por release e o 
 
 ---
 
-## 2. Estrutura Operacional em 3 Nucleos
+## 2. Estrutura Operacional em 3 Nucleos e 6 Subfrentes
 
-Para evitar sobrecarga de gestao durante o periodo de provas e ferias, os 5 assuntos do Kanban sao conduzidos por 3 nucleos de pessoas com 1 lider por nucleo.
+Para evitar sobrecarga de gestao durante o periodo de provas e ferias, os 5 assuntos do Kanban sao conduzidos por 3 nucleos divididos em 6 subfrentes com 1 lider por subfrente.
 
 ### Nucleo 1: Produto e Engenharia
-- **Labels no Kanban:** `time:integracoes` e `time:jogo`
-- **Responsabilidade na Release 1:** concluir `#48`, `#59`, `#49`, `#50`, `#58` e `#43`.
-- **Responsabilidade na Release 2:** dividir entre o jogo na `#51` e a camada de plataforma e carreira nas issues `#52`, `#53`, `#54`, `#56` e `#57`.
+- **Subfrente Integracoes e Plataforma:** label `time:integracoes`, responsavel na Release 1 por `#48`, `#59`, `#49`, `#50`, `#58` e `#43`, e na Release 2 por `#52`, `#53`, `#54`, `#56`, `#57`, `#64` e `#65`.
+- **Subfrente Games:** label `time:jogo`, responsavel pelo jogo isometrico da calourada na `#51` em repositorio satelite conectado ao portal.
 
 ### Nucleo 2: Ecossistema e Conteudo
-- **Labels no Kanban:** `time:cursos` e `time:parcerias`
-- **Responsabilidade na Release 1:** executar `#61`, `#63` e apoiar a revisao `#42`. Contatar CAs e veteranos dos cursos da FT e FCA usando o template em `docs/planejamento/template-coleta-curso.md`, alinhar licencas com `otbox/manual-do-bixo-ultimate` e `MarceloSantosBMDev/SerrinhaGame`, e validar locais no entorno dos campi para o mapa `#43`.
-- **Responsabilidade na Release 2:** mapear entidades, historico de gestoes, produtos da comunidade e hall da fama para `#54`.
+- **Subfrente Guia do Bixo e Parcerias:** label `time:parcerias`, responsavel na Release 1 por `#63`, alinhamento de licencas com `otbox/manual-do-bixo-ultimate`, `MarceloSantosBMDev/SerrinhaGame`, `NextRound`, `DevFolio`, apoio ao `#58` e validacao de locais do mapa `#43`. Na Release 2, mapeia entidades, historico de gestoes, produtos da comunidade e hall da fama para `#54`.
+- **Subfrente Cursos FT e FCA:** label `time:cursos`, responsavel por `#61` e `#42`, contatando CAs e veteranos dos 14 cursos da FT e FCA com o template em `docs/planejamento/template-coleta-curso.md`.
 
 ### Nucleo 3: Marketing e Comunidade
-- **Label no Kanban:** `time:marketing`
-- **Responsabilidade na Release 1:** executar `#62`, estruturar o perfil `@guiaunicamplimeira`, produzir carrosseis salvaveis de aquecimento e coordenar o disparo nos grupos de aprovados no dia da lista.
-- **Responsabilidade na Release 2:** gravar Reels do jogo isometrico e divulgar as ferramentas de curriculo e portfolio.
+- **Subfrente Marca e Identidade:** criacao da marca `@guiaunicamplimeira`, identidade visual e templates de comunicacao.
+- **Subfrente Divulgacao e Comunidade:** label `time:marketing`, responsavel por `#62`, carrosseis salvaveis de aquecimento, disparo nos grupos de aprovados no dia da lista e Reels do jogo isometrico na Release 2.
 
 ---
 
