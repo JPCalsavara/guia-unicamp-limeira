@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resumo Executivo - Guia Unicamp Limeira</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 9mm 11mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      font-size: 8.4pt;
+      line-height: 1.32;
+    }
+    .page {
+      page-break-after: always;
+    }
+    .page:last-child {
+      page-break-after: auto;
+    }
+    .header {
+      border-bottom: 3px solid #b91c1c;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .header h1 {
+      font-size: 16pt;
+      color: #991b1b;
+      letter-spacing: -0.02em;
+    }
+    .header .subtitle {
+      font-size: 8.5pt;
+      color: #475569;
+      margin-top: 2px;
+    }
+    .badge {
+      background: #fef2f2;
+      color: #991b1b;
+      border: 1px solid #fecaca;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 8pt;
+      font-weight: 700;
+    }
+    h2 {
+      font-size: 10.2pt;
+      color: #0f172a;
+      border-left: 4px solid #b91c1c;
+      padding-left: 7px;
+      margin: 8px 0 5px 0;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+    }
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 9px 11px;
+    }
+    .card-accent {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 6px;
+      padding: 9px 11px;
+    }
+    .card h3, .card-accent h3 {
+      font-size: 9.5pt;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+    .card-accent h3 {
+      color: #991b1b;
+    }
+    .w-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .w-item {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+    .w-item.full {
+      grid-column: span 2;
+    }
+    .w-label {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #b91c1c;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+    ul {
+      padding-left: 15px;
+    }
+    li {
+      margin-bottom: 3px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 4px;
+      font-size: 7.9pt;
+    }
+    th {
+      background: #1e293b;
+      color: #ffffff;
+      text-align: left;
+      padding: 4px 6px;
+      font-weight: 600;
+    }
+    td {
+      border-bottom: 1px solid #e2e8f0;
+      padding: 4px 6px;
+      vertical-align: top;
+    }
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .pill {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 7.5pt;
+      font-weight: 700;
+      background: #e2e8f0;
+      color: #1e293b;
+    }
+    .pill.r1 {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+    .pill.r2 {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 8px 0;
+    }
+    .kpi {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 8px;
+      text-align: center;
+    }
+    .kpi .num {
+      font-size: 14pt;
+      font-weight: 800;
+      color: #fca5a5;
+    }
+    .kpi .lbl {
+      font-size: 7.5pt;
+      color: #cbd5e1;
+    }
+    .footer {
+      margin-top: 10px;
+      padding-top: 6px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 7.5pt;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGINA 1 -->
+  <div class="page">
+    <div class="header">
+      <div>
+        <h1>Guia Unicamp Limeira</h1>
+        <div class="subtitle">Resumo Executivo do Sistema, Estado Atual e Plano ate a 1a Chamada</div>
+      </div>
+      <div class="badge">Alinhamento de Produto | Dez 2026</div>
+    </div>
+
+    <h2>1. Visao Geral 4W e 1H</h2>
+    <div class="w-grid">
+      <div class="w-item">
+        <div class="w-label">What | O que e</div>
+        Portal web aberto de acolhimento, vida academica, cidade, carreira e comunidade para estudantes de Limeira na FT e FCA.
+      </div>
+      <div class="w-item">
+        <div class="w-label">Why | Por que existe</div>
+        Informacoes criticas ficam dispersas em PDFs da DAC, grupos temporarios e sites antigos, gerando duvidas no ingresso e perda de oportunidades.
+      </div>
+      <div class="w-item">
+        <div class="w-label">Who | Para quem</div>
+        Calouros sem e-mail institucional, veteranos com conta Unicamp, Centros Academicos, entidades estudantis e parceiros locais.
+      </div>
+      <div class="w-item">
+        <div class="w-label">Where &amp; When | Onde e Quando</div>
+        Plataforma mobile-first na Vercel. <strong>Release 1</strong> na 1a Chamada da Unicamp e <strong>Release 2</strong> na Semana da Calourada.
+      </div>
+      <div class="w-item full">
+        <div class="w-label">How | Como funciona</div>
+        Monolito Modular em Next.js 15, React 19, TypeScript e Sass conforme ADR 0011 e ADR 0012. Opera sem login para calouros via <code>localStorage</code>, integra busca vetorial local, telemetria serverless e evoluira para Supabase com Auth Unicamp e repositorios satelites por contrato.
+      </div>
+    </div>
+
+    <h2>2. Problema Atual vs Estado Atual do Sistema</h2>
+    <div class="grid-2">
+      <div class="card-accent">
+        <h3>Problema Atual</h3>
+        <ul>
+          <li>Base inicial centrada apenas em BSI e TADS na Faculdade de Tecnologia.</li>
+          <li>Faltam os demais 12 cursos de Limeira entre FT e FCA.</li>
+          <li>Ausencia de mapa interativo do entorno e acoplamento do Manual do Bixo.</li>
+          <li>Falta de persistencia relacional e Auth Unicamp para recursos sociais como escambo, ranking e digest por e-mail.</li>
+          <li>Necessidade de licencas Open Source e isolamento LGPD antes de abrir contribuicoes externas.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Estado Atual na Branch dev</h3>
+        <ul>
+          <li>Rotas ativas: inicio com Quiz de Boas-Vindas, <code>/academico</code>, <code>/calouros</code>, <code>/campus</code>, <code>/carreira</code>, <code>/duvidas</code>, <code>/estatisticas</code>, <code>/estudos-ia</code>, <code>/links</code> e <code>/versoes</code>.</li>
+          <li>Modulos profundos em <code>src/modules/preferences</code> e <code>src/sectionCoordinator</code>.</li>
+          <li>Mural de Duvidas, Vitrine de Entidades e Vitrine de Parceiros Locais integrados.</li>
+          <li>Telemetria mobile e serverless refinada na issue #67 com Vercel Analytics.</li>
+          <li>Esteira automatizada com AI Quality Gatekeeper e release SemVer.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi">
+        <div class="num">31 / 238</div>
+        <div class="lbl">Arquivos e Testes Passando</div>
+      </div>
+      <div class="kpi">
+        <div class="num">182</div>
+        <div class="lbl">Documentos Vetorizados na Busca</div>
+      </div>
+      <div class="kpi">
+        <div class="num">14</div>
+        <div class="lbl">Cursos Alvo FT e FCA</div>
+      </div>
+      <div class="kpi">
+        <div class="num">5</div>
+        <div class="lbl">Dominios / Epicos no Kanban</div>
+      </div>
+    </div>
+
+    <h2>3. Subdominios Propostos e Arquitetura ADR 0011 e ADR 0012</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Camada / Subdominio</th>
+          <th>Tipo</th>
+          <th>Escopo Principal</th>
+          <th>Repositorio</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Academico e Cursos</strong></td>
+          <td>Core</td>
+          <td>Seletor FT e FCA, paginas <code>/cursos</code>, calendario <code>.ics</code> e Manual do Bixo</td>
+          <td>Core + Sync externo</td>
+        </tr>
+        <tr>
+          <td><strong>Campus e Cidade</strong></td>
+          <td>Core</td>
+          <td>Mapa interativo de Limeira e Jogo 2D Isometrico da Calourada</td>
+          <td>Core + Repo Satelite Jogo</td>
+        </tr>
+        <tr>
+          <td><strong>Carreira e Ferramentas</strong></td>
+          <td>Core</td>
+          <td>Verificador de horas extras e exportacao para NextRound e DevFolio</td>
+          <td>Core + Repos Independentes</td>
+        </tr>
+        <tr>
+          <td><strong>Comunidade e Social</strong></td>
+          <td>Suporte</td>
+          <td>Hub <code>/comunidade</code>, Upvote estilo Reddit e Mural de Escambo</td>
+          <td>Core + Supabase RLS</td>
+        </tr>
+        <tr>
+          <td><strong>Plataforma e Auth</strong></td>
+          <td>Generico</td>
+          <td>Route Handlers em <code>src/app/api/*</code>, <code>src/modules/</code>, Supabase, Resend e Telemetria</td>
+          <td>Core com gatilho p/ NestJS</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="footer">
+      <span>Guia Unicamp Limeira | Documentacao de Alinhamento</span>
+      <span>Pagina 1 de 2</span>
+    </div>
+  </div>
+
+  <!-- PAGINA 2 -->
+  <div class="page">
+    <div class="header">
+      <div>
+        <h1>Planejamento de Execucao e Planos Futuros</h1>
+        <div class="subtitle">Corte entre 1a Chamada da Unicamp e Semana da Calourada</div>
+      </div>
+      <div class="badge">Roadmap R1 e R2</div>
+    </div>
+
+    <h2>4. Planejamento ate a 1a Chamada da Unicamp — Release 1</h2>
+    <p style="margin-bottom: 6px;">Objetivo: portal pronto na divulgacao da lista de aprovados para acolher bixos de todos os 14 cursos da FT e FCA sem exigir login.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Issue</th>
+          <th>Entrega</th>
+          <th>Nucleo Responsavel</th>
+          <th>Dependencia</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="pill r1">#48</span></td>
+          <td>Atualizar metadados e Context Map para Guia Unicamp Limeira</td>
+          <td>Nucleo 1: Engenharia</td>
+          <td>Nenhuma</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#59</span></td>
+          <td>Kit Open Source com MIT, CC BY-SA 4.0, CONTRIBUTING e <code>.env.example</code></td>
+          <td>Nucleo 1: Engenharia</td>
+          <td>Nenhuma</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#61</span></td>
+          <td>Template e coleta de dados dos 14 cursos com CAs e veteranos</td>
+          <td>Nucleo 2: Ecossistema</td>
+          <td>Nenhuma</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#63</span></td>
+          <td>Alinhamento de licencas Manual do Bixo, SerrinhaGame, NextRound e locais</td>
+          <td>Nucleo 2: Ecossistema</td>
+          <td>Nenhuma</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#49</span></td>
+          <td>Seletor global de curso e campus + paginas dedicadas <code>/cursos/slug</code></td>
+          <td>Nucleo 1 + Nucleo 2</td>
+          <td>#48 e #61</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#50</span></td>
+          <td>Calendario academico interativo filtravel por curso com exportacao <code>.ics</code></td>
+          <td>Nucleo 1: Engenharia</td>
+          <td>#49</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#58</span></td>
+          <td>Acoplar <code>otbox/manual-do-bixo-ultimate</code> na rota <code>/calouros</code></td>
+          <td>Nucleo 1 + Nucleo 2</td>
+          <td>#49, #59, #63</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#43</span></td>
+          <td>Mapa interativo de Limeira com camadas de campi, RU, onibus e moradia</td>
+          <td>Nucleo 1 + Nucleo 2</td>
+          <td>#49 e #63</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#42</span></td>
+          <td>Revisao editorial de acentuacao, mural, estagio e videos</td>
+          <td>Nucleo 2: Ecossistema</td>
+          <td>Nenhuma</td>
+        </tr>
+        <tr>
+          <td><span class="pill r1">#62</span></td>
+          <td>Estruturacao <code>@guiaunicamplimeira</code> e campanha no dia da lista</td>
+          <td>Nucleo 3: Marketing</td>
+          <td>#42 e #49</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Estrutura Operacional em 3 Nucleos e 6 Subfrentes</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Nucleo 1: Engenharia</h3>
+        <strong>Integracoes e Plataforma:</strong> core, cursos, mapa, auth e social.<br/>
+        <strong>Games:</strong> jogo isometrico #51 em repo satelite.
+      </div>
+      <div class="card">
+        <h3>Nucleo 2: Ecossistema</h3>
+        <strong>Guia do Bixo e Parcerias:</strong> #58, #63, licencas e locais do mapa.<br/>
+        <strong>Cursos FT e FCA:</strong> coleta dos 14 cursos #61 e revisao #42.
+      </div>
+      <div class="card">
+        <h3>Nucleo 3: Marketing</h3>
+        <strong>Marca e Identidade:</strong> marca <code>@guiaunicamplimeira</code> e visual.<br/>
+        <strong>Divulgacao:</strong> campanha #62 na lista, carrosseis e Reels.
+      </div>
+    </div>
+
+    <h2>6. Planos Futuros — Release 2 Calourada e Pos-Matricula</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Issue</th>
+          <th>Iniciativa Futura</th>
+          <th>Valor para a Comunidade</th>
+          <th>Dependencia</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="pill r2">#56</span></td>
+          <td>Supabase, MER e Auth Unicamp por OAuth restrito</td>
+          <td>Conta institucional opcional sem bloquear calouros sem RA</td>
+          <td>#55 e RFCs</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#57</span></td>
+          <td>Interesses, recomendacao e digest semanal Resend</td>
+          <td>Eventos e oportunidades filtrados por afinidade com opt-in LGPD</td>
+          <td>#56, #54, #67</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#52</span></td>
+          <td>Verificador client-side de horas extras</td>
+          <td>Controle de horas de extensao, estagio e complementares por curso</td>
+          <td>#49</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#53</span></td>
+          <td>Perfil Unico para NextRound e DevFolio</td>
+          <td>Exportacao de dados para montar curriculo e portfolio em minutos</td>
+          <td>#49, #52, #63</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#54</span></td>
+          <td>Hub Comunidade, Hall da Fama e Legado</td>
+          <td>Memoria de gestoes, projetos Open Source e produtos de alunos</td>
+          <td>#48 e #59</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#64</span></td>
+          <td>Upvote e ranking estilo Reddit</td>
+          <td>Destaque organico para melhores dicas, produtos e duvidas</td>
+          <td>#54 e #56</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#65</span></td>
+          <td>Mural de Escambo e Desapego Unicamp</td>
+          <td>Troca e venda segura de moveis, livros e ingressos entre alunos</td>
+          <td>#56</td>
+        </tr>
+        <tr>
+          <td><span class="pill r2">#51</span></td>
+          <td>Jogo 2D Isometrico da Calourada</td>
+          <td>Ambientacao ludica nos campi de Limeira com D-pad mobile</td>
+          <td>#63, #43, #58</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>7. Caminho Critico e Decisoes para Hoje</h2>
+    <div class="card-accent">
+      <strong>Caminho Critico R1:</strong> #48 + #61 -&gt; #49 -&gt; #50, #58 e #43 -&gt; #62 no dia da lista. &nbsp;|&nbsp;
+      <strong>Caminho Critico R2:</strong> RFCs -&gt; #56 Auth/MER -&gt; #57, #64 e #65.
+      <br />
+      <strong>Foco da Reuniao de Hoje:</strong> definir os 6 lideres de subfrente, aprovar a ADR 0012 de arquitetura evolutiva e fechar o checklist das RFCs 02 a 07.
+    </div>
+
+    <div class="footer">
+      <span>Guia Unicamp Limeira | RFC-02 a RFC-07 e ADR 0012</span>
+      <span>Pagina 2 de 2</span>
+    </div>
+  </div>
+
+</body>
+</html>
