@@ -225,11 +225,6 @@
   border-radius: $radius-sm;
   background-color: rgba(0, 62, 115, 0.1);
   color: var(--ft-blue);
-
-  [data-theme='dark'] & {
-    background-color: rgba(112, 181, 255, 0.15);
-    color: #70b5ff;
-  }
 }
 
 .periodBadge {
@@ -270,10 +265,6 @@
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ft-green);
-
-  [data-theme='dark'] & {
-    color: #34d399;
-  }
 }
 
 .boxText {
@@ -290,11 +281,6 @@
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
-
-  [data-theme='dark'] & {
-    background-color: rgba(248, 113, 113, 0.1);
-    border-left-color: #f87171;
-  }
 }
 
 .riskLabel {
@@ -303,10 +289,6 @@
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: #b60205;
-
-  [data-theme='dark'] & {
-    color: #f87171;
-  }
 }
 
 .cardFooter {

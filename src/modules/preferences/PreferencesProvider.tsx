@@ -10,14 +10,10 @@ import {
 } from '@/types/studentProfile';
 import { JourneyStage } from '@/components/JourneyFilter/JourneyFilter';
 import { STORAGE_KEYS } from './storageKeys';
-import { applyTheme, applyFontSize, applyColorFilter } from './applyAttributes';
-import type { ThemeOption, FontSizeOption, ColorFilterOption } from './types';
+import { applyFontSize, applyColorFilter } from './applyAttributes';
+import type { FontSizeOption, ColorFilterOption } from './types';
 
 interface PreferencesContextValue {
-  // Tema
-  theme: ThemeOption;
-  toggleTheme: () => void;
-  setTheme: (theme: ThemeOption) => void;
   // Acessibilidade
   fontSize: FontSizeOption;
   setFontSize: (size: FontSizeOption) => void;
@@ -47,9 +43,6 @@ const defaultProfile: StudentProfile = {
 const VALID_JOURNEY_STAGES: JourneyStage[] = ['all', 'calouro', 'meio', 'formando'];
 
 const PreferencesContext = createContext<PreferencesContextValue>({
-  theme: 'light',
-  toggleTheme: () => {},
-  setTheme: () => {},
   fontSize: 'normal',
   setFontSize: () => {},
   colorFilter: 'none',
@@ -93,7 +86,6 @@ function readStoredProfile(): StudentProfile | null {
 }
 
 export function PreferencesProvider({ children }: { children: React.ReactNode }) {
-  const [theme, setThemeState] = useState<ThemeOption>('light');
   const [fontSize, setFontSizeState] = useState<FontSizeOption>('normal');
   const [colorFilter, setColorFilterState] = useState<ColorFilterOption>('none');
   const [vlibrasActive, setVlibrasActive] = useState(false);
@@ -104,19 +96,6 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
 
   // Leitura inicial do armazenamento e aplicacao dos atributos de dado.
   useEffect(() => {
-    // Tema
-    try {
-      const savedTheme = localStorage.getItem(STORAGE_KEYS.THEME) as ThemeOption | null;
-      if (savedTheme === 'light' || savedTheme === 'dark') {
-        setThemeState(savedTheme);
-        applyTheme(savedTheme);
-      } else {
-        applyTheme('light');
-      }
-    } catch {
-      applyTheme('light');
-    }
-
     // Acessibilidade
     try {
       const savedFont = localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FONT) as FontSizeOption | null;
@@ -176,29 +155,6 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
       // Ignora erros de armazenamento local restrito
     }
     setIsJourneyInitialized(true);
-  }, []);
-
-  const setTheme = useCallback((next: ThemeOption) => {
-    setThemeState(next);
-    try {
-      localStorage.setItem(STORAGE_KEYS.THEME, next);
-    } catch {
-      // Ignora falha de escrita no armazenamento
-    }
-    applyTheme(next);
-  }, []);
-
-  const toggleTheme = useCallback(() => {
-    setThemeState((current) => {
-      const next = current === 'light' ? 'dark' : 'light';
-      try {
-        localStorage.setItem(STORAGE_KEYS.THEME, next);
-      } catch {
-        // Ignora falha de escrita no armazenamento
-      }
-      applyTheme(next);
-      return next;
-    });
   }, []);
 
   const setFontSize = useCallback((size: FontSizeOption) => {
@@ -292,9 +248,6 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
   return (
     <PreferencesContext.Provider
       value={{
-        theme,
-        toggleTheme,
-        setTheme,
         fontSize,
         setFontSize,
         colorFilter,

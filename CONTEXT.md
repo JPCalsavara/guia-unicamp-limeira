@@ -24,10 +24,9 @@
 - **Compartilhamento Dark Social:** Distribuição orgânica de links do guia por meio de canais privados de mensagens entre discentes, viabilizada por botões de compartilhamento direto no WhatsApp.
 
 ### Identidade Visual e Interface
-- **Azul FT:** Cor institucional que simboliza tecnologia, computação e inovação. No modo claro, adota tom escuro profundo para contraste nítido contra o fundo branco. No modo escuro, adota tom claro para leitura contrastante no fundo escuro.
-- **Verde FT:** Cor institucional que representa sustentabilidade e preservação ambiental. No modo claro, adota tom verde floresta profundo. No modo escuro, adota tom esmeralda luminoso.
-- **Modo Claro Institucional:** Tema padrão inicial da plataforma com superfícies brancas e cinzas suaves, refletindo o portal oficial da universidade.
-- **Modo Escuro:** Alternativa noturna disponível mediante acionamento manual do usuário.
+- **Azul FT:** Cor institucional que simboliza tecnologia, computação e inovação. No modo claro, adota tom escuro profundo para contraste nítido contra o fundo branco.
+- **Verde FT:** Cor institucional que representa sustentabilidade e preservação ambiental. No modo claro, adota tom verde floresta profundo.
+- **Modo Claro Institucional:** Tema único da plataforma no momento, com superfícies brancas e cinzas suaves. Temas por curso com variantes clara e escura estão previstos para uma etapa futura.
 - **Hero Section de Primeira Dobra:** Seção inicial da página que preenche integralmente a altura da janela junto com o cabeçalho.
 
 ### Dados e Conformidade

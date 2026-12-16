@@ -182,46 +182,6 @@
   border-top: 3px solid #4f46e5;
 }
 
-[data-theme='dark'] {
-  .categoryBadge {
-    &.cat_empresa_junior {
-      background-color: rgba(16, 185, 129, 0.18);
-      border-color: rgba(16, 185, 129, 0.35);
-      color: #a7f3d0;
-    }
-
-    &.cat_ligas {
-      background-color: rgba(14, 165, 233, 0.18);
-      border-color: rgba(14, 165, 233, 0.35);
-      color: #bae6fd;
-    }
-
-    &.cat_extensao {
-      background-color: rgba(245, 158, 11, 0.18);
-      border-color: rgba(245, 158, 11, 0.35);
-      color: #fde68a;
-    }
-
-    &.cat_centro_academico {
-      background-color: rgba(147, 51, 234, 0.18);
-      border-color: rgba(147, 51, 234, 0.35);
-      color: #e9d5ff;
-    }
-
-    &.cat_atletica {
-      background-color: rgba(239, 68, 68, 0.18);
-      border-color: rgba(239, 68, 68, 0.35);
-      color: #fecaca;
-    }
-
-    &.cat_republica {
-      background-color: rgba(99, 102, 241, 0.18);
-      border-color: rgba(99, 102, 241, 0.35);
-      color: #c7d2fe;
-    }
-  }
-}
-
 .orgIcon {
   color: var(--text-muted);
 }

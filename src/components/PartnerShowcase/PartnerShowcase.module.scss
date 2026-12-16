@@ -166,34 +166,6 @@
   border-top: 3px solid #059669;
 }
 
-[data-theme='dark'] {
-  .categoryBadge {
-    &.cat_restaurante {
-      background-color: rgba(245, 158, 11, 0.18);
-      border-color: rgba(245, 158, 11, 0.35);
-      color: #fde68a;
-    }
-
-    &.cat_imobiliaria {
-      background-color: rgba(14, 165, 233, 0.18);
-      border-color: rgba(14, 165, 233, 0.35);
-      color: #bae6fd;
-    }
-
-    &.cat_pensionato {
-      background-color: rgba(16, 185, 129, 0.18);
-      border-color: rgba(16, 185, 129, 0.35);
-      color: #a7f3d0;
-    }
-  }
-
-  .verifiedBadge {
-    background-color: rgba(59, 130, 246, 0.2);
-    border-color: rgba(59, 130, 246, 0.45);
-    color: #bfdbfe;
-  }
-}
-
 .partnerIcon {
   color: var(--text-muted);
 }
