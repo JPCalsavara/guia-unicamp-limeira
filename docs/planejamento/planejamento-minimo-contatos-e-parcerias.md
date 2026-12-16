@@ -8,7 +8,7 @@ Este documento aplica o template de planejamento minimo para a frente de **capta
 
 - **Projeto ou subfrente:** Contatos, Parcerias e Articulacao Externa
 - **Nucleo responsavel:** Ecossistema e Conteudo com apoio de Marketing e Comunidade
-- **Lider:** Joao Pedro Leite Calsavara, com alinhamento junto a Lorena no marketing e apoio de Nicolas e Hamlin na coleta de cursos
+- **Lider:** Joao Pedro Leite Calsavara, com apoio de Nicolas Rafael Marcondes Luz Vieira, conhecido como Hamlin, na coleta de cursos
 - **Labels no Kanban:** `time:parcerias`, `time:cursos` e `time:marketing`
 - **Issues principais:** `#61`, `#62`, `#63`, com impacto direto em `#49`, `#43`, `#51` e `#54`
 - **Release alvo:** Release 1 Lista de Aprovados ate 14 de janeiro e expansao na Release 2 Calourada
@@ -46,7 +46,7 @@ flowchart LR
 
     subgraph Saidas["Desbloqueios em outras frentes"]
         OUT1["#49 Paginas dos 14 cursos e links\nFrontend"]
-        OUT2["#62 Abordagem aos aprovados 14/01\nMarketing Lorena"]
+        OUT2["#62 Abordagem aos aprovados 14/01\nMarketing Joao Pedro"]
         OUT3["#43 Moradias no mapa\nIntegracoes"]
         OUT4["#51 e #54 Missoes e legado ORGs\nJogo e Hub R2"]
     end
@@ -67,10 +67,10 @@ flowchart LR
 | Card ou Acao | Responsavel | Esforco estimado | Depende de | Bloqueio atual e proximo passo |
 |---|---|---|---|---|
 | Contato com Dio da De Ouro | Joao Pedro | P | Nenhum | Mapear como identificam curso pelo codigo da lista e como fazem o contato inicial |
-| Coleta de dados e grupos dos 14 cursos | Joao Pedro, Nicolas e Hamlin | G | `#61` e links do Otavio | Centralizar links ja existentes do Manual e abordar CAs e veteranos da FT e FCA |
+| Coleta de dados e grupos dos 14 cursos | Joao Pedro e Nicolas Hamlin | G | `#61` e links do Otavio | Centralizar links ja existentes do Manual e abordar CAs e veteranos da FT e FCA |
 | Alinhamento institucional com coordenadores | Joao Pedro | P | Nenhum | Conversar com Meira e Gisele sobre uso de dados publicos e restricao do nome Unicamp |
 | Parcerias com republicas e pensionatos | Nicolas e Joao Pedro | M | Nenhum | Contatar Liga de Republicas e pensionatos para listar enderecos, faixas de valor e contatos |
-| Alinhamento de divulgacao e imobiliarias | Joao Pedro e Lorena | P | Contato Dio e analytics | Definir abordagem de 14 de janeiro e adiar imobiliarias para apos coleta de acessos |
+| Alinhamento de divulgacao e imobiliarias | Joao Pedro | P | Contato Dio e analytics | Definir abordagem de 14 de janeiro e adiar imobiliarias para apos coleta de acessos |
 
 ---
 
@@ -79,4 +79,4 @@ flowchart LR
 1. **Objetivo em uma frase:** garantir os contatos, os dados dos 14 cursos e o canal de chegada aos aprovados antes de 14 de janeiro.
 2. **Corte de escopo:** na Release 1 entram codigos de curso com o Dio, dados e grupos com CAs e organizacoes, validacao com coordenadores e republicas; imobiliarias e legado completo das organizacoes ficam para a Release 2.
 3. **Gargalo no Mermaid:** o ritmo de resposta dos CAs e veteranos da FCA trava o `#49`, e o retorno do Dio define o formato do disparo de 14 de janeiro no `#62`.
-4. **Pedido para o grupo:** o Otavio precisa repassar a lista atual de grupos do Manual do Bicho, o time de dev precisa garantir os eventos de analytics para futura negociacao com imobiliarias, e a Lorena precisa alinhar a mensagem de abordagem aos aprovados.
+4. **Pedido para o grupo:** o Otavio precisa repassar a lista atual de grupos do Manual do Bicho, o time de dev precisa garantir os eventos de analytics para futura negociacao com imobiliarias, e todos precisam validar a mensagem de abordagem aos aprovados.

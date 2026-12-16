@@ -8,7 +8,7 @@ Este documento e a base de planejamento da frente **Marketing e Comunidade**, co
 
 - **Projeto ou subfrente:** Marca, Identidade Visual e Campanha de Lancamento
 - **Nucleo responsavel:** Marketing e Comunidade
-- **Lider:** Lorena, em alinhamento com Joao Pedro Leite Calsavara
+- **Lider:** Joao Pedro Leite Calsavara na coordenacao inicial, com apoio do time conforme definicao de voluntarios
 - **Label no Kanban:** `time:marketing`
 - **Issues principais:** `#62` e apoio a `#57`
 - **Release alvo:** Release 1 Lista de Aprovados ate 14 de janeiro
@@ -62,9 +62,9 @@ flowchart LR
 
 | Card ou Acao | Responsavel | Esforco estimado | Depende de | Bloqueio atual e proximo passo |
 |---|---|---|---|---|
-| Definir nome publico e identidade visual do projeto | Lorena e Joao Pedro | P | Alinhamento de marca | Validar nome sem uso explicito da marca Unicamp para nao travar monetizacao futura |
-| Criar templates e primeiros conteudos salvaveis | Lorena | M | Identidade visual | Publicar postagens de aquecimento sobre vida em Limeira, moradia e cursos |
-| `#62` Estruturar acao do dia da lista em 14 de janeiro | Lorena e Joao Pedro | M | Contato Dio e `#49` | Definir texto de boas vindas com link direto para o curso do aprovado |
+| Definir nome publico e identidade visual do projeto | Joao Pedro | P | Alinhamento de marca | Validar nome sem uso explicito da marca Unicamp para nao travar monetizacao futura |
+| Criar templates e primeiros conteudos salvaveis | Joao Pedro | M | Identidade visual | Publicar postagens de aquecimento sobre vida em Limeira, moradia e cursos |
+| `#62` Estruturar acao do dia da lista em 14 de janeiro | Joao Pedro | M | Contato Dio e `#49` | Definir texto de boas vindas com link direto para o curso do aprovado |
 
 ---
 
@@ -73,4 +73,4 @@ flowchart LR
 1. **Objetivo em uma frase:** construir a identidade da iniciativa e garantir que todo aprovado de 14 de janeiro conheca e acesse o portal no primeiro dia.
 2. **Corte de escopo:** na Release 1 focamos em nome, identidade visual, aquecimento e abordagem da primeira chamada; divulgacao do jogo e funcionalidades sociais ficam para a Release 2.
 3. **Gargalo no Mermaid:** a definicao do nome sem a palavra Unicamp trava a criacao da identidade visual, e o portal `#49` precisa estar no ar antes do disparo.
-4. **Pedido para o grupo:** alinhar o nome oficial da marca com o Joao Pedro e confirmar a data limite de entrega do portal para sincronizar a campanha.
+4. **Pedido para o grupo:** validar o nome oficial da marca com o time e confirmar a data limite de entrega do portal para sincronizar a campanha.

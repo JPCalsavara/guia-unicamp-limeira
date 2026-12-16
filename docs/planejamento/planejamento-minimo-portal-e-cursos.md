@@ -8,7 +8,7 @@ Este documento e a base de planejamento da frente **Portal Multi-curso, Mapa e C
 
 - **Projeto ou subfrente:** Frontend do Portal, 14 Cursos, Mapa e Calendario
 - **Nucleo responsavel:** Produto e Engenharia
-- **Lideres:** Joao Pedro Leite Calsavara, Nicolas Rafael Marcondes Luz Vieira e Hamlin
+- **Lideres:** Joao Pedro Leite Calsavara e Nicolas Rafael Marcondes Luz Vieira, conhecido como Hamlin
 - **Labels no Kanban:** `time:integracoes` e `time:cursos`
 - **Issues principais:** `#49`, `#50`, `#43`, e expansao em `#52`, `#53`, `#64` e `#65`
 - **Release alvo:** Release 1 Lista de Aprovados ate 14 de janeiro
@@ -66,7 +66,7 @@ flowchart LR
 
 | Card ou Acao | Responsavel | Esforco estimado | Depende de | Bloqueio atual e proximo passo |
 |---|---|---|---|---|
-| `#49` Seletor FT e FCA com paginas dos 14 cursos | Joao Pedro, Nicolas e Hamlin | G | Dados da `#61` e padrao repo | Definir schema unico de curso para renderizar todas as paginas sem duplicar codigo |
+| `#49` Seletor FT e FCA com paginas dos 14 cursos | Joao Pedro e Nicolas Hamlin | G | Dados da `#61` e padrao repo | Definir schema unico de curso para renderizar todas as paginas sem duplicar codigo |
 | Adicionar links de grupos de carona e organizacoes | Joao Pedro | P | Lista do Otavio | Receber links do Manual do Bicho e publicar em area visivel para bixos |
 | `#50` Calendario por curso e exportacao `.ics` | Time Integracoes | M | `#49` | Gerar eventos basicos da calourada e matricula; Moodle ICS completo fica como evolucao |
 | `#43` Mapa interativo V0 com locais e circular | Nicolas e Integracoes | G | `#49` | Mapear FT, FCA, RU, mercados, farmacias e rota do circular; avaliar Google Maps API |
