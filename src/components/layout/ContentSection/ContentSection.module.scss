@@ -1,0 +1,44 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+// Tokens de componente com valores padrao:
+// --section-spacing, --section-card-radius, --section-card-padding,
+// --section-card-shadow, --section-header-align, --section-icon-color,
+// --section-icon-offset, --section-title-spacing
+
+.sectionBlock {
+  margin-bottom: var(--section-spacing, #{$spacing-3xl});
+}
+
+.blockCard {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--section-card-radius, #{$radius-lg});
+  padding: var(--section-card-padding, #{$spacing-xl});
+  box-shadow: var(--section-card-shadow, #{$shadow-sm});
+}
+
+.cardHeader {
+  display: flex;
+  align-items: var(--section-header-align, center);
+  gap: $spacing-md;
+  margin-bottom: $spacing-xl;
+}
+
+.headerIcon {
+  color: var(--section-icon-color, var(--color-brand));
+  margin-top: var(--section-icon-offset, 0);
+  flex-shrink: 0;
+}
+
+.cardTitle {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--section-title-spacing, 0);
+}
+
+.cardSubtitle {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+}

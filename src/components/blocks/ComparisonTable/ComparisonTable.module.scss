@@ -1,0 +1,85 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.contents {
+  display: contents;
+}
+
+.practicesTable {
+  margin-top: $spacing-xl;
+  border: 1px solid var(--color-border);
+  border-radius: $radius-md;
+  overflow: hidden;
+}
+
+.tableHead {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: $spacing-md $spacing-lg;
+  background-color: var(--color-surface-raised);
+  border-bottom: 1px solid var(--color-border);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.headBad {
+  color: var(--color-danger);
+}
+
+.headGood {
+  color: var(--color-success);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-bottom: 1px solid var(--color-border);
+
+  @include respond-to('md') {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.badCell,
+.goodCell {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-sm;
+  padding: $spacing-md $spacing-lg;
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+}
+
+.badCell {
+  color: var(--color-text-secondary);
+  background-color: color-mix(in srgb, var(--palette-red-600) 2%, transparent);
+  border-bottom: 1px solid var(--color-border);
+
+  @include respond-to('md') {
+    border-bottom: none;
+    border-right: 1px solid var(--color-border);
+  }
+}
+
+.goodCell {
+  color: var(--color-text);
+  background-color: color-mix(in srgb, var(--palette-emerald-600) 2%, transparent);
+}
+
+.badIcon {
+  color: var(--color-danger);
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.goodIcon {
+  color: var(--color-success);
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
