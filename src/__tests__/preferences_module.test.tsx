@@ -6,8 +6,6 @@ import { STORAGE_KEYS } from '../modules/preferences/storageKeys';
 
 function PreferencesConsumer() {
   const {
-    theme,
-    toggleTheme,
     fontSize,
     setFontSize,
     colorFilter,
@@ -25,7 +23,6 @@ function PreferencesConsumer() {
 
   return (
     <div>
-      <span data-testid="theme">{theme}</span>
       <span data-testid="font">{fontSize}</span>
       <span data-testid="filter">{colorFilter}</span>
       <span data-testid="vlibras">{String(vlibrasActive)}</span>
@@ -34,7 +31,6 @@ function PreferencesConsumer() {
       <span data-testid="journey">{journeyStage}</span>
       <span data-testid="journey-init">{String(isJourneyInitialized)}</span>
 
-      <button type="button" onClick={toggleTheme}>toggle-theme</button>
       <button type="button" onClick={() => setFontSize('large')}>set-font-large</button>
       <button type="button" onClick={() => setColorFilter('protanopia')}>set-filter-prot</button>
       <button type="button" onClick={() => setColorFilter('none')}>set-filter-none</button>
@@ -58,37 +54,20 @@ function renderModule() {
 }
 
 describe('Modulo de preferencias, tema', () => {
-  beforeEach(() => {
-    localStorage.clear();
-    document.documentElement.removeAttribute('data-theme');
-    document.documentElement.removeAttribute('data-font-size');
-    document.documentElement.removeAttribute('data-color-filter');
-  });
-
-  it('aplica o tema light na montagem quando nao ha valor salvo', () => {
-    renderModule();
-    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
-    expect(screen.getByTestId('theme').textContent).toBe('light');
-  });
-
-  it('alterna o tema, persiste em ft_theme e seta data-theme', () => {
-    renderModule();
-    fireEvent.click(screen.getByText('toggle-theme'));
-    expect(screen.getByTestId('theme').textContent).toBe('dark');
-    expect(localStorage.getItem(STORAGE_KEYS.THEME)).toBe('dark');
-    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
-
-    fireEvent.click(screen.getByText('toggle-theme'));
-    expect(screen.getByTestId('theme').textContent).toBe('light');
-    expect(localStorage.getItem(STORAGE_KEYS.THEME)).toBe('light');
-    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
-  });
-
-  it('le o tema salvo na montagem', () => {
-    localStorage.setItem(STORAGE_KEYS.THEME, 'dark');
-    renderModule();
-    expect(screen.getByTestId('theme').textContent).toBe('dark');
-    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
+  it('nao expoe mais controle de tema, que e fixo em claro', () => {
+    let captured: Record<string, unknown> = {};
+    function Probe() {
+      captured = usePreferences() as unknown as Record<string, unknown>;
+      return null;
+    }
+    render(
+      <PreferencesProvider>
+        <Probe />
+      </PreferencesProvider>
+    );
+    expect(captured).not.toHaveProperty('theme');
+    expect(captured).not.toHaveProperty('toggleTheme');
+    expect(STORAGE_KEYS).not.toHaveProperty('THEME');
   });
 });
 

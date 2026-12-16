@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { versionsData } from '../data/versions';
 import VersoesPage from '../app/versoes/page';
-import { IdeStatusBar } from '../components/organisms/IdeStatusBar/IdeStatusBar';
+import { Footer } from '../components/Footer/Footer';
 import packageInfo from '../../package.json';
 
 describe('Catalogo de Historico de Versoes e Apoio', () => {
@@ -27,13 +27,11 @@ describe('Catalogo de Historico de Versoes e Apoio', () => {
     expect(screen.getByText('Abrir Repositorio no GitHub')).toBeDefined();
   });
 
-  it('o IdeStatusBar deve conter link para a pagina de versoes visivel em mobile', () => {
-    const { container } = render(<IdeStatusBar />);
+  it('o rodape deve conter link para a pagina de versoes com a versao atual', () => {
+    const { container } = render(<Footer />);
 
     const versionLink = container.querySelector('a[href="/versoes"]');
     expect(versionLink).not.toBeNull();
     expect(versionLink?.textContent).toContain(`v${packageInfo.version}`);
-
-    expect(versionLink?.className).not.toContain('hideOnMobile');
   });
 });

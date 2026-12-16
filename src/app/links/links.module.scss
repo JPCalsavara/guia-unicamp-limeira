@@ -245,68 +245,6 @@
 .card_organizacoes { border-top: 3px solid #6366f1; }
 .card_carreira_tecnologia { border-top: 3px solid #16a34a; }
 
-[data-theme='dark'] {
-  .badge {
-    &.badge_ft,
-    &.badge_matricula {
-      background-color: rgba(14, 165, 233, 0.18);
-      border-color: rgba(14, 165, 233, 0.35);
-      color: #7dd3fc;
-    }
-
-    &.badge_unicamp,
-    &.badge_permanencia {
-      background-color: rgba(239, 68, 68, 0.18);
-      border-color: rgba(239, 68, 68, 0.35);
-      color: #fca5a5;
-    }
-
-    &.badge_prefeitura,
-    &.badge_alimentacao {
-      background-color: rgba(245, 158, 11, 0.18);
-      border-color: rgba(245, 158, 11, 0.35);
-      color: #fcd34d;
-    }
-
-    &.badge_transporte {
-      background-color: rgba(56, 189, 248, 0.18);
-      border-color: rgba(56, 189, 248, 0.35);
-      color: #38bdf8;
-    }
-
-    &.badge_aulas {
-      background-color: rgba(16, 185, 129, 0.18);
-      border-color: rgba(16, 185, 129, 0.35);
-      color: #6ee7b7;
-    }
-
-    &.badge_intercambio {
-      background-color: rgba(168, 85, 247, 0.18);
-      border-color: rgba(168, 85, 247, 0.35);
-      color: #d8b4fe;
-    }
-
-    &.badge_iniciacao_cientifica {
-      background-color: rgba(217, 70, 239, 0.18);
-      border-color: rgba(217, 70, 239, 0.35);
-      color: #f0abfc;
-    }
-
-    &.badge_organizacoes {
-      background-color: rgba(99, 102, 241, 0.18);
-      border-color: rgba(99, 102, 241, 0.35);
-      color: #a5b4fc;
-    }
-
-    &.badge_ferramentas,
-    &.badge_carreira_tecnologia {
-      background-color: rgba(34, 197, 94, 0.18);
-      border-color: rgba(34, 197, 94, 0.35);
-      color: #86efac;
-    }
-  }
-}
-
 .extIcon {
   color: var(--text-muted);
   transition: all $transition-fast;

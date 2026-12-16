@@ -1,8 +1,8 @@
 @use 'variables' as *;
 @use 'mixins' as *;
 
-// Variaveis CSS dinamicas para suporte a temas
-// Modo claro: Destaques escuros (Azul e Verde profundos) para alto contraste com fundo branco
+// Variaveis CSS do tema claro, unico tema ativo no momento
+// Destaques escuros em azul e verde profundos para alto contraste com fundo branco
 :root {
   --header-height: #{$header-height-desktop};
 
@@ -37,57 +37,9 @@
   --on-primary: #ffffff;
   --on-accent: #ffffff;
 
-  --dracula-bg: #{$dracula-bg};
-  --dracula-surface: #{$dracula-surface};
-  --dracula-current-line: #{$dracula-current-line};
-  --dracula-selection: #{$dracula-selection};
-  --dracula-foreground: #{$dracula-foreground};
-  --dracula-comment: #{$dracula-comment};
-  --dracula-cyan: #{$dracula-cyan};
-  --dracula-green: #{$dracula-green};
-  --dracula-orange: #{$dracula-orange};
-  --dracula-pink: #{$dracula-pink};
-  --dracula-purple: #{$dracula-purple};
-  --dracula-red: #{$dracula-red};
-  --dracula-yellow: #{$dracula-yellow};
-
   @media (max-width: 768px) {
     --header-height: #{$header-height-mobile};
   }
-}
-
-// Modo escuro alinhado a estetica autentica de IDE com tema oficial Dracula
-[data-theme='dark'] {
-  --bg-color: #{$dracula-bg};
-  --surface-color: #{$dracula-surface};
-  --surface-elevated: #{$dracula-selection};
-  --surface-glass: rgba(33, 34, 44, 0.94);
-  --border-color: #44475a;
-  --text-primary: #{$dracula-foreground};
-  --text-secondary: #e2e8f0;
-  --text-muted: #{$dracula-comment};
-
-  --ft-blue: #{$dracula-cyan};
-  --ft-blue-hover: #bbf2fd;
-  --ft-blue-soft: rgba(139, 233, 253, 0.16);
-  --ft-blue-border: rgba(139, 233, 253, 0.35);
-
-  --ft-green: #{$dracula-green};
-  --ft-green-hover: #79fbb0;
-  --ft-green-soft: rgba(80, 250, 123, 0.16);
-  --ft-green-border: rgba(80, 250, 123, 0.35);
-
-  --primary: var(--ft-blue);
-  --primary-hover: var(--ft-blue-hover);
-  --accent: var(--ft-green);
-  --accent-hover: var(--ft-green-hover);
-  --unicamp-red: #{$dracula-red};
-  --success: var(--ft-green);
-  --warning: #{$dracula-orange};
-  --danger: #{$dracula-red};
-
-  --on-primary: #{$dracula-bg};
-  --on-accent: #{$dracula-bg};
 }
 
 *,
@@ -191,10 +143,6 @@ html {
   }
 }
 
-[data-theme='dark'] {
-  color-scheme: dark;
-}
-
 body {
   background-color: var(--bg-color);
   color: var(--text-primary);
@@ -263,10 +211,6 @@ code, pre {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border-width: 0;
-}
-
-body {
-  padding-bottom: 1.75rem;
 }
 
 

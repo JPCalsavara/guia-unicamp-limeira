@@ -39,46 +39,50 @@ function getContrastRatio(color1: string, color2: string): number {
 }
 
 describe('Testes de Acessibilidade Cromatica WCAG 2.1 e Contraste nos Botoes', () => {
-  const draculaBg = '#282a36';
-  const draculaSurface = '#21222c';
-  const draculaForeground = '#f8f8f2';
-  const draculaCyan = '#8be9fd';
-  const draculaGreen = '#50fa7b';
+  const lightBg = '#f8fafc';
+  const lightSurface = '#ffffff';
+  const textPrimary = '#0a0f1d';
+  const textSecondary = '#27364b';
+  const textMuted = '#52637a';
+  const ftBlue = '#0460b1';
+  const ftBlueSoft = '#e2effa';
+  const warning = '#b45309';
+  const danger = '#b91c1c';
   const institutionalBlue = '#1e40af';
   const white = '#ffffff';
-
-  it('deve garantir que texto branco sobre ciano falha severamente e que o texto escuro atinge nivel AAA', () => {
-    const failedWhiteContrast = getContrastRatio(draculaCyan, white);
-    expect(failedWhiteContrast).toBeLessThan(3.0);
-
-    const compliantDarkContrast = getContrastRatio(draculaCyan, draculaBg);
-    expect(compliantDarkContrast).toBeGreaterThanOrEqual(7.0);
-  });
 
   it('deve validar razao de contraste AAA no botao primario no modo claro institucional', () => {
     const lightModeButtonContrast = getContrastRatio(institutionalBlue, white);
     expect(lightModeButtonContrast).toBeGreaterThanOrEqual(7.0);
   });
 
-  it('deve validar razao de contraste AAA no botao de destaque verde Dracula com texto escuro', () => {
-    const greenButtonContrast = getContrastRatio(draculaGreen, draculaBg);
-    expect(greenButtonContrast).toBeGreaterThanOrEqual(7.0);
+  it('deve validar contraste AAA do texto principal e secundario sobre o fundo claro', () => {
+    expect(getContrastRatio(textPrimary, lightBg)).toBeGreaterThanOrEqual(7.0);
+    expect(getContrastRatio(textSecondary, lightSurface)).toBeGreaterThanOrEqual(7.0);
   });
 
-  it('deve validar razao de contraste minima de sete para um no corpo de texto Dracula sobre fundo', () => {
-    const bodyTextContrast = getContrastRatio(draculaForeground, draculaBg);
-    expect(bodyTextContrast).toBeGreaterThanOrEqual(7.0);
-
-    const cardTextContrast = getContrastRatio(draculaForeground, draculaSurface);
-    expect(cardTextContrast).toBeGreaterThanOrEqual(7.0);
+  it('deve validar contraste AA do texto atenuado sobre fundo e superficie', () => {
+    expect(getContrastRatio(textMuted, lightBg)).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(textMuted, lightSurface)).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve validar que globals.scss define os tokens semanticos on-primary no modo claro e no modo escuro', () => {
+  it('deve validar contraste AA do azul institucional com texto branco e sobre o fundo suave', () => {
+    expect(getContrastRatio(ftBlue, white)).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(ftBlue, ftBlueSoft)).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it('deve validar contraste AA das cores de alerta e perigo sobre superficie clara', () => {
+    expect(getContrastRatio(warning, lightSurface)).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(danger, lightSurface)).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it('deve validar que globals.scss define o token semantico on-primary do tema claro e nao possui tema escuro', () => {
     const globalsPath = path.resolve(process.cwd(), 'src/styles/globals.scss');
     const globalsContent = fs.readFileSync(globalsPath, 'utf8');
 
     expect(globalsContent).toContain('--on-primary: #ffffff;');
-    expect(globalsContent).toContain('--on-primary: #{$dracula-bg};');
+    expect(globalsContent).not.toContain("[data-theme='dark']");
+    expect(globalsContent).not.toContain('dracula');
   });
 
   it('deve validar que os botoes principais utilizam a variavel on-primary e nao branco estatico', () => {

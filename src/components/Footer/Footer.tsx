@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { ExternalLink, Compass } from 'lucide-react';
+import packageInfo from '../../../package.json';
 import styles from './Footer.module.scss';
 
 export function Footer() {
@@ -39,6 +40,7 @@ export function Footer() {
                 <li><Link href="/estatisticas">Estatísticas e Pesquisa</Link></li>
                 <li><Link href="/links">Diretório de Links Oficiais</Link></li>
                 <li><Link href="/campus#contatos-atendimento">Contatos e Atendimento</Link></li>
+                <li><Link href="/versoes">Versões do Portal v{packageInfo.version}</Link></li>
               </ul>
             </nav>
           </div>
