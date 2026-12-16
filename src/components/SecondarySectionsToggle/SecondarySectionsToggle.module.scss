@@ -5,7 +5,7 @@
   margin-top: $spacing-2xl;
   margin-bottom: $spacing-2xl;
   padding-top: $spacing-xl;
-  border-top: 2px dashed var(--border-color);
+  border-top: 2px dashed var(--color-border);
   width: 100%;
 }
 
@@ -15,8 +15,8 @@
   align-items: center;
   justify-content: space-between;
   gap: $spacing-md;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-lg $spacing-xl;
   cursor: pointer;
@@ -24,8 +24,8 @@
   transition: all $transition-fast;
 
   &:hover {
-    border-color: var(--ft-blue);
-    background-color: var(--surface-elevated);
+    border-color: var(--color-brand);
+    background-color: var(--color-surface-raised);
   }
 }
 
@@ -39,9 +39,9 @@
   width: 2.5rem;
   height: 2.5rem;
   border-radius: $radius-md;
-  background-color: var(--surface-elevated);
-  color: var(--text-secondary);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
   @include flex-center;
   flex-shrink: 0;
 }
@@ -53,15 +53,15 @@
 }
 
 .title {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin: 0;
 }
 
 .subtitle {
-  font-size: 0.8125rem;
-  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
   margin: 0;
 }
 
@@ -72,14 +72,14 @@
 }
 
 .actionLabel {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
   white-space: nowrap;
 }
 
 .chevron {
-  color: var(--ft-blue);
+  color: var(--color-brand);
   transition: transform $transition-fast;
 
   &.rotated {

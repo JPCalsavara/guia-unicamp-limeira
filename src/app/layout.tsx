@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Inter, JetBrains_Mono } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import { Navbar } from '@/components/Navbar/Navbar';
 import { Footer } from '@/components/Footer/Footer';
@@ -6,6 +7,18 @@ import { AccessibilityWidget } from '@/components/AccessibilityWidget/Accessibil
 import { WelcomeQuizModal } from '@/components/WelcomeQuizModal/WelcomeQuizModal';
 import { PreferencesProvider } from '@/modules/preferences';
 import '@/styles/globals.scss';
+
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-jetbrains-mono',
+});
 
 export const metadata: Metadata = {
   title: 'Guia da Faculdade de Tecnologia Unicamp | FT Limeira',
@@ -18,7 +31,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR" data-theme="light" suppressHydrationWarning>
+    <html
+      lang="pt-BR"
+      data-theme="light"
+      className={`${inter.variable} ${jetbrainsMono.variable}`}
+      suppressHydrationWarning
+    >
       <body suppressHydrationWarning>
         <a href="#main-content" className="skipLink">
           Pular para o conteúdo principal

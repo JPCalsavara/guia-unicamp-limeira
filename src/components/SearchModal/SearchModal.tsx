@@ -238,7 +238,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             <div className={styles.keyConfigBox}>
               <div className={styles.keyConfigHeader}>
                 <div className={styles.keyConfigTitle}>
-                  <ShieldCheck size={16} color="var(--ft-green)" />
+                  <ShieldCheck size={16} color="var(--color-accent)" />
                   <span>Configuração da Chave Google Gemini</span>
                 </div>
                 <button
@@ -295,8 +295,8 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
           {/* Erro da IA */}
           {aiError && (
-            <div className={styles.aiResponseBlock} style={{ borderLeftColor: 'var(--danger)', borderColor: 'rgba(220, 38, 38, 0.3)' }}>
-              <div className={styles.aiResponseHeader} style={{ color: 'var(--danger)' }}>
+            <div className={styles.aiResponseBlock} style={{ borderLeftColor: 'var(--color-danger)', borderColor: 'rgba(220, 38, 38, 0.3)' }}>
+              <div className={styles.aiResponseHeader} style={{ color: 'var(--color-danger)' }}>
                 <span>Aviso da Consulta de IA</span>
               </div>
               <p className={styles.aiResponseText}>{aiError}</p>
@@ -371,7 +371,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                 !isSearchingAi && (
                   <div className={styles.emptyState}>
                     <p>Nenhum resultado direto encontrado para este termo.</p>
-                    <p style={{ marginTop: '0.35rem', color: 'var(--text-muted)' }}>
+                    <p style={{ marginTop: '0.35rem', color: 'var(--color-text-muted)' }}>
                       Tente termos gerais como bandejão, circular, horas, bsi, tads, estágio ou clique no botão Consultar com IA acima.
                     </p>
                   </div>

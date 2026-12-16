@@ -11,22 +11,22 @@
   align-items: center;
   gap: 0.375rem;
   padding: 0.35rem 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
   border-radius: 9999px;
-  background-color: rgba(37, 211, 102, 0.12);
-  color: #128c7e;
-  border: 1px solid rgba(37, 211, 102, 0.3);
+  background-color: color-mix(in srgb, var(--color-brand-whatsapp) 12%, transparent);
+  color: var(--color-brand-whatsapp-dark);
+  border: 1px solid color-mix(in srgb, var(--color-brand-whatsapp) 30%, transparent);
   cursor: pointer;
   transition: all 0.2s ease;
   line-height: 1;
 
   &:hover {
-    background-color: #25d366;
-    color: #ffffff;
-    border-color: #25d366;
+    background-color: var(--color-brand-whatsapp);
+    color: var(--palette-white);
+    border-color: var(--color-brand-whatsapp);
     transform: translateY(-1px);
-    box-shadow: 0 2px 6px rgba(37, 211, 102, 0.25);
+    box-shadow: 0 2px 6px color-mix(in srgb, var(--color-brand-whatsapp) 25%, transparent);
   }
 
   &:active {
@@ -43,25 +43,25 @@
   align-items: center;
   gap: 0.375rem;
   padding: 0.35rem 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 500;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
   border-radius: 9999px;
-  background-color: var(--surface-secondary, rgba(0, 0, 0, 0.04));
-  color: var(--text-secondary, #64748b);
-  border: 1px solid var(--border-color, #e2e8f0);
+  background-color: var(--color-overlay-subtle);
+  color: var(--color-text-secondary, var(--palette-slate-500));
+  border: 1px solid var(--color-border, var(--palette-slate-200));
   cursor: pointer;
   transition: all 0.2s ease;
   line-height: 1;
 
   &:hover {
-    background-color: var(--surface-hover, rgba(0, 0, 0, 0.08));
-    color: var(--text-primary, #0f172a);
-    border-color: var(--border-hover, #cbd5e1);
+    background-color: var(--color-overlay-hover);
+    color: var(--color-text, var(--palette-slate-900));
+    border-color: var(--color-border);
   }
 
   &.copied {
-    background-color: rgba(16, 185, 129, 0.12);
-    color: #059669;
-    border-color: rgba(16, 185, 129, 0.3);
+    background-color: color-mix(in srgb, var(--palette-emerald-500) 12%, transparent);
+    color: var(--palette-emerald-600);
+    border-color: color-mix(in srgb, var(--palette-emerald-500) 30%, transparent);
   }
 }

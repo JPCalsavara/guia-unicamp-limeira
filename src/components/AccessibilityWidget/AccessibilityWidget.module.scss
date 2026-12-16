@@ -9,14 +9,14 @@
   width: 3.5rem;
   height: 3.5rem;
   border-radius: $radius-full;
-  background-color: var(--primary);
-  color: var(--bg-color);
+  background-color: var(--color-brand);
+  color: var(--color-bg);
   display: flex;
   align-items: center;
   justify-content: center;
   box-shadow: $shadow-xl;
   cursor: pointer;
-  border: 2px solid var(--primary);
+  border: 2px solid var(--color-brand);
   transition: transform $transition-fast, filter $transition-fast;
 
   &:hover {
@@ -35,7 +35,7 @@
 .backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.55);
+  background-color: color-mix(in srgb, var(--palette-black) 55%, transparent);
   z-index: 1000;
   display: flex;
   align-items: flex-end;
@@ -50,9 +50,9 @@
 }
 
 .dialog {
-  background-color: var(--surface-color);
-  color: var(--text-primary);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
   border-radius: $radius-xl;
   box-shadow: $shadow-xl;
   width: 100%;
@@ -69,7 +69,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--color-border);
   padding-bottom: $spacing-sm;
 }
 
@@ -80,19 +80,19 @@
 }
 
 .titleIcon {
-  color: var(--primary);
+  color: var(--color-brand);
 }
 
 .panelTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
 }
 
 .closeButton {
   background: none;
   border: none;
   cursor: pointer;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   padding: $spacing-xs;
   border-radius: $radius-sm;
   display: flex;
@@ -100,8 +100,8 @@
   justify-content: center;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: var(--surface-elevated);
+    color: var(--color-text);
+    background-color: var(--color-surface-raised);
   }
 }
 
@@ -112,9 +112,9 @@
 }
 
 .sectionTitle {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
 }
 
 .buttonGroup {
@@ -131,25 +131,25 @@
 
 .optionButton {
   padding: $spacing-sm $spacing-xs;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  border: 1px solid var(--border-color);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  background-color: var(--surface-elevated);
-  color: var(--text-primary);
+  background-color: var(--color-surface-raised);
+  color: var(--color-text);
   cursor: pointer;
   text-align: center;
   transition: all $transition-fast;
 
   &:hover {
-    border-color: var(--primary);
+    border-color: var(--color-brand);
   }
 
   &.active {
-    background-color: var(--primary);
-    color: #ffffff;
-    border-color: var(--primary);
-    font-weight: 700;
+    background-color: var(--color-brand);
+    color: var(--palette-white);
+    border-color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
   }
 }
 
@@ -158,9 +158,9 @@
   align-items: center;
   justify-content: space-between;
   padding: $spacing-sm;
-  background-color: var(--surface-elevated);
+  background-color: var(--color-surface-raised);
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
 }
 
 .toggleLabelGroup {
@@ -170,44 +170,44 @@
 }
 
 .toggleMainLabel {
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
 }
 
 .toggleSubLabel {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
 }
 
 .toggleButton {
   padding: $spacing-xs $spacing-md;
   border-radius: $radius-full;
-  border: 1px solid var(--border-color);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
-  background-color: var(--surface-color);
-  color: var(--text-secondary);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
   transition: all $transition-fast;
 
   &.activeToggle {
-    background-color: var(--ft-green);
-    color: #ffffff;
-    border-color: var(--ft-green);
+    background-color: var(--color-accent);
+    color: var(--palette-white);
+    border-color: var(--color-accent);
   }
 }
 
 .footer {
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
   padding-top: $spacing-sm;
   display: flex;
   justify-content: flex-end;
 }
 
 .resetButton {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--unicamp-red);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-institutional);
   background: none;
   border: none;
   cursor: pointer;
@@ -215,6 +215,6 @@
   border-radius: $radius-sm;
 
   &:hover {
-    background-color: var(--surface-elevated);
+    background-color: var(--color-surface-raised);
   }
 }

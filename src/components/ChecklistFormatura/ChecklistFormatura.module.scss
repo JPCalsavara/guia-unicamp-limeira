@@ -2,8 +2,8 @@
 @use '../../styles/mixins' as *;
 
 .wrapper {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   box-shadow: $shadow-sm;
@@ -29,21 +29,21 @@
 }
 
 .awardIcon {
-  color: var(--ft-blue);
+  color: var(--color-brand);
   flex-shrink: 0;
   margin-top: 0.25rem;
 }
 
 .title {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .subtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
 }
 
 .headerActions {
@@ -56,66 +56,66 @@
 .resetButton {
   @include button-base;
   padding: 0.5rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-secondary);
+  font-size: var(--font-size-xs);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
 
   &:hover {
-    color: var(--danger);
-    border-color: var(--danger);
+    color: var(--color-danger);
+    border-color: var(--color-danger);
   }
 }
 
 .gradeButton {
   @include button-base;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid rgba(0, 93, 164, 0.3);
-  font-size: 0.8125rem;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 30%, transparent);
+  font-size: var(--font-size-sm);
   white-space: nowrap;
 
   &:hover {
-    background-color: var(--ft-blue);
-    color: var(--on-primary);
+    background-color: var(--color-brand);
+    color: var(--color-on-brand);
   }
 }
 
 .progressArea {
   margin-bottom: $spacing-xl;
   padding: $spacing-md;
-  background-color: var(--surface-elevated);
+  background-color: var(--color-surface-raised);
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
 }
 
 .progressText {
   @include flex-between;
   margin-bottom: $spacing-sm;
-  font-size: 0.8125rem;
+  font-size: var(--font-size-sm);
 }
 
 .progressLabel {
-  font-weight: 600;
-  color: var(--text-primary);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
 }
 
 .progressCount {
-  color: var(--ft-blue);
-  font-weight: 700;
+  color: var(--color-brand);
+  font-weight: var(--font-weight-bold);
 }
 
 .progressBar {
   width: 100%;
   height: 8px;
-  background-color: var(--border-color);
+  background-color: var(--color-border);
   border-radius: $radius-full;
   overflow: hidden;
 }
 
 .progressFill {
   height: 100%;
-  background-color: var(--ft-green);
+  background-color: var(--color-accent);
   border-radius: $radius-full;
   transition: width $transition-slow;
 }
@@ -136,22 +136,22 @@
   font-family: inherit;
   font-size: inherit;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
   cursor: pointer;
   transition: all $transition-fast;
 
   &:hover {
-    background-color: var(--surface-elevated);
-    border-color: var(--ft-blue);
+    background-color: var(--color-surface-raised);
+    border-color: var(--color-brand);
   }
 
   &.itemDone {
-    border-color: rgba(0, 138, 71, 0.4);
-    background-color: var(--ft-green-soft);
+    border-color: color-mix(in srgb, var(--palette-green-legacy) 40%, transparent);
+    background-color: var(--color-accent-soft);
 
     .itemTitle {
-      color: var(--ft-green);
+      color: var(--color-accent);
     }
   }
 }
@@ -161,17 +161,17 @@
   border: none;
   cursor: pointer;
   padding: 0;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   flex-shrink: 0;
   margin-top: 0.125rem;
 }
 
 .checkedIcon {
-  color: var(--ft-green);
+  color: var(--color-accent);
 }
 
 .uncheckedIcon {
-  color: var(--text-muted);
+  color: var(--color-text-muted);
 }
 
 .itemContent {
@@ -179,20 +179,20 @@
 }
 
 .itemTitle {
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .itemDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   margin-bottom: 0.25rem;
 }
 
 .itemDetail {
-  font-size: 0.8125rem;
-  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
   line-height: 1.5;
 }

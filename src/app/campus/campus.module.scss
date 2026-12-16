@@ -29,29 +29,29 @@
   gap: 0.5rem;
   padding: 0.375rem 0.875rem;
   border-radius: $radius-full;
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
-  border: 1px solid rgba(0, 138, 71, 0.2);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  border: 1px solid color-mix(in srgb, var(--palette-green-legacy) 20%, transparent);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   margin-bottom: $spacing-md;
 }
 
 .pageTitle {
-  font-size: 1.875rem;
-  font-weight: 800;
+  font-size: var(--font-size-6xl);
+  font-weight: var(--font-weight-extrabold);
   line-height: 1.3;
-  color: var(--text-primary);
+  color: var(--color-text);
   margin-bottom: $spacing-md;
 
   @include respond-to('md') {
-    font-size: 2.25rem;
+    font-size: var(--font-size-7xl);
   }
 }
 
 .pageDescription {
-  font-size: 1rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
   line-height: 1.7;
 }
 
@@ -71,8 +71,8 @@
 }
 
 .galleryCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   overflow: hidden;
   box-shadow: $shadow-sm;
@@ -81,7 +81,7 @@
   &:hover {
     transform: translateY(-2px);
     box-shadow: $shadow-md;
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
   }
 }
 
@@ -89,7 +89,7 @@
   width: 100%;
   height: 220px;
   position: relative;
-  background-color: var(--surface-elevated);
+  background-color: var(--color-surface-raised);
 }
 
 .galleryImage {
@@ -105,27 +105,27 @@
 
 .galleryTag {
   display: inline-block;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-full;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
   margin-bottom: $spacing-xs;
 }
 
 .galleryTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.375rem;
 }
 
 .galleryDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
@@ -134,8 +134,8 @@
 }
 
 .blockCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   box-shadow: $shadow-sm;
@@ -149,19 +149,19 @@
 }
 
 .headerIcon {
-  color: var(--ft-blue);
+  color: var(--color-brand);
   flex-shrink: 0;
 }
 
 .cardTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .cardSubtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
 }
 
 .roomsGrid {
@@ -175,8 +175,8 @@
 }
 
 .roomCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -184,15 +184,15 @@
 }
 
 .roomCardTitle {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-sm;
 }
 
 .roomCardText {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
   margin-bottom: $spacing-md;
   flex: 1;
@@ -202,9 +202,9 @@
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
 
   &:hover {
     text-decoration: underline;
@@ -213,20 +213,20 @@
 
 .justificationArea {
   margin-top: $spacing-2xl;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
   padding-top: $spacing-xl;
 }
 
 .justTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.375rem;
 }
 
 .justSubtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   margin-bottom: $spacing-xl;
   line-height: 1.6;
 }
@@ -245,34 +245,34 @@
   display: flex;
   align-items: flex-start;
   gap: $spacing-md;
-  background-color: var(--surface-elevated);
+  background-color: var(--color-surface-raised);
   padding: $spacing-lg;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
 }
 
 .justNumber {
   width: 2rem;
   height: 2rem;
   border-radius: $radius-full;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  font-weight: 700;
-  font-size: 0.875rem;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-md);
   @include flex-center;
   flex-shrink: 0;
 }
 
 .justItemTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .justItemText {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
@@ -287,8 +287,8 @@
 }
 
 .transportCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -299,19 +299,19 @@
   display: flex;
   align-items: center;
   gap: $spacing-sm;
-  color: var(--ft-green);
+  color: var(--color-accent);
   margin-bottom: $spacing-sm;
 }
 
 .transportTitle {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .transportDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
   margin-bottom: $spacing-md;
   flex: 1;
@@ -321,9 +321,9 @@
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ft-green);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
 
   &:hover {
     text-decoration: underline;
@@ -352,50 +352,50 @@
 }
 
 .lifeCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
 }
 
 .lifeTitle {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-sm;
 }
 
 .lifeText {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
 .badgeNetwork {
   display: inline-block;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-full;
-  background-color: rgba(220, 38, 38, 0.1);
-  color: #dc2626;
-  border: 1px solid rgba(220, 38, 38, 0.2);
+  background-color: color-mix(in srgb, var(--palette-red-600) 10%, transparent);
+  color: var(--palette-red-600);
+  border: 1px solid color-mix(in srgb, var(--palette-red-600) 20%, transparent);
   margin-bottom: $spacing-xs;
 }
 
 .badgeQuota {
   display: inline-block;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-full;
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
-  border: 1px solid var(--ft-green-border);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent-border);
   margin-bottom: $spacing-xs;
 }
 
@@ -407,12 +407,12 @@
   margin-bottom: $spacing-md;
 
   li {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-md);
+    color: var(--color-text-secondary);
     line-height: 1.5;
 
     strong {
-      color: var(--text-primary);
+      color: var(--color-text);
     }
   }
 }
@@ -428,28 +428,28 @@
 
 .actionBtn {
   @include button-base;
-  font-size: 0.8125rem;
-  font-weight: 700;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   padding: 0.375rem 0.75rem;
   border-radius: $radius-sm;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
 
   &:hover {
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 
   &.green {
     &:hover {
-      border-color: var(--ft-green);
-      color: var(--ft-green);
-      background-color: var(--ft-green-soft);
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+      background-color: var(--color-accent-soft);
     }
   }
 }
@@ -510,8 +510,8 @@
 }
 
 .housingCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   display: flex;
@@ -523,7 +523,7 @@
   transition: all $transition-normal;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
     box-shadow: $shadow-md;
   }
@@ -537,45 +537,45 @@
 
 .housingBadge {
   align-self: flex-start;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.25rem 0.6rem;
   border-radius: $radius-sm;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-secondary);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
 
   &.republica {
-    background-color: rgba(99, 102, 241, 0.12);
-    border-color: rgba(99, 102, 241, 0.3);
-    color: #818cf8;
+    background-color: color-mix(in srgb, var(--palette-indigo-500) 12%, transparent);
+    border-color: color-mix(in srgb, var(--palette-indigo-500) 30%, transparent);
+    color: var(--palette-indigo-400);
   }
 
   &.pensionato {
-    background-color: rgba(245, 158, 11, 0.12);
-    border-color: rgba(245, 158, 11, 0.3);
-    color: #fbbf24;
+    background-color: color-mix(in srgb, var(--palette-amber-500) 12%, transparent);
+    border-color: color-mix(in srgb, var(--palette-amber-500) 30%, transparent);
+    color: var(--palette-amber-400);
   }
 
   &.kitnet {
-    background-color: var(--ft-blue-soft);
-    border-color: var(--ft-blue-border);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand-border);
+    color: var(--color-brand);
   }
 
   &.apartamento {
-    background-color: var(--ft-green-soft);
-    border-color: var(--ft-green-border);
-    color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent-border);
+    color: var(--color-accent);
   }
 }
 
 .housingTitle {
   font-size: 1.1875rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   line-height: 1.3;
 }
 
@@ -583,22 +583,22 @@
   display: flex;
   flex-direction: column;
   padding: $spacing-sm $spacing-md;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  border-left: 3px solid var(--ft-green);
+  border-left: 3px solid var(--color-accent);
 
   .priceVal {
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: var(--ft-green);
+    font-size: var(--font-size-3xl);
+    font-weight: var(--font-weight-extrabold);
+    color: var(--color-accent);
     letter-spacing: -0.01em;
   }
 
   .priceNote {
-    font-size: 0.75rem;
-    color: var(--text-muted);
-    font-weight: 500;
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-medium);
     margin-top: 0.125rem;
   }
 }
@@ -611,42 +611,42 @@
   .pointItem {
     padding: $spacing-sm $spacing-md;
     border-radius: $radius-md;
-    border: 1px solid var(--border-color);
-    background-color: var(--surface-elevated);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface-raised);
     display: flex;
     flex-direction: column;
     gap: 0.25rem;
 
     p {
-      font-size: 0.8125rem;
-      color: var(--text-secondary);
+      font-size: var(--font-size-sm);
+      color: var(--color-text-secondary);
       line-height: 1.5;
       margin: 0;
     }
 
     &.locationPoint {
-      border-left: 3px solid var(--ft-blue);
+      border-left: 3px solid var(--color-brand);
 
       .pointIcon {
-        color: var(--ft-blue);
+        color: var(--color-brand);
       }
     }
 
     &.prosPoint {
-      border-left: 3px solid var(--ft-green);
-      background-color: rgba(52, 211, 153, 0.05);
+      border-left: 3px solid var(--color-accent);
+      background-color: color-mix(in srgb, var(--palette-emerald-400) 5%, transparent);
 
       .pointIcon {
-        color: var(--ft-green);
+        color: var(--color-accent);
       }
     }
 
     &.consPoint {
-      border-left: 3px solid #f59e0b;
-      background-color: rgba(245, 158, 11, 0.05);
+      border-left: 3px solid var(--palette-amber-500);
+      background-color: color-mix(in srgb, var(--palette-amber-500) 5%, transparent);
 
       .pointIcon {
-        color: #f59e0b;
+        color: var(--palette-amber-500);
       }
     }
   }
@@ -657,8 +657,8 @@
     gap: 0.35rem;
 
     strong {
-      color: var(--text-primary);
-      font-size: 0.75rem;
+      color: var(--color-text);
+      font-size: var(--font-size-xs);
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
@@ -677,8 +677,8 @@
 }
 
 .buildingCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   display: flex;
@@ -689,7 +689,7 @@
   transition: all $transition-normal;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
     box-shadow: $shadow-md;
   }
@@ -703,33 +703,33 @@
 
 .buildingTag {
   align-self: flex-start;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   padding: 0.25rem 0.6rem;
   border-radius: $radius-sm;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
 }
 
 .buildingTitle {
-  font-size: 1.125rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   line-height: 1.3;
 }
 
 .buildingAddress {
-  font-size: 0.8125rem;
-  color: var(--text-muted);
-  font-weight: 500;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-medium);
 }
 
 .buildingText {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
@@ -738,11 +738,11 @@
   flex-direction: column;
   gap: $spacing-sm;
   padding-top: $spacing-md;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
 
   .metaRow {
-    font-size: 0.8125rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
     display: flex;
     flex-direction: column;
     gap: 0.2rem;
@@ -753,17 +753,17 @@
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
-    color: var(--text-primary);
+    color: var(--color-text);
 
     strong {
-      font-size: 0.75rem;
+      font-size: var(--font-size-xs);
       text-transform: uppercase;
       letter-spacing: 0.04em;
     }
   }
 
   .metaIcon {
-    color: var(--ft-blue);
+    color: var(--color-brand);
     flex-shrink: 0;
   }
 }
@@ -780,22 +780,22 @@
 }
 
 .avenueCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
 }
 
 .avenueTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-xs;
 }
 
 .avenueDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
   margin-bottom: $spacing-md;
 }
@@ -807,8 +807,8 @@
   padding-left: $spacing-md;
 
   li {
-    font-size: 0.8125rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
   }
 }
 
@@ -824,21 +824,21 @@
 }
 
 .neighborhoodCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
 
   h4 {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
     margin-bottom: $spacing-xs;
   }
 
   p {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-md);
+    color: var(--color-text-secondary);
     line-height: 1.6;
   }
 }
@@ -859,8 +859,8 @@
 }
 
 .realtorCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -870,56 +870,56 @@
 }
 
 .realtorName {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .realtorDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
 .realtorActionBtn {
   @include button-base;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.4rem 0.8rem;
   border-radius: $radius-sm;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.35rem;
 
   &:hover {
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 }
 
 .contractCallout {
-  background-color: var(--surface-elevated);
-  border-left: 4px solid var(--ft-blue);
+  background-color: var(--color-surface-raised);
+  border-left: 4px solid var(--color-brand);
   border-radius: 0 $radius-md $radius-md 0;
   padding: $spacing-lg;
   margin-top: $spacing-xl;
 
   h4 {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
     margin-bottom: $spacing-xs;
   }
 
   p {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-md);
+    color: var(--color-text-secondary);
     line-height: 1.6;
   }
 
@@ -931,28 +931,28 @@
     gap: $spacing-xs;
 
     li {
-      font-size: 0.875rem;
-      color: var(--text-secondary);
+      font-size: var(--font-size-md);
+      color: var(--color-text-secondary);
       line-height: 1.5;
 
       strong {
-        color: var(--text-primary);
+        color: var(--color-text);
       }
     }
   }
 }
 
 .strategyCallout {
-  background-color: var(--surface-elevated);
-  border-left: 4px solid var(--ft-green);
+  background-color: var(--color-surface-raised);
+  border-left: 4px solid var(--color-accent);
   border-radius: 0 $radius-md $radius-md 0;
   padding: $spacing-lg;
   margin-top: $spacing-xl;
 
   h4 {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text-primary);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
     margin-bottom: $spacing-xs;
   }
 
@@ -964,12 +964,12 @@
     gap: $spacing-xs;
 
     li {
-      font-size: 0.875rem;
-      color: var(--text-secondary);
+      font-size: var(--font-size-md);
+      color: var(--color-text-secondary);
       line-height: 1.5;
 
       strong {
-        color: var(--text-primary);
+        color: var(--color-text);
       }
     }
   }
@@ -977,9 +977,9 @@
 
 // Seção da Biblioteca FT e SBU
 .libraryIntroText {
-  font-size: 0.9375rem;
+  font-size: var(--font-size-base);
   line-height: 1.6;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   margin-bottom: $spacing-xl;
 }
 
@@ -995,8 +995,8 @@
 }
 
 .libraryCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   display: flex;
@@ -1005,7 +1005,7 @@
 
   &:hover {
     transform: translateY(-2px);
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     box-shadow: $shadow-sm;
   }
 }
@@ -1024,65 +1024,65 @@
   @include flex-center;
 
   &.blue {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 
   &.green {
-    background-color: var(--ft-green-soft);
-    color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
   }
 
   &.purple {
-    background-color: rgba(123, 31, 162, 0.12);
-    color: #7b1fa2;
+    background-color: color-mix(in srgb, var(--palette-purple-material) 12%, transparent);
+    color: var(--palette-purple-material);
   }
 
   &.amber {
-    background-color: rgba(217, 119, 6, 0.12);
-    color: #d97706;
+    background-color: color-mix(in srgb, var(--palette-amber-600) 12%, transparent);
+    color: var(--palette-amber-600);
   }
 }
 
 .libraryBadge {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.25rem 0.625rem;
   border-radius: $radius-full;
 
   &.blue {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 
   &.green {
-    background-color: var(--ft-green-soft);
-    color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
   }
 
   &.purple {
-    background-color: rgba(123, 31, 162, 0.12);
-    color: #7b1fa2;
+    background-color: color-mix(in srgb, var(--palette-purple-material) 12%, transparent);
+    color: var(--palette-purple-material);
   }
 
   &.amber {
-    background-color: rgba(217, 119, 6, 0.12);
-    color: #d97706;
+    background-color: color-mix(in srgb, var(--palette-amber-600) 12%, transparent);
+    color: var(--palette-amber-600);
   }
 }
 
 .libraryCardTitle {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-xs;
 }
 
 .libraryCardDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
@@ -1090,7 +1090,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: $spacing-md;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
   padding-top: $spacing-xl;
 
   @include respond-to('md') {
@@ -1099,8 +1099,8 @@
 }
 
 .libraryActionCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -1111,27 +1111,27 @@
 
 .libraryActionBadge {
   display: inline-block;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--ft-green);
-  background-color: var(--ft-green-soft);
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-full;
   margin-bottom: $spacing-xs;
 }
 
 .libraryActionTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .libraryActionDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -1141,19 +1141,19 @@
   justify-content: center;
   gap: 0.5rem;
   padding: 0.5rem 0.875rem;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  color: var(--text-primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
-    border-color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+    border-color: var(--color-brand);
   }
 }
 

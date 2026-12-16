@@ -5,8 +5,8 @@
   display: flex;
   flex-direction: column;
   gap: $spacing-md;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-md;
 
@@ -26,32 +26,32 @@
   align-self: flex-start;
   display: inline-flex;
   align-items: center;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--ft-blue);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  color: var(--color-brand);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-full;
   padding: $spacing-2xs $spacing-sm;
 }
 
 .title {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin: 0;
 
   @include respond-to('md') {
-    font-size: 1.5rem;
+    font-size: var(--font-size-5xl);
   }
 }
 
 .subtitle {
-  font-size: 0.9375rem;
+  font-size: var(--font-size-base);
   line-height: 1.5;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   margin: 0;
 }
 
@@ -82,8 +82,8 @@
   gap: $spacing-sm;
   width: 100%;
   height: 100%;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-md;
   text-decoration: none;
@@ -91,12 +91,12 @@
 
   &:hover {
     transform: translateY(-2px);
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     box-shadow: $shadow-md;
   }
 
   &:focus-visible {
-    outline: 2px solid var(--ft-blue);
+    outline: 2px solid var(--color-brand);
     outline-offset: 2px;
   }
 }
@@ -105,25 +105,25 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--ft-blue);
+  color: var(--color-brand);
 }
 
 .label {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .summary {
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   line-height: 1.5;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
 }
 
 .axis {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ft-green);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
@@ -133,7 +133,7 @@
   align-items: center;
   gap: $spacing-xs;
   margin-top: auto;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
 }

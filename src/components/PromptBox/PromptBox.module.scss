@@ -2,8 +2,8 @@
 @use '../../styles/mixins' as *;
 
 .wrapper {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   overflow: hidden;
   box-shadow: $shadow-sm;
@@ -14,8 +14,8 @@
   flex-direction: column;
   gap: $spacing-md;
   padding: $spacing-lg;
-  background-color: var(--surface-elevated);
-  border-bottom: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border-bottom: 1px solid var(--color-border);
 
   @include respond-to('md') {
     flex-direction: row;
@@ -34,23 +34,23 @@
   width: 2.25rem;
   height: 2.25rem;
   border-radius: $radius-md;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
   @include flex-center;
   flex-shrink: 0;
 }
 
 .title {
   font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.125rem;
 }
 
 .subtitle {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
 }
 
 .actions {
@@ -62,43 +62,43 @@
 
 .copyButton {
   @include button-base;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.4375rem 0.875rem;
 
   &:hover {
-    border-color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    border-color: var(--color-brand);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 
   &.copied {
-    border-color: var(--ft-green-border);
-    color: var(--ft-green);
-    background-color: var(--ft-green-soft);
+    border-color: var(--color-accent-border);
+    color: var(--color-accent);
+    background-color: var(--color-accent-soft);
   }
 }
 
 .studioLink {
   @include button-base;
-  background-color: var(--ft-blue);
-  color: #ffffff;
-  font-size: 0.8125rem;
-  font-weight: 700;
+  background-color: var(--color-brand);
+  color: var(--palette-white);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   padding: 0.4375rem 0.875rem;
 
   &:hover {
-    background-color: var(--ft-blue-hover);
+    background-color: var(--color-brand-hover);
   }
 }
 
 .promptArea {
   padding: $spacing-lg;
-  background-color: #0b0f19;
-  border-bottom: 1px solid var(--border-color);
+  background-color: var(--palette-ink-900);
+  border-bottom: 1px solid var(--color-border);
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
@@ -106,22 +106,22 @@
 .pre {
   margin: 0;
   font-family: $font-mono;
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   line-height: 1.6;
-  color: #e2e8f0;
+  color: var(--palette-slate-200);
   white-space: pre-wrap;
   word-break: break-word;
 }
 
 .steps {
   padding: $spacing-lg;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
 }
 
 .stepsTitle {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-sm;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -132,7 +132,7 @@
   flex-direction: column;
   gap: 0.375rem;
   padding-left: 1.25rem;
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }

@@ -29,29 +29,29 @@
   gap: 0.5rem;
   padding: 0.375rem 0.875rem;
   border-radius: $radius-full;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid rgba(0, 93, 164, 0.2);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 20%, transparent);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   margin-bottom: $spacing-md;
 }
 
 .pageTitle {
-  font-size: 1.875rem;
-  font-weight: 800;
+  font-size: var(--font-size-6xl);
+  font-weight: var(--font-weight-extrabold);
   line-height: 1.3;
-  color: var(--text-primary);
+  color: var(--color-text);
   margin-bottom: $spacing-md;
 
   @include respond-to('md') {
-    font-size: 2.25rem;
+    font-size: var(--font-size-7xl);
   }
 }
 
 .pageDescription {
-  font-size: 1rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
   line-height: 1.7;
 }
 
@@ -62,9 +62,9 @@
 
   &.highlightStage {
     padding: $spacing-lg;
-    background-color: rgba(0, 93, 164, 0.03);
-    border: 2px solid var(--ft-blue);
-    box-shadow: 0 0 0 4px var(--ft-blue-soft);
+    background-color: color-mix(in srgb, var(--palette-unicamp-blue) 3%, transparent);
+    border: 2px solid var(--color-brand);
+    box-shadow: 0 0 0 4px var(--color-brand-soft);
   }
 }
 
@@ -72,21 +72,21 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.25rem 0.65rem;
   border-radius: $radius-full;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
   margin-bottom: $spacing-md;
 }
 
 .blockCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   box-shadow: $shadow-sm;
@@ -100,25 +100,25 @@
 }
 
 .headerIcon {
-  color: var(--ft-blue);
+  color: var(--color-brand);
   flex-shrink: 0;
 }
 
 .cardTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .cardSubtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
 }
 
 .categoryTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-md;
   display: flex;
   align-items: center;
@@ -152,8 +152,8 @@
 }
 
 .ruleCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   display: flex;
@@ -162,48 +162,48 @@
   transition: all $transition-normal;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
     box-shadow: $shadow-md;
   }
 
   &.ruleCardBlue {
-    border-top: 3px solid var(--ft-blue);
+    border-top: 3px solid var(--color-brand);
 
     .ruleIconWrapper {
-      background-color: var(--ft-blue-soft);
-      color: var(--ft-blue);
-      border-color: var(--ft-blue-border);
+      background-color: var(--color-brand-soft);
+      color: var(--color-brand);
+      border-color: var(--color-brand-border);
     }
   }
 
   &.ruleCardGreen {
-    border-top: 3px solid var(--ft-green);
+    border-top: 3px solid var(--color-accent);
 
     .ruleIconWrapper {
-      background-color: var(--ft-green-soft);
-      color: var(--ft-green);
-      border-color: var(--ft-green-border);
+      background-color: var(--color-accent-soft);
+      color: var(--color-accent);
+      border-color: var(--color-accent-border);
     }
   }
 
   &.ruleCardPurple {
-    border-top: 3px solid #9333ea;
+    border-top: 3px solid var(--palette-purple-600);
 
     .ruleIconWrapper {
-      background-color: rgba(168, 85, 247, 0.14);
-      color: #9333ea;
-      border-color: rgba(168, 85, 247, 0.4);
+      background-color: color-mix(in srgb, var(--palette-purple-500) 14%, transparent);
+      color: var(--palette-purple-600);
+      border-color: color-mix(in srgb, var(--palette-purple-500) 40%, transparent);
     }
   }
 
   &.ruleCardAmber {
-    border-top: 3px solid #f59e0b;
+    border-top: 3px solid var(--palette-amber-500);
 
     .ruleIconWrapper {
-      background-color: rgba(245, 158, 11, 0.14);
-      color: #d97706;
-      border-color: rgba(245, 158, 11, 0.4);
+      background-color: color-mix(in srgb, var(--palette-amber-500) 14%, transparent);
+      color: var(--palette-amber-600);
+      border-color: color-mix(in srgb, var(--palette-amber-500) 40%, transparent);
     }
   }
 }
@@ -219,42 +219,42 @@
   width: 2.25rem;
   height: 2.25rem;
   border-radius: $radius-md;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  color: var(--ft-blue);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-brand);
   @include flex-center;
   flex-shrink: 0;
 }
 
 .ruleTitle {
-  font-size: 1.0625rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   line-height: 1.35;
   margin-bottom: 0;
 }
 
 .ruleText {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.65;
 }
 
 .eletivasArea {
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
   padding-top: $spacing-xl;
 }
 
 .eletivasTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .eletivasDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   margin-bottom: $spacing-md;
 }
 
@@ -266,12 +266,12 @@
   padding-left: $spacing-md;
 
   li {
-    font-size: 0.875rem;
-    color: var(--text-secondary);
+    font-size: var(--font-size-md);
+    color: var(--color-text-secondary);
     line-height: 1.6;
 
     strong {
-      color: var(--text-primary);
+      color: var(--color-text);
     }
   }
 }
@@ -283,40 +283,40 @@
   flex-wrap: wrap;
   gap: $spacing-md;
   padding: $spacing-md $spacing-lg;
-  background-color: var(--ft-blue-soft);
-  border: 1px solid rgba(0, 93, 164, 0.2);
+  background-color: var(--color-brand-soft);
+  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 20%, transparent);
   border-radius: $radius-md;
 }
 
 .gradeLinkTitle {
   display: block;
-  font-weight: 700;
-  font-size: 0.9375rem;
-  color: var(--ft-blue);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-base);
+  color: var(--color-brand);
 }
 
 .gradeLinkDesc {
   display: block;
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
 }
 
 .gradeButton {
   @include button-base;
-  background-color: var(--ft-blue);
-  color: var(--on-primary);
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
   padding: 0.5rem 1rem;
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
 
   &:hover {
-    background-color: var(--ft-blue-dark);
-    color: var(--on-primary);
+    background-color: var(--color-brand-hover);
+    color: var(--color-on-brand);
   }
 }
 
 .strategyCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-xl;
   box-shadow: $shadow-sm;
@@ -330,19 +330,19 @@
 }
 
 .strategyIcon {
-  color: var(--unicamp-red);
+  color: var(--color-institutional);
   flex-shrink: 0;
 }
 
 .strategyTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .strategySub {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
 }
 
 .strategyBody {
@@ -353,7 +353,7 @@
 
 .strategyPoint {
   padding-bottom: $spacing-lg;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--color-border);
 
   &:last-child {
     border-bottom: none;
@@ -362,15 +362,15 @@
 }
 
 .pointTitle {
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .pointDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
@@ -390,8 +390,8 @@
 }
 
 .timelineItem {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -399,12 +399,12 @@
 }
 
 .timelineBadge {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
-  color: var(--ft-blue);
-  background-color: var(--ft-blue-soft);
-  border: 1px solid var(--ft-blue-border);
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+  border: 1px solid var(--color-brand-border);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
   display: inline-block;
@@ -413,15 +413,15 @@
 }
 
 .timelineTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-xs;
 }
 
 .timelineDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -429,7 +429,7 @@
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   margin-bottom: $spacing-2xl;
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
 }
 
@@ -437,24 +437,24 @@
   width: 100%;
   border-collapse: collapse;
   min-width: 640px;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
 
   th, td {
     padding: $spacing-md $spacing-lg;
     text-align: left;
-    font-size: 0.875rem;
-    border-bottom: 1px solid var(--border-color);
+    font-size: var(--font-size-md);
+    border-bottom: 1px solid var(--color-border);
     vertical-align: top;
   }
 
   th {
-    background-color: var(--surface-elevated);
-    font-weight: 700;
-    color: var(--text-primary);
+    background-color: var(--color-surface-raised);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
   }
 
   td {
-    color: var(--text-secondary);
+    color: var(--color-text-secondary);
     line-height: 1.5;
   }
 
@@ -465,40 +465,40 @@
 
 .tagAllowed {
   display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--ft-green);
-  background-color: var(--ft-green-soft);
-  border: 1px solid var(--ft-green-border);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
 }
 
 .tagForbidden {
   display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #dc2626;
-  background-color: rgba(220, 38, 38, 0.1);
-  border: 1px solid rgba(220, 38, 38, 0.2);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--palette-red-600);
+  background-color: color-mix(in srgb, var(--palette-red-600) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--palette-red-600) 20%, transparent);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
 }
 
 .tagFlexible {
   display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--ft-blue);
-  background-color: var(--ft-blue-soft);
-  border: 1px solid var(--ft-blue-border);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+  border: 1px solid var(--color-brand-border);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
 }
 
 .emailBox {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   overflow: hidden;
   margin-top: $spacing-xl;
@@ -511,14 +511,14 @@
   flex-wrap: wrap;
   gap: $spacing-md;
   padding: $spacing-md $spacing-lg;
-  background-color: var(--surface-color);
-  border-bottom: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .emailHeaderTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   display: flex;
   align-items: center;
   gap: $spacing-sm;
@@ -526,26 +526,26 @@
 
 .copyEmailBtn {
   @include button-base;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.375rem 0.75rem;
   border-radius: $radius-sm;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-elevated);
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface-raised);
+  color: var(--color-text);
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
 
   &:hover {
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
   }
 
   &.copied {
-    border-color: var(--ft-green);
-    color: var(--ft-green);
-    background-color: var(--ft-green-soft);
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background-color: var(--color-accent-soft);
   }
 }
 
@@ -553,11 +553,11 @@
   margin: 0;
   padding: $spacing-lg;
   font-family: $font-mono;
-  font-size: 0.8125rem;
+  font-size: var(--font-size-sm);
   line-height: 1.6;
-  color: var(--text-primary);
+  color: var(--color-text);
   white-space: pre-wrap;
-  background-color: var(--surface-elevated);
+  background-color: var(--color-surface-raised);
 }
 
 .refLinksGrid {
@@ -572,8 +572,8 @@
 }
 
 .refCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   text-decoration: none;
@@ -584,9 +584,9 @@
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--palette-black) 8%, transparent);
   }
 }
 
@@ -598,24 +598,24 @@
 }
 
 .refCardTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   display: flex;
   align-items: center;
   gap: $spacing-xs;
 }
 
 .refCardDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
 .refCardMeta {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
   display: flex;
   align-items: center;
   gap: 0.25rem;
@@ -633,8 +633,8 @@
 }
 
 .pdfCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   text-decoration: none;
@@ -645,9 +645,9 @@
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: var(--unicamp-red);
+    border-color: var(--color-institutional);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(185, 28, 28, 0.1);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--color-danger) 10%, transparent);
   }
 }
 
@@ -655,33 +655,33 @@
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--unicamp-red);
-  background-color: rgba(185, 28, 28, 0.1);
-  border: 1px solid rgba(185, 28, 28, 0.2);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-institutional);
+  background-color: color-mix(in srgb, var(--color-danger) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 20%, transparent);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
   width: fit-content;
 }
 
 .pdfCardTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   line-height: 1.4;
 }
 
 .pdfCardDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
 .pdfCardAction {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--unicamp-red);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-institutional);
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -705,18 +705,18 @@
   gap: 0.375rem;
   padding: 0.4rem 0.85rem;
   border-radius: $radius-full;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-secondary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
     transform: translateY(-1px);
   }
 }
@@ -726,43 +726,43 @@
   overflow-x: auto;
   margin: $spacing-lg 0;
   border-radius: $radius-lg;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
   box-shadow: $shadow-sm;
 }
 
 .gdeTable {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.875rem;
+  font-size: var(--font-size-md);
   text-align: left;
 
   thead tr {
-    background-color: var(--surface-elevated);
-    border-bottom: 2px solid var(--border-color);
+    background-color: var(--color-surface-raised);
+    border-bottom: 2px solid var(--color-border);
   }
 
   th {
     padding: $spacing-md $spacing-lg;
-    font-weight: 800;
-    color: var(--text-primary);
+    font-weight: var(--font-weight-extrabold);
+    color: var(--color-text);
     white-space: nowrap;
     letter-spacing: 0.02em;
-    font-size: 0.8125rem;
+    font-size: var(--font-size-sm);
     text-transform: uppercase;
   }
 
   td, th[scope='row'] {
     padding: $spacing-md $spacing-lg;
-    border-bottom: 1px solid var(--border-color);
-    color: var(--text-secondary);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
     vertical-align: top;
     line-height: 1.6;
   }
 
   th[scope='row'] {
-    font-weight: 700;
-    color: var(--text-primary);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
   }
 
   tbody tr:last-child td,
@@ -771,11 +771,11 @@
   }
 
   tbody tr:nth-child(even) {
-    background-color: rgba(255, 255, 255, 0.02);
+    background-color: color-mix(in srgb, var(--palette-white) 2%, transparent);
   }
 
   tbody tr:hover {
-    background-color: var(--ft-blue-soft);
+    background-color: var(--color-brand-soft);
   }
 }
 
@@ -786,36 +786,36 @@
   gap: 0.3rem;
   padding: 0.25rem 0.65rem;
   border-radius: $radius-full;
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-right: 0.35rem;
 }
 
 .tagBlue {
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
 }
 
 .tagGreen {
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
-  border: 1px solid var(--ft-green-border);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent-border);
 }
 
 .tagAmber {
-  background-color: #fef3c7;
-  color: #92400e;
-  border: 1px solid #fde68a;
+  background-color: var(--palette-amber-100);
+  color: var(--palette-amber-800);
+  border: 1px solid var(--palette-amber-200);
 }
 
 // Cartões com Bordas Temáticas
 .accentCardBlue {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  border-left: 5px solid var(--ft-blue);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 5px solid var(--color-brand);
   border-radius: $radius-md;
   padding: $spacing-lg;
   box-shadow: $shadow-sm;
@@ -823,9 +823,9 @@
 }
 
 .accentCardGreen {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  border-left: 5px solid var(--ft-green);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 5px solid var(--color-accent);
   border-radius: $radius-md;
   padding: $spacing-lg;
   box-shadow: $shadow-sm;
@@ -841,14 +841,14 @@
 }
 
 .disclosureItem {
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
   overflow: hidden;
   transition: border-color $transition-fast;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
   }
 }
 
@@ -863,22 +863,22 @@
   cursor: pointer;
   text-align: left;
   font-family: inherit;
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   transition: background-color $transition-fast;
 
   &:hover {
-    background-color: var(--surface-elevated);
+    background-color: var(--color-surface-raised);
   }
 }
 
 .disclosureContent {
   padding: $spacing-sm $spacing-md $spacing-md $spacing-md;
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
-  border-top: 1px dashed var(--border-color);
+  border-top: 1px dashed var(--color-border);
 }
 
 // Linha de Etapas do Cronograma
@@ -894,8 +894,8 @@
 }
 
 .stepCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-md;
   display: flex;
@@ -910,21 +910,21 @@
   width: 1.75rem;
   height: 1.75rem;
   border-radius: $radius-full;
-  background-color: var(--primary);
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 0.8125rem;
+  background-color: var(--color-brand);
+  color: var(--palette-white);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-sm);
 }
 
 .stepTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .stepDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -985,8 +985,8 @@
 }
 
 .exchangePhaseCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -996,19 +996,19 @@
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--palette-black) 6%, transparent);
   }
 }
 
 .exchangePhaseBadge {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
-  color: var(--ft-blue);
-  background-color: var(--ft-blue-soft);
-  border: 1px solid var(--ft-blue-border);
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+  border: 1px solid var(--color-brand-border);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
   width: fit-content;
@@ -1016,23 +1016,23 @@
 }
 
 .exchangePhaseTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   line-height: 1.4;
 }
 
 .exchangePhaseDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.6;
 }
 
 // Estudo de Caso de Potsdam
 .potsdamCaseBox {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  border-left: 5px solid #2563eb;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 5px solid var(--palette-blue-600);
   border-radius: $radius-md;
   padding: $spacing-xl;
   margin: $spacing-xl 0;
@@ -1049,9 +1049,9 @@
 }
 
 .potsdamTitle {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   display: flex;
   align-items: center;
   gap: $spacing-sm;
@@ -1076,8 +1076,8 @@
 }
 
 .potsdamDocCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-md $spacing-lg;
   display: flex;
@@ -1088,8 +1088,8 @@
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: #2563eb;
-    background-color: rgba(37, 99, 235, 0.05);
+    border-color: var(--palette-blue-600);
+    background-color: color-mix(in srgb, var(--palette-blue-600) 5%, transparent);
   }
 }
 
@@ -1100,14 +1100,14 @@
 }
 
 .potsdamDocName {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .potsdamDocDesc {
-  font-size: 0.75rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
 }
 
 // Procedimentos Oficiais de Estagio na FT
@@ -1128,8 +1128,8 @@
 }
 
 .internshipStepCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -1139,19 +1139,19 @@
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     box-shadow: $shadow-sm;
   }
 }
 
 .stepNumberBadge {
-  font-size: 0.75rem;
-  font-weight: 800;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-extrabold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--ft-blue);
-  background-color: var(--ft-blue-soft);
-  border: 1px solid var(--ft-blue-border);
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+  border: 1px solid var(--color-brand-border);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
   align-self: flex-start;
@@ -1159,22 +1159,22 @@
 }
 
 .stepTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   line-height: 1.35;
 }
 
 .stepDesc {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
   line-height: 1.4;
 }
 
 .stepDetail {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.55;
   margin-top: $spacing-xs;
 }
@@ -1186,16 +1186,16 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.65rem 1.15rem;
-  background-color: var(--ft-blue);
-  color: var(--on-primary);
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
   border-radius: $radius-md;
-  font-size: 0.875rem;
-  font-weight: 700;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
   margin-top: $spacing-md;
 
   &:hover {
-    background-color: var(--ft-blue-hover);
-    color: var(--on-primary);
+    background-color: var(--color-brand-hover);
+    color: var(--color-on-brand);
   }
 }
 
@@ -1212,8 +1212,8 @@
 }
 
 .studyChannelCard {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -1224,7 +1224,7 @@
   position: relative;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
     box-shadow: $shadow-sm;
   }
@@ -1239,49 +1239,49 @@
 }
 
 .youtubeRedIcon {
-  color: #ff0000;
+  color: var(--palette-red-pure);
   flex-shrink: 0;
 }
 
 .toolIcon {
-  color: #9333ea;
+  color: var(--palette-purple-600);
   flex-shrink: 0;
 }
 
 .channelBadge {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
 
   &.green {
-    background-color: var(--ft-green-soft);
-    color: var(--ft-green);
-    border-color: var(--ft-green-border);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+    border-color: var(--color-accent-border);
   }
 
   &.purple {
-    background-color: rgba(168, 85, 247, 0.14);
-    color: #9333ea;
-    border-color: rgba(168, 85, 247, 0.4);
+    background-color: color-mix(in srgb, var(--palette-purple-500) 14%, transparent);
+    color: var(--palette-purple-600);
+    border-color: color-mix(in srgb, var(--palette-purple-500) 40%, transparent);
   }
 }
 
 .channelTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   line-height: 1.35;
 }
 
 .channelDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.55;
   flex: 1;
 }
@@ -1290,23 +1290,23 @@
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--ft-blue);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
   margin-top: $spacing-sm;
 }
 
 .channelNoteText {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  font-weight: 600;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-semibold);
   margin-top: $spacing-sm;
 }
 
 .prog1AlertCard {
-  background-color: rgba(220, 38, 38, 0.05);
-  border: 1px solid rgba(220, 38, 38, 0.25);
-  border-left: 4px solid #dc2626;
+  background-color: color-mix(in srgb, var(--palette-red-600) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--palette-red-600) 25%, transparent);
+  border-left: 4px solid var(--palette-red-600);
   border-radius: $radius-md;
   padding: $spacing-lg;
   margin-bottom: $spacing-xl;
@@ -1320,30 +1320,30 @@
 }
 
 .prog1AlertIcon {
-  color: #dc2626;
+  color: var(--palette-red-600);
   flex-shrink: 0;
   margin-top: 0.15rem;
 }
 
 .prog1AlertTitle {
-  font-size: 1.0625rem;
-  font-weight: 800;
-  color: #b91c1c;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-danger);
   line-height: 1.35;
   margin-bottom: 0.25rem;
 }
 
 .prog1AlertSubtitle {
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
   line-height: 1.45;
   margin: 0;
 }
 
 .prog1AlertText {
-  font-size: 0.875rem;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  color: var(--color-text);
   line-height: 1.65;
   margin: 0;
 }
@@ -1358,13 +1358,13 @@
 .celLanguageBox {
   margin-top: $spacing-xl;
   padding: $spacing-xl;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   transition: border-color $transition-fast;
 
   &:hover {
-    border-color: var(--ft-green);
+    border-color: var(--color-accent);
   }
 }
 
@@ -1379,27 +1379,27 @@
   width: 2.75rem;
   height: 2.75rem;
   border-radius: $radius-md;
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
   @include flex-center;
   flex-shrink: 0;
 }
 
 .celTitle {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .celSubtitle {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
 }
 
 .celText {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
   margin-bottom: $spacing-lg;
 }
@@ -1416,8 +1416,8 @@
 }
 
 .celStepCard {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   padding: $spacing-md $spacing-lg;
   display: flex;
@@ -1428,24 +1428,24 @@
   width: 1.75rem;
   height: 1.75rem;
   border-radius: $radius-full;
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
-  font-size: 0.8125rem;
-  font-weight: 700;
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   @include flex-center;
   flex-shrink: 0;
 }
 
 .celStepTitle {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: 0.25rem;
 }
 
 .celStepDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -1460,17 +1460,17 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 1rem;
-  background-color: var(--ft-green);
-  color: #ffffff;
+  background-color: var(--color-accent);
+  color: var(--palette-white);
   border-radius: $radius-md;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   text-decoration: none;
   transition: opacity $transition-fast;
 
   &:hover {
     opacity: 0.9;
-    color: #ffffff;
+    color: var(--palette-white);
   }
 }
 
@@ -1479,24 +1479,22 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 1rem;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
   border-radius: $radius-md;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover {
-    background-color: var(--ft-green-soft);
-    color: var(--ft-green);
-    border-color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+    border-color: var(--color-accent);
   }
 }
 
-
-
-
-
-
+.potsdamIcon {
+  color: var(--palette-blue-600);
+}

@@ -9,16 +9,16 @@
   max-width: 1200px;
   margin: 0 auto;
   height: var(--header-height);
-  border-bottom: 1px solid var(--border-color);
-  background: var(--surface-glass);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-glass);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transition: background-color $transition-normal, border-color $transition-normal;
 
   @include respond-to('lg') {
     max-width: 1480px;
-    border-left: 1px solid var(--border-color);
-    border-right: 1px solid var(--border-color);
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
     border-bottom-left-radius: $radius-lg;
     border-bottom-right-radius: $radius-lg;
   }
@@ -62,14 +62,14 @@
   width: 38px;
   height: 38px;
   border-radius: $radius-md;
-  background-color: var(--ft-green-soft);
-  color: var(--ft-green);
-  border: 1px solid var(--ft-green-border);
+  background-color: var(--color-accent-soft);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent-border);
   flex-shrink: 0;
 }
 
 .brandIcon {
-  color: var(--ft-green);
+  color: var(--color-accent);
 }
 
 .brandTextGroup {
@@ -79,18 +79,18 @@
 }
 
 .brandTitle {
-  font-size: 1.125rem;
-  font-weight: 800;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-extrabold);
   letter-spacing: -0.02em;
-  color: var(--text-primary);
+  color: var(--color-text);
 }
 
 .brandSubtitle {
-  font-size: 0.8125rem;
-  font-weight: 700;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--ft-green);
+  color: var(--color-accent);
 }
 
 .desktopNav {
@@ -110,23 +110,23 @@
   gap: 0.375rem;
   padding: 0.5rem 0.75rem;
   border-radius: $radius-md;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
   white-space: nowrap;
   flex-shrink: 0;
   transition: all $transition-fast;
 
   &:hover {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 
   &.active {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
-    border: 1px solid var(--ft-blue-border);
-    font-weight: 700;
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
+    border: 1px solid var(--color-brand-border);
+    font-weight: var(--font-weight-bold);
   }
 }
 
@@ -137,14 +137,14 @@ button.navItem {
   font-family: inherit;
 
   &:hover {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 
   &.active {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
-    border: 1px solid var(--ft-blue-border);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
+    border: 1px solid var(--color-brand-border);
   }
 }
 
@@ -171,9 +171,9 @@ button.navItem {
   height: 2.5rem;
   padding: 0 0.75rem;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-secondary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
   display: none;
   align-items: center;
   gap: 0.5rem;
@@ -185,19 +185,19 @@ button.navItem {
   }
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
   }
 }
 
 .searchShortcutBadge {
   display: none;
-  font-size: 0.6875rem;
-  font-weight: 700;
-  color: var(--text-tertiary);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
+  color: inherit;
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   padding: 0.15rem 0.35rem;
   border-radius: $radius-sm;
 
@@ -210,9 +210,9 @@ button.navItem {
   width: 2.5rem;
   height: 2.5rem;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
   @include flex-center;
   cursor: pointer;
 
@@ -225,35 +225,35 @@ button.navItem {
   height: 2.5rem;
   padding: 0 0.75rem;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
   display: none;
   align-items: center;
   gap: 0.5rem;
   cursor: pointer;
   transition: all $transition-fast;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
 
   @include respond-to('lg') {
     display: inline-flex;
   }
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
   }
 
   &.hasProfile {
-    background-color: var(--ft-green-soft);
-    border-color: var(--ft-green-border);
-    color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent-border);
+    color: var(--color-accent);
 
     &:hover {
-      background-color: var(--ft-green-soft);
-      border-color: var(--ft-green);
+      background-color: var(--color-accent-soft);
+      border-color: var(--color-accent);
     }
   }
 }
@@ -279,24 +279,24 @@ button.navItem {
   gap: 0.25rem;
   padding: 0.5rem 0.625rem;
   border-radius: $radius-md;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
   white-space: nowrap;
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover,
   &.isOpen {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 
   &.active {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
-    border: 1px solid var(--ft-blue-border);
-    font-weight: 700;
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
+    border: 1px solid var(--color-brand-border);
+    font-weight: var(--font-weight-bold);
   }
 }
 
@@ -316,8 +316,8 @@ button.navItem {
   min-width: 360px;
   max-width: 440px;
   width: max-content;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   box-shadow: $shadow-xl;
   padding: 1rem;
@@ -335,9 +335,9 @@ button.navItem {
     transform: translateX(-50%) rotate(45deg);
     width: 10px;
     height: 10px;
-    background-color: var(--surface-color);
-    border-top: 1px solid var(--border-color);
-    border-left: 1px solid var(--border-color);
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-left: 1px solid var(--color-border);
   }
 }
 
@@ -346,7 +346,7 @@ button.navItem {
   flex-direction: column;
   gap: 0.25rem;
   padding-bottom: 0.625rem;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .dropdownTitleRow {
@@ -356,16 +356,16 @@ button.navItem {
 }
 
 .dropdownTitle {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin: 0;
 }
 
 .dropdownAllLink {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -377,8 +377,8 @@ button.navItem {
 }
 
 .dropdownDesc {
-  font-size: 0.75rem;
-  color: var(--text-tertiary);
+  font-size: var(--font-size-xs);
+  color: inherit;
   margin: 0;
   line-height: 1.35;
 }
@@ -399,20 +399,20 @@ button.navItem {
   padding: 0.4rem 0.5rem;
   border-radius: $radius-sm;
   text-decoration: none;
-  color: var(--text-secondary);
-  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
   transition: all $transition-fast;
   gap: 0.5rem;
 
   &:hover {
-    color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 
   &.recommended {
-    background-color: var(--ft-green-soft);
-    color: var(--ft-green);
-    font-weight: 600;
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+    font-weight: var(--font-weight-semibold);
   }
 }
 
@@ -423,23 +423,23 @@ button.navItem {
 }
 
 .topicTag {
-  font-size: 0.6875rem;
-  font-weight: 600;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-semibold);
   padding: 0.1rem 0.35rem;
   border-radius: $radius-sm;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-tertiary);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: inherit;
   flex-shrink: 0;
 }
 
 .recommendedTag {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   padding: 0.1rem 0.4rem;
   border-radius: $radius-sm;
-  background-color: var(--ft-green);
-  color: #ffffff;
+  background-color: var(--color-accent);
+  color: var(--palette-white);
   flex-shrink: 0;
 }
 
@@ -450,7 +450,7 @@ button.navItem {
   right: 0;
   bottom: 1.75rem;
   z-index: 999;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
   padding: $spacing-md;
   display: flex;
   flex-direction: column;
@@ -467,11 +467,11 @@ button.navItem {
 
 
 .mobileSectionGroup {
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   overflow: hidden;
   margin-bottom: 0.35rem;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
 }
 
 .mobileSectionHeader {
@@ -483,14 +483,14 @@ button.navItem {
   background: none;
   border: none;
   cursor: pointer;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
 
   &:hover,
   &.expanded {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 }
 
@@ -507,8 +507,8 @@ button.navItem {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
-  background-color: var(--surface-elevated);
-  border-top: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border-top: 1px solid var(--color-border);
 }
 
 .mobileTopicLink {
@@ -518,19 +518,19 @@ button.navItem {
   padding: 0.35rem 0.5rem;
   border-radius: $radius-sm;
   text-decoration: none;
-  color: var(--text-secondary);
-  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 }
 
 .mobileMainLink {
-  font-weight: 700;
-  color: var(--ft-blue);
-  border-bottom: 1px solid var(--border-color);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
+  border-bottom: 1px solid var(--color-border);
   padding-bottom: 0.4rem;
   margin-bottom: 0.25rem;
 }
@@ -541,26 +541,26 @@ button.navItem {
   gap: $spacing-sm;
   padding: 0.85rem $spacing-md;
   border-radius: $radius-lg;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
   white-space: nowrap;
   transition: all $transition-fast;
   margin-bottom: 0.35rem;
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
-    border-color: var(--ft-blue-border);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+    border-color: var(--color-brand-border);
   }
 
   &.mobileActive {
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
-    font-weight: 700;
-    border: 1.5px solid var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
+    border: 1.5px solid var(--color-brand);
   }
 }
 @keyframes dropdownFadeIn {

@@ -18,24 +18,24 @@
 .filterButton {
   padding: 0.4375rem 0.875rem;
   border-radius: $radius-full;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-secondary);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
   transition: all $transition-fast;
 
   &:hover {
-    color: var(--ft-blue);
-    border-color: var(--ft-blue);
+    color: var(--color-brand);
+    border-color: var(--color-brand);
   }
 
   &.filterActive {
-    background-color: var(--ft-blue);
-    color: #ffffff;
-    border-color: var(--ft-blue);
-    font-weight: 600;
+    background-color: var(--color-brand);
+    color: var(--palette-white);
+    border-color: var(--color-brand);
+    font-weight: var(--font-weight-semibold);
   }
 }
 
@@ -47,7 +47,7 @@
 .categoryHeader {
   margin-bottom: $spacing-lg;
   padding-bottom: $spacing-xs;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--color-border);
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -62,22 +62,22 @@
 }
 
 .categoryTitle {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .categorySubtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
 }
 
 .categoryCount {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--text-muted);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-muted);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   padding: 0.2rem 0.6rem;
   border-radius: $radius-sm;
 }
@@ -109,93 +109,93 @@
 }
 
 .categoryBadge {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.25rem 0.6rem;
   border-radius: $radius-sm;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-secondary);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
   transition: all 0.2s ease;
 
   &.cat_empresa_junior {
-    background-color: #ecfdf5;
-    border-color: #a7f3d0;
-    color: #065f46;
+    background-color: var(--palette-emerald-50);
+    border-color: var(--palette-emerald-200);
+    color: var(--palette-emerald-800);
   }
 
   &.cat_ligas {
-    background-color: #e0f2fe;
-    border-color: #bae6fd;
-    color: #0369a1;
+    background-color: var(--palette-sky-100);
+    border-color: var(--palette-sky-200);
+    color: var(--palette-sky-700);
   }
 
   &.cat_extensao {
-    background-color: #fef3c7;
-    border-color: #fde68a;
-    color: #92400e;
+    background-color: var(--palette-amber-100);
+    border-color: var(--palette-amber-200);
+    color: var(--palette-amber-800);
   }
 
   &.cat_centro_academico {
-    background-color: #f3e8ff;
-    border-color: #e9d5ff;
-    color: #5b21b6;
+    background-color: var(--palette-purple-100);
+    border-color: var(--palette-purple-200);
+    color: var(--palette-violet-800);
   }
 
   &.cat_atletica {
-    background-color: #fee2e2;
-    border-color: #fecaca;
-    color: #991b1b;
+    background-color: var(--palette-red-100);
+    border-color: var(--palette-red-200);
+    color: var(--palette-red-800);
   }
 
   &.cat_republica {
-    background-color: #e0e7ff;
-    border-color: #c7d2fe;
-    color: #3730a3;
+    background-color: var(--palette-indigo-100);
+    border-color: var(--palette-indigo-200);
+    color: var(--palette-indigo-800);
   }
 }
 
 // Borda superior colorida sutil no card para identificação imediata
 .card_empresa_junior {
-  border-top: 3px solid #059669;
+  border-top: 3px solid var(--palette-emerald-600);
 }
 
 .card_ligas {
-  border-top: 3px solid #0284c7;
+  border-top: 3px solid var(--palette-sky-600);
 }
 
 .card_extensao {
-  border-top: 3px solid #d97706;
+  border-top: 3px solid var(--palette-amber-600);
 }
 
 .card_centro_academico {
-  border-top: 3px solid #7c3aed;
+  border-top: 3px solid var(--palette-violet-600);
 }
 
 .card_atletica {
-  border-top: 3px solid #dc2626;
+  border-top: 3px solid var(--palette-red-600);
 }
 
 .card_republica {
-  border-top: 3px solid #4f46e5;
+  border-top: 3px solid var(--palette-indigo-600);
 }
 
 .orgIcon {
-  color: var(--text-muted);
+  color: var(--color-text-muted);
 }
 
 .orgName {
   font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-bottom: $spacing-sm;
 }
 
 .orgDesc {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.6;
   margin-bottom: $spacing-lg;
   flex: 1;
@@ -207,48 +207,48 @@
   gap: $spacing-sm;
   flex-wrap: wrap;
   padding-top: $spacing-md;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
 }
 
 .linkButton {
   @include button-base;
   padding: 0.375rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
+  font-size: var(--font-size-xs);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
 
   &:hover {
-    border-color: #e1306c;
-    color: #e1306c;
+    border-color: var(--color-brand-instagram);
+    color: var(--color-brand-instagram);
   }
 }
 
 .linkButtonLinkedin {
   @include button-base;
   padding: 0.375rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
+  font-size: var(--font-size-xs);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
 
   &:hover {
-    border-color: #0a66c2;
-    color: #0a66c2;
+    border-color: var(--color-brand-linkedin);
+    color: var(--color-brand-linkedin);
   }
 }
 
 .linkButtonWebsite {
   @include button-base;
   padding: 0.375rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
+  font-size: var(--font-size-xs);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
 
   &:hover {
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
   }
 }
 
@@ -259,39 +259,39 @@
   width: fit-content;
   margin-bottom: $spacing-md;
   padding: 0.25rem 0.6rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-full;
 }
 
 .pitchButton {
   @include button-base;
   padding: 0.375rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--ft-blue);
-  border: 1px solid var(--ft-blue);
-  color: #ffffff;
+  font-size: var(--font-size-xs);
+  background-color: var(--color-brand);
+  border: 1px solid var(--color-brand);
+  color: var(--palette-white);
 
   &:hover {
-    background-color: var(--ft-blue-hover, var(--ft-blue));
-    border-color: var(--ft-blue-hover, var(--ft-blue));
+    background-color: var(--color-brand-hover, var(--color-brand));
+    border-color: var(--color-brand-hover, var(--color-brand));
   }
 }
 
 .recruitmentButton {
   @include button-base;
   padding: 0.375rem 0.75rem;
-  font-size: 0.75rem;
-  background-color: var(--ft-green-soft);
-  border: 1px solid var(--ft-green-border);
-  color: var(--ft-green);
+  font-size: var(--font-size-xs);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  color: var(--color-accent);
 
   &:hover {
-    background-color: var(--ft-green);
-    border-color: var(--ft-green);
-    color: #ffffff;
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--palette-white);
   }
 }

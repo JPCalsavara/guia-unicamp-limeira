@@ -4,7 +4,7 @@
 .modalOverlay {
   position: fixed;
   inset: 0;
-  background-color: rgba(15, 23, 42, 0.75);
+  background-color: color-mix(in srgb, var(--palette-slate-900) 75%, transparent);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   z-index: 1000;
@@ -30,10 +30,10 @@
   margin: auto;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
-  background-color: var(--surface-color);
-  border: 1.5px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1.5px solid var(--color-border);
   border-radius: $radius-xl;
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 20px 40px -15px color-mix(in srgb, var(--palette-black) 35%, transparent);
   z-index: 1001;
   padding: 1.75rem;
   animation: modalScaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
@@ -63,28 +63,28 @@
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--ft-green);
-  background-color: var(--ft-green-soft);
-  border: 1px solid var(--ft-green-border);
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
   padding: 0.2rem 0.6rem;
   border-radius: 9999px;
   width: fit-content;
 }
 
 .title {
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   margin: 0;
 }
 
 .description {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   margin: 0;
   line-height: 1.5;
 }
@@ -92,7 +92,7 @@
 .closeBtn {
   background: none;
   border: none;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   cursor: pointer;
   padding: 0.375rem;
   border-radius: $radius-md;
@@ -102,8 +102,8 @@
   transition: all 0.2s ease;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: var(--surface-elevated);
+    color: var(--color-text);
+    background-color: var(--color-surface-raised);
   }
 }
 
@@ -117,12 +117,12 @@
   flex: 1;
   height: 4px;
   border-radius: 9999px;
-  background-color: var(--border-color);
+  background-color: var(--color-border);
   transition: background-color 0.25s ease;
 }
 
 .progressActive {
-  background-color: var(--ft-green);
+  background-color: var(--color-accent);
 }
 
 .stepContent {
@@ -133,23 +133,23 @@
 }
 
 .stepCounter {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
 }
 
 .stepTitle {
-  font-size: 1.0625rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   margin: 0;
 }
 
 .stepQuestion {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   margin: 0 0 0.5rem;
   line-height: 1.5;
 }
@@ -161,8 +161,8 @@
 }
 
 .optionCard {
-  border: 1.5px solid var(--border-color);
-  background-color: var(--surface-elevated);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface-raised);
   border-radius: $radius-lg;
   padding: 0.875rem 1rem;
   text-align: left;
@@ -173,31 +173,31 @@
   gap: 0.25rem;
 
   &:hover {
-    border-color: var(--ft-green);
-    background-color: var(--ft-green-soft);
+    border-color: var(--color-accent);
+    background-color: var(--color-accent-soft);
   }
 
   &.active {
-    border-color: var(--ft-green);
-    background-color: var(--ft-green-soft);
-    box-shadow: 0 0 0 2px var(--ft-green);
+    border-color: var(--color-accent);
+    background-color: var(--color-accent-soft);
+    box-shadow: 0 0 0 2px var(--color-accent);
 
     .optionLabel {
-      color: var(--ft-green);
+      color: var(--color-accent);
     }
   }
 }
 
 .optionLabel {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   transition: color 0.2s ease;
 }
 
 .optionDesc {
   font-size: 0.78rem;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   line-height: 1.4;
 }
 
@@ -218,13 +218,13 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: var(--ft-green);
+  color: var(--color-accent);
 }
 
 .resultBlockTitle {
-  font-size: 0.9375rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
   margin: 0;
 }
 
@@ -245,36 +245,36 @@
     'reason arrow';
   align-items: center;
   gap: 0.15rem 0.75rem;
-  border: 1.5px solid var(--border-color);
-  background-color: var(--surface-elevated);
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface-raised);
   border-radius: $radius-lg;
   padding: 0.75rem 1rem;
   text-decoration: none;
   transition: all 0.2s ease;
 
   &:hover {
-    border-color: var(--ft-green);
-    background-color: var(--ft-green-soft);
+    border-color: var(--color-accent);
+    background-color: var(--color-accent-soft);
   }
 }
 
 .sectionLabel {
   grid-area: label;
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
 }
 
 .sectionReason {
   grid-area: reason;
   font-size: 0.78rem;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   line-height: 1.4;
 }
 
 .sectionArrow {
   grid-area: arrow;
-  color: var(--ft-green);
+  color: var(--color-accent);
   flex-shrink: 0;
 }
 
@@ -290,8 +290,8 @@
 .pitfallItem {
   position: relative;
   padding-left: 1rem;
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.45;
 
   &::before {
@@ -302,7 +302,7 @@
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background-color: var(--ft-orange, #d97706);
+    background-color: var(--palette-amber-600);
   }
 }
 
@@ -310,8 +310,8 @@
   display: flex;
   align-items: flex-start;
   gap: 0.875rem;
-  background-color: var(--ft-blue-soft);
-  border: 1.5px solid var(--ft-blue-border);
+  background-color: var(--color-brand-soft);
+  border: 1.5px solid var(--color-brand-border);
   border-radius: $radius-lg;
   padding: 0.875rem 1rem;
 }
@@ -320,9 +320,9 @@
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background-color: var(--surface-color);
-  color: var(--ft-blue);
-  border: 1.5px solid var(--ft-blue-border);
+  background-color: var(--color-surface);
+  color: var(--color-brand);
+  border: 1.5px solid var(--color-brand-border);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -336,14 +336,14 @@
 }
 
 .balanceTitle {
-  font-size: 0.875rem;
-  font-weight: 800;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
 }
 
 .balanceText {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
   margin: 0;
 }
@@ -355,7 +355,7 @@
   gap: 0.75rem;
   margin-top: 1.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
 
   @media (max-width: $breakpoint-sm) {
     flex-direction: column-reverse;
@@ -379,11 +379,11 @@
 .skipBtn,
 .backBtn {
   background: none;
-  border: 1.5px solid var(--border-color);
-  color: var(--text-secondary);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-secondary);
   padding: 0.625rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
   border-radius: $radius-md;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -393,18 +393,18 @@
   gap: 0.375rem;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: var(--surface-elevated);
+    color: var(--color-text);
+    background-color: var(--color-surface-raised);
   }
 }
 
 .restartBtn {
   background: none;
-  border: 1.5px solid var(--border-color);
-  color: var(--text-secondary);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-secondary);
   padding: 0.625rem 1rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
   border-radius: $radius-md;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -414,19 +414,19 @@
   gap: 0.375rem;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: var(--surface-elevated);
+    color: var(--color-text);
+    background-color: var(--color-surface-raised);
   }
 }
 
 .nextBtn,
 .saveBtn {
-  background-color: var(--ft-green);
-  color: var(--on-accent, #ffffff);
+  background-color: var(--color-accent);
+  color: var(--color-on-accent, var(--palette-white));
   border: none;
   padding: 0.625rem 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 700;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
   border-radius: $radius-md;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -434,10 +434,10 @@
   align-items: center;
   justify-content: center;
   gap: 0.375rem;
-  box-shadow: 0 2px 10px rgba(0, 138, 71, 0.2);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--palette-green-legacy) 20%, transparent);
 
   &:hover {
-    background-color: var(--ft-green-hover);
+    background-color: var(--color-accent-hover);
   }
 
   &:disabled {

@@ -333,7 +333,7 @@ export default function CalourosPage() {
 
               {/* Imobiliárias e Aluguel */}
               <div id="imobiliarias-e-contratos">
-                <div className={styles.cardHeader} style={{ marginTop: '1.5rem', marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: '1px solid var(--border-color)' }}>
+                <div className={styles.cardHeader} style={{ marginTop: '1.5rem', marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: '1px solid var(--color-border)' }}>
                   <Key size={20} className={styles.headerIcon} />
                   <div>
                     <h3 className={styles.roomCardTitle} style={{ fontSize: '1.1rem', margin: 0 }}>
