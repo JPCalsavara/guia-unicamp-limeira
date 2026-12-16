@@ -798,7 +798,7 @@ export default function AcademicoPage() {
                     </div>
                     <div>
                       <h4 className={styles.ruleTitle}>{prog.name}</h4>
-                      <span className={styles.ruleTag} style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
+                      <span className={styles.ruleTag} style={{ fontSize: '0.75rem', color: 'var(--color-text-secondary)' }}>
                         {prog.degree} • {prog.unit}
                       </span>
                     </div>
@@ -807,8 +807,8 @@ export default function AcademicoPage() {
                     {prog.description}
                   </p>
                   <div style={{ marginTop: '1rem' }}>
-                    <strong style={{ fontSize: '0.8125rem', color: 'var(--text-primary)' }}>Linhas de Investigação:</strong>
-                    <ul style={{ margin: '0.5rem 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--text-secondary)' }}>
+                    <strong style={{ fontSize: '0.8125rem', color: 'var(--color-text)' }}>Linhas de Investigação:</strong>
+                    <ul style={{ margin: '0.5rem 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--color-text-secondary)' }}>
                       {prog.researchLines.map((line, idx) => (
                         <li key={idx}>{line}</li>
                       ))}
@@ -841,16 +841,16 @@ export default function AcademicoPage() {
                     </div>
                     <div>
                       <h4 className={styles.ruleTitle}>Bolsa {s.agency}</h4>
-                      <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>{s.fullName}</span>
+                      <span style={{ fontSize: '0.75rem', color: 'var(--color-text-secondary)' }}>{s.fullName}</span>
                     </div>
                   </div>
-                  <p className={styles.ruleText} style={{ marginTop: '0.75rem', fontWeight: 600, color: 'var(--ft-green)' }}>
+                  <p className={styles.ruleText} style={{ marginTop: '0.75rem', fontWeight: 600, color: 'var(--color-accent)' }}>
                     {s.monthlyValue}
                   </p>
                   <p className={styles.ruleText} style={{ marginTop: '0.5rem', fontSize: '0.8125rem' }}>
                     Duração Máxima: {s.duration}
                   </p>
-                  <p className={styles.ruleText} style={{ marginTop: '0.5rem', fontSize: '0.8125rem', color: 'var(--text-secondary)' }}>
+                  <p className={styles.ruleText} style={{ marginTop: '0.5rem', fontSize: '0.8125rem', color: 'var(--color-text-secondary)' }}>
                     Critérios: {s.requirements}
                   </p>
                 </div>
@@ -2161,7 +2161,7 @@ export default function AcademicoPage() {
           <div id="intercambio-potsdam" className={styles.potsdamCaseBox}>
             <div className={styles.potsdamHeader}>
               <div className={styles.potsdamTitle}>
-                <GraduationCap size={20} color="#2563eb" />
+                <GraduationCap size={20} className={styles.potsdamIcon} />
                 <span>Estudo de Caso Oficial: Edital DERI 85 de 2026 e Universidade de Potsdam</span>
               </div>
               <div className={styles.potsdamMeta}>
@@ -2217,7 +2217,7 @@ export default function AcademicoPage() {
                   <span className={styles.potsdamDocName}>Edital DERI 85 de 2026 em PDF</span>
                   <span className={styles.potsdamDocDesc}>Vagas e normas de inscrição para a Universidade de Potsdam</span>
                 </div>
-                <ExternalLink size={16} color="#2563eb" />
+                <ExternalLink size={16} className={styles.potsdamIcon} />
               </a>
 
               <a
@@ -2230,7 +2230,7 @@ export default function AcademicoPage() {
                   <span className={styles.potsdamDocName}>Factsheet Oficial UP 2026 e 2027</span>
                   <span className={styles.potsdamDocDesc}>Prazos de nomination, alojamento, vistos e calendário semestral</span>
                 </div>
-                <ExternalLink size={16} color="#2563eb" />
+                <ExternalLink size={16} className={styles.potsdamIcon} />
               </a>
             </div>
           </div>

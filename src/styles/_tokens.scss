@@ -1,0 +1,178 @@
+// Design tokens do Guia em CSS Custom Properties.
+// Unica fonte de valores visuais do portal. Os modulos SCSS consomem apenas
+// tokens semanticos ou da paleta, nunca valores literais de cor.
+// O tema claro e o unico ativo. Temas por curso sobrescrevem os tokens
+// semanticos de marca e destaque em um seletor de atributo proprio.
+
+:root {
+  // Paleta primitiva, referenciada apenas por tokens semanticos ou por
+  // tons de apoio sem papel semantico definido
+  --palette-white: #ffffff;
+  --palette-black: #000000;
+
+  --palette-slate-200: #e2e8f0;
+  --palette-slate-300: #cbd5e1;
+  --palette-slate-500: #64748b;
+  --palette-slate-900: #0f172a;
+  --palette-ink-900: #0b0f19;
+  --palette-ink-950: #090d16;
+
+  --palette-red-100: #fee2e2;
+  --palette-red-200: #fecaca;
+  --palette-red-600: #dc2626;
+  --palette-red-700: #b91c1c;
+  --palette-red-800: #991b1b;
+  --palette-red-pure: #ff0000;
+  --palette-crimson-700: #b60205;
+
+  --palette-amber-100: #fef3c7;
+  --palette-amber-200: #fde68a;
+  --palette-amber-400: #fbbf24;
+  --palette-amber-500: #f59e0b;
+  --palette-amber-600: #d97706;
+  --palette-amber-700: #b45309;
+  --palette-amber-800: #92400e;
+
+  --palette-emerald-50: #ecfdf5;
+  --palette-emerald-200: #a7f3d0;
+  --palette-emerald-400: #34d399;
+  --palette-emerald-500: #10b981;
+  --palette-emerald-600: #059669;
+  --palette-emerald-700: #047857;
+  --palette-emerald-800: #065f46;
+
+  --palette-green-100: #dcfce7;
+  --palette-green-200: #bbf7d0;
+  --palette-green-600: #16a34a;
+  --palette-green-800: #166534;
+  --palette-green-legacy: #008a47;
+
+  --palette-sky-100: #e0f2fe;
+  --palette-sky-200: #bae6fd;
+  --palette-sky-600: #0284c7;
+  --palette-sky-700: #0369a1;
+  --palette-cyan-600: #0891b2;
+
+  --palette-blue-100: #dbeafe;
+  --palette-blue-300: #93c5fd;
+  --palette-blue-600: #2563eb;
+  --palette-blue-700: #1d4ed8;
+  --palette-blue-glow: #70b5ff;
+  --palette-blue-deep: #003e73;
+  --palette-unicamp-blue: #005da4;
+  --palette-unicamp-blue-alt: #005ca9;
+
+  --palette-indigo-100: #e0e7ff;
+  --palette-indigo-200: #c7d2fe;
+  --palette-indigo-400: #818cf8;
+  --palette-indigo-500: #6366f1;
+  --palette-indigo-600: #4f46e5;
+  --palette-indigo-800: #3730a3;
+
+  --palette-violet-500: #8b5cf6;
+  --palette-violet-600: #7c3aed;
+  --palette-violet-800: #5b21b6;
+
+  --palette-purple-100: #f3e8ff;
+  --palette-purple-200: #e9d5ff;
+  --palette-purple-500: #a855f7;
+  --palette-purple-600: #9333ea;
+  --palette-purple-800: #6b21a8;
+  --palette-purple-material: #7b1fa2;
+
+  --palette-fuchsia-50: #fae8ff;
+  --palette-fuchsia-200: #f5d0fe;
+  --palette-fuchsia-600: #c026d3;
+  --palette-fuchsia-800: #86198f;
+
+  // Cores semanticas: superficies e texto
+  --color-bg: #f8fafc;
+  --color-surface: var(--palette-white);
+  --color-surface-raised: #f1f5f9;
+  --color-surface-glass: rgba(255, 255, 255, 0.94);
+  --color-border: var(--palette-slate-300);
+  --color-text: #0a0f1d;
+  --color-text-secondary: #27364b;
+  --color-text-muted: #52637a;
+  --color-overlay-subtle: rgba(0, 0, 0, 0.04);
+  --color-overlay-hover: rgba(0, 0, 0, 0.08);
+
+  // Cores semanticas: marca e destaque, sobrescritas por tema de curso
+  --color-brand: #0460b1;
+  --color-brand-hover: #014683;
+  --color-brand-soft: #e2effa;
+  --color-brand-border: rgba(0, 62, 115, 0.25);
+  --color-on-brand: var(--palette-white);
+
+  --color-accent: #018d45;
+  --color-accent-hover: #026230;
+  --color-accent-soft: #def3e5;
+  --color-accent-border: rgba(0, 89, 43, 0.25);
+  --color-on-accent: var(--palette-white);
+
+  // Cores semanticas: estados
+  --color-success: var(--color-accent);
+  --color-warning: var(--palette-amber-700);
+  --color-danger: var(--palette-red-700);
+  --color-institutional: var(--palette-red-700);
+
+  // Marcas de terceiros
+  --color-brand-youtube: var(--palette-red-600);
+  --color-brand-instagram: #e1306c;
+  --color-brand-whatsapp: #25d366;
+  --color-brand-whatsapp-dark: #128c7e;
+  --color-brand-linkedin: #0a66c2;
+
+  // Tipografia: familias carregadas via next/font no layout raiz
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), 'Fira Code', Menlo, monospace;
+
+  --font-size-2xs: 0.6875rem;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-md: 0.875rem;
+  --font-size-base: 0.9375rem;
+  --font-size-lg: 1rem;
+  --font-size-xl: 1.0625rem;
+  --font-size-2xl: 1.125rem;
+  --font-size-3xl: 1.25rem;
+  --font-size-4xl: 1.375rem;
+  --font-size-5xl: 1.5rem;
+  --font-size-6xl: 1.875rem;
+  --font-size-7xl: 2.25rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  // Espacamento
+  --space-2xs: 0.125rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  // Raios de borda
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  // Sombras
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.06);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.06);
+
+  // Movimento
+  --motion-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}

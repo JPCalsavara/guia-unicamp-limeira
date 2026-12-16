@@ -251,7 +251,7 @@ export default function EstudosIaPage() {
                   <span className={styles.channelBadge}>Redes Neurais e LLMs</span>
                   <h3 className={styles.channelTitle}>Andrej Karpathy</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Série Neural Networks Zero to Hero, construindo redes neurais, retropropagação e modelos GPT do zero em código Python puro.
@@ -274,7 +274,7 @@ export default function EstudosIaPage() {
                   <span className={styles.channelBadge}>Matemática Visual</span>
                   <h3 className={styles.channelTitle}>3Blue1Brown</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Animações visuais intuitivas sobre a essência de álgebra linear, cálculo e a geometria de redes neurais profundas.
@@ -297,7 +297,7 @@ export default function EstudosIaPage() {
                   <span className={styles.channelBadge}>Machine Learning e Estatística</span>
                   <h3 className={styles.channelTitle}>StatQuest com Josh Starmer</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Fundamentos de estatística, algoritmos de machine learning e redes neurais explicados passo a passo de forma acessível.

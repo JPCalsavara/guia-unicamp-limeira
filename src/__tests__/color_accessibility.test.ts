@@ -38,72 +38,101 @@ function getContrastRatio(color1: string, color2: string): number {
   return (brightest + 0.05) / (darkest + 0.05);
 }
 
-describe('Testes de Acessibilidade Cromatica WCAG 2.1 e Contraste nos Botoes', () => {
-  const lightBg = '#f8fafc';
-  const lightSurface = '#ffffff';
-  const textPrimary = '#0a0f1d';
-  const textSecondary = '#27364b';
-  const textMuted = '#52637a';
-  const ftBlue = '#0460b1';
-  const ftBlueSoft = '#e2effa';
-  const warning = '#b45309';
-  const danger = '#b91c1c';
-  const institutionalBlue = '#1e40af';
-  const white = '#ffffff';
+const tokensSource = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/_tokens.scss'), 'utf8');
 
-  it('deve validar razao de contraste AAA no botao primario no modo claro institucional', () => {
-    const lightModeButtonContrast = getContrastRatio(institutionalBlue, white);
-    expect(lightModeButtonContrast).toBeGreaterThanOrEqual(7.0);
+function readTokens(source: string): Map<string, string> {
+  const tokens = new Map<string, string>();
+  const pattern = /^\s*(--[a-z0-9-]+):\s*([^;]+);/gm;
+  let match: RegExpExecArray | null;
+  while ((match = pattern.exec(source)) !== null) {
+    tokens.set(match[1], match[2].trim());
+  }
+  return tokens;
+}
+
+const tokens = readTokens(tokensSource);
+
+// Resolve referencias var() ate chegar a um valor hexadecimal declarado nos tokens
+function token(name: string): string {
+  let value = tokens.get(name);
+  const visited = new Set<string>();
+  while (value && value.startsWith('var(')) {
+    const ref = value.slice(4, -1).split(',')[0].trim();
+    if (visited.has(ref)) throw new Error(`Referencia circular em ${name}`);
+    visited.add(ref);
+    value = tokens.get(ref);
+  }
+  if (!value || !/^#[0-9a-f]{6}$/i.test(value)) {
+    throw new Error(`Token ${name} nao resolve para hexadecimal: ${value}`);
+  }
+  return value;
+}
+
+describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens', () => {
+  it('deve validar contraste AAA do texto principal e secundario sobre fundo e superficie', () => {
+    expect(getContrastRatio(token('--color-text'), token('--color-bg'))).toBeGreaterThanOrEqual(7.0);
+    expect(getContrastRatio(token('--color-text-secondary'), token('--color-surface'))).toBeGreaterThanOrEqual(7.0);
   });
 
-  it('deve validar contraste AAA do texto principal e secundario sobre o fundo claro', () => {
-    expect(getContrastRatio(textPrimary, lightBg)).toBeGreaterThanOrEqual(7.0);
-    expect(getContrastRatio(textSecondary, lightSurface)).toBeGreaterThanOrEqual(7.0);
+  it('deve validar contraste AA do texto atenuado sobre fundo, superficie e superficie elevada', () => {
+    expect(getContrastRatio(token('--color-text-muted'), token('--color-bg'))).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(token('--color-text-muted'), token('--color-surface'))).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(token('--color-text-muted'), token('--color-surface-raised'))).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve validar contraste AA do texto atenuado sobre fundo e superficie', () => {
-    expect(getContrastRatio(textMuted, lightBg)).toBeGreaterThanOrEqual(4.5);
-    expect(getContrastRatio(textMuted, lightSurface)).toBeGreaterThanOrEqual(4.5);
+  it('deve validar contraste AA da cor de marca com o texto sobre marca e sobre o fundo suave', () => {
+    expect(getContrastRatio(token('--color-brand'), token('--color-on-brand'))).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(token('--color-brand'), token('--color-brand-soft'))).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(token('--color-brand-hover'), token('--color-on-brand'))).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve validar contraste AA do azul institucional com texto branco e sobre o fundo suave', () => {
-    expect(getContrastRatio(ftBlue, white)).toBeGreaterThanOrEqual(4.5);
-    expect(getContrastRatio(ftBlue, ftBlueSoft)).toBeGreaterThanOrEqual(4.5);
+  it('deve validar contraste minimo de componentes de interface para a cor de destaque', () => {
+    expect(getContrastRatio(token('--color-accent'), token('--color-on-accent'))).toBeGreaterThanOrEqual(3.0);
+    expect(getContrastRatio(token('--color-accent-hover'), token('--color-on-accent'))).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve validar contraste AA das cores de alerta e perigo sobre superficie clara', () => {
-    expect(getContrastRatio(warning, lightSurface)).toBeGreaterThanOrEqual(4.5);
-    expect(getContrastRatio(danger, lightSurface)).toBeGreaterThanOrEqual(4.5);
+  it('deve validar contraste AA das cores de alerta e perigo sobre superficie', () => {
+    expect(getContrastRatio(token('--color-warning'), token('--color-surface'))).toBeGreaterThanOrEqual(4.5);
+    expect(getContrastRatio(token('--color-danger'), token('--color-surface'))).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve validar que globals.scss define o token semantico on-primary do tema claro e nao possui tema escuro', () => {
-    const globalsPath = path.resolve(process.cwd(), 'src/styles/globals.scss');
-    const globalsContent = fs.readFileSync(globalsPath, 'utf8');
+  it('deve garantir que globals.scss consome os tokens e nao possui tema escuro', () => {
+    const globalsContent = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/globals.scss'), 'utf8');
 
-    expect(globalsContent).toContain('--on-primary: #ffffff;');
+    expect(globalsContent).toContain("@use 'tokens';");
     expect(globalsContent).not.toContain("[data-theme='dark']");
     expect(globalsContent).not.toContain('dracula');
   });
 
-  it('deve validar que os botoes principais utilizam a variavel on-primary e nao branco estatico', () => {
-    const pageModulePath = path.resolve(process.cwd(), 'src/app/page.module.scss');
-    const pageModuleContent = fs.readFileSync(pageModulePath, 'utf8');
+  it('deve garantir que os botoes principais usam o token de texto sobre marca e nao branco estatico', () => {
+    const modules = [
+      'src/app/page.module.scss',
+      'src/app/calouros/calouros.module.scss',
+      'src/app/academico/academico.module.scss',
+      'src/app/links/links.module.scss',
+    ];
+    modules.forEach((modulePath) => {
+      const content = fs.readFileSync(path.resolve(process.cwd(), modulePath), 'utf8');
+      expect(content).toContain('color: var(--color-on-brand);');
+    });
+  });
 
-    const calourosModulePath = path.resolve(process.cwd(), 'src/app/calouros/calouros.module.scss');
-    const calourosModuleContent = fs.readFileSync(calourosModulePath, 'utf8');
-
-    const academicoModulePath = path.resolve(process.cwd(), 'src/app/academico/academico.module.scss');
-    const academicoModuleContent = fs.readFileSync(academicoModulePath, 'utf8');
-
-    const linksModulePath = path.resolve(process.cwd(), 'src/app/links/links.module.scss');
-    const linksModuleContent = fs.readFileSync(linksModulePath, 'utf8');
-
-    expect(pageModuleContent).toContain('color: var(--on-primary);');
-    expect(calourosModuleContent).toContain('color: var(--on-primary);');
-    expect(academicoModuleContent).toContain('color: var(--on-primary);');
-    expect(linksModuleContent).toContain('color: var(--on-primary);');
-
-    // Validar contraste aprimorado de stepDetail
-    expect(academicoModuleContent).toContain('color: var(--text-secondary);');
+  it('deve garantir que nenhum modulo SCSS declara cor literal fora dos tokens', () => {
+    const offenders: string[] = [];
+    const walk = (dir: string) => {
+      fs.readdirSync(dir, { withFileTypes: true }).forEach((entry) => {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) {
+          walk(full);
+        } else if (entry.name.endsWith('.module.scss')) {
+          const content = fs.readFileSync(full, 'utf8');
+          if (/#[0-9a-fA-F]{3,8}\b|rgba?\(|hsla?\(/.test(content)) {
+            offenders.push(path.relative(process.cwd(), full));
+          }
+        }
+      });
+    };
+    walk(path.resolve(process.cwd(), 'src'));
+    expect(offenders).toEqual([]);
   });
 });

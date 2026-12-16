@@ -2,9 +2,9 @@
 @use '../../styles/mixins' as *;
 
 .wrapper {
-  border: 1px solid var(--border-color);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
   overflow: hidden;
   box-shadow: $shadow-sm;
 }
@@ -14,8 +14,8 @@
   flex-direction: column;
   gap: $spacing-md;
   padding: $spacing-md $spacing-lg;
-  background-color: var(--surface-elevated);
-  border-bottom: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border-bottom: 1px solid var(--color-border);
 
   @include respond-to('md') {
     flex-direction: row;
@@ -28,24 +28,24 @@
   display: flex;
   align-items: center;
   gap: $spacing-sm;
-  color: var(--text-primary);
+  color: var(--color-text);
   flex-wrap: wrap;
 }
 
 .fileName {
   font-family: $font-mono;
-  font-weight: 700;
-  font-size: 0.9375rem;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-base);
 }
 
 .badge {
-  font-size: 0.75rem;
+  font-size: var(--font-size-xs);
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
-  border: 1px solid var(--ft-blue-border);
-  font-weight: 700;
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
+  border: 1px solid var(--color-brand-border);
+  font-weight: var(--font-weight-bold);
 }
 
 .actions {
@@ -57,51 +57,51 @@
 
 .copyButton {
   @include button-base;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.4375rem 0.875rem;
 
   &:hover {
-    background-color: var(--ft-blue-soft);
-    border-color: var(--ft-blue);
-    color: var(--ft-blue);
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
   }
 
   &.copied {
-    background-color: var(--ft-green-soft);
-    border-color: var(--ft-green-border);
-    color: var(--ft-green);
+    background-color: var(--color-accent-soft);
+    border-color: var(--color-accent-border);
+    color: var(--color-accent);
   }
 }
 
 .overleafButton {
   @include button-base;
-  background-color: var(--ft-blue);
-  color: #ffffff;
-  font-size: 0.8125rem;
-  font-weight: 700;
+  background-color: var(--color-brand);
+  color: var(--palette-white);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   padding: 0.4375rem 0.875rem;
 
   &:hover {
-    background-color: var(--ft-blue-hover);
+    background-color: var(--color-brand-hover);
   }
 }
 
 .githubButton {
   @include button-base;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.4375rem 0.875rem;
 
   &:hover {
-    border-color: var(--text-primary);
-    background-color: var(--surface-elevated);
+    border-color: var(--color-text);
+    background-color: var(--color-surface-raised);
   }
 }
 
@@ -110,14 +110,14 @@
   overflow: auto;
   -webkit-overflow-scrolling: touch;
   padding: $spacing-lg;
-  background-color: #0b0f19;
+  background-color: var(--palette-ink-900);
 }
 
 .pre {
   margin: 0;
   font-family: $font-mono;
-  font-size: 0.8125rem;
+  font-size: var(--font-size-sm);
   line-height: 1.6;
-  color: #e2e8f0;
+  color: var(--palette-slate-200);
   white-space: pre;
 }

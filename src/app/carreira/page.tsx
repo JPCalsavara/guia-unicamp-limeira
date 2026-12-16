@@ -735,10 +735,10 @@ export default function CarreiraPage() {
               {hackathonGuideData.squadRoles.map((item, idx) => (
                 <div key={idx} className={styles.squadCard}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.35rem' }}>
-                    <Users size={16} style={{ color: 'var(--ft-green)' }} />
-                    <strong style={{ fontSize: '0.9rem', color: 'var(--text-primary)' }}>{item.role}</strong>
+                    <Users size={16} style={{ color: 'var(--color-accent)' }} />
+                    <strong style={{ fontSize: '0.9rem', color: 'var(--color-text)' }}>{item.role}</strong>
                   </div>
-                  <p style={{ fontSize: '0.8125rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                  <p style={{ fontSize: '0.8125rem', color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>
                     {item.description}
                   </p>
                 </div>
@@ -748,7 +748,7 @@ export default function CarreiraPage() {
 
           {/* Subtópico 2: Hackathon Itaú Batalha de Agentes */}
           <div id="hackathon-itau-agentes" style={{ marginTop: '2.5rem' }}>
-            <div className={styles.skillItem} style={{ borderLeft: '4px solid var(--ft-green)' }}>
+            <div className={styles.skillItem} style={{ borderLeft: '4px solid var(--color-accent)' }}>
               <div className={styles.skillItemHeader}>
                 <div>
                   <span className={styles.periodBadge}>Maratona em Destaque</span>
@@ -767,7 +767,7 @@ export default function CarreiraPage() {
                   <ExternalLink size={12} aria-hidden="true" />
                 </a>
               </div>
-              <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.6, marginTop: '0.75rem' }}>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.6, marginTop: '0.75rem' }}>
                 {hackathonGuideData.featuredHackathon.description}
               </p>
             </div>
@@ -782,7 +782,7 @@ export default function CarreiraPage() {
                   <h3 className={styles.skillTitle} style={{ marginTop: '0.35rem' }}>
                     Apple Developer Academy em Campinas
                   </h3>
-                  <span style={{ fontSize: '0.8125rem', color: 'var(--text-secondary)' }}>
+                  <span style={{ fontSize: '0.8125rem', color: 'var(--color-text-secondary)' }}>
                     Parceria {appleDeveloperAcademyData.partnership} e {appleDeveloperAcademyData.institution} • {appleDeveloperAcademyData.duration}
                   </span>
                 </div>
@@ -812,27 +812,27 @@ export default function CarreiraPage() {
                 </div>
               </div>
 
-              <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.6, marginTop: '1rem' }}>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.6, marginTop: '1rem' }}>
                 {appleDeveloperAcademyData.description}
               </p>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.25rem', marginTop: '1.25rem' }}>
-                <div style={{ backgroundColor: 'var(--surface-color)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-                  <strong style={{ fontSize: '0.85rem', color: 'var(--text-primary)', display: 'block', marginBottom: '0.5rem' }}>
+                <div style={{ backgroundColor: 'var(--color-surface)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--color-border)' }}>
+                  <strong style={{ fontSize: '0.85rem', color: 'var(--color-text)', display: 'block', marginBottom: '0.5rem' }}>
                     Benefícios e Suporte ao Aluno:
                   </strong>
-                  <ul style={{ margin: '0 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                  <ul style={{ margin: '0 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>
                     {appleDeveloperAcademyData.benefits.map((b, bIdx) => (
                       <li key={bIdx} style={{ marginBottom: '0.35rem' }}>{b}</li>
                     ))}
                   </ul>
                 </div>
 
-                <div style={{ backgroundColor: 'var(--surface-color)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-                  <strong style={{ fontSize: '0.85rem', color: 'var(--text-primary)', display: 'block', marginBottom: '0.5rem' }}>
+                <div style={{ backgroundColor: 'var(--color-surface)', padding: '1rem', borderRadius: '8px', border: '1px solid var(--color-border)' }}>
+                  <strong style={{ fontSize: '0.85rem', color: 'var(--color-text)', display: 'block', marginBottom: '0.5rem' }}>
                     Competências Desenvolvidas:
                   </strong>
-                  <ul style={{ margin: '0 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                  <ul style={{ margin: '0 0 0 1.25rem', fontSize: '0.8125rem', color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>
                     {appleDeveloperAcademyData.skills.map((s, sIdx) => (
                       <li key={sIdx} style={{ marginBottom: '0.35rem' }}>{s}</li>
                     ))}
@@ -896,7 +896,7 @@ export default function CarreiraPage() {
           <div className={styles.pitchColumns}>
             <div className={styles.pitchBox}>
               <h3 className={styles.pitchBoxTitle}>
-                <Briefcase size={18} color="var(--ft-green)" />
+                <Briefcase size={18} color="var(--color-accent)" />
                 Estrutura do Pitch Pessoal de Entrada
               </h3>
               <div className={styles.pitchStepsList}>
@@ -929,7 +929,7 @@ export default function CarreiraPage() {
 
             <div id="perguntas-entrevistas" className={styles.pitchBox}>
               <h3 className={styles.pitchBoxTitle}>
-                <Layers size={18} color="var(--ft-blue)" />
+                <Layers size={18} color="var(--color-brand)" />
                 As 7 Principais Perguntas em Entrevistas
               </h3>
               <ul className={styles.interviewQuestionsList}>
@@ -996,7 +996,7 @@ export default function CarreiraPage() {
               <div>
                 <div className={styles.cvVideoHeader}>
                   <span className={styles.cvVideoBadge}>LinkedIn que Contrata</span>
-                  <Youtube size={18} color="#dc2626" aria-hidden="true" />
+                  <Youtube size={18} className={styles.youtubeIcon} aria-hidden="true" />
                 </div>
                 <h3 className={styles.cvVideoTitle}>Augusto Galego: Como Fazer um LinkedIn que Contrata</h3>
                 <p className={styles.cvVideoDesc}>
@@ -1020,7 +1020,7 @@ export default function CarreiraPage() {
               <div>
                 <div className={styles.cvVideoHeader}>
                   <span className={styles.cvVideoBadge}>Estrutura de Currículo</span>
-                  <Youtube size={18} color="#dc2626" aria-hidden="true" />
+                  <Youtube size={18} className={styles.youtubeIcon} aria-hidden="true" />
                 </div>
                 <h3 className={styles.cvVideoTitle}>Vídeo: Estrutura e Formatação de Currículo para TI</h3>
                 <p className={styles.cvVideoDesc}>
@@ -1044,7 +1044,7 @@ export default function CarreiraPage() {
               <div>
                 <div className={styles.cvVideoHeader}>
                   <span className={styles.cvVideoBadge}>Git e GitHub na Prática</span>
-                  <Youtube size={18} color="#dc2626" aria-hidden="true" />
+                  <Youtube size={18} className={styles.youtubeIcon} aria-hidden="true" />
                 </div>
                 <h3 className={styles.cvVideoTitle}>Fernanda Kipper: Guia Prático de Git e GitHub do Zero</h3>
                 <p className={styles.cvVideoDesc}>
@@ -1294,14 +1294,14 @@ export default function CarreiraPage() {
                   </div>
 
                   <div className={styles.companyDetailBlock}>
-                    <strong style={{ display: 'block', color: 'var(--text-primary)', marginBottom: '0.25rem' }}>
+                    <strong style={{ display: 'block', color: 'var(--color-text)', marginBottom: '0.25rem' }}>
                       Programas e Oportunidades:
                     </strong>
                     <span>{company.programs}</span>
                   </div>
 
                   <div className={styles.companyDetailBlock}>
-                    <strong style={{ display: 'block', color: 'var(--text-primary)', marginBottom: '0.25rem' }}>
+                    <strong style={{ display: 'block', color: 'var(--color-text)', marginBottom: '0.25rem' }}>
                       Perfil Desejado:
                     </strong>
                     <span>{company.hiringProfile}</span>
@@ -1373,7 +1373,7 @@ export default function CarreiraPage() {
             </div>
           </div>
 
-          <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
+          <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: 'var(--color-text-secondary)', marginBottom: '1.5rem' }}>
             A Unicamp é uma das universidades mais empreendedoras da América Latina. Por meio da Agência de Inovação Inova Unicamp, os estudantes têm acesso a programas de incentivo à criação de startups de base tecnológica, proteção de propriedade intelectual e competições com premiações expressivas.
           </p>
 
@@ -1495,7 +1495,7 @@ export default function CarreiraPage() {
             </div>
           </div>
 
-          <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: 'var(--text-secondary)', marginBottom: '1.5rem' }}>
+          <p style={{ fontSize: '0.9375rem', lineHeight: 1.6, color: 'var(--color-text-secondary)', marginBottom: '1.5rem' }}>
             O domínio de idiomas é um dos maiores diferenciais competitivos para carreiras globais de tecnologia e intercâmbio acadêmico. Como estudante da Unicamp, você conta com oportunidades presenciais e online de alto nível com subsídio institucional integral ou taxas muito reduzidas.
           </p>
 
@@ -1674,7 +1674,7 @@ export default function CarreiraPage() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '0.75rem' }}>
               <div>
                 <h4 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700 }}>AWS Builder Center para Estudantes da Unicamp</h4>
-                <p style={{ margin: '0.25rem 0 0', fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
+                <p style={{ margin: '0.25rem 0 0', fontSize: '0.875rem', color: 'var(--color-text-secondary)' }}>
                   Doze meses de acesso ao AWS Skill Builder Pro, créditos progressivos na nuvem e vouchers integrais de certificação
                 </p>
               </div>
@@ -1690,7 +1690,7 @@ export default function CarreiraPage() {
               </a>
             </div>
 
-            <p style={{ fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--text-secondary)', marginBottom: '0.75rem' }}>
+            <p style={{ fontSize: '0.875rem', lineHeight: 1.6, color: 'var(--color-text-secondary)', marginBottom: '0.75rem' }}>
               Ao se cadastrar na plataforma como estudante da Unicamp, você obtém aprovação sem necessidade de informar cartão de crédito ou dados bancários. O programa integra a comunidade oficial da AWS e disponibiliza uma trilha gamificada com vinte e um badges de engajamento técnico:
             </p>
 
@@ -2379,7 +2379,7 @@ export default function CarreiraPage() {
           </div>
           
           <div className={styles.warningBox}>
-            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--text-secondary)' }}>
+            <p style={{ margin: 0, fontSize: '0.9rem', color: 'var(--color-text-secondary)' }}>
               <strong>Nota:</strong> Em conformidade com as diretrizes do projeto (ADR 0004), dados brutos e voláteis de salários não são transcritos diretamente no Guia. Consulte o relatório oficial no link acima para obter informações atualizadas sobre faixas salariais, regimes de contratação e retorno sobre o investimento de tecnologias.
             </p>
           </div>
@@ -2412,12 +2412,12 @@ export default function CarreiraPage() {
               {remoteGlobalWorkData.requisitos.map((req, idx) => (
                 <div key={idx} className={styles.card}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
-                    <CheckCircle2 size={18} color="var(--ft-green)" />
-                    <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--text-primary)', margin: 0 }}>
+                    <CheckCircle2 size={18} color="var(--color-accent)" />
+                    <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-text)', margin: 0 }}>
                       {req.titulo}
                     </h4>
                   </div>
-                  <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.5, margin: 0 }}>
                     {req.detalhe}
                   </p>
                 </div>
@@ -2432,10 +2432,10 @@ export default function CarreiraPage() {
             <div className={styles.gridTwo}>
               {remoteGlobalWorkData.plataformas.map((plat, idx) => (
                 <div key={idx} className={styles.card}>
-                  <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '0.35rem' }}>
+                  <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.35rem' }}>
                     {plat.nome}
                   </h4>
-                  <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', marginBottom: '0.75rem', lineHeight: 1.5 }}>
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.75rem', lineHeight: 1.5 }}>
                     {plat.modelo}
                   </p>
                   <a
@@ -2460,10 +2460,10 @@ export default function CarreiraPage() {
             <div className={styles.gridTwo}>
               {remoteGlobalWorkData.tributacao.map((trib, idx) => (
                 <div key={idx} className={styles.card}>
-                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--ft-blue)', marginBottom: '0.35rem' }}>
+                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-brand)', marginBottom: '0.35rem' }}>
                     {trib.conceito}
                   </h4>
-                  <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.5, margin: 0 }}>
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.5, margin: 0 }}>
                     {trib.explicacao}
                   </p>
                 </div>
@@ -2507,7 +2507,7 @@ export default function CarreiraPage() {
                     <td><strong>{row.eixo}</strong></td>
                     <td>{row.bsi}</td>
                     <td>{row.tads}</td>
-                    <td style={{ color: 'var(--ft-green)', fontWeight: 600 }}>{row.recomendacaoCoordenador}</td>
+                    <td style={{ color: 'var(--color-accent)', fontWeight: 600 }}>{row.recomendacaoCoordenador}</td>
                   </tr>
                 ))}
               </tbody>
@@ -2537,13 +2537,13 @@ export default function CarreiraPage() {
           <div className={styles.gridTwo}>
             {postPandemicAndAiMarketData.pandemiaVsHoje.map((period, idx) => (
               <div key={idx} className={styles.card}>
-                <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '0.5rem' }}>
+                <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.5rem' }}>
                   {period.periodo}
                 </h4>
-                <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', marginBottom: '0.5rem', lineHeight: 1.5 }}>
+                <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.5rem', lineHeight: 1.5 }}>
                   {period.contexto}
                 </p>
-                <p style={{ fontSize: '0.8125rem', color: 'var(--ft-blue)', fontWeight: 600 }}>
+                <p style={{ fontSize: '0.8125rem', color: 'var(--color-brand)', fontWeight: 600 }}>
                   Perfil Buscado: {period.perfilBuscado}
                 </p>
               </div>
@@ -2557,19 +2557,19 @@ export default function CarreiraPage() {
             <div className={styles.gridTwo}>
               {postPandemicAndAiMarketData.mitosIA.map((item, idx) => (
                 <div key={idx} className={styles.card}>
-                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: '#dc2626', textTransform: 'uppercase' }}>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--palette-red-600)', textTransform: 'uppercase' }}>
                     Mito Propagado
                   </span>
-                  <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--text-primary)', margin: '0.25rem 0 0.5rem 0' }}>
+                  <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-text)', margin: '0.25rem 0 0.5rem 0' }}>
                     {item.mito}
                   </p>
-                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ft-green)', textTransform: 'uppercase' }}>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-accent)', textTransform: 'uppercase' }}>
                     Realidade na Industria
                   </span>
-                  <p style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', margin: '0.25rem 0 0.5rem 0', lineHeight: 1.5 }}>
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', margin: '0.25rem 0 0.5rem 0', lineHeight: 1.5 }}>
                     {item.realidade}
                   </p>
-                  <p style={{ fontSize: '0.8125rem', color: 'var(--text-tertiary)', fontStyle: 'italic', margin: 0 }}>
+                  <p style={{ fontSize: '0.8125rem', color: 'inherit', fontStyle: 'italic', margin: 0 }}>
                     Impacto para o Aluno da FT: {item.impactoNaFT}
                   </p>
                 </div>
@@ -2579,12 +2579,12 @@ export default function CarreiraPage() {
 
           <div id="era-devs-produto" style={{ marginTop: '2.5rem' }}>
             <div className={styles.highlightBox}>
-              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--text-primary)', marginBottom: '0.5rem' }}>
+              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--color-text)', marginBottom: '0.5rem' }}>
                 {postPandemicAndAiMarketData.desenvolvedorDeProduto.conceito}
               </h3>
               <ul style={{ margin: 0, paddingLeft: '1.25rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
                 {postPandemicAndAiMarketData.desenvolvedorDeProduto.atributos.map((atr, idx) => (
-                  <li key={idx} style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', lineHeight: 1.5 }}>
+                  <li key={idx} style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.5 }}>
                     {atr}
                   </li>
                 ))}
@@ -2614,18 +2614,18 @@ export default function CarreiraPage() {
 
           <div className={styles.gridTwo}>
             <div className={styles.card}>
-              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--ft-blue)', marginBottom: '0.75rem' }}>
+              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--color-brand)', marginBottom: '0.75rem' }}>
                 Trilha Especialista Tecnico
               </h3>
               {careerYMatrixData.trilhaEspecialista.map((esp, idx) => (
-                <div key={idx} style={{ marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: idx < 2 ? '1px solid var(--border-color)' : 'none' }}>
-                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
+                <div key={idx} style={{ marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: idx < 2 ? '1px solid var(--color-border)' : 'none' }}>
+                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-text)', margin: '0 0 0.25rem 0' }}>
                     {esp.cargo}
                   </h4>
-                  <p style={{ fontSize: '0.8125rem', color: 'var(--text-secondary)', margin: '0 0 0.25rem 0', lineHeight: 1.4 }}>
+                  <p style={{ fontSize: '0.8125rem', color: 'var(--color-text-secondary)', margin: '0 0 0.25rem 0', lineHeight: 1.4 }}>
                     Foco: {esp.foco}
                   </p>
-                  <p style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)', margin: 0 }}>
+                  <p style={{ fontSize: '0.75rem', color: 'inherit', margin: 0 }}>
                     Desafios: {esp.desafios}
                   </p>
                 </div>
@@ -2633,18 +2633,18 @@ export default function CarreiraPage() {
             </div>
 
             <div className={styles.card}>
-              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--ft-green)', marginBottom: '0.75rem' }}>
+              <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--color-accent)', marginBottom: '0.75rem' }}>
                 Trilha Gestao e Lideranca
               </h3>
               {careerYMatrixData.trilhaGestao.map((ges, idx) => (
-                <div key={idx} style={{ marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: idx < 2 ? '1px solid var(--border-color)' : 'none' }}>
-                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--text-primary)', margin: '0 0 0.25rem 0' }}>
+                <div key={idx} style={{ marginBottom: '1rem', paddingBottom: '0.75rem', borderBottom: idx < 2 ? '1px solid var(--color-border)' : 'none' }}>
+                  <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-text)', margin: '0 0 0.25rem 0' }}>
                     {ges.cargo}
                   </h4>
-                  <p style={{ fontSize: '0.8125rem', color: 'var(--text-secondary)', margin: '0 0 0.25rem 0', lineHeight: 1.4 }}>
+                  <p style={{ fontSize: '0.8125rem', color: 'var(--color-text-secondary)', margin: '0 0 0.25rem 0', lineHeight: 1.4 }}>
                     Foco: {ges.foco}
                   </p>
-                  <p style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)', margin: 0 }}>
+                  <p style={{ fontSize: '0.75rem', color: 'inherit', margin: 0 }}>
                     Desafios: {ges.desafios}
                   </p>
                 </div>
@@ -2659,8 +2659,8 @@ export default function CarreiraPage() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
               {careerYMatrixData.perguntasAutoavaliacao.map((q, idx) => (
                 <div key={idx} className={styles.card} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
-                  <Compass size={20} color="var(--ft-green)" style={{ flexShrink: 0, marginTop: '0.15rem' }} />
-                  <p style={{ fontSize: '0.875rem', color: 'var(--text-primary)', margin: 0, lineHeight: 1.5 }}>
+                  <Compass size={20} color="var(--color-accent)" style={{ flexShrink: 0, marginTop: '0.15rem' }} />
+                  <p style={{ fontSize: '0.875rem', color: 'var(--color-text)', margin: 0, lineHeight: 1.5 }}>
                     {q}
                   </p>
                 </div>
@@ -2673,11 +2673,11 @@ export default function CarreiraPage() {
               Vídeos Recomendados sobre Carreira, IA e Mercado
             </h3>
             
-            <div className={styles.card} style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1.25rem', borderLeft: '4px solid var(--ft-blue)' }}>
+            <div className={styles.card} style={{ marginBottom: '1.5rem', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1.25rem', borderLeft: '4px solid var(--color-brand)' }}>
               <div>
                 <span className={styles.channelBadge} style={{ marginBottom: '0.5rem', display: 'inline-block' }}>Pesquisa</span>
                 <h4 className={styles.channelTitle} style={{ fontSize: '1.05rem', margin: '0 0 0.25rem 0' }}>{careerSurveyData.title}</h4>
-                <p style={{ fontSize: '0.85rem', color: 'var(--text-secondary)', margin: 0 }}>Fonte: {careerSurveyData.source}</p>
+                <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: 0 }}>Fonte: {careerSurveyData.source}</p>
               </div>
               <a
                 href={careerSurveyData.url}
@@ -2698,9 +2698,9 @@ export default function CarreiraPage() {
                     <div>
                       <span className={styles.channelBadge}>{vid.topic}</span>
                       <h4 className={styles.channelTitle} style={{ fontSize: '0.9375rem' }}>{vid.title}</h4>
-                      <span style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)' }}>{vid.channel}</span>
+                      <span style={{ fontSize: '0.75rem', color: 'inherit' }}>{vid.channel}</span>
                     </div>
-                    <Youtube size={20} color="#dc2626" />
+                    <Youtube size={20} className={styles.youtubeIcon} />
                   </div>
                   <a
                     href={vid.url}
@@ -2745,7 +2745,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Fundamentos e Carreira</span>
                   <h3 className={styles.channelTitle}>Fabio Akita</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Série &apos;Começando aos 40&apos; com lições sobre fundamentos de programação para iniciantes, persistência e maturidade profissional.
@@ -2768,7 +2768,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Iniciantes e Entrevistas</span>
                   <h3 className={styles.channelTitle}>Augusto Galego</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Conselhos práticos para quem está dando os primeiros passos em TI, preparação para entrevistas técnicas e cultura de engenharia.
@@ -2791,7 +2791,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Desenvolvimento Prático</span>
                   <h3 className={styles.channelTitle}>Fernanda Kipper Dev</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Projetos práticos de desenvolvimento web moderno, construções de APIs seguras com Java e Spring Boot, além de interfaces React.
@@ -2814,7 +2814,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Mercado e Rotina</span>
                   <h3 className={styles.channelTitle}>Mano Deyvin</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Visão bem-humorada e sem filtro da realidade dos times de desenvolvimento, reuniões ágeis e mercado de trabalho em tecnologia.
@@ -2840,7 +2840,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Cursos Completos</span>
                   <h3 className={styles.channelTitle}>freeCodeCamp.org</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Aulas e tutoriais aprofundados sobre desenvolvimento web moderno, backend com Python, computação em nuvem e estruturas de dados essenciais.
@@ -2863,7 +2863,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Fundamentos de Computação</span>
                   <h3 className={styles.channelTitle}>Harvard CS50 com David Malan</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Aulas de introdução à ciência da computação de Harvard, explorando raciocínio algorítmico, linguagem C, Python, SQL e abstrações de sistemas.
@@ -2886,7 +2886,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Algoritmos e Entrevistas</span>
                   <h3 className={styles.channelTitle}>NeetCode</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Mapeamento visual e sistemático de problemas de estruturas de dados e algoritmos com padrões para preparação de entrevistas técnicas.
@@ -2909,7 +2909,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Arquitetura e Tendências</span>
                   <h3 className={styles.channelTitle}>Fireship</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Apresentações dinâmicas de ferramentas emergentes, resumo de ecossistemas em alta velocidade e cobertura de novidades da indústria tech.
@@ -2932,7 +2932,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Sistemas Distribuídos</span>
                   <h3 className={styles.channelTitle}>ByteByteGo</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Diagramas visuais detalhados sobre arquitetura de sistemas de alta escala, mensageria, balanceamento de carga e bancos de dados distribuídos.
@@ -2955,7 +2955,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Backend e Protocolos</span>
                   <h3 className={styles.channelTitle}>Hussein Nasser</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Engenharia de backend profunda, funcionamento interno de protocolos de rede, modelo TCP, concorrência e desempenho de bancos de dados.
@@ -2978,7 +2978,7 @@ export default function CarreiraPage() {
                   <span className={styles.channelBadge}>Sistemas e Produtividade</span>
                   <h3 className={styles.channelTitle}>ThePrimeagen</h3>
                 </div>
-                <Youtube size={20} color="#dc2626" />
+                <Youtube size={20} className={styles.youtubeIcon} />
               </div>
               <p className={styles.channelDesc}>
                 Discussões focadas em performance de código, produtividade no terminal com editores modulares e cultura prática de software.

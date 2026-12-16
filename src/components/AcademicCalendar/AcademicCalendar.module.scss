@@ -10,9 +10,9 @@
 }
 
 .canonicalHeader {
-  background: var(--surface-color);
-  border: 1px solid var(--border-color);
-  border-left: 4px solid var(--ft-blue);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-brand);
   border-radius: $radius-lg;
   padding: $spacing-lg;
   display: flex;
@@ -27,17 +27,17 @@
 }
 
 .canonicalTitle {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   display: flex;
   align-items: center;
   gap: $spacing-xs;
 }
 
 .canonicalSubtitle {
-  font-size: 0.875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -53,20 +53,20 @@
   flex-direction: column;
   justify-content: space-between;
   padding: $spacing-sm $spacing-md;
-  background-color: var(--bg-primary);
-  border: 1px solid var(--border-color);
+  background-color: transparent;
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--palette-black) 8%, transparent);
   }
 
   &:focus-visible {
-    outline: 2px solid var(--ft-blue);
+    outline: 2px solid var(--color-brand);
     outline-offset: 2px;
   }
 }
@@ -80,14 +80,14 @@
 }
 
 .canonicalCardTitle {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
 }
 
 .canonicalCardDesc {
-  font-size: 0.75rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
   line-height: 1.4;
 }
 
@@ -106,20 +106,20 @@
   width: 100%;
   padding: 0.625rem 1rem 0.625rem 2.5rem;
   border-radius: $radius-md;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
-  font-size: 0.875rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-md);
   transition: border-color $transition-fast;
 
   &:focus {
     outline: none;
-    border-color: var(--ft-blue);
-    box-shadow: 0 0 0 3px rgba(0, 62, 115, 0.15);
+    border-color: var(--color-brand);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--palette-blue-deep) 15%, transparent);
   }
 
   &::placeholder {
-    color: var(--text-muted);
+    color: var(--color-text-muted);
   }
 }
 
@@ -128,7 +128,7 @@
   left: 0.875rem;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   pointer-events: none;
 }
 
@@ -142,36 +142,36 @@
 .filterBtn {
   padding: 0.375rem 0.875rem;
   border-radius: $radius-full;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-secondary);
-  font-size: 0.8125rem;
-  font-weight: 500;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
   transition: all $transition-fast;
 
   &:hover {
-    color: var(--ft-blue);
-    border-color: var(--ft-blue);
+    color: var(--color-brand);
+    border-color: var(--color-brand);
   }
 
   &:focus-visible {
-    outline: 2px solid var(--ft-blue);
+    outline: 2px solid var(--color-brand);
     outline-offset: 2px;
   }
 
   &.filterActive {
-    background-color: var(--ft-blue);
-    color: #ffffff;
-    border-color: var(--ft-blue);
-    font-weight: 600;
+    background-color: var(--color-brand);
+    color: var(--palette-white);
+    border-color: var(--color-brand);
+    font-weight: var(--font-weight-semibold);
   }
 }
 
 .resultsCount {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
-  margin-top: -$spacing-xs;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: calc(#{$spacing-xs} * -1);
 }
 
 .milestonesGrid {
@@ -185,8 +185,8 @@
 }
 
 .milestoneCard {
-  background: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-lg;
   display: flex;
@@ -197,8 +197,8 @@
 
   &:hover {
     transform: translateY(-2px);
-    border-color: var(--ft-blue);
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border-color: var(--color-brand);
+    box-shadow: 0 6px 18px color-mix(in srgb, var(--palette-black) 8%, transparent);
   }
 }
 
@@ -217,41 +217,41 @@
 }
 
 .categoryTag {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
-  background-color: rgba(0, 62, 115, 0.1);
-  color: var(--ft-blue);
+  background-color: color-mix(in srgb, var(--palette-blue-deep) 10%, transparent);
+  color: var(--color-brand);
 }
 
 .periodBadge {
   display: flex;
   align-items: center;
   gap: 0.25rem;
-  font-size: 0.75rem;
-  color: var(--text-secondary);
-  font-weight: 500;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
 }
 
 .milestoneTitle {
-  font-size: 1.0625rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   line-height: 1.35;
 }
 
 .milestoneDesc {
   font-size: 0.84375rem;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
 .guidanceBox {
-  background-color: var(--bg-primary);
-  border-left: 3px solid var(--ft-green);
+  background-color: transparent;
+  border-left: 3px solid var(--color-accent);
   border-radius: 0 $radius-md $radius-md 0;
   padding: $spacing-xs $spacing-sm;
   display: flex;
@@ -260,22 +260,22 @@
 }
 
 .boxLabel {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--ft-green);
+  color: var(--color-accent);
 }
 
 .boxText {
-  font-size: 0.8125rem;
-  color: var(--text-primary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
   line-height: 1.45;
 }
 
 .riskBox {
-  background-color: rgba(182, 2, 5, 0.06);
-  border-left: 3px solid #b60205;
+  background-color: color-mix(in srgb, var(--palette-crimson-700) 6%, transparent);
+  border-left: 3px solid var(--palette-crimson-700);
   border-radius: 0 $radius-md $radius-md 0;
   padding: $spacing-xs $spacing-sm;
   display: flex;
@@ -284,11 +284,11 @@
 }
 
 .riskLabel {
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: #b60205;
+  color: var(--palette-crimson-700);
 }
 
 .cardFooter {
@@ -296,16 +296,16 @@
   align-items: center;
   justify-content: flex-end;
   padding-top: $spacing-xs;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
 }
 
 .officialLink {
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
   text-decoration: none;
   transition: color $transition-fast;
 
@@ -314,18 +314,18 @@
   }
 
   &:focus-visible {
-    outline: 2px solid var(--ft-blue);
+    outline: 2px solid var(--color-brand);
     outline-offset: 2px;
     border-radius: $radius-xs;
   }
 }
 
 .emptyState {
-  background: var(--surface-color);
-  border: 1px dashed var(--border-color);
+  background: var(--color-surface);
+  border: 1px dashed var(--color-border);
   border-radius: $radius-lg;
   padding: $spacing-2xl;
   text-align: center;
-  color: var(--text-secondary);
-  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
 }

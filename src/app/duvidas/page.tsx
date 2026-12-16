@@ -163,7 +163,7 @@ export default function DuvidasPage() {
         </div>
       ) : (
         <div className={styles.emptyState}>
-          <HelpCircle size={36} style={{ color: 'var(--text-muted)', marginBottom: '0.75rem' }} aria-hidden="true" />
+          <HelpCircle size={36} style={{ color: 'var(--color-text-muted)', marginBottom: '0.75rem' }} aria-hidden="true" />
           <h3 className={styles.emptyStateTitle}>Nenhuma dúvida encontrada</h3>
           <p className={styles.emptyStateDesc}>
             Não encontramos perguntas correspondentes aos termos digitados. Experimente buscar palavras diferentes ou registre sua pergunta no formulário logo abaixo.

@@ -4,7 +4,7 @@
 .backdrop {
   position: fixed;
   inset: 0;
-  background-color: rgba(0, 0, 0, 0.72);
+  background-color: color-mix(in srgb, var(--palette-black) 72%, transparent);
   backdrop-filter: blur(6px);
   z-index: 1000;
   display: flex;
@@ -21,8 +21,8 @@
   width: 100%;
   max-width: 720px;
   max-height: 85vh;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-xl;
   box-shadow: $shadow-xl;
   display: flex;
@@ -61,12 +61,12 @@
   align-items: center;
   gap: $spacing-md;
   padding: $spacing-md $spacing-xl;
-  border-bottom: 1px solid var(--border-color);
-  background-color: var(--surface-color);
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
 }
 
 .searchIcon {
-  color: var(--ft-blue);
+  color: var(--color-brand);
   flex-shrink: 0;
 }
 
@@ -74,23 +74,23 @@
   flex: 1;
   background: transparent;
   border: none;
-  font-size: 1.125rem;
-  font-weight: 500;
-  color: var(--text-primary);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
   outline: none;
   font-family: inherit;
   width: 100%;
 
   &::placeholder {
-    color: var(--text-muted);
-    font-weight: 400;
+    color: var(--color-text-muted);
+    font-weight: var(--font-weight-regular);
   }
 }
 
 .clearButton {
   background: transparent;
   border: none;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   cursor: pointer;
   padding: 0.35rem;
   border-radius: $radius-sm;
@@ -100,15 +100,15 @@
   transition: all $transition-fast;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: rgba(0, 0, 0, 0.06);
+    color: var(--color-text);
+    background-color: color-mix(in srgb, var(--palette-black) 6%, transparent);
   }
 }
 
 .closeButton {
   background: transparent;
   border: none;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   cursor: pointer;
   padding: 0.4rem;
   border-radius: $radius-sm;
@@ -118,8 +118,8 @@
   transition: all $transition-fast;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: rgba(0, 0, 0, 0.08);
+    color: var(--color-text);
+    background-color: color-mix(in srgb, var(--palette-black) 8%, transparent);
   }
 }
 
@@ -129,10 +129,10 @@
   align-items: center;
   justify-content: space-between;
   padding: $spacing-xs $spacing-xl;
-  background-color: var(--surface-elevated);
-  border-bottom: 1px solid var(--border-color);
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  background-color: var(--color-surface-raised);
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   gap: $spacing-sm;
 }
 
@@ -140,16 +140,16 @@
   display: flex;
   align-items: center;
   gap: 0.35rem;
-  color: var(--text-muted);
-  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
 }
 
 .aiButton {
   @include button-base;
-  background-color: var(--ft-blue);
-  color: #ffffff;
-  font-size: 0.8125rem;
-  font-weight: 700;
+  background-color: var(--color-brand);
+  color: var(--palette-white);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   padding: 0.35rem 0.85rem;
   border-radius: $radius-md;
   display: inline-flex;
@@ -158,7 +158,7 @@
   box-shadow: $shadow-sm;
 
   &:hover:not(:disabled) {
-    background-color: var(--ft-blue-hover);
+    background-color: var(--color-brand-hover);
     transform: translateY(-1px);
   }
 
@@ -169,10 +169,10 @@
 }
 
 .aiKbd {
-  font-size: 0.6875rem;
+  font-size: var(--font-size-2xs);
   padding: 0.1rem 0.35rem;
   border-radius: $radius-sm;
-  background-color: rgba(255, 255, 255, 0.2);
+  background-color: color-mix(in srgb, var(--palette-white) 20%, transparent);
   margin-left: 0.25rem;
   font-family: inherit;
 }
@@ -189,9 +189,9 @@
 
 // Painel de configuracao de chave quando solicitado
 .keyConfigBox {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  border-left: 4px solid var(--ft-blue);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-brand);
   border-radius: $radius-md;
   padding: $spacing-md;
   display: flex;
@@ -208,23 +208,23 @@
 }
 
 .keyConfigTitle {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   display: flex;
   align-items: center;
   gap: 0.35rem;
 }
 
 .keyConfigDesc {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 
   a {
-    color: var(--ft-blue);
+    color: var(--color-brand);
     text-decoration: underline;
-    font-weight: 600;
+    font-weight: var(--font-weight-semibold);
   }
 }
 
@@ -239,52 +239,52 @@
   flex: 1;
   padding: 0.45rem 0.75rem;
   border-radius: $radius-sm;
-  border: 1px solid var(--border-color);
-  background-color: var(--surface-color);
-  color: var(--text-primary);
-  font-size: 0.8125rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
   font-family: monospace;
   outline: none;
 
   &:focus {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
   }
 }
 
 .saveKeyBtn {
   @include button-base;
-  background-color: var(--ft-green);
-  color: #ffffff;
+  background-color: var(--color-accent);
+  color: var(--palette-white);
   padding: 0.45rem 0.85rem;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   border-radius: $radius-sm;
 
   &:hover {
-    background-color: var(--ft-green-hover);
+    background-color: var(--color-accent-hover);
   }
 }
 
 .clearKeyBtn {
   background: transparent;
-  border: 1px solid var(--border-color);
-  color: var(--danger);
+  border: 1px solid var(--color-border);
+  color: var(--color-danger);
   padding: 0.45rem 0.65rem;
-  font-size: 0.75rem;
-  font-weight: 600;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
   border-radius: $radius-sm;
   cursor: pointer;
 
   &:hover {
-    background-color: rgba(220, 38, 38, 0.08);
+    background-color: color-mix(in srgb, var(--palette-red-600) 8%, transparent);
   }
 }
 
 // Resposta da IA destacada
 .aiResponseBlock {
-  background-color: var(--surface-elevated);
-  border: 1px solid rgba(168, 85, 247, 0.35);
-  border-left: 4px solid #a855f7;
+  background-color: var(--color-surface-raised);
+  border: 1px solid color-mix(in srgb, var(--palette-purple-500) 35%, transparent);
+  border-left: 4px solid var(--palette-purple-500);
   border-radius: $radius-md;
   padding: $spacing-lg;
   display: flex;
@@ -296,14 +296,14 @@
   display: flex;
   align-items: center;
   gap: 0.4rem;
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: #a855f7;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--palette-purple-500);
 }
 
 .aiResponseText {
-  font-size: 0.9375rem;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
   line-height: 1.6;
   white-space: pre-wrap;
 }
@@ -311,18 +311,18 @@
 .aiLinksSection {
   margin-top: $spacing-xs;
   padding-top: $spacing-sm;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
   gap: $spacing-xs;
 }
 
 .aiLinksTitle {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
 }
 
 .aiLinksGrid {
@@ -337,16 +337,16 @@
   gap: 0.35rem;
   padding: 0.35rem 0.75rem;
   border-radius: $radius-sm;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--ft-blue);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-brand);
   text-decoration: none;
 
   &:hover {
-    border-color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    border-color: var(--color-brand);
+    background-color: var(--color-brand-soft);
   }
 }
 
@@ -359,17 +359,17 @@
 }
 
 .sectionTitle {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
 }
 
 .resultsCount {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--text-secondary);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
 }
 
 // Lista e itens de resultados
@@ -389,18 +389,18 @@
   gap: $spacing-md;
   padding: $spacing-md;
   border-radius: $radius-md;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   text-decoration: none;
   transition: all $transition-fast;
 
   &:hover {
-    border-color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
+    border-color: var(--color-brand);
+    background-color: var(--color-brand-soft);
     transform: translateX(2px);
 
     .resultArrow {
-      color: var(--ft-blue);
+      color: var(--color-brand);
       transform: translateX(3px);
     }
   }
@@ -421,40 +421,40 @@
 }
 
 .pageBadge {
-  font-size: 0.6875rem;
-  font-weight: 700;
-  color: var(--ft-blue);
-  background-color: var(--ft-blue-soft);
-  border: 1px solid var(--ft-blue-border);
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+  border: 1px solid var(--color-brand-border);
   padding: 0.15rem 0.45rem;
   border-radius: $radius-sm;
 }
 
 .subtopicBadge {
-  font-size: 0.6875rem;
-  font-weight: 600;
-  color: var(--ft-green);
-  background-color: var(--ft-green-soft);
-  border: 1px solid var(--ft-green-border);
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
   padding: 0.15rem 0.45rem;
   border-radius: $radius-sm;
 }
 
 .resultTitle {
-  font-size: 0.9375rem;
-  font-weight: 700;
-  color: var(--text-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
   margin-top: 0.15rem;
 }
 
 .resultSummary {
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
 .resultArrow {
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   flex-shrink: 0;
   margin-top: 0.35rem;
   transition: all $transition-fast;
@@ -468,9 +468,9 @@
 }
 
 .suggestionsTitle {
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
   text-transform: uppercase;
   letter-spacing: 0.05em;
 }
@@ -482,11 +482,11 @@
 }
 
 .suggestionChip {
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
-  color: var(--text-primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
   padding: 0.45rem 0.85rem;
   border-radius: $radius-full;
   cursor: pointer;
@@ -496,19 +496,19 @@
   transition: all $transition-fast;
 
   &:hover {
-    border-color: var(--ft-blue);
-    background-color: var(--ft-blue-soft);
-    color: var(--ft-blue);
+    border-color: var(--color-brand);
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
   }
 }
 
 .helpTip {
   padding: $spacing-md;
   border-radius: $radius-md;
-  background-color: var(--surface-elevated);
-  border: 1px dashed var(--border-color);
-  font-size: 0.8125rem;
-  color: var(--text-secondary);
+  background-color: var(--color-surface-raised);
+  border: 1px dashed var(--color-border);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
   line-height: 1.5;
 }
 
@@ -516,18 +516,18 @@
 .emptyState {
   padding: $spacing-2xl $spacing-md;
   text-align: center;
-  color: var(--text-secondary);
-  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
   line-height: 1.6;
 }
 
 // Rodape limpo e acessivel
 .footerHint {
   padding: $spacing-sm $spacing-xl;
-  border-top: 1px solid var(--border-color);
-  background-color: var(--surface-elevated);
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-surface-raised);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -538,16 +538,16 @@
 .keyConfigFooterBtn {
   background: transparent;
   border: none;
-  color: var(--text-secondary);
-  font-size: 0.75rem;
-  font-weight: 600;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
 
   &:hover {
-    color: var(--ft-blue);
+    color: var(--color-brand);
   }
 }
 
@@ -558,11 +558,11 @@
 }
 
 .kbd {
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: $radius-sm;
   padding: 0.15rem 0.4rem;
   font-family: inherit;
-  font-size: 0.6875rem;
-  color: var(--text-secondary);
+  font-size: var(--font-size-2xs);
+  color: var(--color-text-secondary);
 }
