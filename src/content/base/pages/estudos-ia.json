@@ -1,0 +1,187 @@
+{
+  "slug": "estudos-ia",
+  "header": {
+    "badge": { "icon": "cpu", "label": "Metodologia de Estudos e Ferramentas Inteligentes" },
+    "title": "Uso Estratégico de Inteligência Artificial nos Estudos e no Desenvolvimento",
+    "description": "Aprenda a usar NotebookLM e Google Gemini como mentores de estudo ativo, extraia planos de aula e domine a transição para agentes de código."
+  },
+  "sidebarTitle": "IA",
+  "sections": [
+    {
+      "id": "notebooklm-cerebro",
+      "frame": "card",
+      "icon": "brain",
+      "title": "Google NotebookLM: Seu Segundo Cérebro Acadêmico",
+      "subtitle": "Como estudar com modelos que operam ancorados exclusivamente nos materiais das disciplinas da FT",
+      "blocks": [
+        {
+          "type": "textCardGrid",
+          "items": [
+            {
+              "title": "Ancoragem Estrita em Documentos",
+              "text": "O NotebookLM responde fundamentado apenas nos arquivos enviados pelo estudante, minimizando alucinações e citando as páginas exatas de referência."
+            },
+            {
+              "title": "Organização por Disciplina",
+              "text": "Crie um caderno digital dedicado para cada matéria. Carregue slides do Moodle, notas de aula, listas de exercícios e provas antigas de veteranos."
+            },
+            {
+              "title": "Simulados no Padrão do Docente",
+              "text": "Gere questões dissertativas no estilo de provas anteriores para treinar a profundidade e a linguagem cobradas pelo docente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prompts-estruturados",
+      "frame": "none",
+      "blocks": [{ "type": "component", "name": "PromptBox" }]
+    },
+    {
+      "id": "metodologias-estudo",
+      "frame": "none",
+      "blocks": [
+        {
+          "type": "methodCards",
+          "items": [
+            {
+              "icon": "workflow",
+              "title": "Método: Construa na Mão Primeiro, Refatore com IA Depois",
+              "intro": "Evite gerar código do zero com ferramentas automatizadas no aprendizado inicial:",
+              "ordered": true,
+              "steps": [
+                {
+                  "label": "Etapa 1, Construção Manual:",
+                  "text": "Implemente a lógica inicial de algoritmos, conexões com bancos e estruturas linha por linha para fixar fluxo e sintaxe."
+                },
+                {
+                  "label": "Etapa 2, Refatoração Assistida:",
+                  "text": "Submeta o código pronto à IA para avaliar arquitetura, tratamento de exceções, segurança e complexidade assintótica."
+                }
+              ]
+            },
+            {
+              "icon": "lightbulb",
+              "title": "Método Socrático e Técnica Feynman",
+              "intro": "Utilize a IA como interlocutor crítico para testar a profundidade da compreensão:",
+              "ordered": false,
+              "steps": [
+                {
+                  "label": "Técnica Feynman:",
+                  "text": "Explique um conceito teórico complexo e peça para o modelo identificar falhas ou imprecisões no raciocínio."
+                },
+                {
+                  "label": "Rubber Duck Socrático:",
+                  "text": "Ao debugar erros, envie o log e peça perguntas guiadas sobre a arquitetura em vez da correção direta."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boas-praticas-ia",
+      "frame": "card",
+      "title": "Boas Práticas no Uso Acadêmico de IA",
+      "subtitle": "Como potencializar seu aprendizado sem atrofiar seu raciocínio crítico e capacidade técnica",
+      "blocks": [
+        {
+          "type": "comparisonTable",
+          "ariaLabel": "Comparativo de boas práticas no uso acadêmico de inteligência artificial",
+          "negativeLabel": "Prática Prejudicial",
+          "positiveLabel": "Prática Recomendada",
+          "rows": [
+            {
+              "negative": "Pedir solução pronta de listas de exercícios para entrega no Moodle.",
+              "positive": "Resolver primeiro no papel e solicitar à IA apenas indicação do ponto de partida lógico."
+            },
+            {
+              "negative": "Copiar blocos inteiros de código sem compreender os parâmetros internos.",
+              "positive": "Solicitar explicação detalhada sobre cada parâmetro e comportamento de bibliotecas novas."
+            },
+            {
+              "negative": "Usar modelos abertos sem o contexto específico da disciplina da FT.",
+              "positive": "Ancorar o contexto diretamente nos slides oficiais fornecidos pelo docente via NotebookLM."
+            },
+            {
+              "negative": "Delegar a escrita integral de relatórios de laboratório e monografias.",
+              "positive": "Escrever o texto autoral e utilizar a IA apenas para revisão sintática e consistência gramatical."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transicao-agentes",
+      "frame": "card",
+      "icon": "terminal",
+      "title": "IA no Desenvolvimento: Chatbots versus Agentes de Código",
+      "subtitle": "A evolução de janelas de chat no navegador para ferramentas integradas ao ambiente de trabalho",
+      "blocks": [
+        {
+          "type": "textCardGrid",
+          "items": [
+            {
+              "title": "Chatbots no Navegador",
+              "text": "Ambiente reativo no navegador com cópia manual de trechos, sem acesso aos arquivos locais ou comandos do terminal."
+            },
+            {
+              "title": "Agentes Autônomos e Ciclo ReAct",
+              "text": "Sistemas que inspecionam o repositório, editam arquivos diretamente no disco e executam testes e linters para validar modificações."
+            },
+            {
+              "title": "Ferramentas e Protocolo MCP",
+              "text": "Padrão aberto que conecta modelos a bancos de dados, servidores de documentação e terminais de linha de comando."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fundamentos-ia-canais",
+      "frame": "card",
+      "icon": "youtube",
+      "title": "Fundamentos de Redes Neurais e Inteligência Artificial",
+      "subtitle": "Canais internacionais de referência para compreender a teoria matemática e a engenharia de modelos de linguagem",
+      "blocks": [
+        {
+          "type": "channelCards",
+          "items": [
+            {
+              "badge": "Redes Neurais e LLMs",
+              "title": "Andrej Karpathy",
+              "description": "Série Neural Networks Zero to Hero, construindo redes neurais, retropropagação e modelos GPT do zero em código Python puro.",
+              "action": {
+                "label": "Assistir Série no YouTube",
+                "href": "https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+                "external": true
+              }
+            },
+            {
+              "badge": "Matemática Visual",
+              "title": "3Blue1Brown",
+              "description": "Animações visuais intuitivas sobre a essência de álgebra linear, cálculo e a geometria de redes neurais profundas.",
+              "action": {
+                "label": "Acessar Canal 3Blue1Brown",
+                "href": "https://www.youtube.com/c/3blue1brown",
+                "external": true
+              }
+            },
+            {
+              "badge": "Machine Learning e Estatística",
+              "title": "StatQuest com Josh Starmer",
+              "description": "Fundamentos de estatística, algoritmos de machine learning e redes neurais explicados passo a passo de forma acessível.",
+              "action": {
+                "label": "Acessar Canal StatQuest",
+                "href": "https://www.youtube.com/@statquest",
+                "external": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

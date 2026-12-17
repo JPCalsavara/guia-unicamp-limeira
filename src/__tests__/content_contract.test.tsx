@@ -1,0 +1,89 @@
+import React from 'react';
+import fs from 'fs';
+import path from 'path';
+import { describe, it, expect, vi } from 'vitest';
+import { render, screen } from '@testing-library/react';
+import { getGuidePage, guidePageSlugs, validateGuidePage } from '../content';
+import EstudosIaPage from '../app/estudos-ia/page';
+
+vi.mock('next/navigation', () => ({
+  usePathname: () => '/estudos-ia',
+}));
+
+const CONTENT_DIR = path.resolve(process.cwd(), 'src/content');
+const NON_TEXT_KEYS = new Set(['href', 'icon', 'type', 'name', 'id', 'slug', 'frame']);
+
+function listJsonFiles(dir: string): string[] {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return listJsonFiles(full);
+    return entry.name.endsWith('.json') ? [full] : [];
+  });
+}
+
+function collectTexts(value: unknown, key = '', found: string[] = []): string[] {
+  if (typeof value === 'string') {
+    if (!NON_TEXT_KEYS.has(key)) found.push(value);
+  } else if (Array.isArray(value)) {
+    value.forEach((item) => collectTexts(item, key, found));
+  } else if (value && typeof value === 'object') {
+    Object.entries(value as Record<string, unknown>).forEach(([childKey, child]) =>
+      collectTexts(child, childKey, found)
+    );
+  }
+  return found;
+}
+
+describe('Contrato de conteudo em JSON', () => {
+  const files = listJsonFiles(CONTENT_DIR);
+
+  it('existe ao menos um documento de conteudo', () => {
+    expect(files.length).toBeGreaterThan(0);
+  });
+
+  it('todo texto de conteudo respeita a ADR 0001', () => {
+    const offenders: string[] = [];
+    files.forEach((file) => {
+      const texts = collectTexts(JSON.parse(fs.readFileSync(file, 'utf8')));
+      texts.forEach((text) => {
+        if (/[—–]|[()]|[\uD800-\uDBFF][\uDC00-\uDFFF]/.test(text)) {
+          offenders.push(`${path.relative(CONTENT_DIR, file)}: ${text}`);
+        }
+      });
+    });
+    expect(offenders).toEqual([]);
+  });
+
+  it('todas as paginas registradas passam na validacao do contrato', () => {
+    guidePageSlugs.forEach((slug) => {
+      const page = getGuidePage(slug);
+      expect(page.slug).toBe(slug);
+      expect(page.sections.length).toBeGreaterThan(0);
+    });
+  });
+
+  it('rejeita bloco desconhecido e icone desconhecido', () => {
+    const base = { slug: 'teste', header: { badge: { icon: 'cpu', label: 'x' }, title: 't', description: 'd' }, sidebarTitle: 's' };
+    expect(() =>
+      validateGuidePage({ ...base, sections: [{ id: 'a', frame: 'none', blocks: [{ type: 'inexistente' }] }] })
+    ).toThrow(/Bloco desconhecido/);
+    expect(() =>
+      validateGuidePage({ ...base, sections: [{ id: 'a', frame: 'card', icon: 'nao-existe', blocks: [] }] })
+    ).toThrow(/Icone desconhecido/);
+  });
+});
+
+describe('Pagina de estudos com IA renderizada a partir do conteudo', () => {
+  it('exibe o cabecalho e todas as secoes do documento JSON', () => {
+    const content = getGuidePage('estudos-ia');
+    const { container } = render(<EstudosIaPage />);
+
+    expect(screen.getByRole('heading', { level: 1, name: content.header.title })).toBeDefined();
+    content.sections.forEach((section) => {
+      expect(container.querySelector(`section#${section.id}`)).not.toBeNull();
+      if (section.title) {
+        expect(screen.getByRole('heading', { level: 2, name: section.title })).toBeDefined();
+      }
+    });
+  });
+});
