@@ -1,0 +1,47 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.prog1AlertCard {
+  background-color: color-mix(in srgb, var(--palette-red-600) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--palette-red-600) 25%, transparent);
+  border-left: 4px solid var(--palette-red-600);
+  border-radius: $radius-md;
+  padding: $spacing-lg;
+  margin-bottom: $spacing-xl;
+}
+
+.prog1AlertHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-md;
+  margin-bottom: $spacing-sm;
+}
+
+.prog1AlertIcon {
+  color: var(--palette-red-600);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.prog1AlertTitle {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-danger);
+  line-height: 1.35;
+  margin-bottom: 0.25rem;
+}
+
+.prog1AlertSubtitle {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.prog1AlertText {
+  font-size: var(--font-size-md);
+  color: var(--color-text);
+  line-height: 1.65;
+  margin: 0;
+}

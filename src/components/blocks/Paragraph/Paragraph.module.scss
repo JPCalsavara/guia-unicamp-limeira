@@ -1,0 +1,8 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.ruleText {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}

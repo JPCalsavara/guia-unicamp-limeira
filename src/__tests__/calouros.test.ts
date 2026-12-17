@@ -145,7 +145,7 @@ describe('Guia do Calouro da Faculdade de Tecnologia', () => {
     const campusFileContent = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/campus.json'), 'utf8');
     expect(campusFileContent).toContain('prefeituralimeira.unicamp.br');
 
-    const academicoFileContent = fs.readFileSync(path.resolve(process.cwd(), 'src/app/academico/page.tsx'), 'utf8');
+    const academicoFileContent = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/academico.json'), 'utf8');
     expect(academicoFileContent).toContain('internationaloffice.unicamp.br');
   });
 

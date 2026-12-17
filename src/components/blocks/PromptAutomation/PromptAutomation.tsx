@@ -6,19 +6,13 @@ import { ArrowRight, Check, Copy, ExternalLink } from 'lucide-react';
 import { resolveIcon } from '@/content/icons';
 import type { PromptAutomationBlock } from '@/content/schema';
 import { geminiSyllabusPrompt } from '@/data/prompts';
+import { renderEmphasis } from '@/components/blocks/renderEmphasis';
 import { useClipboardCopy } from '@/hooks/useClipboardCopy';
 import styles from './PromptAutomation.module.scss';
 
 const prompts: Record<PromptAutomationBlock['prompt'], string> = {
   geminiSyllabusPrompt,
 };
-
-// Destaques marcados com **texto** viram negrito.
-function renderEmphasis(text: string) {
-  return text.split(/\*\*(.+?)\*\*/).map((part, index) =>
-    index % 2 === 1 ? <strong key={index}>{part}</strong> : part
-  );
-}
 
 // Passo a passo de automacao com botao que copia um prompt pronto.
 export function PromptAutomation({

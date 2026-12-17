@@ -108,7 +108,7 @@ describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens
     const modules = [
       'src/app/page.module.scss',
       'src/components/blocks/LinkPanel/LinkPanel.module.scss',
-      'src/app/academico/academico.module.scss',
+      'src/components/blocks/LinkBanner/LinkBanner.module.scss',
       'src/app/links/links.module.scss',
     ];
     modules.forEach((modulePath) => {

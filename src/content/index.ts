@@ -1,13 +1,14 @@
 // Ponto unico de acesso ao conteudo do Guia.
 // Hoje serve o conteudo base em JSON. A personalizacao por curso entra aqui,
 // sobrepondo o conteudo do curso ao conteudo base.
+import academico from './base/pages/academico.json';
 import calouros from './base/pages/calouros.json';
 import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
 import { isIconKey } from './icons';
 import type { ContentBlock, GuidePageContent } from './schema';
 
-export type GuidePageSlug = 'calouros' | 'campus' | 'estudos-ia';
+export type GuidePageSlug = 'academico' | 'calouros' | 'campus' | 'estudos-ia';
 
 const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['type']>([
   'textCardGrid',
@@ -35,6 +36,30 @@ const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['ty
   'expandableCards',
   'promptAutomation',
   'shareWhatsApp',
+  'card',
+  'group',
+  'sectionHeading',
+  'subsectionHeader',
+  'paragraph',
+  'highlightCards',
+  'linkBanner',
+  'stepGuide',
+  'alertCard',
+  'resourceCards',
+  'stepCards',
+  'referenceLinks',
+  'dataTable',
+  'matrixTable',
+  'copyTemplate',
+  'timelineCards',
+  'numberedSteps',
+  'documentCards',
+  'strategyPanel',
+  'phaseCards',
+  'caseStudy',
+  'docLinks',
+  'programCards',
+  'scholarshipCards',
   'component',
 ]);
 
@@ -59,13 +84,17 @@ export function validateGuidePage(raw: unknown): GuidePageContent {
   if (!page || typeof page.slug !== 'string' || !Array.isArray(page.sections)) {
     throw new Error('Documento de pagina de guia invalido');
   }
-  page.sections.forEach((section) => {
-    section.blocks.forEach((block) => {
+  const checkBlocks = (blocks: ContentBlock[], sectionId: string) => {
+    blocks.forEach((block) => {
       if (!KNOWN_BLOCKS.has(block.type)) {
-        throw new Error(`Bloco desconhecido ${String(block.type)} na secao ${section.id}`);
+        throw new Error(`Bloco desconhecido ${String(block.type)} na secao ${sectionId}`);
+      }
+      if ('blocks' in block && Array.isArray(block.blocks)) {
+        checkBlocks(block.blocks, sectionId);
       }
     });
-  });
+  };
+  page.sections.forEach((section) => checkBlocks(section.blocks, section.id));
   collectIcons(page).forEach((icon) => {
     if (!isIconKey(icon)) {
       throw new Error(`Icone desconhecido ${icon} na pagina ${page.slug}`);
@@ -75,6 +104,7 @@ export function validateGuidePage(raw: unknown): GuidePageContent {
 }
 
 const guidePages: Record<GuidePageSlug, GuidePageContent> = {
+  academico: validateGuidePage(academico),
   calouros: validateGuidePage(calouros),
   campus: validateGuidePage(campus),
   'estudos-ia': validateGuidePage(estudosIa),

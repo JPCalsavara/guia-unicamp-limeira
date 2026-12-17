@@ -224,6 +224,7 @@ export interface SubheadingBlock {
 export interface ExpandableCardsBlock {
   type: 'expandableCards';
   id?: string;
+  headingLevel?: 'h3' | 'h4';
   items: { title: string; body: string; detail: string; detailLabel: string }[];
 }
 
@@ -250,11 +251,251 @@ export interface ShareWhatsAppBlock {
   message: string;
 }
 
-// Componente de dominio que traz o proprio conteudo de src/data.
-export interface DomainComponentBlock {
-  type: 'component';
-  name: 'PromptBox' | 'OrganizationDirectory' | 'PartnerShowcase' | 'MapMoradia';
+// Espacamento externo opcional de um bloco, em rem, para preservar o ritmo
+// vertical das paginas migradas.
+export type RemValue = `${number}rem`;
+export interface BlockSpacing {
+  top?: RemValue;
+  bottom?: RemValue;
 }
+
+// Bloco com secao rastreada: a acao e registrada na telemetria do topico.
+export type TrackedAction = string;
+
+export type ToneKey = 'brand' | 'accent' | 'purple' | 'amber';
+
+export interface CardBlock {
+  type: 'card';
+  id?: string;
+  icon?: IconKey;
+  title: string;
+  subtitle?: string;
+  spacing?: BlockSpacing;
+  blocks: ContentBlock[];
+}
+
+// Agrupa blocos sob uma ancora. O modo divided abre o grupo com borda,
+// titulo e descricao.
+export interface GroupBlock {
+  type: 'group';
+  id?: string;
+  variant?: 'plain' | 'divided';
+  title?: string;
+  description?: string;
+  spacing?: BlockSpacing;
+  blocks: ContentBlock[];
+}
+
+export interface SectionHeadingBlock {
+  type: 'sectionHeading';
+  id?: string;
+  variant?: 'category' | 'minor';
+  icon?: IconKey;
+  title: string;
+  spacing?: BlockSpacing;
+}
+
+export interface SubsectionHeaderBlock {
+  type: 'subsectionHeader';
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+}
+
+// Paragrafo corrido. Aceita destaque com **texto**.
+export interface ParagraphBlock {
+  type: 'paragraph';
+  text: string;
+  spacing?: BlockSpacing;
+}
+
+export interface HighlightCardsBlock {
+  type: 'highlightCards';
+  id?: string;
+  headingLevel?: 'h3' | 'h4';
+  spacing?: BlockSpacing;
+  items: {
+    id?: string;
+    tone?: ToneKey;
+    icon?: IconKey;
+    title: string;
+    text: string;
+    fullWidth?: boolean;
+  }[];
+}
+
+export interface LinkBannerBlock {
+  type: 'linkBanner';
+  title: string;
+  description: string;
+  action: LinkAction;
+  spacing?: BlockSpacing;
+}
+
+export interface StepGuideBlock {
+  type: 'stepGuide';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  text: string;
+  steps: { title: string; text: string }[];
+  actions: LinkAction[];
+}
+
+export interface ShareContent {
+  title: string;
+  sectionId: string;
+  message: string;
+}
+
+export interface AlertCardBlock {
+  type: 'alertCard';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  text: string;
+  share?: ShareContent;
+  // Registra a leitura do alerta como topico proprio na telemetria
+  track?: { topicId: string; topicTitle: string };
+}
+
+export interface ResourceCardsBlock {
+  type: 'resourceCards';
+  items: {
+    href?: string;
+    icon: 'youtube' | 'lightbulb';
+    badge: string;
+    badgeTone?: 'accent' | 'purple';
+    title: string;
+    description: string;
+    linkLabel?: string;
+    note?: string;
+  }[];
+}
+
+export type StepDataset = 'internshipProcedures' | 'tccProcedures' | 'pifGuidelines' | 'graduationCeremony';
+
+export interface StepCardsBlock {
+  type: 'stepCards';
+  source: StepDataset;
+  badgePrefix: string;
+}
+
+export interface ReferenceLinksBlock {
+  type: 'referenceLinks';
+  items: { href: string; title: string; description: string; meta: string }[];
+}
+
+export interface TableCell {
+  pill?: { label: string; tone: 'brand' | 'accent' };
+  text: string;
+}
+
+export interface DataTableBlock {
+  type: 'dataTable';
+  ariaLabel: string;
+  columns: { label: string; tone?: 'brand' | 'accent' }[];
+  // Linhas declaradas no conteudo ou lidas de um conjunto de src/data
+  rows?: { header: string; cells: TableCell[] }[];
+  source?: { dataset: 'padComparison'; pills: [string, string] };
+}
+
+export interface MatrixTableBlock {
+  type: 'matrixTable';
+  id?: string;
+  columns: string[];
+  rows: {
+    name: string;
+    duration: string;
+    compatibility: { tag: string; tone: 'allowed' | 'forbidden' | 'flexible'; note: string };
+    details: string;
+  }[];
+}
+
+export interface CopyTemplateBlock {
+  type: 'copyTemplate';
+  id?: string;
+  title: string;
+  buttonTitle: string;
+  copyLabel: string;
+  copiedLabel: string;
+  template: string;
+  trackAction?: TrackedAction;
+  share?: ShareContent;
+  spacing?: BlockSpacing;
+}
+
+export interface TimelineCardsBlock {
+  type: 'timelineCards';
+  id?: string;
+  items: { badge: string; title: string; text: string }[];
+}
+
+export interface NumberedStepsBlock {
+  type: 'numberedSteps';
+  items: { title: string; text: string }[];
+}
+
+export interface DocumentCardsBlock {
+  type: 'documentCards';
+  items: { href: string; badge: string; title: string; description: string; actionLabel: string }[];
+}
+
+export interface StrategyPanelBlock {
+  type: 'strategyPanel';
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  points: { title: string; text: string }[];
+}
+
+export interface PhaseCardsBlock {
+  type: 'phaseCards';
+  items: { badge: string; title: string; text: string }[];
+}
+
+export interface CaseStudyBlock {
+  type: 'caseStudy';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  tags: { label: string; tone: 'brand' | 'accent' | 'amber' }[];
+  blocks: ContentBlock[];
+}
+
+export interface DocLinksBlock {
+  type: 'docLinks';
+  items: { href: string; title: string; description: string }[];
+}
+
+export interface ProgramCardsBlock {
+  type: 'programCards';
+  source: 'postgraduatePrograms';
+  labels: { researchLines: string; admission: string };
+}
+
+export interface ScholarshipCardsBlock {
+  type: 'scholarshipCards';
+  source: 'scholarshipTypes';
+  labels: { prefix: string; duration: string; requirements: string };
+}
+
+// Componente de dominio que traz o proprio conteudo de src/data.
+export type DomainComponentBlock =
+  | {
+      type: 'component';
+      name:
+        | 'PromptBox'
+        | 'OrganizationDirectory'
+        | 'PartnerShowcase'
+        | 'MapMoradia'
+        | 'CurriculumGrids'
+        | 'AcademicCalendar'
+        | 'ChecklistFormatura';
+    }
+  | { type: 'component'; name: 'BsiTadsModule'; variant: 'academico' | 'ingressantes' };
 
 export type ContentBlock =
   | TextCardGridBlock
@@ -282,6 +523,30 @@ export type ContentBlock =
   | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
+  | CardBlock
+  | GroupBlock
+  | SectionHeadingBlock
+  | SubsectionHeaderBlock
+  | ParagraphBlock
+  | HighlightCardsBlock
+  | LinkBannerBlock
+  | StepGuideBlock
+  | AlertCardBlock
+  | ResourceCardsBlock
+  | StepCardsBlock
+  | ReferenceLinksBlock
+  | DataTableBlock
+  | MatrixTableBlock
+  | CopyTemplateBlock
+  | TimelineCardsBlock
+  | NumberedStepsBlock
+  | DocumentCardsBlock
+  | StrategyPanelBlock
+  | PhaseCardsBlock
+  | CaseStudyBlock
+  | DocLinksBlock
+  | ProgramCardsBlock
+  | ScholarshipCardsBlock
   | DomainComponentBlock;
 
 export interface ContentSectionData {
@@ -292,12 +557,24 @@ export interface ContentSectionData {
   icon?: IconKey;
   title?: string;
   subtitle?: string;
+  // Etapa da jornada em que a secao e prioritaria, com o rotulo exibido
+  stage?: { key: JourneyStageKey; label: string };
+  // Mede leitura e interacoes da secao na telemetria de topicos
+  track?: { topicId: string; topicTitle: string };
   blocks: ContentBlock[];
 }
+
+export type JourneyStageKey = 'calouro' | 'meio' | 'formando';
 
 export interface GuidePageContent {
   slug: string;
   header: PageHeaderContent;
-  sidebarTitle: string;
+  sidebarTitle?: string;
+  // Rotulos usados quando a pagina organiza as secoes pela etapa da jornada
+  journey?: {
+    highlightPrefix: string;
+    secondaryTitle: string;
+    secondarySubtitle: string;
+  };
   sections: ContentSectionData[];
 }

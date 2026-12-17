@@ -1,0 +1,1633 @@
+{
+  "slug": "academico",
+  "header": {
+    "badge": {
+      "icon": "book-open",
+      "label": "Guia Acadêmico e Regras Curriculares"
+    },
+    "title": "Estrutura Acadêmica, Coeficientes e Estratégia de Formatura na FT",
+    "description": "Compreenda os coeficientes CR e CP, as diferenças entre os cursos de computação, os prazos regulamentares da DAC e como planejar sua grade para conciliar estudos e estágio com segurança."
+  },
+  "journey": {
+    "highlightPrefix": "Etapa em Destaque:",
+    "secondaryTitle": "Demais Tópicos da Graduação",
+    "secondarySubtitle": "Conteúdos acadêmicos voltados para outros momentos do curso"
+  },
+  "sections": [
+    {
+      "id": "bsi-vs-tads",
+      "frame": "none",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "BsiTadsModule",
+          "variant": "academico"
+        },
+        {
+          "type": "group",
+          "id": "grade-curricular",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "component",
+              "name": "CurriculumGrids"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coeficientes-dac",
+      "frame": "card",
+      "icon": "trending-up",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Coeficientes Acadêmicos e Vetores da DAC",
+      "subtitle": "Entenda as métricas que definem sua prioridade de matrícula e o aproveitamento de créditos",
+      "blocks": [
+        {
+          "type": "highlightCards",
+          "id": "coeficientes-metricas",
+          "items": [
+            {
+              "title": "CR, Coeficiente de Rendimento",
+              "text": "Média ponderada das notas pelos créditos cursados. É o critério principal para disputar vagas de turmas no e-DAC, bolsas de pesquisa e editais de intercâmbio."
+            },
+            {
+              "title": "CP, Coeficiente de Progressão",
+              "text": "Percentual de créditos concluídos em relação ao total exigido para formar. Utilizado na triagem de vagas de estágio corporativo e transferências internas."
+            },
+            {
+              "title": "Vetores de Carga Horária",
+              "text": "Indica a distribuição semanal em Teoria, Prática, Laboratório e Orientação. Um vetor dois zero zero dois representa duas horas de teoria e duas de prática ou orientação."
+            },
+            {
+              "title": "Créditos e Carga Semestral",
+              "text": "Cada crédito equivale a quinze horas de atividades semestrais. Uma disciplina de quatro créditos exige sessenta horas no semestre, ou quatro horas semanais."
+            },
+            {
+              "title": "Matrícula e Caderno de Horários",
+              "text": "A consulta de turmas ofertadas, horários e vagas do seu curso é feita diretamente pelo portal do Caderno de Horários da DAC nos períodos de matrícula."
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "coeficientes-eletivas",
+          "variant": "divided",
+          "title": "Estrutura de Eletivas e Disciplinas Extracurriculares",
+          "description": "Para integralizar sua graduação, o cumprimento de créditos eletivos divide-se em blocos com finalidades pedagógicas distintas:",
+          "blocks": [
+            {
+              "type": "expandableCards",
+              "headingLevel": "h4",
+              "items": [
+                {
+                  "title": "Eletivas de Bloco Específico",
+                  "body": "Disciplinas vinculadas a eixos formativos obrigatórios definidos pelo curso.",
+                  "detail": "Abrangem o bloco de Trabalho de Conclusão de Curso como SI912 e SI913, e o bloco de Estágio Supervisionado como SI916 em BSI ou SI917 em TADS.",
+                  "detailLabel": "Ver detalhes do bloco específico"
+                },
+                {
+                  "title": "Eletivas Livres em Qualquer Unidade da Unicamp",
+                  "body": "Matérias regulares cursadas em faculdades e institutos da Unicamp, como na FCA em Limeira, nos institutos de Barão Geraldo ou no Centro de Ensino de Línguas CEL.",
+                  "detail": "Devem obrigatoriamente possuir aulas teóricas ou práticas, controle de frequência e provas formais, não sendo permitido validar estágio corporativo nem atividades complementares nessa cota.",
+                  "detailLabel": "Ver regras das eletivas livres"
+                },
+                {
+                  "title": "Disciplinas Extracurriculares Marcadas com X",
+                  "body": "Disciplinas cursadas após o preenchimento total das cotas de eletivas exigidas pelo catálogo.",
+                  "detail": "Elas são identificadas com a letra X na tela de integralização do e-DAC e não alteram a carga da grade regular, podendo ser aproveitadas para cumprimento de Atividades Complementares ou Atividades Complementares de Extensão caso tenham carga horária extensionista associada.",
+                  "detailLabel": "Ver uso das disciplinas marcadas com X"
+                }
+              ]
+            },
+            {
+              "type": "linkBanner",
+              "title": "Consulta de turmas no Caderno de Horários da DAC",
+              "description": "No momento de fazer sua matrícula, acesse este portal para pesquisar as disciplinas e conferir qual é a sua turma",
+              "action": {
+                "label": "Caderno de Horários",
+                "href": "https://www.dac.unicamp.br/portal/caderno-de-horarios/",
+                "external": true,
+                "ariaLabel": "Acessar Caderno de Horários da DAC em nova janela"
+              }
+            },
+            {
+              "type": "linkBanner",
+              "title": "Acompanhe seu histórico oficial na Grade DAC Online",
+              "description": "Consulte quais créditos já foram validados e o que falta integralizar",
+              "action": {
+                "label": "Acessar Grade DAC",
+                "href": "https://grade.daconline.unicamp.br/login/",
+                "external": true,
+                "ariaLabel": "Acessar Grade DAC Online em nova janela"
+              },
+              "spacing": {
+                "top": "1rem"
+              }
+            },
+            {
+              "type": "stepGuide",
+              "id": "cel-linguas-estrangeiras",
+              "icon": "languages",
+              "title": "Aulas de Línguas Estrangeiras no Centro de Ensino de Línguas CEL",
+              "subtitle": "Disciplinas semestrais gratuitas com créditos eletivos no histórico escolar e catálogo oficial",
+              "text": "Para fazer aulas de língua estrangeira na Unicamp, você se inscreve nas disciplinas do Centro de Ensino de Línguas CEL. O centro oferece turmas regulares de Alemão, Espanhol, Francês, Hebraico, Inglês, Italiano, Japonês, Russo e Português Língua Adicional para estrangeiros.",
+              "steps": [
+                {
+                  "title": "Matrícula Semestral na DAC",
+                  "text": "A inscrição ocorre diretamente no sistema de matrícula de graduação da DAC durante as fases de eletivas livres, sem qualquer cobrança de mensalidade."
+                },
+                {
+                  "title": "Prova de Nivelamento",
+                  "text": "Quem já possui conhecimento prévio no idioma pode realizar a prova de nivelamento semestral do CEL para ingressar diretamente em níveis intermediários ou avançados."
+                },
+                {
+                  "title": "Aproveitamento Curricular",
+                  "text": "Ao ser aprovado, os créditos constam no seu histórico escolar oficial da Unicamp e abatem as exigências de eletivas livres do seu catálogo de curso."
+                }
+              ],
+              "actions": [
+                {
+                  "label": "Catálogo de Disciplinas e Horários CEL",
+                  "href": "https://www.cel.unicamp.br/disciplinas/",
+                  "external": true,
+                  "ariaLabel": "Acessar catálogo de disciplinas e horários do CEL em nova janela"
+                },
+                {
+                  "label": "Portal Oficial do CEL",
+                  "href": "https://www.cel.unicamp.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal institucional do CEL em nova janela"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendario-academico",
+      "frame": "card",
+      "icon": "calendar",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Transversal, Todos os Semestres"
+      },
+      "title": "Calendario Academico e Marcos Criticos do Semestre",
+      "subtitle": "Ciclo semestral de matricula, desistencia, trancamento e exames finais conectado diretamente as fontes canonicas da DAC",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A integralizacao curricular na Unicamp exige o acompanhamento constante dos prazos regimentais estabelecidos pela Diretoria Academica. A perda de datas de matricula, alteracao de turmas ou solicitacao de colacao acarreta prejuizos graves a trajetoria do estudante. Consulte o painel abaixo para compreender o ciclo das rotinas academicas e acessar as resolucoes oficiais vigentes."
+        },
+        {
+          "type": "component",
+          "name": "AcademicCalendar"
+        }
+      ]
+    },
+    {
+      "id": "calculo-geometria",
+      "frame": "card",
+      "icon": "calculator",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Sobrevivência em Cálculo I e o Efeito Cascata de Programação 1",
+      "subtitle": "Método prático para superar as maiores taxas de reprovação e evitar o travamento da grade curricular",
+      "blocks": [
+        {
+          "type": "alertCard",
+          "id": "alerta-prog1-tranca-tudo",
+          "icon": "alert-triangle",
+          "title": "Atenção Crítica: Reprovar em Programação 1 Tranca Toda a Grade de TI",
+          "subtitle": "O papel de gargalo que Cálculo 1 exerce nas engenharias é exatamente o papel de Programação 1 nos cursos de tecnologia",
+          "text": "Nos cursos da Faculdade de Tecnologia como Sistemas de Informação e TADS, a matéria de Programação 1 é o alicerce de toda a cadeia técnica. Reprovar nesta disciplina gera um bloqueio em cascata imediato: ela impede a matrícula em Programação 2, que por sua vez trava Estruturas de Dados, Programação Orientada a Objetos, Bancos de Dados e matérias avançadas de Engenharia de Software. Essa retenção atrasa semestres inteiros e adia os requisitos mínimos para conseguir estágio. Pratique código diariamente no computador, resolva os exercícios logo após as aulas e busque a monitoria PAD desde a primeira semana do semestre.",
+          "share": {
+            "title": "Alerta Crítico: Reprovar em Programação 1 Tranca a Grade de TI na FT",
+            "sectionId": "alerta-prog1-tranca-tudo",
+            "message": "Atenção estudantes da FT Unicamp: confira o alerta sobre como evitar o efeito cascata de Programação 1 e manter a grade em dia:"
+          },
+          "track": {
+            "topicId": "alerta-prog1-tranca-tudo",
+            "topicTitle": "Alerta Programação 1 Tranca a Grade"
+          }
+        },
+        {
+          "type": "highlightCards",
+          "items": [
+            {
+              "id": "calculo-plantoes",
+              "title": "1. Plantões Semanais de PAD e PED na FT",
+              "text": "A faculdade disponibiliza monitores do Programa de Apoio Didático e pós-graduandos do PED. Comparecer semanalmente aos plantões tira dúvidas acumuladas e treina a resolução detalhada de exercícios antes das semanas de prova."
+            },
+            {
+              "title": "2. O Banco de Provas Antigas do CDI",
+              "text": "O estilo de cobrança dos professores da FT costuma seguir padrões consolidados ao longo dos anos. Obtenha as provas dos últimos semestres com o Centro Acadêmico CDI para simular o tempo de resolução e o formato exato das questões."
+            },
+            {
+              "id": "calculo-metodologia",
+              "title": "3. A Regra das Quarenta e Oito Horas",
+              "text": "Cálculo diferencial e álgebra linear exigem memória muscular. Resolva a lista de exercícios indicada pelo professor em até quarenta e oito horas após a aula teórica, evitando o acúmulo de conteúdo na véspera da avaliação."
+            },
+            {
+              "title": "4. Mapeamento de Padrões: Começo, Meio e Fim",
+              "text": "Cálculo avalia o reconhecimento de padrões estruturados. Crie resumos agrupando os exercícios por tipo e resolva sempre em três fases claras: Começo identificando a família da função e simplificando algebricamente, Meio aplicando o teorema ou regra passo a passo com rigor na notação, e Fim reduzindo ao formato mais limpo e checando a coerência da resposta obtida."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "id": "calculo-canais",
+          "icon": "youtube",
+          "title": "Canais Recomendados do Professor Ferretto e Apoio Didático",
+          "spacing": {
+            "top": "2rem",
+            "bottom": "1rem"
+          }
+        },
+        {
+          "type": "resourceCards",
+          "items": [
+            {
+              "href": "https://www.youtube.com/watch?v=DkCHV5Kbx4o&list=PLTPg64KdGgYhACfQUtMf3CuhWOfLoTf_a",
+              "icon": "youtube",
+              "badge": "Cálculo 1",
+              "title": "Professor Ferretto: Curso Completo de Cálculo 1",
+              "description": "Playlist passo a passo com aulas graduais cobrindo limites, derivadas, regras da cadeia e técnicas de integração para superar o primeiro ano na FT.",
+              "linkLabel": "Acessar Playlist Oficial"
+            },
+            {
+              "href": "https://www.youtube.com/playlist?list=PLTPg64KdGgYhYpS5nXdFgdqEZMAC5lARB",
+              "icon": "youtube",
+              "badge": "Nivelamento",
+              "badgeTone": "accent",
+              "title": "Professor Ferretto: Matemática Básica Essencial",
+              "description": "Mais de setenta por cento dos erros em Cálculo decorrem de lacunas em fatoração, produtos notáveis e frações. Esta playlist constrói a base necessária.",
+              "linkLabel": "Acessar Nivelamento"
+            },
+            {
+              "icon": "lightbulb",
+              "badge": "Revisão com IA",
+              "badgeTone": "purple",
+              "title": "Simulados Ativos no Google NotebookLM",
+              "description": "Submeta o texto das suas anotações de aula e listas de exercícios ao NotebookLM para gerar questionários interativos e testar seu domínio antes das provas.",
+              "note": "Ferramenta gratuita para autoavaliação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checklist-formatura",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "ChecklistFormatura"
+        },
+        {
+          "type": "card",
+          "id": "cerimonia-formatura-colacao",
+          "icon": "graduation-cap",
+          "title": "Cerimônia de Formatura e Colação de Grau na FT Unicamp",
+          "subtitle": "Rito oficial solene, colação extraordinária em gabinete, emissão do diploma digital e distinção com a comissão festiva",
+          "spacing": {
+            "top": "2rem"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "A colação de grau é o ato acadêmico obrigatório pelo qual a universidade outorga formalmente o título universitário ao estudante que concluiu com aprovação todos os requisitos de integralização do currículo. A solenidade oficial é gratuita e pública, organizada pela Diretoria da FT e pela Secretaria de Graduação em Limeira."
+            },
+            {
+              "type": "stepCards",
+              "source": "graduationCeremony",
+              "badgePrefix": "Etapa"
+            },
+            {
+              "type": "linkBanner",
+              "title": "Portal de Colação e Diplomas da DAC Unicamp",
+              "description": "Consulte calendários oficiais de colação de grau, validação de diplomas digitais e orientações da Secretaria Geral",
+              "action": {
+                "label": "Portal de Colação da DAC",
+                "href": "https://www.dac.unicamp.br",
+                "external": true,
+                "ariaLabel": "Acessar portal oficial de colação de grau da DAC em nova janela"
+              },
+              "spacing": {
+                "top": "1.25rem"
+              }
+            },
+            {
+              "type": "shareWhatsApp",
+              "title": "Como Funciona a Formatura e Colação de Grau na FT Unicamp",
+              "sectionId": "cerimonia-formatura-colacao",
+              "message": "Confira como funciona a formatura oficial na FT Unicamp, rito gratuito, gabinete e diploma digital:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tcc-pos-graduacao-pif",
+      "frame": "card",
+      "icon": "graduation-cap",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "TCC na FT Unicamp e Aceleração de Pós-Graduação com o PIF",
+      "subtitle": "Regulamentos de Trabalho de Conclusão de Curso para BSI e TADS, trâmites no SIGA, substituição por artigo científico e ingresso antecipado no mestrado",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Trabalho de Conclusão de Curso é o ápice da formação acadêmica e técnica. No Bacharelado em Sistemas de Informação, a entrega e defesa pública de monografia ou artigo científico são obrigatórias, estruturadas em duas disciplinas semestrais. No curso de Análise e Desenvolvimento de Sistemas, o concluinte pode optar entre o projeto de conclusão ou o estágio supervisionado em empresa de tecnologia."
+        },
+        {
+          "type": "group",
+          "id": "tcc-procedimentos",
+          "spacing": {
+            "top": "2rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "clipboard-check",
+              "title": "Procedimentos Oficiais de TCC no SIGA DAC"
+            },
+            {
+              "type": "paragraph",
+              "text": "Desde o cadastro da proposta até o depósito da versão final com a ficha catalográfica da Biblioteca da FT, todo o fluxo é documentado no sistema SIGA:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "stepCards",
+              "source": "tccProcedures",
+              "badgePrefix": "Etapa"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "tcc-substituicao-artigo",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "file-text",
+              "title": "Substituição da Monografia por Artigo Científico"
+            },
+            {
+              "type": "highlightCards",
+              "items": [
+                {
+                  "tone": "brand",
+                  "icon": "award",
+                  "title": "Instrução Normativa de Publicação",
+                  "text": "A Faculdade de Tecnologia autoriza formalmente que a monografia tradicional de TCC seja substituída por um artigo científico original, desde que aceito para publicação ou submetido a periódico indexado ou congresso qualificado da área de computação."
+                },
+                {
+                  "tone": "accent",
+                  "icon": "flask-conical",
+                  "title": "Sinergia com Iniciação Científica",
+                  "text": "Estudantes que desenvolveram pesquisa com bolsa PIBIC ou FAPESP ao longo da graduação podem aproveitar os resultados experimentais obtidos para submeter o artigo científico com o orientador, otimizando o tempo de conclusão do curso."
+                },
+                {
+                  "tone": "purple",
+                  "icon": "check-circle",
+                  "title": "Requisitos para Homologação",
+                  "text": "O artigo precisa conter o estudante como autor principal ou coautor de destaque e o docente orientador da FT. O comprovante formal de aceite ou submissão do evento ou revista deve ser anexado ao processo eletrônico no SIGA para validação pela banca."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "pif-pos-graduacao",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "graduation-cap",
+              "title": "Programa Integrado de Formação PIF: Adiantando o Mestrado na Graduação"
+            },
+            {
+              "type": "paragraph",
+              "text": "Regulado pela Deliberação CEPE-A-22 de 2001, o PIF é uma oportunidade estratégica para estudantes que almejam carreira em pesquisa acadêmica ou pós-graduação estrita na Unicamp:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "stepCards",
+              "source": "pifGuidelines",
+              "badgePrefix": "Fase"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "pos-graduacao-ft-ic",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "graduation-cap",
+              "title": "Estrutura de Mestrado e Doutorado na FT e no IC"
+            },
+            {
+              "type": "paragraph",
+              "text": "A Unicamp oferece programas de pós-graduação estrita com excelência internacional para quem deseja seguir carreira em pesquisa científica ou aprofundamento tecnológico avançado:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "programCards",
+              "source": "postgraduatePrograms",
+              "labels": {
+                "researchLines": "Linhas de Investigação:",
+                "admission": "Ingresso:"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "bolsas-posgraduacao",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "flask-conical",
+              "title": "Bolsas de Pós-Graduação CAPES, CNPq e FAPESP"
+            },
+            {
+              "type": "paragraph",
+              "text": "Para dedicação integral às pesquisas de mestrado e doutorado, agências de fomento estaduais e federais disponibilizam auxílios financeiros mensais com critérios de mérito acadêmico:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "scholarshipCards",
+              "source": "scholarshipTypes",
+              "labels": {
+                "prefix": "Bolsa",
+                "duration": "Duração Máxima:",
+                "requirements": "Critérios:"
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "tcc-links-oficiais",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "external-link",
+              "title": "Links Oficiais e Manuais de TCC e PIF"
+            },
+            {
+              "type": "referenceLinks",
+              "items": [
+                {
+                  "href": "https://www.ft.unicamp.br/pt-br/graduacao/tccestagio",
+                  "title": "Portal de TCC e Estágio da FT",
+                  "description": "Página oficial da Secretaria de Graduação da FT com regulamentos de TCC, instruções normativas, modelos de documentos e calendários de entrega.",
+                  "meta": "ft.unicamp.br/graduacao/tccestagio"
+                },
+                {
+                  "href": "https://www.ft.unicamp.br/pt-br/graduacao/tcc/procedimentos/alunos",
+                  "title": "Procedimentos de TCC no SIGA para Alunos",
+                  "description": "Manual oficial com tutoriais detalhados para preenchimento de propostas, submissão de arquivos e acompanhamento das decisões da banca avaliadora.",
+                  "meta": "ft.unicamp.br/graduacao/tcc/procedimentos/alunos"
+                },
+                {
+                  "href": "https://www.dac.unicamp.br/portal/estudantes/pif",
+                  "title": "Portal do PIF na Diretoria Acadêmica DAC",
+                  "description": "Instruções regulamentares da DAC sobre o Programa Integrado de Formação, critérios para Estudante Especial e convalidação formal de créditos.",
+                  "meta": "dac.unicamp.br/portal/estudantes/pif"
+                },
+                {
+                  "href": "https://www.dac.unicamp.br/portal/estude-na-unicamp/estudante-especial",
+                  "title": "Estudante Especial em Pós-Graduação DAC",
+                  "description": "Diretrizes oficiais da DAC para inscrição de estudantes em disciplinas isoladas de programas de mestrado e doutorado da universidade.",
+                  "meta": "dac.unicamp.br/portal/estude-na-unicamp/estudante-especial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monitoria-pad",
+      "frame": "card",
+      "icon": "users",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "track": {
+        "topicId": "monitoria-pad",
+        "topicTitle": "Monitoria PAD"
+      },
+      "title": "Como Funciona a Monitoria: Programa de Apoio Didático PAD",
+      "subtitle": "Requisitos de ingresso, atribuições pedagógicas, cronograma semestral da PRG e comparativo entre vagas remuneradas e voluntárias",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "O Programa de Apoio Didático viabiliza a atuação de graduandos como monitores em matérias exigentes como Cálculo e Programação. A atividade reforça o aprendizado dos colegas e desenvolve a didática e o domínio do próprio monitor.",
+          "spacing": {
+            "bottom": "1.25rem"
+          }
+        },
+        {
+          "type": "highlightCards",
+          "id": "pad-requisitos",
+          "spacing": {
+            "top": "1.5rem",
+            "bottom": "2rem"
+          },
+          "items": [
+            {
+              "title": "Requisitos de Ingresso",
+              "text": "Estar matriculado regularmente na Unicamp, ter sido aprovado na matéria com bom rendimento e obter o aval do professor responsável pela turma."
+            },
+            {
+              "title": "Atribuições e Limites",
+              "text": "Conduzir plantões semanais de dúvidas, auxiliar em listas e apoiar aulas práticas. É proibido ministrar aulas teóricas e corrigir ou atribuir notas a provas."
+            },
+            {
+              "title": "Carga Horária Semanal",
+              "text": "Dedicação de oito a doze horas semanais divididas entre plantões, reuniões com o docente e elaboração de materiais, conciliadas com sua própria grade."
+            },
+            {
+              "title": "Certificação e Benefício",
+              "text": "Relatório final aprovado concede certificado oficial da PRG e DAC, pontuando como Atividades Complementares no histórico escolar."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "id": "pad-comparativo",
+          "icon": "award",
+          "title": "Comparativo: Modalidade com Bolsa versus Modalidade Voluntária",
+          "spacing": {
+            "top": "1.5rem",
+            "bottom": "1rem"
+          }
+        },
+        {
+          "type": "dataTable",
+          "ariaLabel": "Comparativo entre monitoria PAD com bolsa e sem bolsa",
+          "columns": [
+            {
+              "label": "Aspecto Avaliado"
+            },
+            {
+              "label": "PAD com Bolsa",
+              "tone": "brand"
+            },
+            {
+              "label": "PAD sem Bolsa, Voluntário",
+              "tone": "accent"
+            }
+          ],
+          "source": {
+            "dataset": "padComparison",
+            "pills": [
+              "Remunerado",
+              "Voluntário"
+            ]
+          }
+        },
+        {
+          "type": "sectionHeading",
+          "id": "pad-cronograma",
+          "icon": "calendar",
+          "title": "Etapas do Ciclo Semestral e Cronograma da PRG",
+          "spacing": {
+            "top": "2rem"
+          }
+        },
+        {
+          "type": "numberedSteps",
+          "items": [
+            {
+              "title": "Manifestação de Interesse e Alinhamento",
+              "text": "Procure o professor da disciplina que você concluiu com nota destacada para manifestar interesse em atuar como monitor e confirmar a oferta de vagas com bolsa ou voluntárias no próximo semestre."
+            },
+            {
+              "title": "Registro do Monitor pelo Docente",
+              "text": "Após a seleção do estudante pelo professor responsável, o próprio docente registra o aluno em formulário próprio da Faculdade de Tecnologia e no sistema da PRG dentro dos prazos fixados no cronograma."
+            },
+            {
+              "title": "Homologação e Início dos Plantões",
+              "text": "Após a seleção pelo docente e a homologação formal pela coordenação de graduação da FT e PRG, o estudante assina o termo de compromisso e inicia os plantões de atendimento aos colegas."
+            }
+          ]
+        },
+        {
+          "type": "linkBanner",
+          "title": "Cronograma Oficial do Programa PAD na PRG",
+          "description": "Consulte as datas vigentes de submissão de projetos, inscrição de alunos monitores e homologação da DAC",
+          "action": {
+            "label": "Ver Cronograma na PRG",
+            "href": "https://www.prg.unicamp.br/cronograma-pad-2026/",
+            "external": true,
+            "ariaLabel": "Consultar cronograma oficial do PAD na PRG em nova janela"
+          },
+          "spacing": {
+            "top": "1.25rem"
+          }
+        },
+        {
+          "type": "copyTemplate",
+          "id": "pad-email",
+          "title": "Modelo de E-mail para Manifestar Interesse ao Docente",
+          "buttonTitle": "Copiar modelo de e-mail de monitoria PAD",
+          "copyLabel": "Copiar Modelo",
+          "copiedLabel": "Copiado para a área de transferência",
+          "template": "Prezado Professor ou Professora [Nome do Docente],\n\nMeu nome é [Seu Nome Completo], sou estudante do curso de [Sistemas de Informação ou Análise e Desenvolvimento de Sistemas] na Faculdade de Tecnologia da Unicamp, RA [Seu RA].\n\nConcluí a disciplina [Código e Nome da Disciplina] no semestre [Xº semestre de 20XX] com bom aproveitamento e grande identificação com a ementa lecionada.\n\nEscrevo para manifestar meu interesse em atuar como monitor do Programa de Apoio Didático, PAD, na sua turma no próximo período letivo. Tenho interesse tanto na modalidade com bolsa quanto na modalidade voluntária sem bolsa, com disponibilidade para realizar plantões de dúvidas presenciais ou remotos e apoiar a resolução de exercícios dos estudantes.\n\nAnexo meu histórico escolar atualizado emitido pelo e-DAC para verificação do rendimento acadêmico na matéria.\n\nAgradeço desde já pela atenção e coloco-me à disposição para conversar a respeito.\n\nAtenciosamente,\n[Seu Nome Completo]\nRA: [Seu RA]\nE-mail: [seu.email]@dac.unicamp.br",
+          "trackAction": "copy_pad_email",
+          "share": {
+            "title": "Monitoria PAD na FT Unicamp: Requisitos e Modelo de E-mail",
+            "sectionId": "pad-email",
+            "message": "Veja como funciona a monitoria PAD na FT Unicamp com modelo de e-mail pronto para docentes:"
+          },
+          "spacing": {
+            "top": "2rem"
+          }
+        },
+        {
+          "type": "group",
+          "id": "mentoria-pmu",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "subsectionHeader",
+              "icon": "users",
+              "title": "PMU: Programa de Mentoria da Unicamp e Apoio ao Ingressante",
+              "subtitle": "Iniciativa da DEAPE que conecta veteranos bolsistas aos calouros para acolhimento e orientação acadêmica"
+            },
+            {
+              "type": "paragraph",
+              "text": "Criado institucionalmente pela Diretoria Executiva de Apoio e Permanência Estudantil, o PMU promove a adaptação e o sucesso dos ingressantes por meio da mentoria entre pares. Veteranos selecionados por edital recebem bolsa mensal para orientar novos alunos sobre sistemas acadêmicos, rotina de estudos e convivência nos campi.",
+              "spacing": {
+                "bottom": "1rem"
+              }
+            },
+            {
+              "type": "highlightCards",
+              "headingLevel": "h4",
+              "items": [
+                {
+                  "title": "Acolhimento para o Calouro",
+                  "text": "Ingressantes contam com um mentor dedicado do seu próprio curso para esclarecer dúvidas nos primeiros meses, entender como estudar para matérias desafiadoras e navegar pelos recursos da universidade."
+                },
+                {
+                  "title": "Bolsa Remunerada para Veteranos",
+                  "text": "Estudantes a partir do segundo ano podem se candidatar nos editais anuais da DEAPE para a modalidade PMU de graduação, recebendo remuneração mensal para cumprir atividades de tutoria e relatórios."
+                },
+                {
+                  "title": "Critérios e Restrições",
+                  "text": "O programa exige matrícula regular, bom histórico acadêmico e dedicação semanal às atividades formativas. Não é permitido acumular o benefício com outras bolsas regulares de trabalho remunerado."
+                }
+              ]
+            },
+            {
+              "type": "linkBanner",
+              "title": "Portal Oficial do PMU na DEAPE Wiki",
+              "description": "Consulte as resoluções vigentes, manuais de orientação e editais abertos para seleção de mentores",
+              "action": {
+                "label": "Acessar DEAPE Wiki PMU",
+                "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/pmu-programa-de-mentoria-da-unicamp/",
+                "external": true,
+                "ariaLabel": "Acessar página oficial do PMU na DEAPE Wiki em nova janela"
+              },
+              "spacing": {
+                "top": "1.25rem"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bolsas-permanencia-deape",
+      "frame": "card",
+      "icon": "graduation-cap",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Bolsas Sociais e Permanência Estudantil da DEAPE",
+      "subtitle": "Apoio financeiro, moradia e alimentação gratuita para estudantes de graduação com vulnerabilidade socioeconômica",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Diretoria Executiva de Apoio e Permanência Estudantil, que sucedeu o antigo SAE, gerencia os programas de assistência estudantil da Unicamp. O objetivo é assegurar condições plenas de permanência, moradia e subsistência para que estudantes de baixa renda concluam seus cursos com excelência.",
+          "spacing": {
+            "bottom": "1.25rem"
+          }
+        },
+        {
+          "type": "highlightCards",
+          "items": [
+            {
+              "title": "Bolsa Auxílio-Social BAS",
+              "text": "Principal bolsa de permanência da universidade, concedida mediante avaliação socioeconômica. Prevê auxílio financeiro mensal, isenção total da taxa de alimentação no Restaurante Universitário e auxílio transporte em contrapartida a atividades em projetos acadêmicos ou comunitários."
+            },
+            {
+              "title": "Bolsa de Incentivo Complementar BAS-IC",
+              "text": "Modalidade voltada a estudantes contemplados com bolsas acadêmicas de pesquisa como PIBIC ou extensão cujo valor seja inferior à BAS. O programa complementa a renda até o valor integral e mantém o direito ao bandejão gratuito."
+            },
+            {
+              "title": "Auxílio-Moradia e Instalação",
+              "text": "Estudantes cuja família reside fora da região dos campi podem concorrer a vagas no Programa de Moradia Estudantil ou ao auxílio financeiro para moradia, além do auxílio instalação para custear despesas de mudança no primeiro mês."
+            },
+            {
+              "title": "Inscrições e Processo Seletivo SIG-DEAPE",
+              "text": "O processo seletivo ocorre anualmente de forma online pelo sistema SIG-DEAPE. Calouros contam com edital específico no início do primeiro semestre letivo para envio de documentos comprobatórios de renda familiar."
+            }
+          ]
+        },
+        {
+          "type": "linkBanner",
+          "title": "Editais de Bolsas e Processos Seletivos DEAPE",
+          "description": "Acesse o calendário oficial de inscrições, editais para calouros e veteranos e comunicados do serviço social",
+          "action": {
+            "label": "Ver Editais de Bolsas",
+            "href": "https://deape.unicamp.br/processos-seletivos/editais-de-bolsas/",
+            "external": true,
+            "ariaLabel": "Consultar editais de bolsas no portal da DEAPE em nova janela"
+          },
+          "spacing": {
+            "top": "1.5rem"
+          }
+        },
+        {
+          "type": "linkBanner",
+          "title": "Bolsa Auxílio-Social BAS na DEAPE Wiki",
+          "description": "Consulte as regras completas, documentação exigida e benefícios associados na página informativa oficial",
+          "action": {
+            "label": "Manual da BAS na DEAPE",
+            "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/bas-bolsa-auxilio-social/",
+            "external": true,
+            "ariaLabel": "Acessar página da BAS na DEAPE Wiki em nova janela"
+          },
+          "spacing": {
+            "top": "1rem"
+          }
+        }
+      ]
+    },
+    {
+      "id": "horas-extensao",
+      "frame": "card",
+      "icon": "graduation-cap",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Horas Complementares versus Horas de Extensão",
+      "subtitle": "Diferenças conceituais, formas de comprovação e regulamentos oficiais em PDF dos catálogos de Sistemas de Informação",
+      "blocks": [
+        {
+          "type": "highlightCards",
+          "id": "horas-conceitos",
+          "items": [
+            {
+              "title": "O Que São Atividades Complementares",
+              "text": "São atividades extracurriculares que enriquecem o repertório formativo individual do estudante ao longo do curso. Incluem cursos livres online com certificado, participação como ouvinte em congressos acadêmicos e palestras, atuação em entidades estudantis como a Atria Empresa Júnior, LiUP, Semeia Code e Centro Acadêmico, além de monitorias acadêmicas e iniciação científica."
+            },
+            {
+              "title": "O Que É a Curricularização da Extensão",
+              "text": "Exigência legal regulamentada pela Unicamp que determina a dedicação de dez por cento da carga horária da graduação a ações com impacto direto na sociedade externa. Ao contrário das complementares, na extensão o estudante deve levar o conhecimento universitário para fora do campus, atuando em projetos comunitários, oficinas escolares ou iniciativas vinculadas à Pró-Reitoria de Extensão e Cultura."
+            },
+            {
+              "title": "Como Guardar e Comprovar os Certificados",
+              "text": "Solicite sempre comprovantes com CNPJ da instituição emissora, assinatura digital ou física, data e discriminação da carga horária. Cada catálogo define limites máximos de horas por modalidade para evitar concentração em uma única atividade. A validação deve ser solicitada à coordenação do curso ou secretaria antes do semestre de colação de grau."
+            },
+            {
+              "title": "Como Identificar Sua Norma de Extensão no e-DAC",
+              "text": "Consulte diretamente a tela de integralização curricular no e-DAC. Os catálogos até 2022 não possuíam curricularização obrigatória de extensão e exigem a norma SI918. Já os catálogos a partir de 2023 exigem as normas SI919 para Atividades Complementares de Extensão e SI920 para Atividades Complementares Gerais."
+            },
+            {
+              "title": "Obrigatórias de BSI e TADS Já Cumprem os 10%",
+              "text": "Nos cursos de BSI e TADS, as disciplinas obrigatórias da própria grade curricular já foram projetadas com créditos de extensão suficientes para atingir os dez por cento exigidos pelo MEC. Cumprindo a grade regular, essa meta é integralizada com sucesso."
+            },
+            {
+              "title": "Prazos de Entrega de Certificados",
+              "text": "Ao se matricular na disciplina de atividades complementares, você não precisa ter todos os comprovantes prontos no primeiro dia de aula. A entrega dos certificados pode ser realizada durante todo o semestre letivo, tendo como limite até quinze dias antes do início da semana de estudos. Enviar com antecedência é recomendável para permitir eventuais correções documentais."
+            },
+            {
+              "tone": "amber",
+              "icon": "alert-triangle",
+              "fullWidth": true,
+              "title": "Alerta Crítico: A Armadilha das Disciplinas Equivalentes sem Extensão",
+              "text": "Muita atenção ao solicitar equivalência de matérias cursadas fora da FT ou em outros institutos da Unicamp. Se uma disciplina obrigatória da FT possui carga horária de extensão e você cursar uma disciplina equivalente que não possua extensão, você não conseguirá colar grau por falta de horas extensionistas. Como o sistema DAC considera a matéria equivalente como já cumprida, não será possível se matricular novamente na matéria original da FT, forçando o estudante a cursar disciplinas extracurriculares adicionais para sanar o déficit de extensão."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "id": "horas-tabela",
+          "icon": "award",
+          "title": "Quadro Comparativo: Atividades Complementares, Extensão e Disciplinas da Grade",
+          "spacing": {
+            "top": "2.5rem",
+            "bottom": "1rem"
+          }
+        },
+        {
+          "type": "dataTable",
+          "ariaLabel": "Quadro comparativo entre Atividades Complementares e Curricularização da Extensão",
+          "columns": [
+            {
+              "label": "Critério de Avaliação"
+            },
+            {
+              "label": "Atividades Complementares Gerais SI920",
+              "tone": "brand"
+            },
+            {
+              "label": "Atividades Complementares de Extensão SI919",
+              "tone": "accent"
+            },
+            {
+              "label": "Extensão nas Obrigatórias da Grade"
+            }
+          ],
+          "rows": [
+            {
+              "header": "Objetivo Central",
+              "cells": [
+                {
+                  "text": "Enriquecimento formativo e profissional autônomo do estudante"
+                },
+                {
+                  "text": "Ações extensionistas desenvolvidas pelo aluno junto à sociedade externa"
+                },
+                {
+                  "text": "Formação técnica curricular com projetos integrados à comunidade"
+                }
+              ]
+            },
+            {
+              "header": "Público Beneficiado",
+              "cells": [
+                {
+                  "text": "O próprio estudante no ambiente acadêmico ou corporativo"
+                },
+                {
+                  "text": "Comunidade externa, escolas públicas, ONGs e cidadãos"
+                },
+                {
+                  "text": "Sociedade e setor produtivo conectados à disciplina"
+                }
+              ]
+            },
+            {
+              "header": "Como Cumprir",
+              "cells": [
+                {
+                  "text": "Cursos livres, congressos, monitoria PAD e iniciação científica"
+                },
+                {
+                  "text": "Oficinas comunitárias, projetos da FT e iniciativas sociais"
+                },
+                {
+                  "text": "Matrícula e aprovação nas disciplinas obrigatórias da FT com carga de extensão"
+                }
+              ]
+            },
+            {
+              "header": "Prazo de Comprovação",
+              "cells": [
+                {
+                  "text": "Envio de certificados no e-DAC até quinze dias antes da semana de estudos"
+                },
+                {
+                  "text": "Envio de certificados com comprovação de impacto social externo"
+                },
+                {
+                  "text": "Automático no histórico escolar após a aprovação na matéria"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "id": "horas-regulamentos",
+          "icon": "file-text",
+          "title": "Regulamentos Oficiais de Sistemas de Informação em PDF",
+          "spacing": {
+            "top": "2.5rem"
+          }
+        },
+        {
+          "type": "documentCards",
+          "items": [
+            {
+              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
+              "badge": "PDF Oficial",
+              "title": "Regulamento SI918, Catálogo 2018",
+              "description": "Tabela de pontuação e critérios de convalidação de horas complementares para estudantes ingressantes no catálogo 2018.",
+              "actionLabel": "Visualizar Documento"
+            },
+            {
+              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
+              "badge": "PDF Oficial",
+              "title": "Regulamento SI919, Catálogo 2019",
+              "description": "Normativa detalhada com os limites de horas por categoria e documentação exigida para os alunos do catálogo 2019.",
+              "actionLabel": "Visualizar Documento"
+            },
+            {
+              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
+              "badge": "PDF Oficial",
+              "title": "Regulamento SI920, Catálogo 2020 em Diante",
+              "description": "Diretrizes completas incorporando a curricularização da extensão universitária e o quadro de horas complementares atualizado.",
+              "actionLabel": "Visualizar Documento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estrategia-carreira",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "strategyPanel",
+          "icon": "shield-alert",
+          "title": "Estratégia de Curso: Por Que Concluir a Graduação sem Estágio Pode Prejudicar Sua Carreira",
+          "subtitle": "Entenda como a legislação de estágio e a dinâmica do mercado de tecnologia influenciam o momento ideal de formatura",
+          "points": [
+            {
+              "title": "A Barreira das Vagas Júnior",
+              "text": "Vagas júnior costumam exigir um a dois anos de vivência corporativa prévia. Estágios aceitam estudantes em formação, pagam bolsas competitivas e são a principal porta de efetivação na área de tecnologia."
+            },
+            {
+              "title": "A Lei do Estágio: Lei 11.788 de 2008",
+              "text": "O contrato de estágio exige vínculo estudantil ativo. Ao colar grau, o contrato é cancelado por lei. Se a empresa não efetivar, você perde o direito de concorrer a vagas de estágio e precisa disputar vagas júnior sem bagagem."
+            },
+            {
+              "title": "Prazos Regimentais DAC e Extensão Segura",
+              "text": "O catálogo de BSI fixa teto de quatorze semestres para oito ideais; TADS fixa dez semestres para seis ideais. Cursar duas ou três disciplinas por semestre permite estagiar durante o dia sem risco de jubilamento nem exaustão."
+            }
+          ]
+        },
+        {
+          "type": "card",
+          "id": "procedimentos-estagio-ft",
+          "icon": "clipboard-check",
+          "title": "Procedimentos Oficiais de Estágio na FT Unicamp",
+          "subtitle": "Passo a passo burocrático e prazos regulamentares via sistema da DEAPE para validação legal do termo de compromisso e relatórios semestrais",
+          "spacing": {
+            "top": "2rem"
+          },
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Todo estágio realizado por estudantes da Faculdade de Tecnologia precisa obrigatoriamente ser formalizado antes do início efetivo das atividades laborais. A tramitação é realizada através do sistema de estágio da DEAPE. Para integralização nas disciplinas SI916 em BSI ou SI917 em TADS, o estágio remunerado deve ocorrer de forma concomitante com a matrícula no mesmo semestre letivo. No caso de estudantes com contrato de trabalho formal CLT, a atividade profissional não pode ser cadastrada diretamente como estágio remunerado pela mesma empresa. Para cumprir o requisito da disciplina, o estudante deve abrir termo de estágio obrigatório não remunerado de dez semanas em BSI ou seis semanas em TADS, respeitando o limite legal de até dois anos de estágio na mesma empresa."
+            },
+            {
+              "type": "stepCards",
+              "source": "internshipProcedures",
+              "badgePrefix": "Etapa"
+            },
+            {
+              "type": "linkBanner",
+              "title": "Portal Oficial de Estágios da FT Unicamp",
+              "description": "Acesse o manual completo de procedimentos, orientações para envio de relatórios e canais de contato da Comissão Setorial de Estágios",
+              "action": {
+                "label": "Manual de Estágio da FT",
+                "href": "https://www3.ft.unicamp.br/graduacao/estagio/procedimentos/alunos",
+                "external": true,
+                "ariaLabel": "Acessar portal de procedimentos de estágio da FT Unicamp em nova janela"
+              },
+              "spacing": {
+                "top": "1.25rem"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noturno-bsi",
+      "frame": "card",
+      "icon": "moon",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Realidade do Noturno e Planejamento do Estágio no BSI",
+      "subtitle": "Orientações da coordenação sobre a lotação das turmas de TADS, limites do CR e estruturação do estágio no quarto ano",
+      "blocks": [
+        {
+          "type": "highlightCards",
+          "items": [
+            {
+              "tone": "brand",
+              "icon": "alert-triangle",
+              "title": "Lotação Integral das Turmas Noturnas de TADS",
+              "text": "As salas do curso noturno de TADS operam com capacidade física máxima preenchida exclusivamente pelos próprios alunos de TADS. Alunos de BSI não conseguem vagas nessas turmas na matrícula ordinária nem em alteração de matrícula, salvo casos excepcionais de choque de horários para quem já reprovou matérias."
+            },
+            {
+              "tone": "accent",
+              "icon": "trending-up",
+              "title": "O Mito do CR Alto para Vagas Noturnas",
+              "text": "Ter um Coeficiente de Rendimento elevado não garante vaga noturna de TADS para alunos de BSI. A prioridade regimental e o espaço físico das turmas pertencem inteiramente a TADS. Supor que o CR alto permitirá migrar a grade para a noite logo no início para antecipar estágio gera frustrações e planos inviáveis."
+            },
+            {
+              "tone": "purple",
+              "icon": "layers",
+              "title": "Desestruturação da Matriz e Atraso na Formatura",
+              "text": "Tentar puxar matérias noturnas quebra o fluxo planejado do catálogo. Diversas disciplinas do quinto semestre de BSI são oferecidas no primeiro semestre civil, enquanto em TADS ocorrem no segundo semestre civil. Além disso, disciplinas exclusivas de BSI só existem de dia. Inverter a grade resulta em atrasos severos na conclusão do curso."
+            },
+            {
+              "tone": "amber",
+              "icon": "git-merge",
+              "title": "Planejamento Correto: Estágio no Quarto Ano",
+              "text": "O projeto pedagógico de BSI foi desenhado de forma deliberada para o estágio supervisionado ocorrer no quarto ano, sétimo e oitavo semestres. Nesses semestres a carga presencial diurna é reduzida, permitindo estagiar sem desestruturar a grade horária e sem conflitar com aulas obrigatórias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iniciacao-cientifica",
+      "frame": "card",
+      "icon": "flask-conical",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "track": {
+        "topicId": "iniciacao-cientifica",
+        "topicTitle": "Iniciação Científica e Pesquisa"
+      },
+      "title": "Iniciação Científica e Pesquisa na FT",
+      "subtitle": "Linha do tempo oficial, compatibilidade com estágio, preparação de projetos e abordagem de orientadores",
+      "blocks": [
+        {
+          "type": "sectionHeading",
+          "icon": "calendar",
+          "title": "Linha do Tempo Anual da Iniciação Científica"
+        },
+        {
+          "type": "timelineCards",
+          "id": "ic-cronograma",
+          "items": [
+            {
+              "badge": "Meio do 2º Semestre a Março",
+              "title": "1. Antecipação do Primeiro Contato",
+              "text": "O estudante deve procurar o docente orientador já na metade do segundo semestre letivo. Essa manifestação prévia garante tempo hábil para definir o plano de trabalho e amadurecer a proposta durante o primeiro semestre do ano seguinte, preparando a submissão com calma antes da abertura dos editais."
+            },
+            {
+              "badge": "Março a Maio",
+              "title": "2. Inscrição e Submissão do Projeto",
+              "text": "Período oficial de submissão do projeto de pesquisa no edital PIBIC e PIBITI via PRP Unicamp. Para bolsas FAPESP, a submissão do projeto pelo sistema SAGe ocorre sob a modalidade de fluxo contínuo ao longo do ano inteiro."
+            },
+            {
+              "badge": "Agosto e Setembro",
+              "title": "3. Homologação e Início da Vigência",
+              "text": "Divulgação dos resultados do edital e assinatura do termo de outorga em agosto, com início oficial da vigência da pesquisa e da concessão da bolsa em primeiro de setembro."
+            },
+            {
+              "badge": "Fevereiro",
+              "title": "4. Relatório Parcial",
+              "text": "Entrega obrigatória do relatório semestral para avaliação do progresso do trabalho e de eventuais adequações do cronograma inicial."
+            },
+            {
+              "badge": "Julho a Outubro",
+              "title": "5. Relatório Final e Congresso",
+              "text": "Conclusão dos doze meses de vigência, entrega do relatório final, submissão prévia de resumo científico e apresentação de pôster no Congresso de Iniciação Científica da Unicamp."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "icon": "clock",
+          "title": "Matriz de Modalidades e Compatibilidade com Estágio"
+        },
+        {
+          "type": "matrixTable",
+          "id": "ic-modalidades",
+          "columns": [
+            "Modalidade",
+            "Duração e Carga",
+            "Compatibilidade com Estágio",
+            "Requisitos e Benefícios"
+          ],
+          "rows": [
+            {
+              "name": "PIBIC e PIBITI CNPq ou DEAPE Unicamp",
+              "duration": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais.",
+              "compatibility": {
+                "tag": "Permitido com anuência",
+                "tone": "allowed",
+                "note": "As normas do CNPq e da PRP Unicamp autorizam estágio simultâneo, desde que haja compatibilidade comprovada de horários, bom rendimento nas disciplinas e concordância formal por escrito do professor orientador."
+              },
+              "details": "Edital anual unificado com concessão de bolsas do CNPq e da DEAPE Unicamp funcionando sob as mesmas diretrizes. Exige bom rendimento acadêmico. Confere bolsa mensal, pontuação em seleções de mestrado e créditos de atividades complementares."
+            },
+            {
+              "name": "FAPESP Fluxo Contínuo",
+              "duration": "6 a 12 meses renováveis. Dedicação exclusiva.",
+              "compatibility": {
+                "tag": "Proibido",
+                "tone": "forbidden",
+                "note": "A FAPESP exige dedicação estrita à pesquisa. É expressamente vedado receber remuneração por estágio profissional, emprego formal ou outra bolsa simultânea."
+              },
+              "details": "Submissão contínua no sistema SAGe. Exige excelente histórico escolar, ausência de reprovações e projeto detalhado. Oferece bolsa com valor superior e reserva técnica."
+            },
+            {
+              "name": "Iniciação Científica Voluntária no Edital PIBIC",
+              "duration": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais.",
+              "compatibility": {
+                "tag": "Totalmente liberado",
+                "tone": "flexible",
+                "note": "Sem vínculo financeiro de bolsa, não há impedimento legal para estagiar ou trabalhar em regime profissional simultaneamente."
+              },
+              "details": "Integrada ao mesmo edital unificado PIBIC e PIBITI da PRP Unicamp para propostas com mérito aprovado sem cota financeira de bolsa. Garante certificado oficial de pesquisador emitido pela Unicamp e créditos curriculares."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "icon": "award",
+          "title": "Seleção por Nota: CR, Reprovações e Distribuição de Bolsas"
+        },
+        {
+          "type": "highlightCards",
+          "id": "ic-selecao",
+          "headingLevel": "h4",
+          "items": [
+            {
+              "title": "Composição da Nota no Edital PIBIC",
+              "text": "A Pró-Reitoria de Pesquisa avalia as propostas com base em três pilares ponderados: o mérito acadêmico do estudante calculado pelo Coeficiente de Rendimento, a qualidade e viabilidade do projeto de pesquisa de doze meses, e o currículo Lattes do docente orientador. A combinação dessas notas gera a classificação final da proposta."
+            },
+            {
+              "title": "Histórico sem Reprovações como Critério Decisivo",
+              "text": "O rendimento acadêmico e a ausência total de reprovações são os principais critérios objetivos que os professores e os comitês de pesquisa utilizam para selecionar candidatos. Reprovações derrubam a pontuação no edital PIBIC e costumam inviabilizar bolsas da FAPESP, que exige histórico escolar impecável."
+            },
+            {
+              "title": "A Linha de Corte das Bolsas Pagas",
+              "text": "As cotas financeiras de bolsas custeadas pelo CNPq e pela Unicamp são limitadas. Elas são concedidas aos projetos com as maiores pontuações no ranking geral até o esgotamento do orçamento disponível para cada faculdade e grande área do conhecimento."
+            },
+            {
+              "title": "Bolsa Remunerada versus Modalidade Voluntária",
+              "text": "Quando uma proposta possui mérito científico aprovado pela comissão avaliadora mas a nota combinada não atinge a linha de corte das bolsas remuneradas, o projeto é contemplado na modalidade de Iniciação Científica Voluntária dentro do próprio edital PIBIC. O estudante executa a pesquisa normalmente, recebe certificado oficial emitido pela Unicamp e valida créditos curriculares, apenas sem a remuneração mensal."
+            }
+          ]
+        },
+        {
+          "type": "sectionHeading",
+          "icon": "file-text",
+          "title": "Preparação, Escolha do Tema e Linhas de Pesquisa"
+        },
+        {
+          "type": "highlightCards",
+          "id": "ic-contato",
+          "headingLevel": "h4",
+          "items": [
+            {
+              "title": "Você Não Precisa Ter Uma Ideia Pronta",
+              "text": "O maior receio dos calouros é achar que precisam propor um projeto inovador do zero. Na prática acadêmica, os professores já possuem linhas de pesquisa estabelecidas, projetos temáticos com financiamento e demandas abertas. Sua função é demonstrar interesse genuíno, pontualidade e disposição para aprender as ferramentas e metodologias indicadas."
+            },
+            {
+              "title": "Mapeando Docentes no Currículo Lattes",
+              "text": "Acesse a Plataforma Lattes do CNPq ou o portal oficial da FT para consultar a trajetória dos professores. Analise os artigos mais recentes publicados, as orientações de iniciação científica e de pós-graduação e os projetos em andamento para entender o foco de atuação de cada docente antes de iniciar contato."
+            },
+            {
+              "title": "Áreas de Pesquisa em Computação na FT",
+              "text": "O corpo docente da Faculdade de Tecnologia conduz pesquisas em diversas áreas da computação, incluindo Inteligência Artificial, Ciência de Dados, Engenharia de Software, Redes e Sistemas Distribuídos, Otimização Combinatória, Visão Computacional, Interação Humano Computador e Acessibilidade Digital. O estudante deve consultar a página oficial de docentes no portal da FT para conhecer os professores de cada linha e seus respectivos laboratórios."
+            },
+            {
+              "title": "Iniciação Científica e Equivalência com TCC",
+              "text": "Desenvolver iniciação científica durante o curso acelera expressivamente a conclusão da graduação. Conforme as normas de Trabalho de Conclusão de Curso da FT para os cursos de Bacharelado em Sistemas de Informação e Tecnologia em Análise e Desenvolvimento de Sistemas, caso o estudante publique ou tenha artigo científico aceito em evento ou periódico científico qualificado decorrente de sua pesquisa, esse artigo pode ser utilizado como substituto formal da monografia perante a banca examinadora."
+            }
+          ]
+        },
+        {
+          "type": "copyTemplate",
+          "title": "Modelo de E-mail para Primeiro Contato com Orientador",
+          "buttonTitle": "Copiar modelo de e-mail",
+          "copyLabel": "Copiar Modelo",
+          "copiedLabel": "Copiado para a área de transferência",
+          "template": "Prezado Professor [Nome do Docente],\n\nMeu nome é [Seu Nome Completo], sou estudante do [Xº] semestre do curso de [Sistemas de Informação ou Análise e Desenvolvimento de Sistemas] na Faculdade de Tecnologia da Unicamp, RA [Seu RA].\n\nAcompanho suas publicações acadêmicas e possuo grande interesse de pesquisa nas áreas de [citar a linha de pesquisa ou laboratório do professor, por exemplo: Inteligência Artificial, Sistemas Distribuídos, Otimização ou Engenharia de Software].\n\nGostaria de verificar a oportunidade de desenvolver um projeto de Iniciação Científica sob sua orientação, seja vinculado a editais institucionais como o PIBIC ou como pesquisador voluntário em seu grupo de estudos. Possuo disponibilidade de [15 a 20] horas semanais para dedicação às atividades.\n\nAnexo a este e-mail meu histórico escolar atualizado emitido pelo e-DAC e meu currículo para apreciação. Caso seja oportuno, coloco-me à disposição para uma conversa presencial na FT ou por videochamada.\n\nAgradeço pela atenção e pelo tempo dispensado.\n\nAtenciosamente,\n[Seu Nome Completo]\nRA: [Seu RA]\nE-mail: [seu.email]@dac.unicamp.br",
+          "trackAction": "copy_ic_email",
+          "share": {
+            "title": "Iniciação Científica e Bolsas PIBIC na FT Unicamp",
+            "sectionId": "ic-contato",
+            "message": "Linha do tempo oficial e modelo de e-mail para buscar orientador de Iniciação Científica na FT Unicamp:"
+          }
+        },
+        {
+          "type": "sectionHeading",
+          "icon": "external-link",
+          "title": "Fontes Oficiais e Regulamentações da Pesquisa",
+          "spacing": {
+            "top": "2.5rem"
+          }
+        },
+        {
+          "type": "referenceLinks",
+          "items": [
+            {
+              "href": "https://www.www.prp.unicamp.br/pibic",
+              "title": "Portal PIBIC da Pró-Reitoria de Pesquisa",
+              "description": "Editais oficiais anuais do PIBIC e PIBITI na Unicamp, cronogramas de inscrição, critérios de avaliação de mérito e modelos de relatórios parciais e finais.",
+              "meta": "www.prp.unicamp.br/pibic"
+            },
+            {
+              "href": "https://fapesp.br/bolsas/ic",
+              "title": "Normas de Iniciação Científica da FAPESP",
+              "description": "Instruções para bolsas de IC, exigências de dedicação exclusiva, valores mensais vigentes, reserva técnica e critérios de análise do histórico escolar.",
+              "meta": "fapesp.br/bolsas/ic"
+            },
+            {
+              "href": "https://sage.fapesp.br",
+              "title": "Sistema SAGe FAPESP",
+              "description": "Plataforma oficial para submissão contínua de projetos de pesquisa, cadastro de orientadores e estudantes, envio de documentação e acompanhamento de pareceres.",
+              "meta": "sage.fapesp.br"
+            },
+            {
+              "href": "https://www.ft.unicamp.br/pesquisa",
+              "title": "Comissão de Pesquisa da FT Unicamp",
+              "description": "Página da Comissão de Pesquisa da Faculdade de Tecnologia, contendo o registro de projetos de pesquisa voluntária, laboratórios locais e suporte docente.",
+              "meta": "ft.unicamp.br/pesquisa"
+            },
+            {
+              "href": "https://www.gov.br/cnpq",
+              "title": "Normas do CNPq sobre Bolsas e Estágio",
+              "description": "Resolução Normativa 017 de 2006 e Portaria Conjunta CAPES e CNPq 1 de 2023, que regulamentam a possibilidade de acúmulo de bolsa de IC com estágio profissional remunerado.",
+              "meta": "gov.br/cnpq"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intercambio-deri",
+      "frame": "card",
+      "icon": "globe",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Intercâmbio Acadêmico e Editais da DERI Unicamp",
+      "subtitle": "Guia prático de mobilidade internacional, certificação de idiomas, processo seletivo no SIGA e estudo de caso oficial",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Diretoria Executiva de Relações Internacionais coordena convênios com instituições globais. O intercâmbio permite cursar disciplinas avançadas no exterior, praticar outros idiomas e convalidar créditos na FT com isenção de mensalidades estrangeiras.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "group",
+          "id": "intercambio-analise-editais",
+          "spacing": {
+            "bottom": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "globe",
+              "title": "Como Analisar os Editais da DERI: Cada Caso é Singular"
+            },
+            {
+              "type": "paragraph",
+              "text": "Não existe um regulamento universal para todas as universidades parceiras. Na mobilidade internacional da Unicamp, cada edital rege suas próprias normas, critérios de pontuação, restrições curriculares e prazos de candidatura. É altamente recomendado acessar com frequência o portal oficial da DERI e entrar em contato direto com a equipe para esclarecer particularidades de cada instituição estrangeira.",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "highlightCards",
+              "headingLevel": "h4",
+              "items": [
+                {
+                  "title": "Níveis de Proficiência B1 e B2",
+                  "text": "A grande maioria dos acordos exige comprovação formal nos níveis B1 ou B2 do Quadro Europeu Comum de Referência para as Línguas, seja em língua inglesa ou no idioma oficial do país de acolhida. Em cursos ministrados integralmente em inglês na Europa ou Ásia, a proficiência em inglês costuma ser aceita mesmo em países com outra língua nativa."
+                },
+                {
+                  "title": "Certificados e Exames Privados",
+                  "text": "Na maioria dos processos, a universidade estrangeira exige que os testes oficiais de proficiência sejam prestados de forma privada pelo próprio candidato, a exemplo do TOEFL iBT e IELTS para o inglês, DELE ou SIELE para o espanhol, DELF ou DALF para o francês, e TestDaF para o alemão. Determinados editais aceitam declarações do Centro de Ensino de Línguas da Unicamp, desde que previsto no edital."
+                },
+                {
+                  "title": "Reprovações e Coeficiente Padrão",
+                  "text": "O limite tolerado de reprovações é fixado por edital. A classificação dos candidatos utiliza o Coeficiente de Rendimento Padrão CRP, que calcula o desvio em relação à média da turma pela fórmula do CR menos o CR médio dividido pelo desvio padrão. Valores positivos indicam desempenho superior à média discente."
+                },
+                {
+                  "title": "Afastamento versus Trancamento",
+                  "text": "O intercambista não realiza trancamento comum de curso, mas sim Afastamento por Intercâmbio no SIGA. É obrigatório apresentar Plano de Estudos aprovado pelo coordenador de graduação da FT, Carta de Aceite da anfitriã e Seguro Saúde Internacional com cobertura de despesas hospitalares e repatriação conforme a Deliberação CONSU."
+                }
+              ]
+            },
+            {
+              "type": "sectionHeading",
+              "variant": "minor",
+              "title": "Guias Oficiais da DERI para Download e Preparação"
+            },
+            {
+              "type": "documentCards",
+              "items": [
+                {
+                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2025/02/Projeto-ingresso-1.pdf",
+                  "badge": "Guia Oficial DERI",
+                  "title": "Projeto Ingresso: Passaporte para o Mundo",
+                  "description": "Material institucional da DERI com orientações sobre internacionalização em casa, programas de idiomas acessíveis como o IAT e estratégias desde o primeiro ano.",
+                  "actionLabel": "Acessar PDF Oficial"
+                },
+                {
+                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2024/11/Preparacao-para-o-Intercambio_-Dicas-e-Orientacoes-Essenciais.pptx.pdf",
+                  "badge": "Dicas e Orientações DERI",
+                  "title": "Preparação para o Intercâmbio: Dicas Essenciais",
+                  "description": "Apresentação oficial cobrindo orçamento em moeda local, planejamento de vistos, exigências do seguro internacional e etiqueta acadêmica no exterior.",
+                  "actionLabel": "Acessar PDF Oficial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "intercambio-fluxo",
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "check-circle",
+              "title": "Fluxo Passo a Passo para Realizar Intercâmbio na Unicamp"
+            },
+            {
+              "type": "paragraph",
+              "text": "O planejamento exige antecedência mínima de um a dois anos antes do embarque. Siga este roteiro em seis fases:",
+              "spacing": {
+                "bottom": "1rem"
+              }
+            },
+            {
+              "type": "phaseCards",
+              "items": [
+                {
+                  "badge": "Fase 1: Idioma",
+                  "title": "1. Preparação e Certificação no CEL",
+                  "text": "A maioria dos editais exige nível B2 ou C1. A DERI aceita declarações oficiais de proficiência emitidas pelo Centro de Ensino de Línguas da Unicamp obtidas por disciplinas ou testes em Barão Geraldo."
+                },
+                {
+                  "badge": "Fase 2: Editais",
+                  "title": "2. Mapeamento de Editais e Factsheets",
+                  "text": "Acompanhe os editais da DERI e consulte o Factsheet da universidade parceira para checar matérias em inglês, restrições para computação, calendário e exigências de seguro saúde."
+                },
+                {
+                  "badge": "Fase 3: SIGA",
+                  "title": "3. Inscrição no SIGA e Learning Agreement",
+                  "text": "Submeta histórico escolar, carta de motivação e proposta de Plano de Estudos no SIGA Mobilidade. As disciplinas escolhidas no exterior devem ter afinidade com BSI ou TADS para validação na volta."
+                },
+                {
+                  "badge": "Fase 4: Seleção",
+                  "title": "4. Avaliação e Classificação por Mérito",
+                  "text": "O CR é o critério principal de pontuação e desempate no ranking. O CP ideal situa-se entre quarenta e oitenta por cento. Reprovações não justificadas reduzem a pontuação competitiva."
+                },
+                {
+                  "badge": "Fase 5: Aceite",
+                  "title": "5. Nomination Oficial e Carta de Aceite",
+                  "text": "Classificado na Unicamp, a DERI faz sua indicação formal para a universidade parceira. Você conclui a inscrição estrangeira e recebe a Carta de Aceite para solicitar o visto consular."
+                },
+                {
+                  "badge": "Fase 6: Embarque",
+                  "title": "6. Matrícula de Mobilidade na DAC e Viagem",
+                  "text": "Abra processo de trancamento especial por intercâmbio na DAC para preservar sua vaga e congelar a contagem de tempo de curso. Contrate o seguro internacional, emita o visto e organize o embarque."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "intercambio-diferenciais",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "award",
+              "title": "Diferenciais Competitivos para Conquistar a Vaga e Bolsas"
+            },
+            {
+              "type": "paragraph",
+              "text": "Pequenos detalhes no histórico e na trajetória acadêmica separam os classificados dos suplentes nos editais concorridos:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "highlightCards",
+              "headingLevel": "h4",
+              "items": [
+                {
+                  "title": "CR Elevado desde o Primeiro Ano",
+                  "text": "Como o CR lidera a fórmula de classificação da DERI, médias acima de sete vírgula cinco garantem grande vantagem para vagas em universidades disputadas e bolsas de auxílio financeiro."
+                },
+                {
+                  "title": "Proficiência Antecipada e Nível C1",
+                  "text": "Possuir certificado do CEL ou exames válidos antes da publicação do edital permite concorrer às vagas mais procuradas e cursar disciplinas avançadas no exterior."
+                },
+                {
+                  "title": "Iniciação Científica e Publicações",
+                  "text": "Pesquisas com bolsa PIBIC ou FAPESP na FT enriquecem a carta de recomendação docente e são altamente valorizadas pelas comissões de seleção estrangeiras."
+                },
+                {
+                  "title": "Plano de Estudos Coerente",
+                  "text": "Demonstrar quais matérias internacionais equivalem às obrigatórias ou eletivas de BSI e TADS facilita a aprovação da coordenação e validação dos créditos no retorno."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "caseStudy",
+          "id": "intercambio-potsdam",
+          "icon": "graduation-cap",
+          "title": "Estudo de Caso Oficial: Edital DERI 85 de 2026 e Universidade de Potsdam",
+          "tags": [
+            {
+              "label": "Alemanha",
+              "tone": "brand"
+            },
+            {
+              "label": "Isenção de Mensalidades",
+              "tone": "accent"
+            },
+            {
+              "label": "Nível B2",
+              "tone": "amber"
+            }
+          ],
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Para exemplificar o funcionamento real dos processos seletivos da Unicamp, analisamos o **Edital DERI número 85 de 2026** e o **Factsheet UP 2026 e 2027** referentes ao acordo de cooperação acadêmica com a **Universität Potsdam**, localizada no estado de Brandemburgo, na Alemanha, vizinha a Berlim:"
+            },
+            {
+              "type": "highlightCards",
+              "headingLevel": "h4",
+              "spacing": {
+                "top": "1.25rem"
+              },
+              "items": [
+                {
+                  "title": "Isenção Integral de Taxas Acadêmicas",
+                  "text": "O acordo bilateral assegura gratuidade completa de mensalidades escolares na Universität Potsdam. O estudante fica responsável apenas pelas despesas com passagens aéreas, alojamento estudantil e a taxa semestral administrativa da universidade alemã, a qual inclui passe livre integral no transporte público regional por trens, metrôs e ônibus em Berlim e Brandemburgo."
+                },
+                {
+                  "title": "Semestres Letivos e Calendário Alemão",
+                  "text": "O Factsheet da instituição anfitriã estrutura o ano acadêmico em dois semestres: o Winter Semester, semestre de inverno, com período letivo de outubro a março e aulas de outubro a meados de fevereiro, e o Summer Semester, semestre de verão, com período letivo de abril a setembro e aulas de abril a meados de julho."
+                },
+                {
+                  "title": "Critério Linguístico e Declaração do CEL",
+                  "text": "A Universidade de Potsdam exige comprovação formal de nível mínimo B2 no Quadro Europeu Comum de Referência para as Línguas, seja em inglês para disciplinas internacionais ou em alemão. A DERI aceita expressamente a declaração emitida pelo Centro de Ensino de Línguas da Unicamp como comprovante válido de proficiência."
+                },
+                {
+                  "title": "Moradia e Assistência Estudantil",
+                  "text": "O Factsheet orienta os intercambistas da Unicamp a solicitarem vaga nos dormitórios universitários geridos pela associação pública Studentenwerk Potsdam com custos consideravelmente mais acessíveis do que o mercado imobiliário privado da região metropolitana de Berlim."
+                }
+              ]
+            },
+            {
+              "type": "docLinks",
+              "items": [
+                {
+                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2026/09/Potsdam-852026.pdf",
+                  "title": "Edital DERI 85 de 2026 em PDF",
+                  "description": "Vagas e normas de inscrição para a Universidade de Potsdam"
+                },
+                {
+                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2026/09/Factsheet_UP_2026-27.pdf",
+                  "title": "Factsheet Oficial UP 2026 e 2027",
+                  "description": "Prazos de nomination, alojamento, vistos e calendário semestral"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "intercambio-bolsas",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "sectionHeading",
+              "icon": "globe",
+              "title": "Modalidades de Bolsas e Auxílios Financeiros de Intercâmbio"
+            },
+            {
+              "type": "paragraph",
+              "text": "Mesmo em conjunturas com menor disponibilidade de recursos internos, a DERI oferece canais com bolsas de manutenção e benefícios expressivos:",
+              "spacing": {
+                "bottom": "1.25rem"
+              }
+            },
+            {
+              "type": "highlightCards",
+              "items": [
+                {
+                  "title": "Bolsas Santander de Mobilidade Internacional",
+                  "text": "Editais anuais concorridos promovidos em parceria com o Santander Universidades, como o Santander Graduação e Top Espanha. Concedem auxílio financeiro direto em dinheiro e passagens para alunos com bom histórico acadêmico realizarem intercâmbio de um semestre ou cursos intensivos de idioma e cultura."
+                },
+                {
+                  "title": "Programa Erasmus Mais com a Europa",
+                  "text": "Editais vinculados a fundos da União Europeia em parceria com universidades de Portugal, Espanha, França e Alemanha. As bolsas oferecem repasses mensais em euros para custeio de moradia e alimentação, além de isenção total das taxas escolares na instituição europeia."
+                },
+                {
+                  "title": "Rede AUGM: Mobilidade na América Latina",
+                  "text": "O Programa Escala Estudantil da Associação de Universidades do Grupo Montevidéu reúne universidades de destaque na Argentina, Uruguai, Chile, Paraguai e Bolívia. A universidade receptora assume o compromisso de garantir acomodação e alimentação gratuitas ao estudante durante todo o intercâmbio."
+                },
+                {
+                  "title": "Acordos Bilaterais com Isenção de Mensalidades",
+                  "text": "A Unicamp mantém centenas de convênios diretos com universidades na América do Norte, Europa e Ásia. Mesmo nos editais sem ajuda de custo mensal, o estudante fica totalmente isento das mensalidades acadêmicas que costumam custar milhares de dólares por período no exterior."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "linkBanner",
+          "title": "Consulta de Editais Abertos de Intercâmbio na DERI",
+          "description": "Acesse a lista atualizada de editais de mobilidade internacional com inscrições em andamento",
+          "action": {
+            "label": "Ver Editais Abertos",
+            "href": "https://www.internationaloffice.unicamp.br/intercambio/editais/",
+            "external": true,
+            "ariaLabel": "Consultar editais abertos na DERI em nova janela"
+          },
+          "spacing": {
+            "top": "2rem"
+          }
+        },
+        {
+          "type": "linkBanner",
+          "title": "Portal Oficial da Diretoria Executiva de Relações Internacionais DERI",
+          "description": "Consulte os convênios vigentes, orientações de visto e boletins informativos da Diretoria",
+          "action": {
+            "label": "Acessar Portal DERI",
+            "href": "https://www.internationaloffice.unicamp.br/",
+            "external": true,
+            "ariaLabel": "Acessar portal da DERI em nova janela"
+          },
+          "spacing": {
+            "top": "1rem"
+          }
+        }
+      ]
+    }
+  ]
+}
