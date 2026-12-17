@@ -1,12 +1,31 @@
 import React from 'react';
+import { MapMoradia } from '@/components/MapMoradia/MapMoradia';
+import { OrganizationDirectory } from '@/components/OrganizationDirectory/OrganizationDirectory';
+import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { PromptBox } from '@/components/PromptBox/PromptBox';
+import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
+import { Callout } from '@/components/blocks/Callout/Callout';
 import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
 import { ComparisonTable } from '@/components/blocks/ComparisonTable/ComparisonTable';
+import { DirectoryCards } from '@/components/blocks/DirectoryCards/DirectoryCards';
+import { FeatureCards } from '@/components/blocks/FeatureCards/FeatureCards';
+import { Gallery } from '@/components/blocks/Gallery/Gallery';
+import { HousingCards } from '@/components/blocks/HousingCards/HousingCards';
+import { InfoCards } from '@/components/blocks/InfoCards/InfoCards';
+import { LeadText } from '@/components/blocks/LeadText/LeadText';
+import { LinkCards } from '@/components/blocks/LinkCards/LinkCards';
+import { ListCards } from '@/components/blocks/ListCards/ListCards';
 import { MethodCards } from '@/components/blocks/MethodCards/MethodCards';
+import { NoteCards } from '@/components/blocks/NoteCards/NoteCards';
+import { NumberedList } from '@/components/blocks/NumberedList/NumberedList';
+import { PlaceCards } from '@/components/blocks/PlaceCards/PlaceCards';
 import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { ContentBlock } from '@/content/schema';
 
 const domainComponents = {
+  MapMoradia,
+  OrganizationDirectory,
+  PartnerShowcase,
   PromptBox,
 } as const;
 
@@ -28,6 +47,32 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       );
     case 'channelCards':
       return <ChannelCards items={block.items} />;
+    case 'gallery':
+      return <Gallery items={block.items} />;
+    case 'leadText':
+      return <LeadText text={block.text} />;
+    case 'featureCards':
+      return <FeatureCards items={block.items} />;
+    case 'actionCards':
+      return <ActionCards items={block.items} />;
+    case 'infoCards':
+      return <InfoCards items={block.items} />;
+    case 'numberedList':
+      return <NumberedList id={block.id} title={block.title} subtitle={block.subtitle} items={block.items} />;
+    case 'linkCards':
+      return <LinkCards items={block.items} />;
+    case 'housingCards':
+      return <HousingCards items={block.items} />;
+    case 'callout':
+      return <Callout tone={block.tone} title={block.title} items={block.items} />;
+    case 'placeCards':
+      return <PlaceCards items={block.items} />;
+    case 'listCards':
+      return <ListCards items={block.items} />;
+    case 'noteCards':
+      return <NoteCards items={block.items} />;
+    case 'directoryCards':
+      return <DirectoryCards items={block.items} />;
     case 'component': {
       const Component = domainComponents[block.name];
       return <Component />;

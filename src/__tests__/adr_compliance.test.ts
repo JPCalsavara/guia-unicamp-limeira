@@ -365,7 +365,7 @@ describe('Conformidade com ADR 0001: Ausência de Travessão, Parênteses e Emoj
 
 describe('Conformidade com ADR 0004: Desacoplamento de Informações Voláteis', () => {
   it('não deve conter horários exatos de refeições ou transporte hardcoded nas páginas de campus e links', () => {
-    const campusFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/campus/page.tsx'), 'utf8');
+    const campusFile = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/campus.json'), 'utf8');
     const linksFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/links/page.tsx'), 'utf8');
     const calourosFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/calouros/page.tsx'), 'utf8');
 

@@ -4,7 +4,7 @@ import styles from './ContentSection.module.scss';
 
 interface ContentSectionProps {
   id: string;
-  frame: 'card' | 'none';
+  frame: 'card' | 'intro' | 'none';
   icon?: IconKey;
   iconSize?: number;
   title?: string;
@@ -22,7 +22,7 @@ export function ContentSection({
   id,
   frame,
   icon,
-  iconSize = 22,
+  iconSize,
   title,
   subtitle,
   className,
@@ -49,13 +49,28 @@ export function ContentSection({
     </>
   );
 
+  if (frame === 'intro') {
+    return (
+      <section id={id} className={sectionClass} style={style}>
+        {before}
+        <div className={styles.sectionIntro}>
+          <div className={styles.introHeader}>
+            {Icon ? <Icon size={iconSize ?? 24} className={styles.headerIcon} /> : null}
+            <div>{heading}</div>
+          </div>
+        </div>
+        {children}
+      </section>
+    );
+  }
+
   return (
     <section id={id} className={sectionClass} style={style}>
       {before}
       <div className={styles.blockCard}>
         {Icon ? (
           <div className={styles.cardHeader}>
-            <Icon size={iconSize} className={styles.headerIcon} />
+            <Icon size={iconSize ?? 22} className={styles.headerIcon} />
             <div>{heading}</div>
           </div>
         ) : (

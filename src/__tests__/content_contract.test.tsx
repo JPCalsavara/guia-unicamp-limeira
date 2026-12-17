@@ -5,13 +5,14 @@ import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { getGuidePage, guidePageSlugs, validateGuidePage } from '../content';
 import EstudosIaPage from '../app/estudos-ia/page';
+import CampusPage from '../app/campus/page';
 
 vi.mock('next/navigation', () => ({
   usePathname: () => '/estudos-ia',
 }));
 
 const CONTENT_DIR = path.resolve(process.cwd(), 'src/content');
-const NON_TEXT_KEYS = new Set(['href', 'icon', 'type', 'name', 'id', 'slug', 'frame']);
+const NON_TEXT_KEYS = new Set(['href', 'icon', 'type', 'name', 'id', 'slug', 'frame', 'src', 'tone', 'kind']);
 
 function listJsonFiles(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
@@ -73,10 +74,15 @@ describe('Contrato de conteudo em JSON', () => {
   });
 });
 
-describe('Pagina de estudos com IA renderizada a partir do conteudo', () => {
+const renderedPages = [
+  { slug: 'estudos-ia', Page: EstudosIaPage },
+  { slug: 'campus', Page: CampusPage },
+] as const;
+
+describe.each(renderedPages)('Pagina $slug renderizada a partir do conteudo', ({ slug, Page }) => {
   it('exibe o cabecalho e todas as secoes do documento JSON', () => {
-    const content = getGuidePage('estudos-ia');
-    const { container } = render(<EstudosIaPage />);
+    const content = getGuidePage(slug);
+    const { container } = render(<Page />);
 
     expect(screen.getByRole('heading', { level: 1, name: content.header.title })).toBeDefined();
     content.sections.forEach((section) => {

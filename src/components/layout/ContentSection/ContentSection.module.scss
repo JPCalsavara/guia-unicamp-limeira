@@ -42,3 +42,14 @@
   font-size: var(--font-size-md);
   color: var(--color-text-secondary);
 }
+
+// Abertura de secao sem cartao, seguida de um componente de dominio
+.sectionIntro {
+  margin-bottom: $spacing-xl;
+}
+
+.introHeader {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
