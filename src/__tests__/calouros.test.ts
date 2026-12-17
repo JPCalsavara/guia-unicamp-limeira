@@ -4,7 +4,7 @@ import path from 'path';
 import { linksData } from '../data/links';
 
 describe('Guia do Calouro da Faculdade de Tecnologia', () => {
-  const calourosFilePath = path.resolve(process.cwd(), 'src/app/calouros/page.tsx');
+  const calourosFilePath = path.resolve(process.cwd(), 'src/content/base/pages/calouros.json');
   const calourosFileContent = fs.readFileSync(calourosFilePath, 'utf8');
 
   const forbiddenPunctuation = /[—–]/;
@@ -22,22 +22,9 @@ describe('Guia do Calouro da Faculdade de Tecnologia', () => {
   });
 
   it('os textos visiveis e rotulos da pagina de calouros devem respeitar estritamente o ADR 0001 sem parenteses', () => {
-    const textNodes = calourosFileContent.match(/>([^<{}]+)</g) || [];
-    textNodes.forEach((node) => {
-      const text = node.slice(1, -1).trim();
-      if (text) {
-        expect(text).not.toMatch(forbiddenPunctuation);
-        expect(text).not.toMatch(parenthesesPattern);
-        expect(text).not.toMatch(emojiPattern);
-      }
-    });
-
-    const attrMatches = calourosFileContent.match(/(?:title|aria-label)=["']([^"']+)["']/g) || [];
-    attrMatches.forEach((attr) => {
-      expect(attr).not.toMatch(forbiddenPunctuation);
-      expect(attr).not.toMatch(parenthesesPattern);
-      expect(attr).not.toMatch(emojiPattern);
-    });
+    expect(calourosFileContent).not.toMatch(forbiddenPunctuation);
+    expect(calourosFileContent).not.toMatch(parenthesesPattern);
+    expect(calourosFileContent).not.toMatch(emojiPattern);
   });
 
   it('deve conter as secoes e ancoras essenciais do onboarding', () => {
@@ -57,14 +44,14 @@ describe('Guia do Calouro da Faculdade de Tecnologia', () => {
     ];
 
     essentialSections.forEach((sectionId) => {
-      expect(calourosFileContent).toContain(`id="${sectionId}"`);
+      expect(calourosFileContent).toContain(`"id": "${sectionId}"`);
     });
   });
 
   it('deve orientar sobre moradia com bairros estrategicos, principais vias e imobiliarias locais', () => {
-    expect(calourosFileContent).toContain('id="moradia-calouros"');
-    expect(calourosFileContent).toContain('id="principais-ruas-limeira"');
-    expect(calourosFileContent).toContain('id="imobiliarias-e-contratos"');
+    expect(calourosFileContent).toContain('"id": "moradia-calouros"');
+    expect(calourosFileContent).toContain('"id": "principais-ruas-limeira"');
+    expect(calourosFileContent).toContain('"id": "imobiliarias-e-contratos"');
 
     // Bairros
     expect(calourosFileContent).toContain('Vila Cristovam');
@@ -90,7 +77,7 @@ describe('Guia do Calouro da Faculdade de Tecnologia', () => {
   });
 
   it('deve apresentar a automação de planos de desenvolvimento e exportacao para o Google Calendar', () => {
-    expect(calourosFileContent).toContain('id="automacao-google-calendar"');
+    expect(calourosFileContent).toContain('"id": "automacao-google-calendar"');
     expect(calourosFileContent).toContain('Plano de Desenvolvimento da Disciplina');
     expect(calourosFileContent).toContain('Google Calendar');
     expect(calourosFileContent).toContain('Google Agenda');
@@ -203,7 +190,7 @@ describe('Guia do Calouro da Faculdade de Tecnologia', () => {
   });
 
   it('deve conter alerta de Programacao 1 tranca grade para calouros', () => {
-    expect(calourosFileContent).toContain('prog1CalouroAlert');
+    expect(calourosFileContent).toContain('"tone": "danger"');
     expect(calourosFileContent).toContain('Atenção Calouro: Programação 1 Tranca a Grade Curricular');
     expect(calourosFileContent).toContain('Programação 2');
     expect(calourosFileContent).toContain('Estruturas de Dados');

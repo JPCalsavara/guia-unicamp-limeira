@@ -352,7 +352,7 @@
     {
       "id": "entidades-estudantis",
       "frame": "intro",
-      "icon": "users",
+      "icon": "users-round",
       "title": "Diretório de Entidades e Organizações Estudantis",
       "subtitle": "Conheça as empresas juniores, centro acadêmico, atlética, ligas e projetos de extensão",
       "blocks": [{ "type": "component", "name": "OrganizationDirectory" }]

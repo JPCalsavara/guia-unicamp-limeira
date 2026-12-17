@@ -3,6 +3,14 @@ import { MapMoradia } from '@/components/MapMoradia/MapMoradia';
 import { OrganizationDirectory } from '@/components/OrganizationDirectory/OrganizationDirectory';
 import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { PromptBox } from '@/components/PromptBox/PromptBox';
+import { ShareWhatsAppButton } from '@/components/ShareWhatsAppButton/ShareWhatsAppButton';
+import { Alert } from '@/components/blocks/Alert/Alert';
+import { ExpandableCards } from '@/components/blocks/ExpandableCards/ExpandableCards';
+import { Figure } from '@/components/blocks/Figure/Figure';
+import { LinkPanel } from '@/components/blocks/LinkPanel/LinkPanel';
+import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
+import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
+import { Subheading } from '@/components/blocks/Subheading/Subheading';
 import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
 import { Callout } from '@/components/blocks/Callout/Callout';
 import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
@@ -68,11 +76,29 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     case 'placeCards':
       return <PlaceCards items={block.items} />;
     case 'listCards':
-      return <ListCards items={block.items} />;
+      return <ListCards id={block.id} items={block.items} />;
     case 'noteCards':
       return <NoteCards items={block.items} />;
     case 'directoryCards':
       return <DirectoryCards items={block.items} />;
+    case 'ruleCards':
+      return <RuleCards id={block.id} items={block.items} />;
+    case 'linkPanel':
+      return <LinkPanel icon={block.icon} title={block.title} description={block.description} actions={block.actions} />;
+    case 'figure':
+      return <Figure image={block.image} caption={block.caption} />;
+    case 'alert':
+      return <Alert tone={block.tone} icon={block.icon} title={block.title} text={block.text} />;
+    case 'subheading':
+      return <Subheading id={block.id} icon={block.icon} title={block.title} description={block.description} />;
+    case 'expandableCards':
+      return <ExpandableCards id={block.id} items={block.items} />;
+    case 'promptAutomation': {
+      const { type: _type, ...props } = block;
+      return <PromptAutomation {...props} />;
+    }
+    case 'shareWhatsApp':
+      return <ShareWhatsAppButton title={block.title} sectionId={block.sectionId} customMessage={block.message} />;
     case 'component': {
       const Component = domainComponents[block.name];
       return <Component />;

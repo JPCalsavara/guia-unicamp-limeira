@@ -1,35 +1,42 @@
 @use '../../../styles/variables' as *;
 @use '../../../styles/mixins' as *;
 
+// Tokens de componente com valores padrao:
+// --list-cards-gap, --list-cards-margin-top, --list-cards-columns-md,
+// --list-card-bg, --list-card-padding, --list-card-title-size,
+// --list-card-desc-size, --list-card-desc-line-height, --list-card-desc-spacing,
+// --list-card-points-line-height
+
 .avenuesGrid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: $spacing-lg;
+  gap: var(--list-cards-gap, #{$spacing-lg});
+  margin-top: var(--list-cards-margin-top, 0px);
 
   @include respond-to('md') {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(var(--list-cards-columns-md, 2), 1fr);
   }
 }
 
 .avenueCard {
-  background-color: var(--color-surface-raised);
+  background-color: var(--list-card-bg, var(--color-surface-raised));
   border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  padding: $spacing-lg;
+  padding: var(--list-card-padding, #{$spacing-lg});
 }
 
 .avenueTitle {
-  font-size: var(--font-size-2xl);
+  font-size: var(--list-card-title-size, var(--font-size-2xl));
   font-weight: var(--font-weight-bold);
   color: var(--color-text);
   margin-bottom: $spacing-xs;
 }
 
 .avenueDesc {
-  font-size: var(--font-size-md);
+  font-size: var(--list-card-desc-size, var(--font-size-md));
   color: var(--color-text-secondary);
-  line-height: 1.6;
-  margin-bottom: $spacing-md;
+  line-height: var(--list-card-desc-line-height, 1.6);
+  margin-bottom: var(--list-card-desc-spacing, #{$spacing-md});
 }
 
 .avenueList {
@@ -37,6 +44,7 @@
   flex-direction: column;
   gap: 0.35rem;
   padding-left: $spacing-md;
+  line-height: var(--list-card-points-line-height, inherit);
 
   li {
     font-size: var(--font-size-sm);

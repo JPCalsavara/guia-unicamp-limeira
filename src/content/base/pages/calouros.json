@@ -1,0 +1,723 @@
+{
+  "slug": "calouros",
+  "header": {
+    "badge": { "icon": "graduation-cap", "label": "Onboarding Oficial do Ingressante" },
+    "title": "Guia de Sobrevivência do Calouro na Faculdade de Tecnologia",
+    "description": "Passo a passo objetivo para quem acabou de ser aprovado na FT Unicamp em Limeira. Tudo sobre matrícula, localização, aulas, bandejão, transporte, monitorias, pesquisa e bolsas."
+  },
+  "sidebarTitle": "Guia do Calouro",
+  "sections": [
+    {
+      "id": "acabei-de-passar",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Acabei de Passar: Primeiros Passos",
+      "subtitle": "Ações obrigatórias para garantir sua vaga e ativar suas credenciais acadêmicas",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "obter-ra-carteirinha",
+          "items": [
+            {
+              "title": "1. Matrícula Virtual DAC",
+              "text": "Acesse o portal da Diretoria Acadêmica no prazo do edital para envio da documentação digital e confirmação expressa de interesse na vaga. A ausência de confirmação cancela o ingresso."
+            },
+            {
+              "title": "2. Obtenção do RA",
+              "text": "O Registro Acadêmico é o seu número único de identificação na Unicamp. Ele é gerado após a validação dos documentos pela DAC e acompanha toda a sua trajetória universitária."
+            },
+            {
+              "id": "senhas-email-dac",
+              "title": "3. Senhas e E-mail Institucional",
+              "text": "Crie sua senha central no e-DAC para desbloquear sua conta institucional com domínio dac.unicamp.br. Ela garante acesso ao Google Workspace, Moodle e Wi-Fi Eduroam."
+            },
+            {
+              "title": "4. Carteirinha Digital",
+              "text": "A identidade estudantil fica disponível no aplicativo Serviços Unicamp. Ela contém sua foto oficial, código de barras e QR code para acesso às catracas do campus e do restaurante."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Sistemas de Matrícula e DAC",
+          "description": "Acesse o portal da DAC, sistema SIGA e Grade DAC Online no diretório de links",
+          "actions": [
+            { "label": "Links de Matrícula", "href": "/links#categoria-matricula", "ariaLabel": "Ver links de matrícula e vida acadêmica" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unicamp-limeira-ft",
+      "frame": "card",
+      "icon": "map-pin",
+      "title": "Unicamp Limeira: Faculdade de Tecnologia versus FCA",
+      "subtitle": "A Unicamp possui duas faculdades em Limeira com endereços e cursos completamente distintos",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "diferenca-ft-fca",
+          "items": [
+            {
+              "tag": { "label": "Campus 1", "tone": "brand" },
+              "title": "Faculdade de Tecnologia FT",
+              "text": "Rua Paschoal Marmo, 1888, Jardim Nova Itália. Sede de Sistemas de Informação, Análise e Desenvolvimento de Sistemas e Engenharias da FT. Aqui acontecem todas as suas aulas."
+            },
+            {
+              "tag": { "label": "Campus 2", "tone": "accent" },
+              "title": "Faculdade de Ciências Aplicadas FCA",
+              "text": "Rua Pedro Zaccaria, 1300, Jardim Santa Luíza. Abriga cursos de administração, ciências do esporte, nutrição e outras engenharias. Fica a cerca de 850 metros da FT, trajeto de 12 minutos a pé e 4 minutos de bicicleta."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "image": {
+            "src": "/images/mapa-campus-ft.png",
+            "alt": "Mapa da Faculdade de Tecnologia da Unicamp com indicacao dos predios e salas",
+            "width": 1024,
+            "height": 770
+          },
+          "caption": "Mapa ilustrado do Campus 1 da FT Unicamp com localização dos blocos de aulas, laboratórios TIC, biblioteca e restaurante"
+        },
+        {
+          "type": "alert",
+          "tone": "warning",
+          "icon": "alert-triangle",
+          "title": "Atenção no Primeiro Dia de Aula",
+          "text": "Calouros da FT devem comparecer exclusivamente ao Campus 1 no Jardim Nova Itália. Não se dirija à FCA, pois suas salas, secretarias e laboratórios ficam todos na FT."
+        },
+        {
+          "type": "linkPanel",
+          "title": "Mobilidade e Transporte entre os Campi",
+          "description": "Consulte os horários do circular gratuito e linhas de conexão na página de campus",
+          "actions": [
+            { "label": "Transporte no Campus", "href": "/campus#circular-fretado", "ariaLabel": "Ver linhas e circulares na página de campus" },
+            {
+              "label": "Mapa Google",
+              "href": "https://maps.google.com/?q=Faculdade+de+Tecnologia+Unicamp+Limeira",
+              "external": true,
+              "ariaLabel": "Abrir localização da FT no Google Maps em nova janela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moradia-calouros",
+      "frame": "card",
+      "icon": "home",
+      "title": "Onde Morar em Limeira: Bairros, Ruas e Imobiliárias",
+      "subtitle": "Guia estratégico para calouros escolherem moradia perto da FT, principais avenidas e imobiliárias locais",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "items": [
+            {
+              "tag": { "label": "Recomendado FT", "tone": "brand" },
+              "title": "Bairros Lado FT",
+              "text": "Vila Cristovam, Jardim Nova Itália, Vila Anita e Morro Azul ficam no entorno imediato da faculdade. Morar nessa região permite ir a pé para as aulas todos os dias sem depender de transporte público."
+            },
+            {
+              "tag": { "label": "Lado FCA", "tone": "neutral" },
+              "title": "Bairros Lado FCA",
+              "text": "Jardim Cidade Universitária I e II e Chácara Antonieta possuem prédios modernos e kitnets novas. Para chegar até a FT, é necessário utilizar o circular gratuito da Unicamp ou linhas municipais."
+            },
+            {
+              "tag": { "label": "Centro", "tone": "accent" },
+              "title": "Região Central",
+              "text": "Forte comércio, terminal urbano e acesso a bancos. Fica a cerca de quinze minutos de caminhada da FT subindo pela Avenida Cônego Manuel Alves."
+            },
+            {
+              "tag": { "label": "Repúblicas", "tone": "neutral" },
+              "title": "Repúblicas e Pensionatos",
+              "text": "Opção econômica e ideal para convivência e troca de experiências com veteranos. As despesas de aluguel, energia e internet são compartilhadas entre os moradores."
+            }
+          ]
+        },
+        {
+          "type": "listCards",
+          "id": "principais-ruas-limeira",
+          "items": [
+            {
+              "title": "Avenida Cônego Manuel Alves",
+              "description": "Principal artéria de ligação entre a FT e a região central de Limeira.",
+              "points": [
+                "Rota preferida para caminhadas e deslocamento de bicicleta até a FT.",
+                "Concentra padarias, restaurantes econômicos por quilo, marmitarias e lanchonetes.",
+                "Farmácias, pequenos mercados de bairro e serviços essenciais."
+              ]
+            },
+            {
+              "title": "Avenida Fabrício Vampré",
+              "description": "Grande avenida comercial que conecta os bairros residenciais à malha viária e rodovias.",
+              "points": [
+                "Hipermercados de grande porte, atacarejos e academias completas.",
+                "Agências bancárias, caixas eletrônicos e farmácias com plantão estendido.",
+                "Acesso rápido para deslocamentos rodoviários rumo a Campinas ou São Paulo."
+              ]
+            },
+            {
+              "title": "Rua Paschoal Marmo",
+              "description": "Acesso principal à portaria de pedestres e veículos do Campus 1 da FT Unicamp.",
+              "points": [
+                "Ponto de parada oficial do ônibus circular gratuito entre os campi de Limeira.",
+                "Presença de repúblicas tradicionais e kitnets a poucos passos da portaria.",
+                "Fácil acesso ao restaurante universitário, biblioteca e secretarias acadêmicas."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "subheading",
+          "id": "imobiliarias-e-contratos",
+          "icon": "key",
+          "title": "Principais Imobiliárias de Limeira para Estudantes",
+          "description": "Imobiliárias mais utilizadas por universitários da FT para locação de apartamentos, casas e kitnets"
+        },
+        {
+          "type": "directoryCards",
+          "items": [
+            {
+              "title": "Imobiliária Roque",
+              "description": "Uma das mais tradicionais de Limeira, com forte catálogo de casas e apartamentos na Vila Cristovam, Nova Itália e Centro.",
+              "action": {
+                "label": "Portal Imobiliária Roque",
+                "href": "https://roqueimoveis.com.br/",
+                "external": true,
+                "ariaLabel": "Acessar portal da Imobiliária Roque em nova janela"
+              }
+            },
+            {
+              "title": "Portinari Imóveis",
+              "description": "Apoio em locação imobiliária com portfólio diversificado em toda a região de Limeira.",
+              "action": {
+                "label": "Portal Portinari Imóveis",
+                "href": "https://www.portinarimoveis.com.br/",
+                "external": true,
+                "ariaLabel": "Acessar portal da Portinari Imóveis em nova janela"
+              }
+            },
+            {
+              "title": "Sassi Imóveis",
+              "description": "Locação imobiliária tradicional com atendimento para estudantes universitários em Limeira.",
+              "action": {
+                "label": "Portal Sassi Imóveis",
+                "href": "https://www.sassiimoveis.com.br/",
+                "external": true,
+                "ariaLabel": "Acessar portal da Sassi Imóveis em nova janela"
+              }
+            }
+          ]
+        },
+        {
+          "type": "alert",
+          "tone": "tip",
+          "icon": "shield-check",
+          "title": "Dicas Essenciais para Calouros na Locação",
+          "text": "Visite o imóvel pessoalmente antes de fechar contrato para checar ventilação, incidência de sol e silêncio. Confira se o condomínio ou IPTU estão inclusos no anúncio e avalie a modalidade de garantia exigida, como seguro fiança, título de capitalização ou fiador. Para estudantes em vulnerabilidade socioeconômica, consulte os editais da Bolsa Auxílio-Moradia da DEAPE."
+        },
+        {
+          "type": "linkPanel",
+          "title": "Mapa Completo de Moradia e Bolsas Sociais",
+          "description": "Veja o mapa de condomínios no Campus ou confira as bolsas de permanência",
+          "actions": [
+            { "label": "Mapa de Moradia no Campus", "href": "/campus#moradia-convivencia", "ariaLabel": "Ver mapa territorial e condomínios na página campus" },
+            { "label": "Bolsas Sociais DEAPE", "href": "/calouros#bolsas-sociais-deape", "ariaLabel": "Ver informações de bolsas sociais da DEAPE" }
+          ]
+        },
+        {
+          "type": "shareWhatsApp",
+          "title": "Onde Morar em Limeira: Bairros e Imobiliárias para Alunos da FT",
+          "sectionId": "moradia-calouros",
+          "message": "Guia de bairros, kitnets e imobiliárias para novos estudantes da FT Unicamp em Limeira:"
+        }
+      ]
+    },
+    {
+      "id": "calourada-recepcao",
+      "frame": "card",
+      "icon": "users",
+      "title": "Calourada, Recepção e Trote Solidário",
+      "subtitle": "Semana de acolhimento estudantil, regras regimentais e cultura solidária na Unicamp",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "trote-solidario-regras",
+          "items": [
+            {
+              "title": "Semana de Recepção",
+              "text": "A faculdade e as entidades preparam encontros com coordenadores, visitas guiadas aos laboratórios e gincanas para apresentação dos cursos e integração com os veteranos."
+            },
+            {
+              "title": "Trote Solidário",
+              "text": "A tradição da universidade é focada na cidadania com doação voluntária de sangue no Hemonúcleo e arrecadação de alimentos não perecíveis para entidades sociais de Limeira."
+            },
+            {
+              "title": "Tolerância Zero com Abusos",
+              "text": "Qualquer trote agressivo, vexatório ou que cause constrangimento moral ou físico é terminantemente proibido por resoluções oficiais da reitoria e punido com rigor."
+            },
+            {
+              "title": "Canais de Denúncia",
+              "text": "Casos de intimidação ou desrespeito podem ser reportados à Ouvidoria da Unicamp e à diretoria da faculdade com garantia de sigilo e acolhimento imediato."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Entidades Estudantis da Faculdade",
+          "description": "Conheça o Centro Acadêmico, a Atlética e as ligas ativas no diretório de entidades",
+          "actions": [
+            { "label": "Conhecer Entidades", "href": "/campus#entidades-estudantis", "ariaLabel": "Acessar diretório de organizações na página de campus" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salas-aulas-ft",
+      "frame": "card",
+      "icon": "building-2",
+      "title": "Onde e Como Funcionam as Aulas na FT",
+      "subtitle": "Entenda a nomenclatura dos espaços físicos: anfiteatros PA, salas menores SA e laboratórios LP",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "laboratorios-tic",
+          "items": [
+            {
+              "tag": { "label": "PAs", "tone": "brand" },
+              "title": "Prédios Anfiteatros",
+              "text": "Espaços maiores em formato de auditório, identificados de PA01 em diante. Destinados a turmas numerosas, aulas inaugurais, palestras magnas e matérias de grande contingente."
+            },
+            {
+              "tag": { "label": "SAs", "tone": "accent" },
+              "title": "Salas Menores de Aula Teórica",
+              "text": "Salas de aula convencionais menores, identificadas como SA01 em diante. Nelas ocorrem as aulas teóricas de turmas regulares de cálculo, física, álgebra e disciplinas específicas."
+            },
+            {
+              "tag": { "label": "LPs", "tone": "neutral" },
+              "title": "Laboratórios de Programação",
+              "text": "Salas de informática gerenciadas pela TIC, identificadas como LP01 em diante. Equipadas com computadores individuais para aulas práticas de algoritmos, desenvolvimento e bancos de dados."
+            },
+            {
+              "id": "consulta-salas-online",
+              "tag": { "label": "Online", "tone": "neutral" },
+              "title": "Consulta de Salas em Tempo Real",
+              "text": "A FT mantém um sistema web na intranet onde você pesquisa o código da sua matéria ou horário e vê exatamente em qual PA, SA ou LP sua aula foi alocada no dia."
+            }
+          ]
+        },
+        {
+          "type": "alert",
+          "tone": "tip",
+          "icon": "lightbulb",
+          "title": "Dica de Ouro dos Professores: Foco em Sala de Aula",
+          "text": "O principal desafio apontado pelos docentes da FT é a dispersão com smartphones durante as explicações. Manter o celular guardado, acompanhar o raciocínio da aula e tirar dúvidas diretamente com o professor no momento em que surgem são os hábitos que mais diferenciam os estudantes aprovados de primeira."
+        },
+        {
+          "type": "linkPanel",
+          "title": "Consulta de Salas e Recursos de Informática",
+          "description": "Acesse o sistema de alocação de salas da FT, portal da TIC e WifiPrint no diretório",
+          "actions": [
+            {
+              "label": "Consultar Salas da FT",
+              "href": "https://sistemas.ft.unicamp.br/salas",
+              "external": true,
+              "ariaLabel": "Consultar alocação de salas da FT em nova janela"
+            },
+            { "label": "Links de Aulas e TIC", "href": "/links#categoria-aulas", "ariaLabel": "Ver recursos e links de aulas e informática" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambientes-estudo",
+      "frame": "card",
+      "icon": "book-open",
+      "title": "Onde Ficam os Conteúdos: Moodle e Google Classroom",
+      "subtitle": "Plataformas digitais oficiais onde professores publicam slides, listas, prazos e notas",
+      "blocks": [
+        {
+          "type": "expandableCards",
+          "id": "classroom-google-dac",
+          "items": [
+            {
+              "title": "Moodle Unicamp",
+              "body": "Ambiente virtual padrão da universidade para o conteúdo das aulas.",
+              "detail": "Cada matéria cursada no semestre ganha uma página onde os professores disponibilizam cronogramas, PDFs de aulas e fóruns de dúvidas.",
+              "detailLabel": "Ver como o Moodle organiza as matérias"
+            },
+            {
+              "title": "Google Sala de Aula",
+              "body": "Plataforma adotada por alguns professores integrada ao e-mail institucional.",
+              "detail": "Serve para envio de listas de exercícios, controle de entregas e avisos rápidos aos estudantes da turma.",
+              "detailLabel": "Ver uso do Google Sala de Aula"
+            },
+            {
+              "title": "Acesso com Conta DAC",
+              "body": "O login é sempre feito com seu usuário e senha institucional.",
+              "detail": "Suas turmas são sincronizadas automaticamente após a confirmação da matrícula pela secretaria da faculdade.",
+              "detailLabel": "Ver como funciona a sincronizacao de turmas"
+            },
+            {
+              "title": "Estudo Estruturado com IA",
+              "body": "Conecte as apostilas e ementas baixadas do Moodle ao Google NotebookLM.",
+              "detail": "Assim você sintetiza leituras longas, gera cartões de memorização e cria simulados pré-prova a partir do próprio material da disciplina.",
+              "detailLabel": "Ver estudo estruturado com IA"
+            }
+          ]
+        },
+        {
+          "type": "promptAutomation",
+          "id": "automacao-google-calendar",
+          "icon": "calendar",
+          "title": "Automação: Plano de Ensino e Avaliações no Google Calendar",
+          "subtitle": "Converta o cronograma avaliativo em PDF da disciplina em eventos de agenda com alarmes vinte e quatro horas antes",
+          "paragraphs": [
+            "Na primeira semana letiva, cada professor disponibiliza no Moodle o **Plano de Desenvolvimento da Disciplina**, também chamado de Plano de Ensino ou Syllabus. Esse documento oficial traz as regras do curso, datas de todas as provas P1 e P2, exames finais, seminários e entregas de laboratório.",
+            "Em vez de cadastrar manualmente cada compromisso, você pode utilizar inteligência artificial para extrair os dados e gerar um arquivo padrão iCalendar com extensão ics, importando tudo de uma vez no Google Agenda."
+          ],
+          "stepsTitle": "Passo a Passo da Automação em Três Etapas",
+          "steps": [
+            {
+              "label": "Baixe o Plano de Ensino:",
+              "text": "Acesse o Moodle da disciplina e faça o download do arquivo PDF do plano de desenvolvimento disponibilizado pelo docente."
+            },
+            {
+              "label": "Extraia com o Prompt de IA:",
+              "text": "Acesse o Google Gemini ou Google AI Studio, faça upload do PDF do plano e execute o prompt estruturado pronto. Ele gerará o código que começa com BEGIN:VCALENDAR e termina com END:VCALENDAR com alarmes programados para vinte e quatro horas antes de cada evento."
+            },
+            {
+              "label": "Importe no Google Agenda:",
+              "text": "Salve o código gerado em um arquivo de texto com o nome aula.ics no seu computador. No Google Agenda na web, clique em Configurações, selecione Importar e Exportar e suba o arquivo aula.ics. Todas as provas e alertas ficarão salvos instantaneamente no seu celular e calendário da conta Unicamp."
+            }
+          ],
+          "prompt": "geminiSyllabusPrompt",
+          "copy": {
+            "label": "Copiar Prompt de Calendário",
+            "copiedLabel": "Prompt Copiado com Sucesso",
+            "ariaLabel": "Copiar prompt para extrair calendário de plano de aula"
+          },
+          "actions": [
+            {
+              "label": "Abrir Google AI Studio",
+              "href": "https://aistudio.google.com",
+              "external": true,
+              "ariaLabel": "Abrir Google AI Studio em nova janela"
+            },
+            { "label": "Ver no Guia de IA", "href": "/estudos-ia#prompts-estruturados", "ariaLabel": "Ver prompt detalhado no Guia de Estudos com IA" }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Acessar Plataformas e Guia de Estudos com IA",
+          "description": "Abra o Moodle, Classroom ou aprenda a usar inteligência artificial com nosso guia",
+          "actions": [
+            { "label": "Moodle e Classroom", "href": "/links#categoria-aulas", "ariaLabel": "Ver links oficiais de Moodle e Google Classroom" },
+            { "label": "Guia de Estudos com IA", "href": "/estudos-ia#notebooklm-cerebro", "ariaLabel": "Aprender sobre o uso de IA com NotebookLM" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bandejao-recarga",
+      "frame": "card",
+      "icon": "utensils",
+      "title": "Restaurante Universitário e Recarga do Saldo",
+      "subtitle": "Alimentação subsidiada de qualidade com recarga instantânea de saldo via Pix",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "compra-recarga-creditos",
+          "items": [
+            {
+              "title": "Estrutura do RU na FT",
+              "text": "O Restaurante Universitário do Campus 1 oferece almoço e jantar completos com prato principal, guarnição, opção vegetariana, saladas, suco e sobremesa em todos os dias letivos."
+            },
+            {
+              "title": "Aplicativo Carteirinha Digital",
+              "text": "Baixe o aplicativo Carteirinha Digital Unicamp pelo guia oficial do Cotil e faça login com suas credenciais institucionais da DAC para habilitar seu documento discente."
+            },
+            {
+              "id": "catracas-app-servicos",
+              "title": "Recarga por Pix ou Dinheiro",
+              "text": "A recarga de créditos é feita gerando a chave Pix diretamente pelo aplicativo de carteirinha com inserção rápida de saldo, ou presencialmente em dinheiro no caixa do restaurante."
+            },
+            {
+              "title": "Validação no Totem e Catraca",
+              "text": "Após a recarga por Pix, aproxime seu cartão físico no totem validador no saguão do restaurante para gravar os créditos na memória do cartão, ou use o QR code digital na catraca."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Guia da Carteirinha e Cardápio do RU",
+          "description": "Veja o tutorial da carteirinha digital e consulte o cardápio diário da prefeitura",
+          "actions": [
+            {
+              "label": "Guia Carteirinha Digital",
+              "href": "https://www.cotil.unicamp.br/servicos_digitais/carteirinha-digital-unicamp/",
+              "external": true,
+              "ariaLabel": "Acessar tutorial da carteirinha digital do Cotil em nova janela"
+            },
+            { "label": "Links de Alimentação", "href": "/links#categoria-alimentacao", "ariaLabel": "Ver links de recarga e cardápio do RU" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transporte-circular",
+      "frame": "card",
+      "icon": "bus",
+      "title": "Transporte e Linhas Circulares",
+      "subtitle": "Circular gratuito FT e FCA, fretado intercampi Linha 84 e ônibus urbano municipal",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "fretado-linha-84",
+          "items": [
+            {
+              "title": "Circular Gratuito FT e FCA",
+              "text": "A prefeitura universitária mantém ônibus circular gratuito conectando o Campus 1 no Jardim Nova Itália ao Campus 2 na FCA em múltiplos horários diários durante o período letivo."
+            },
+            {
+              "title": "Fretado Intercampi Linha 84",
+              "text": "Ônibus rodoviário gratuito para estudantes que precisam se deslocar entre Limeira e o campus de Barão Geraldo em Campinas. Exige reserva prévia de assento no sistema online."
+            },
+            {
+              "id": "onibus-municipal-limeira",
+              "title": "Ônibus Urbano SOU Limeira",
+              "text": "O transporte coletivo da cidade possui linhas frequentes ligando a Rodoviária de Limeira e os bairros residenciais aos portões da FT, com direito a passe escolar com meia tarifa."
+            },
+            {
+              "title": "Desacoplamento de Horários",
+              "text": "Para evitar desencontros ocasionados por alterações de itinerário ou reformas viárias, consulte sempre as tabelas vigentes pelos links oficiais atualizados pela prefeitura."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "icon": "file-text",
+          "title": "Horários do Circular Unicamp em PDF",
+          "description": "Consulte a grade completa de viagens entre FT e FCA em dias úteis",
+          "actions": [
+            {
+              "label": "Baixar Horários em PDF",
+              "href": "/images/horarios-circular.pdf",
+              "external": true,
+              "ariaLabel": "Abrir documento com horários do circular em PDF em nova janela"
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Tabelas e Agendamento do Transporte",
+          "description": "Consulte os horários do circular, faça reservas da Linha 84 e solicite o passe escolar",
+          "actions": [
+            { "label": "Rotas no Campus", "href": "/campus#circular-fretado", "ariaLabel": "Ver rotas de transporte no campus" },
+            { "label": "Links de Transporte", "href": "/links#categoria-transporte", "ariaLabel": "Ver links de reserva e horários de transporte" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apoio-monitorias-pmu",
+      "frame": "card",
+      "icon": "award",
+      "title": "Monitorias PAD e Mentoria PMU",
+      "subtitle": "Apoio pedagógico com veteranos de turmas anteriores e mentoria individual para ingressantes",
+      "blocks": [
+        {
+          "type": "alert",
+          "tone": "danger",
+          "icon": "alert-triangle",
+          "title": "Atenção Calouro: Programação 1 Tranca a Grade Curricular",
+          "text": "Assim como Cálculo 1 é o gargalo clássico nas engenharias, Programação 1 desempenha esse papel na computação da FT. Se reprovar nesta matéria, você tranca a sequência de pré-requisitos para os semestres seguintes, incluindo Programação 2, Estruturas de Dados e Orientação a Objetos. Utilize os plantões semanais de PAD desde as primeiras semanas para sanar dúvidas e praticar código regularmente."
+        },
+        {
+          "type": "ruleCards",
+          "id": "mentoria-pmu-ingressantes",
+          "items": [
+            {
+              "title": "Plantões de Dúvidas PAD",
+              "text": "O Programa de Apoio Didático conta com alunos de semestres adiantados que oferecem plantões presenciais e virtuais para resolver listas de exercícios e tirar dúvidas teóricas."
+            },
+            {
+              "title": "Mentoria PMU da DEAPE",
+              "text": "O Programa de Mentoria da Unicamp conecta calouros a veteranos mentores remunerados com bolsa para orientar sobre métodos de estudo, convivência na universidade e rotinas acadêmicas."
+            },
+            {
+              "id": "como-ser-monitor",
+              "title": "Plantões de Pós-Graduação PED",
+              "text": "Monitores mestrandos e doutorandos colaboram com os docentes nas aulas de laboratório e oferecem reforço avançado nas disciplinas fundamentais de exatas e computação."
+            },
+            {
+              "title": "Como Ser Monitor no Futuro",
+              "text": "Obtendo bom desempenho acadêmico no primeiro ano, você mesmo poderá se candidatar a vagas de monitoria PAD com bolsa ou voluntária nos semestres seguintes."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Regras de Monitoria e Modelo de Contato Formal",
+          "description": "Veja a tabela de comparação do PAD e use o modelo de e-mail pronto para professores",
+          "actions": [
+            { "label": "Guia de Monitoria PAD", "href": "/academico#monitoria-pad", "ariaLabel": "Acessar regras completas de monitoria na página acadêmico" },
+            { "label": "Links de Apoio e PMU", "href": "/links#categoria-permanencia", "ariaLabel": "Ver links do PMU e DEAPE" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bolsas-sociais-deape",
+      "frame": "card",
+      "icon": "shield-check",
+      "title": "Bolsas Sociais e Permanência Estudantil da DEAPE",
+      "subtitle": "Apoio financeiro, moradia e alimentação gratuita para estudantes com vulnerabilidade socioeconômica",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "moradia-alimentacao-gratis",
+          "items": [
+            {
+              "title": "Bolsa Auxílio-Social BAS",
+              "text": "Concede benefício financeiro mensal para estudantes que atendem aos critérios socioeconômicos, com dedicação de dez a quinze horas semanais em projetos da faculdade."
+            },
+            {
+              "title": "Isenção Total no Restaurante",
+              "text": "Bolsistas contemplados pelo programa de permanência estudantil da DEAPE têm isenção integral no café da manhã, almoço e jantar no Restaurante Universitário."
+            },
+            {
+              "title": "Auxílio-Moradia e Instalação",
+              "text": "Alunos com família residente fora da cidade podem concorrer a subsídio financeiro de moradia estudantil, além de parcela de instalação para apoio aos custos iniciais de mudança."
+            },
+            {
+              "id": "inscricao-sig-deape",
+              "title": "Inscrição no Sistema SIG-DEAPE",
+              "text": "Ingressantes contam com edital próprio aberto no primeiro semestre. A inscrição é feita online com comprovação de renda familiar per capita e despesas."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Critérios de Permanência e Editais Abertos",
+          "description": "Consulte a tabela de benefícios na página acadêmica e acesse os editais da DEAPE",
+          "actions": [
+            {
+              "label": "Guia de Bolsas Sociais",
+              "href": "/academico#bolsas-permanencia-deape",
+              "ariaLabel": "Ver seção detalhada de bolsas de permanência no módulo acadêmico"
+            },
+            {
+              "label": "Editais DEAPE",
+              "href": "https://deape.unicamp.br/processos-seletivos/editais-de-bolsas/",
+              "external": true,
+              "ariaLabel": "Acessar editais de bolsas no portal da DEAPE em nova janela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organizacoes-e-ic",
+      "frame": "card",
+      "icon": "sparkles",
+      "title": "Organizações Estudantis e Iniciação Científica",
+      "subtitle": "Desenvolvimento profissional em empresas juniores, ligas acadêmicas e pesquisa científica",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "iniciacao-cientifica-calouro",
+          "items": [
+            {
+              "title": "Feira de Entidades",
+              "text": "Nas primeiras semanas de aula, as organizações estudantis montam estandes na faculdade para apresentar projetos e abrir inscrições para novos membros."
+            },
+            {
+              "title": "Processos Seletivos",
+              "text": "Empresas Juniores como a Atria Jr, ligas como a LICS e Liga DS, e projetos de extensão como AUPE, Nexus Girls e Semeia Code realizam processos seletivos semestrais abertos a calouros."
+            },
+            {
+              "title": "Iniciação Científica PIBIC",
+              "text": "O edital institucional da Pró-Reitoria de Pesquisa com bolsas do CNPq abre submissões no primeiro semestre entre março e maio, com vigência a partir de agosto."
+            },
+            {
+              "title": "Como Iniciar Pesquisa Científica",
+              "text": "Identifique as áreas de estudo dos professores da FT, envie um e-mail formal manifestando interesse e agende uma conversa presencial para estruturar o plano de trabalho."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Diretório de Entidades e Guia de Iniciação Científica",
+          "description": "Conheça todas as ligas da FT e veja o passo a passo completo para conseguir sua IC",
+          "actions": [
+            {
+              "label": "Guia Completo de IC",
+              "href": "/academico#iniciacao-cientifica",
+              "ariaLabel": "Ver guia passo a passo de Iniciação Científica no módulo acadêmico"
+            },
+            {
+              "label": "Diretório de Entidades",
+              "href": "/campus#entidades-estudantis",
+              "ariaLabel": "Acessar diretório de organizações estudantis na página de campus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beneficios-tecnologia",
+      "frame": "card",
+      "icon": "cloud",
+      "title": "Benefícios Digitais e Ferramentas Gratuitas",
+      "subtitle": "Vantagens exclusivas desbloqueadas imediatamente com o seu e-mail institucional",
+      "blocks": [
+        {
+          "type": "ruleCards",
+          "id": "github-pack-google",
+          "items": [
+            {
+              "title": "AWS Builder Center para Alunos",
+              "text": "Cadastro gratuito na comunidade AWS sem necessidade de cartão. Doze meses de AWS Skill Builder Pro, créditos para nuvem e vouchers integrais de certificação por engajamento."
+            },
+            {
+              "title": "GitHub Student Developer Pack",
+              "text": "Acesso a dezenas de ferramentas profissionais de programação, IDEs da JetBrains, créditos de hospedagem e domínios gratuitos para seus projetos."
+            },
+            {
+              "title": "Google Workspace da Unicamp",
+              "text": "Armazenamento institucional em nuvem, ferramentas de edição colaborativa de documentos e integração com o Google Sala de Aula."
+            },
+            {
+              "title": "Rede Mundial Eduroam",
+              "text": "Conexão sem fio de alta velocidade nos campi da Unicamp e em milhares de universidades e centros de pesquisa em mais de cem países usando seu login institucional."
+            }
+          ]
+        },
+        {
+          "type": "linkPanel",
+          "title": "Ativar Benefícios de Tecnologia",
+          "description": "Conheça a trilha da AWS no módulo de carreira e ative suas credenciais gratuitas",
+          "actions": [
+            { "label": "Trilha AWS na Carreira", "href": "/carreira#computacao-nuvem", "ariaLabel": "Ver detalhes dos benefícios AWS no módulo de carreira" },
+            {
+              "label": "Ativar AWS Builder",
+              "href": "https://bit.ly/4w1pxMi",
+              "external": true,
+              "ariaLabel": "Acessar AWS Builder Center para estudantes em nova janela"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parceiros-locais-calouros",
+      "frame": "card",
+      "icon": "store",
+      "title": "Parceiros Locais de Limeira para Calouros",
+      "subtitle": "Restaurantes, imobiliarias e pensionatos do entorno da FT com condicoes para estudantes. Consulte sempre precos e detalhes na fonte oficial de cada parceiro",
+      "blocks": [{ "type": "component", "name": "PartnerShowcase" }]
+    }
+  ]
+}
