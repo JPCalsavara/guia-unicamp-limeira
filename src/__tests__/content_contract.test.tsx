@@ -8,6 +8,7 @@ import EstudosIaPage from '../app/estudos-ia/page';
 import CampusPage from '../app/campus/page';
 import CalourosPage from '../app/calouros/page';
 import AcademicoPage from '../app/academico/page';
+import CarreiraPage from '../app/carreira/page';
 
 vi.mock('next/navigation', () => ({
   usePathname: () => '/estudos-ia',
@@ -92,6 +93,7 @@ const renderedPages = [
   { slug: 'campus', Page: CampusPage },
   { slug: 'calouros', Page: CalourosPage },
   { slug: 'academico', Page: AcademicoPage },
+  { slug: 'carreira', Page: CarreiraPage },
 ] as const;
 
 describe.each(renderedPages)('Pagina $slug renderizada a partir do conteudo', ({ slug, Page }) => {

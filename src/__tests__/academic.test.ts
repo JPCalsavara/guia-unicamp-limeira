@@ -44,14 +44,18 @@ describe('Dados Acadêmicos e Integralização', () => {
     const path = await import('path');
     const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/academico/page.tsx'), 'utf8');
     const carreiraPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/carreira/page.tsx'), 'utf8');
+    const journeyPage = fs.readFileSync(
+      path.resolve(process.cwd(), 'src/components/layout/JourneyGuidePage/JourneyGuidePage.tsx'),
+      'utf8'
+    );
 
-    expect(academicoPage).toContain('JourneyFilter');
-    expect(academicoPage).toContain('onSelectStage={setJourneyStage}');
-    expect(academicoPage).toContain('highlightStage');
+    // As duas paginas delegam a jornada ao componente compartilhado
+    expect(academicoPage).toContain('JourneyGuidePage');
+    expect(carreiraPage).toContain('JourneyGuidePage');
 
-    expect(carreiraPage).toContain('JourneyFilter');
-    expect(carreiraPage).toContain('onSelectStage={setJourneyStage}');
-    expect(carreiraPage).toContain('highlightStage');
+    expect(journeyPage).toContain('JourneyFilter');
+    expect(journeyPage).toContain('onSelectStage={setJourneyStage}');
+    expect(journeyPage).toContain('highlightStage');
   });
 
   it('deve conter o alerta crítico de Programacao 1 tranca a grade', async () => {

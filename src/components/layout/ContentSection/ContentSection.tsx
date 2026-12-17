@@ -11,7 +11,7 @@ interface SectionCardProps {
   icon?: IconKey;
   iconSize?: number;
   title?: string;
-  subtitle?: string;
+  subtitle?: React.ReactNode;
   style?: React.CSSProperties;
   children: React.ReactNode;
 }
