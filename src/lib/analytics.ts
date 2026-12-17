@@ -1,4 +1,5 @@
 import { track } from '@vercel/analytics';
+import { readPreferencesCookie } from '@/modules/preferences/prefsCookie';
 
 export interface TelemetryEventPayload {
   topicId: string;
@@ -32,8 +33,11 @@ function detectIsMobile(): boolean {
 export function trackEvent(payload: TelemetryEventPayload): void {
   if (typeof window === 'undefined') return;
 
+  // O curso salvo nas preferencias acompanha todo evento que nao traz o seu
+  const course = payload.course || readPreferencesCookie().course;
   const enriched: TelemetryEventPayload = {
     ...payload,
+    ...(course ? { course } : {}),
     timestamp: payload.timestamp || new Date().toISOString(),
   };
 

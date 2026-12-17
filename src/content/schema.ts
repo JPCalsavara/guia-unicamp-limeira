@@ -796,6 +796,17 @@ export interface GuidePageContent {
   sections: ContentSectionData[];
 }
 
+// Ajuste de um curso sobre a pagina base. Tudo que o curso nao declara vem do
+// conteudo base, que e o fallback de todos os cursos.
+export interface GuidePageOverride {
+  header?: Partial<PageHeaderContent>;
+  sidebarTitle?: string;
+  // Secoes substituidas por id; um id que nao existe na base e acrescentado ao fim
+  sections?: ContentSectionData[];
+  // Ids de secoes da base que nao se aplicam ao curso
+  hiddenSections?: string[];
+}
+
 // Pagina inicial: composicao propria, com todo o texto no documento.
 export interface HomePageContent {
   slug: 'home';

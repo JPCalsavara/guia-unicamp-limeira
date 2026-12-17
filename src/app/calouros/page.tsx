@@ -5,13 +5,13 @@ import { GuidePage } from '@/components/layout/GuidePage/GuidePage';
 import { ContentSection } from '@/components/layout/ContentSection/ContentSection';
 import { BlockList } from '@/components/blocks/BlockRenderer/BlockRenderer';
 import { getPageTopics } from '@/data/contentCatalog';
-import { getGuidePage } from '@/content';
+import { useGuidePage } from '@/content/useGuidePage';
 import styles from './calouros.module.scss';
 
-const content = getGuidePage('calouros');
 const calourosTopics = getPageTopics('calouros');
 
 export default function CalourosPage() {
+  const content = useGuidePage('calouros');
   return (
     <GuidePage
       header={content.header}

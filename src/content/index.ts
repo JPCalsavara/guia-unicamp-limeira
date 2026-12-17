@@ -8,7 +8,9 @@ import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
 import home from './base/pages/home.json';
 import { isIconKey } from './icons';
-import type { ContentBlock, GuidePageContent, HomePageContent } from './schema';
+import type { ContentBlock, GuidePageContent, GuidePageOverride, HomePageContent } from './schema';
+import type { CourseId } from '@/data/courses';
+import { courseOverrides } from './courses';
 
 export type GuidePageSlug = 'academico' | 'calouros' | 'carreira' | 'campus' | 'estudos-ia';
 
@@ -133,8 +135,39 @@ const guidePages: Record<GuidePageSlug, GuidePageContent> = {
   'estudos-ia': validateGuidePage(estudosIa),
 };
 
-export function getGuidePage(slug: GuidePageSlug): GuidePageContent {
-  return guidePages[slug];
+// Aplica o ajuste de um curso sobre a pagina base sem alterar a base.
+export function applyCourseOverride(base: GuidePageContent, override?: GuidePageOverride): GuidePageContent {
+  if (!override) return base;
+  const hidden = new Set(override.hiddenSections ?? []);
+  const replacements = new Map((override.sections ?? []).map((section) => [section.id, section]));
+  const sections = base.sections
+    .filter((section) => !hidden.has(section.id))
+    .map((section) => replacements.get(section.id) ?? section);
+  const baseIds = new Set(base.sections.map((section) => section.id));
+  (override.sections ?? []).forEach((section) => {
+    if (!baseIds.has(section.id)) sections.push(section);
+  });
+  return validateGuidePage({
+    ...base,
+    header: { ...base.header, ...override.header },
+    sidebarTitle: override.sidebarTitle ?? base.sidebarTitle,
+    sections,
+  });
+}
+
+const resolvedPages = new Map<string, GuidePageContent>();
+
+// Sem curso, ou com um curso sem ajuste para a pagina, devolve o conteudo base.
+export function getGuidePage(slug: GuidePageSlug, course?: CourseId | null): GuidePageContent {
+  const override = course ? courseOverrides[course]?.[slug] : undefined;
+  if (!course || !override) return guidePages[slug];
+  const key = `${course}:${slug}`;
+  let page = resolvedPages.get(key);
+  if (!page) {
+    page = applyCourseOverride(guidePages[slug], override);
+    resolvedPages.set(key, page);
+  }
+  return page;
 }
 
 export const guidePageSlugs = Object.keys(guidePages) as GuidePageSlug[];

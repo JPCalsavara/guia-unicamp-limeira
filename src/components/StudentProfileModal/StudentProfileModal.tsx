@@ -21,6 +21,7 @@ import {
   COURSE_MAX_YEARS,
   computeJourneyStageFromYear,
 } from '@/types/studentProfile';
+import { CAMPUSES, getCourse, getCoursesByCampus, type CampusId } from '@/data/courses';
 import { OPEN_WELCOME_QUIZ_EVENT } from '@/components/WelcomeQuizModal/WelcomeQuizModal';
 import styles from './StudentProfileModal.module.scss';
 
@@ -31,12 +32,14 @@ interface StudentProfileModalProps {
 
 export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProps) {
   const { profile, setProfile, clearProfile } = useStudentProfile();
+  const [selectedCampus, setSelectedCampus] = useState<CampusId>('ft');
   const [selectedCourse, setSelectedCourse] = useState<CourseId>('bsi');
   const [selectedYear, setSelectedYear] = useState<number>(1);
 
   useEffect(() => {
     if (profile.course) {
       setSelectedCourse(profile.course);
+      setSelectedCampus(getCourse(profile.course).campus);
     }
     if (profile.year) {
       setSelectedYear(profile.year);
@@ -60,6 +63,14 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
 
   const maxYears = COURSE_MAX_YEARS[selectedCourse];
   const validYear = Math.min(selectedYear, maxYears);
+
+  // O campus so filtra a lista; ao trocar, o primeiro curso do campus fica selecionado
+  const handleSelectCampus = (campus: CampusId) => {
+    setSelectedCampus(campus);
+    if (getCourse(selectedCourse).campus !== campus) {
+      handleSelectCourse(getCoursesByCampus(campus)[0].id);
+    }
+  };
 
   const handleSelectCourse = (course: CourseId) => {
     setSelectedCourse(course);
@@ -102,6 +113,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
 
   const handleClear = () => {
     clearProfile();
+    setSelectedCampus('ft');
     setSelectedCourse('bsi');
     setSelectedYear(1);
     onClose();
@@ -152,11 +164,34 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
           </button>
         </div>
 
+        {/* Escolha do Campus, usada apenas para filtrar os cursos */}
+        <div className={styles.section}>
+          <label className={styles.sectionLabel}>Campus</label>
+          <div className={styles.campusTabs} role="radiogroup" aria-label="Selecione seu campus">
+            {CAMPUSES.map((campus) => {
+              const isSelected = selectedCampus === campus.id;
+              return (
+                <button
+                  key={campus.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={isSelected}
+                  className={`${styles.campusTab} ${isSelected ? styles.active : ''}`}
+                  onClick={() => handleSelectCampus(campus.id)}
+                >
+                  <span className={styles.campusShort}>{campus.shortName}</span>
+                  <span className={styles.campusFull}>{campus.name}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
         {/* Escolha do Curso */}
         <div className={styles.section}>
           <label className={styles.sectionLabel}>Curso de Graduação</label>
           <div className={styles.courseGrid} role="radiogroup" aria-label="Selecione seu curso">
-            {(['bsi', 'tads'] as CourseId[]).map((courseId) => {
+            {getCoursesByCampus(selectedCampus).map(({ id: courseId }) => {
               const isSelected = selectedCourse === courseId;
               return (
                 <button
@@ -168,7 +203,9 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
                   onClick={() => handleSelectCourse(courseId)}
                 >
                   <span className={styles.courseShort}>{COURSE_SHORT_NAMES[courseId]}</span>
-                  <span className={styles.courseFull}>{COURSE_NAMES[courseId]}</span>
+                  {COURSE_NAMES[courseId] !== COURSE_SHORT_NAMES[courseId] && (
+                    <span className={styles.courseFull}>{COURSE_NAMES[courseId]}</span>
+                  )}
                 </button>
               );
             })}
@@ -178,15 +215,17 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
         {/* Escolha do Ano */}
         <div className={styles.section}>
           <label className={styles.sectionLabel}>Ano da Graduação</label>
-          <div className={styles.yearGrid} role="group" aria-label="Selecione seu ano letivo">
+          <div
+            className={styles.yearGrid}
+            role="group"
+            aria-label="Selecione seu ano letivo"
+            style={{ '--year-columns': Math.max(4, maxYears) } as React.CSSProperties}
+          >
             {Array.from({ length: maxYears }, (_, i) => i + 1).map((year) => {
               const isSelected = validYear === year;
+              const yearStage = computeJourneyStageFromYear(year, selectedCourse);
               const stageTag =
-                year === 1
-                  ? 'Calouro'
-                  : (selectedCourse === 'tads' && year === 3) || year === 4
-                    ? 'Formando'
-                    : 'Cursando';
+                yearStage === 'calouro' ? 'Calouro' : yearStage === 'formando' ? 'Formando' : 'Cursando';
               return (
                 <button
                   key={year}

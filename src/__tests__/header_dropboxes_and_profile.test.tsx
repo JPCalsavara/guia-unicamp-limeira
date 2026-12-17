@@ -1,5 +1,6 @@
 import React from 'react';
 import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { readPreferencesCookie } from '../modules/preferences/prefsCookie';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { headerNavSections } from '../data/headerTopics';
 import {
@@ -100,7 +101,7 @@ describe('Contexto de Perfil do Estudante', () => {
     localStorage.clear();
   });
 
-  it('deve inicializar com valores nulos e persistir alteracoes no localStorage', () => {
+  it('deve inicializar com valores nulos e persistir alteracoes no cookie de preferencias', () => {
     render(
       <StudentProfileProvider>
         <ProfileConsumerTestComponent />
@@ -118,14 +119,13 @@ describe('Contexto de Perfil do Estudante', () => {
     expect(screen.getByTestId('semester-display').textContent).toBe('2');
     expect(screen.getByTestId('stage-display').textContent).toBe('calouro');
 
-    const stored = JSON.parse(localStorage.getItem('ft_student_profile') || '{}');
+    const stored = readPreferencesCookie();
     expect(stored.course).toBe('bsi');
     expect(stored.year).toBe(1);
-    expect(stored.stage).toBe('calouro');
 
     fireEvent.click(screen.getByText('Limpar'));
     expect(screen.getByTestId('course-display').textContent).toBe('nenhum');
-    expect(localStorage.getItem('ft_student_profile')).toBeNull();
+    expect(readPreferencesCookie().course).toBeUndefined();
   });
 });
 
