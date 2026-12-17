@@ -7,10 +7,22 @@ import { getGuidePage, guidePageSlugs, validateGuidePage } from '../content';
 import EstudosIaPage from '../app/estudos-ia/page';
 import CampusPage from '../app/campus/page';
 import CalourosPage from '../app/calouros/page';
+import AcademicoPage from '../app/academico/page';
 
 vi.mock('next/navigation', () => ({
   usePathname: () => '/estudos-ia',
 }));
+
+// O jsdom nao implementa IntersectionObserver, usado pela telemetria de topicos
+class IntersectionObserverStub {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+  takeRecords() {
+    return [];
+  }
+}
+vi.stubGlobal('IntersectionObserver', IntersectionObserverStub);
 
 const CONTENT_DIR = path.resolve(process.cwd(), 'src/content');
 const NON_TEXT_KEYS = new Set(['href', 'icon', 'type', 'name', 'id', 'slug', 'frame', 'src', 'tone', 'kind']);
@@ -79,6 +91,7 @@ const renderedPages = [
   { slug: 'estudos-ia', Page: EstudosIaPage },
   { slug: 'campus', Page: CampusPage },
   { slug: 'calouros', Page: CalourosPage },
+  { slug: 'academico', Page: AcademicoPage },
 ] as const;
 
 describe.each(renderedPages)('Pagina $slug renderizada a partir do conteudo', ({ slug, Page }) => {

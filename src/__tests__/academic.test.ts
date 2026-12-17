@@ -57,7 +57,7 @@ describe('Dados Acadêmicos e Integralização', () => {
   it('deve conter o alerta crítico de Programacao 1 tranca a grade', async () => {
     const fs = await import('fs');
     const path = await import('path');
-    const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/academico/page.tsx'), 'utf8');
+    const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/academico.json'), 'utf8');
 
     expect(academicoPage).toContain('alerta-prog1-tranca-tudo');
     expect(academicoPage).toContain('Programação 1 Tranca Toda a Grade de TI');
