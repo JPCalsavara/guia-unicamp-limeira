@@ -3,12 +3,13 @@
 // sobrepondo o conteudo do curso ao conteudo base.
 import academico from './base/pages/academico.json';
 import calouros from './base/pages/calouros.json';
+import carreira from './base/pages/carreira.json';
 import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
 import { isIconKey } from './icons';
 import type { ContentBlock, GuidePageContent } from './schema';
 
-export type GuidePageSlug = 'academico' | 'calouros' | 'campus' | 'estudos-ia';
+export type GuidePageSlug = 'academico' | 'calouros' | 'carreira' | 'campus' | 'estudos-ia';
 
 const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['type']>([
   'textCardGrid',
@@ -60,6 +61,26 @@ const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['ty
   'docLinks',
   'programCards',
   'scholarshipCards',
+  'periodTimeline',
+  'showcase',
+  'fairCards',
+  'intakeCards',
+  'skillCards',
+  'challengePanel',
+  'sectionLead',
+  'actionCard',
+  'pitchPanels',
+  'presenceCards',
+  'videoCards',
+  'companySectors',
+  'tipsCallout',
+  'cloudCards',
+  'panelCallout',
+  'roadmapCards',
+  'creatorCards',
+  'leadParagraph',
+  'minorHeading',
+  'comparisonMatrix',
   'component',
 ]);
 
@@ -106,6 +127,7 @@ export function validateGuidePage(raw: unknown): GuidePageContent {
 const guidePages: Record<GuidePageSlug, GuidePageContent> = {
   academico: validateGuidePage(academico),
   calouros: validateGuidePage(calouros),
+  carreira: validateGuidePage(carreira),
   campus: validateGuidePage(campus),
   'estudos-ia': validateGuidePage(estudosIa),
 };

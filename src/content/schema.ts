@@ -482,6 +482,191 @@ export interface ScholarshipCardsBlock {
   labels: { prefix: string; duration: string; requirements: string };
 }
 
+// Blocos da familia visual de carreira.
+export interface PeriodTimelineBlock {
+  type: 'periodTimeline';
+  id?: string;
+  headingLevel?: 'h3' | 'h4';
+  items: { id?: string; badge: string; title: string; text: string }[];
+}
+
+// Vitrine com titulo e descricao que agrupa grades de cartoes.
+export interface ShowcaseBlock {
+  type: 'showcase';
+  id?: string;
+  title: string;
+  description: string;
+  spacing?: BlockSpacing;
+  blocks: ContentBlock[];
+}
+
+export interface FairCardsBlock {
+  type: 'fairCards';
+  items: { badge: string; title: string; text: string; action: LinkAction }[];
+}
+
+export interface IntakeCardsBlock {
+  type: 'intakeCards';
+  items: {
+    frequency: { label: string; tone: 'brand' | 'purple' | 'accent' | 'amber' | 'cyan' };
+    title: string;
+    text: string;
+    action: LinkAction;
+  }[];
+}
+
+export interface SkillAction extends LinkAction {
+  icon?: IconKey;
+  trailingIcon?: IconKey;
+  tone?: 'accent' | 'purple' | 'aws';
+}
+
+export interface SkillCardsBlock {
+  type: 'skillCards';
+  columns?: 1;
+  spacing?: BlockSpacing;
+  items: {
+    id?: string;
+    icon?: { key: IconKey; tone: ToneKey };
+    badge?: { label: string; tone?: Exclude<ToneKey, 'brand'> };
+    highlight?: 'aws';
+    title: string;
+    // Paragrafos do texto, separados por uma linha em branco
+    paragraphs: string[];
+    tags?: string[];
+    actions?: SkillAction[];
+  }[];
+}
+
+export interface ChallengePanelBlock {
+  type: 'challengePanel';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  action: LinkAction;
+  items: { title: string; text: string }[];
+  linksLabel: string;
+  links: LinkAction[];
+}
+
+export interface SectionLeadBlock {
+  type: 'sectionLead';
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+}
+
+// Cartao com acao no cabecalho e blocos proprios.
+export interface ActionCardBlock {
+  type: 'actionCard';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  tone: 'video' | 'roadmap';
+  action: LinkAction & { icon: IconKey };
+  blocks: ContentBlock[];
+}
+
+export interface PitchPanelsBlock {
+  type: 'pitchPanels';
+  items: {
+    id?: string;
+    icon: IconKey;
+    tone: 'brand' | 'accent';
+    title: string;
+    steps?: LabeledText[];
+    bullets?: LabeledText[];
+  }[];
+}
+
+export interface PresenceCardsBlock {
+  type: 'presenceCards';
+  items: { icon: 'linkedin' | 'github'; title: string; points: string[] }[];
+}
+
+export interface VideoCardsBlock {
+  type: 'videoCards';
+  id?: string;
+  items: { badge: string; title: string; text: string; action: LinkAction }[];
+}
+
+export interface CompanySectorsBlock {
+  type: 'companySectors';
+  items: {
+    id?: string;
+    icon: IconKey;
+    title: string;
+    subtitle: string;
+    companies: {
+      name: string;
+      mode: { label: string; tone: 'remote' | 'hybrid' | 'onsite' | 'flexible' };
+      text: string;
+    }[];
+  }[];
+}
+
+export interface TipsCalloutBlock {
+  type: 'tipsCallout';
+  title: string;
+  items: LabeledText[];
+}
+
+export interface CloudCardsBlock {
+  type: 'cloudCards';
+  items: { title: string; text: string }[];
+}
+
+// Destaque com cabecalho, acao, texto e blocos proprios.
+export interface PanelCalloutBlock {
+  type: 'panelCallout';
+  title: string;
+  subtitle: string;
+  action: LinkAction;
+  text: string;
+  spacing?: BlockSpacing;
+  blocks: ContentBlock[];
+}
+
+export interface RoadmapCardsBlock {
+  type: 'roadmapCards';
+  iconSize?: 12 | 14;
+  spacing?: BlockSpacing;
+  items: { id?: string; badge: string; title: string; text: string; action: LinkAction }[];
+}
+
+export interface CreatorCardsBlock {
+  type: 'creatorCards';
+  id?: string;
+  title: string;
+  items: { badge: string; title: string; text: string; action: LinkAction }[];
+}
+
+// Paragrafo de abertura. lead usa a tipografia de introducao, body a de texto.
+export interface LeadParagraphBlock {
+  type: 'leadParagraph';
+  variant: 'lead' | 'body';
+  text: string;
+  spacing?: BlockSpacing;
+}
+
+export interface MinorHeadingBlock {
+  type: 'minorHeading';
+  variant: 'compact' | 'wide';
+  title: string;
+  subtitle?: string;
+  subtitleSpacing?: RemValue;
+}
+
+export type ComparisonDataset = 'internshipVsTrainee' | 'marketVsResearch';
+
+export interface ComparisonMatrixBlock {
+  type: 'comparisonMatrix';
+  source: ComparisonDataset;
+  columns: string[];
+}
+
 // Componente de dominio que traz o proprio conteudo de src/data.
 export type DomainComponentBlock =
   | {
@@ -493,7 +678,17 @@ export type DomainComponentBlock =
         | 'MapMoradia'
         | 'CurriculumGrids'
         | 'AcademicCalendar'
-        | 'ChecklistFormatura';
+        | 'ChecklistFormatura'
+        | 'LatexCodeBlock'
+        | 'HackathonPrograms'
+        | 'CompanyShowcase'
+        | 'CareerProjects'
+        | 'SalarySurvey'
+        | 'RemoteGlobalWork'
+        | 'BsiTadsCoordination'
+        | 'AiMarket'
+        | 'CareerYMatrix'
+        | 'SelectionTrail';
     }
   | { type: 'component'; name: 'BsiTadsModule'; variant: 'academico' | 'ingressantes' };
 
@@ -547,6 +742,26 @@ export type ContentBlock =
   | DocLinksBlock
   | ProgramCardsBlock
   | ScholarshipCardsBlock
+  | PeriodTimelineBlock
+  | ShowcaseBlock
+  | FairCardsBlock
+  | IntakeCardsBlock
+  | SkillCardsBlock
+  | ChallengePanelBlock
+  | SectionLeadBlock
+  | ActionCardBlock
+  | PitchPanelsBlock
+  | PresenceCardsBlock
+  | VideoCardsBlock
+  | CompanySectorsBlock
+  | TipsCalloutBlock
+  | CloudCardsBlock
+  | PanelCalloutBlock
+  | RoadmapCardsBlock
+  | CreatorCardsBlock
+  | LeadParagraphBlock
+  | MinorHeadingBlock
+  | ComparisonMatrixBlock
   | DomainComponentBlock;
 
 export interface ContentSectionData {
@@ -575,6 +790,8 @@ export interface GuidePageContent {
     highlightPrefix: string;
     secondaryTitle: string;
     secondarySubtitle: string;
+    // Ordem das secoes quando uma etapa esta selecionada; padrao e a do documento
+    order?: string[];
   };
   sections: ContentSectionData[];
 }

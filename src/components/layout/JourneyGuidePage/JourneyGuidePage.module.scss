@@ -1,0 +1,36 @@
+@use '../../../styles/variables' as *;
+
+// Tokens de componente com valores padrao:
+// --journey-highlight-bg, --journey-highlight-border, --journey-highlight-ring,
+// --journey-badge-bg, --journey-badge-color, --journey-badge-border
+
+.section {
+  border-radius: $radius-lg;
+  transition: all $transition-normal;
+
+  &.highlightStage {
+    padding: $spacing-lg;
+    background-color: var(
+      --journey-highlight-bg,
+      color-mix(in srgb, var(--palette-unicamp-blue) 3%, transparent)
+    );
+    border: 2px solid var(--journey-highlight-border, var(--color-brand));
+    box-shadow: 0 0 0 4px var(--journey-highlight-ring, var(--color-brand-soft));
+  }
+}
+
+.stageFocusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.65rem;
+  border-radius: $radius-full;
+  background-color: var(--journey-badge-bg, var(--color-brand-soft));
+  color: var(--journey-badge-color, var(--color-brand));
+  border: 1px solid var(--journey-badge-border, var(--color-brand-border));
+  margin-bottom: $spacing-md;
+}

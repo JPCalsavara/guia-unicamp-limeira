@@ -1,0 +1,1757 @@
+{
+  "slug": "carreira",
+  "header": {
+    "badge": {
+      "icon": "briefcase",
+      "label": "Carreira, Estágio e Mercado de Tecnologia"
+    },
+    "title": "Planejamento Profissional, Processos Seletivos e Portfólio Técnico",
+    "description": "Entenda a sazonalidade de contratações na região, prepare seu currículo em LaTeX otimizado para triagens automáticas e conheça os caminhos para conquistar estágios competitivos."
+  },
+  "sidebarTitle": "Carreira e Mercado",
+  "journey": {
+    "highlightPrefix": "Etapa em Destaque:",
+    "secondaryTitle": "Demais Tópicos de Carreira",
+    "secondarySubtitle": "Conteúdos profissionais voltados para outros momentos da formação",
+    "order": [
+      "sazonalidade-estagio",
+      "trainee-vs-estagio",
+      "trilha-selecao-veteranos",
+      "testes-tecnicos",
+      "hackathons-bootcamps",
+      "curriculo-latex",
+      "entrevistas-pitch",
+      "portfolio-github",
+      "empresas-mercado",
+      "empresas-tech-programas",
+      "empreendedorismo-inova-desafio",
+      "idiomas-confucio-cel",
+      "computacao-nuvem",
+      "roadmap-sh",
+      "trilhas-aprendizado",
+      "projetos-portfolio",
+      "devops-infraestrutura",
+      "seguranca-informacao",
+      "salarios-2026-mercado",
+      "trabalhar-na-gringa",
+      "bsi-vs-tads-coordenacao",
+      "mercado-ia-devs-produto",
+      "carreira-em-y-lideranca",
+      "canais-recomendados"
+    ]
+  },
+  "sections": [
+    {
+      "id": "sazonalidade-estagio",
+      "frame": "card",
+      "icon": "calendar",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "Sazonalidade de Contratações e Feiras de Carreiras",
+      "subtitle": "O calendário anual das principais empresas de tecnologia e instituições financeiras",
+      "blocks": [
+        {
+          "type": "periodTimeline",
+          "items": [
+            {
+              "badge": "Agosto a Outubro",
+              "title": "Janela Principal de Contratação",
+              "text": "Período em que ocorrem as maiores feiras de estágio da Unicamp e os eventos da Liestag em Limeira. Grandes contratantes como CI e T em Campinas, além de bancos como Itaú, Bradesco e C6 Bank, abrem suas turmas para início no primeiro trimestre do ano seguinte."
+            },
+            {
+              "badge": "Março a Maio",
+              "title": "Vagas Remanescentes e Médio Porte",
+              "text": "Abertura de vagas para preenchimento de posições de meio de ano e oportunidades em empresas do polo regional de Limeira, Americana, Piracicaba e Santa Bárbara d Oeste."
+            },
+            {
+              "id": "requisito-legal",
+              "badge": "Requisito Legal",
+              "title": "Modalidades e Elegibilidade",
+              "text": "Para estágios não obrigatórios remunerados, o estudante pode iniciar a partir do terceiro semestre com tramitação prévia via sistema da DEAPE e limite de trinta horas semanais. O estágio obrigatório curricular corresponde a SI916 em BSI e SI917 em TADS."
+            },
+            {
+              "badge": "Concomitância e CLT",
+              "title": "Validação e Casos de Vínculo Formal",
+              "text": "O estágio remunerado precisa ser concomitante com a matrícula na disciplina de estágio no mesmo semestre. Estudantes contratados via CLT devem abrir estágio obrigatório não remunerado de dez semanas para BSI ou seis semanas para TADS. O curso de BSI foi desenhado pela coordenação para o estágio ocorrer no quarto ano, evitando quebra da matriz curricular com tentativas frustradas de migração para o noturno."
+            }
+          ]
+        },
+        {
+          "type": "showcase",
+          "id": "feiras-recrutamento-agosto",
+          "title": "Principais Feiras de Carreiras e Recrutamento em Agosto",
+          "description": "Participe dos maiores eventos de conexões corporativas, entregue currículos e converse diretamente com gestores e recrutadores",
+          "blocks": [
+            {
+              "type": "fairCards",
+              "items": [
+                {
+                  "badge": "Limeira FT e FCA",
+                  "title": "Feira Unicamp Limeira",
+                  "text": "Feira de tecnologia e carreiras dos campi de Limeira realizada no mês de agosto. Conecta os alunos da FT e da FCA com indústrias regionais, polos corporativos e startups inovadoras.",
+                  "action": {
+                    "label": "Instagram Feira Limeira",
+                    "href": "https://www.instagram.com/feiraunicamplimeira/",
+                    "external": true,
+                    "ariaLabel": "Acessar Instagram da Feira Unicamp Limeira em nova janela"
+                  }
+                },
+                {
+                  "badge": "Unicamp Barão Geraldo",
+                  "title": "Workshop Integrativo WI",
+                  "text": "A maior feira de estágios da Unicamp, sediada anualmente em agosto no campus de Campinas. Reúne dezenas de estandes de gigantes de tecnologia, consultorias e bancos de investimento.",
+                  "action": {
+                    "label": "Instagram do WI",
+                    "href": "https://www.instagram.com/workshopintegrativo/",
+                    "external": true,
+                    "ariaLabel": "Acessar Instagram do Workshop Integrativo Unicamp em nova janela"
+                  }
+                },
+                {
+                  "badge": "São Paulo Capital",
+                  "title": "Conferências Na Prática",
+                  "text": "Grandes conferências de carreira da Fundação Estudar sediadas na capital paulista. Contam com processo seletivo prévio para participação e conexões diretas com líderes e recrutadores de destaque.",
+                  "action": {
+                    "label": "Instagram Na Prática",
+                    "href": "https://www.instagram.com/napraticaorg/",
+                    "external": true,
+                    "ariaLabel": "Acessar Instagram do Na Pratica em nova janela"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "showcase",
+          "id": "programas-estagio-frequencia",
+          "title": "Onde e Quando Procurar: Principais Programas de Estágio Estruturados",
+          "description": "Conheça a periodicidade dos processos seletivos para planejar suas inscrições com antecedência e não perder as janelas de abertura",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "intakeCards",
+              "items": [
+                {
+                  "frequency": {
+                    "label": "2 Vezes por Ano",
+                    "tone": "brand"
+                  },
+                  "title": "Programa de Estágio Agibank",
+                  "text": "O Agi abre turmas semestrais, tipicamente com seleções ocorrendo no começo do ano e no meio do ano, para posições em tecnologia, engenharia de software, produtos digitais e operações.",
+                  "action": {
+                    "label": "Portal de Estágio Agi",
+                    "href": "https://carreiras.agibank.com.br/estagio",
+                    "external": true,
+                    "ariaLabel": "Acessar portal de estágio do Agibank em nova janela"
+                  }
+                },
+                {
+                  "frequency": {
+                    "label": "1 Vez por Ano",
+                    "tone": "purple"
+                  },
+                  "title": "Programa de Estágio Nubank",
+                  "text": "O Nubank abre processo seletivo anual altamente concorrido. As etapas incluem testes práticos de raciocínio, lógica de programação e resolução de problemas no estilo LeetCode, seguidos por entrevistas técnicas e de cultura.",
+                  "action": {
+                    "label": "Portal de Estágio Nubank",
+                    "href": "https://estagio.nubank.com.br/",
+                    "external": true,
+                    "ariaLabel": "Acessar portal de estágio do Nubank em nova janela"
+                  }
+                },
+                {
+                  "frequency": {
+                    "label": "1 Vez por Ano",
+                    "tone": "accent"
+                  },
+                  "title": "Programa de Estágio CI e T",
+                  "text": "Abertura anual tradicionalmente na janela de agosto a outubro para formação de turmas no início do ano seguinte, oferecendo oportunidades em desenvolvimento de software com presença forte no polo de Campinas e vagas remotas.",
+                  "action": {
+                    "label": "Portal de Estágio CI e T",
+                    "href": "https://ciandt.com/br/pt-br/carreiras/programa-de-estagio",
+                    "external": true,
+                    "ariaLabel": "Acessar portal de estágio da CI e T em nova janela"
+                  }
+                },
+                {
+                  "frequency": {
+                    "label": "Inscrição Contínua",
+                    "tone": "amber"
+                  },
+                  "title": "Estágio Corporativo Itaú Unibanco",
+                  "text": "O Itaú opera com banco de talentos aberto o ano todo. Você submete sua candidatura inicial e o currículo permanece ativo para convocações contínuas conforme a abertura de vagas nos times de tecnologia e negócios.",
+                  "action": {
+                    "label": "Candidatura Contínua Itaú",
+                    "href": "https://carreiras.itau.com.br/vaga/sao-paulo/programa-de-estagio-corporativo-2026/35299/97432985872",
+                    "external": true,
+                    "ariaLabel": "Acessar estágio corporativo do Itau em nova janela"
+                  }
+                },
+                {
+                  "frequency": {
+                    "label": "Estágio de Férias e Verão",
+                    "tone": "cyan"
+                  },
+                  "title": "Estágio de Férias BTG Pactual",
+                  "text": "Ideal para quem estuda em período integral e não tem 30 horas semanais livres durante os semestres letivos. O programa proporciona imersão prática intensiva em São Paulo durante os recessos de verão e de inverno.",
+                  "action": {
+                    "label": "Portal BTG Férias",
+                    "href": "https://conteudo.btgpactual.com/estagio-de-ferias",
+                    "external": true,
+                    "ariaLabel": "Acessar estágio de férias do BTG Pactual em nova janela"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trainee-vs-estagio",
+      "frame": "card",
+      "icon": "briefcase",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "Comparativo: Estágio ou Trainee ou Efetivo Júnior",
+      "subtitle": "Diferenciação de momentos na graduação, regimes de trabalho, faixas de remuneração e objetivos de carreira",
+      "blocks": [
+        {
+          "type": "leadParagraph",
+          "variant": "lead",
+          "text": "Planejar os passos finais da graduação na FT exige compreender as distinções entre as portas de entrada no mercado corporativo de tecnologia. Enquanto o estágio prioriza aprendizado com carga horária protegida por lei, os programas de trainee buscam acelerar jovens talentos para posições executivas e de liderança técnica sob regime integral.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "group",
+          "id": "comparativo-estagio-trainee-junior",
+          "spacing": {
+            "top": "2rem"
+          },
+          "blocks": [
+            {
+              "type": "minorHeading",
+              "variant": "compact",
+              "title": "Matriz Comparativa das Modalidades de Contratação",
+              "subtitle": "Parâmetros regulatórios, remuneração média e níveis de exigência em cada trilha",
+              "subtitleSpacing": "1rem"
+            },
+            {
+              "type": "comparisonMatrix",
+              "source": "internshipVsTrainee",
+              "columns": [
+                "Critério",
+                "Estágio de Graduação",
+                "Programa de Trainee",
+                "Efetivo Júnior CLT"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "processos-seletivos-trainee",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "minorHeading",
+              "variant": "compact",
+              "title": "Estrutura dos Processos Seletivos de Trainee e Foco em Liderança",
+              "subtitle": "Etapas eliminatórias, dinâmicas de grupo, resolução de casos de negócio e painéis executivos",
+              "subtitleSpacing": "1.25rem"
+            },
+            {
+              "type": "periodTimeline",
+              "headingLevel": "h4",
+              "items": [
+                {
+                  "badge": "Fase 1: Triagem e Testes",
+                  "title": "Fit Cultural e Raciocínio Lógico",
+                  "text": "Avaliações online de alinhamento de valores com a companhia, lógica matemática, interpretação estruturada de dados e proficiência em inglês."
+                },
+                {
+                  "badge": "Fase 2: Imersão em Grupo",
+                  "title": "Dinâmicas e Business Cases",
+                  "text": "Resolução colaborativa de problemas reais de negócios em equipes interdisciplinares, com análise de liderança situacional, adaptabilidade e comunicação."
+                },
+                {
+                  "badge": "Fase 3: Apresentação Final",
+                  "title": "Painel com Diretores e C-Level",
+                  "text": "Apresentação de projeto individual ou de squad perante a diretoria executiva, defendendo viabilidade financeira, arquitetura de software e impacto estratégico."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testes-tecnicos",
+      "frame": "card",
+      "icon": "code",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "O Que é Avaliado nos Testes Técnicos de Entrada",
+      "subtitle": "Padrões de questões e exercícios práticos exigidos nas primeiras fases de seleção",
+      "blocks": [
+        {
+          "type": "skillCards",
+          "items": [
+            {
+              "title": "Estruturas de Dados Fundamentais",
+              "paragraphs": [
+                "Domínio de tabelas hash e mapas chave-valor para buscas em tempo constante, além de manipulação limpa de matrizes, listas encadeadas e pilhas."
+              ]
+            },
+            {
+              "title": "Lógica e Casos Limite",
+              "paragraphs": [
+                "Habilidade em estruturar laços de repetição eficientes, validação de valores nulos, tratamento de coleções vazias e complexidade assintótica de algoritmos."
+              ]
+            },
+            {
+              "title": "Programação Orientada a Objetos",
+              "paragraphs": [
+                "Modelagem de classes com responsabilidade única, encapsulamento de regras de negócio e organização de entidades simulando serviços corporativos reais."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "challengePanel",
+          "id": "maratona-programacao",
+          "icon": "trophy",
+          "title": "Maratona de Programação e Preparação ICPC SBC",
+          "subtitle": "Treinamento algorítmico intensivo, raciocínio sob pressão e aceleração para entrevistas de Big Tech",
+          "action": {
+            "label": "Site Oficial SBC",
+            "href": "https://maratona.sbc.org.br/",
+            "external": true
+          },
+          "items": [
+            {
+              "title": "Regras e Dinâmica da Prova",
+              "text": "Times de três alunos com um computador individual compartilhado por cinco horas ininterruptas. O caderno traz de 10 a 13 problemas desafiadores em ordem mista de complexidade. Cada problema solucionado com resposta aceita concede à equipe um balão colorido representativo."
+            },
+            {
+              "title": "Impacto em Entrevistas de Big Tech",
+              "text": "As fases técnicas de triagem de gigantes como Google, Meta, Uber e Mercado Livre utilizam problemas com matrizes, grafos, busca em largura, filas de prioridade e programação dinâmica idênticos aos exercícios da maratona, exigindo estimativa precisa de complexidade Big O."
+            },
+            {
+              "title": "Plataformas de Treino e Tradição Unicamp",
+              "text": "Utilize o Beecrowd para fixar a base com enunciados em português e o Codeforces ou LeetCode para desafios avançados com limites severos de memória e tempo. A Unicamp possui histórico vitorioso de classificação para a final mundial, com treinos abertos no campus."
+            }
+          ],
+          "linksLabel": "Portais recomendados para praticar:",
+          "links": [
+            {
+              "label": "Beecrowd Brasil",
+              "href": "https://beecrowd.com/",
+              "external": true
+            },
+            {
+              "label": "Codeforces Rounds",
+              "href": "https://codeforces.com/",
+              "external": true
+            },
+            {
+              "label": "LeetCode Interview",
+              "href": "https://leetcode.com/",
+              "external": true
+            },
+            {
+              "label": "SBC Maratona",
+              "href": "https://maratona.sbc.org.br/",
+              "external": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hackathons-bootcamps",
+      "frame": "card",
+      "icon": "trophy",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Hackathons Universitários, Bootcamps e Apple Developer Academy",
+      "subtitle": "Maratonas de desenvolvimento de fim de semana, squads multidisciplinares e capacitação avançada em ecossistema Apple",
+      "blocks": [
+        {
+          "type": "leadParagraph",
+          "variant": "lead",
+          "text": "Hackathons e programas imersivos são os aceleradores mais rápidos de aprendizado prático e portfólio para estudantes de computação da FT. Em vinte e quatro a quarenta e oito horas intensivas, equipes constroem soluções funcionais para desafios reais, estabelecendo contato direto com recrutadores técnicos de grandes empresas.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "component",
+          "name": "HackathonPrograms"
+        }
+      ]
+    },
+    {
+      "id": "curriculo-latex",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "sectionLead",
+          "icon": "file-text",
+          "title": "Modelo de Currículo em LaTeX: Formato devcelio resume template",
+          "subtitle": "Currículo de página única compatível com leitores automáticos de triagem ATS, estruturado com macros modulares e educação no topo para estudantes"
+        },
+        {
+          "type": "component",
+          "name": "LatexCodeBlock"
+        }
+      ]
+    },
+    {
+      "id": "entrevistas-pitch",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "actionCard",
+          "icon": "video",
+          "tone": "video",
+          "title": "Vídeo de Apresentação e Entrevistas de Estágio",
+          "subtitle": "Como estruturar seu pitch pessoal e dominar as sete perguntas fundamentais de processos seletivos",
+          "action": {
+            "label": "Assistir Vídeo no YouTube",
+            "href": "https://www.youtube.com/watch?v=9-Lb-OMqXzI",
+            "external": true,
+            "icon": "youtube"
+          },
+          "blocks": [
+            {
+              "type": "pitchPanels",
+              "items": [
+                {
+                  "icon": "briefcase",
+                  "tone": "accent",
+                  "title": "Estrutura do Pitch Pessoal de Entrada",
+                  "steps": [
+                    {
+                      "label": "1. Quem sou",
+                      "text": "Apresentação direta com nome, curso de graduação na Faculdade de Tecnologia da Unicamp em Limeira e previsão de formatura."
+                    },
+                    {
+                      "label": "2. O que construí",
+                      "text": "Destaque de projetos práticos hospedados no GitHub, vivência em empresa júnior ou atividades extracurriculares comprovadas."
+                    },
+                    {
+                      "label": "3. Onde quero chegar",
+                      "text": "Objetivo claro na área de tecnologia, como engenharia de software ou análise de dados, com foco em aprendizado rápido."
+                    },
+                    {
+                      "label": "4. Por que esta oportunidade",
+                      "text": "Conexão explícita entre os desafios técnicos da vaga ofertada e sua motivação em gerar valor para o time."
+                    }
+                  ]
+                },
+                {
+                  "id": "perguntas-entrevistas",
+                  "icon": "layers",
+                  "tone": "brand",
+                  "title": "As 7 Principais Perguntas em Entrevistas",
+                  "bullets": [
+                    {
+                      "label": "Fale sobre você:",
+                      "text": "Conte sua história em ordem cronológica resumida, ligando suas escolhas até a Unicamp."
+                    },
+                    {
+                      "label": "Qual foi seu maior desafio técnico:",
+                      "text": "Descreva um projeto em que algo falhou e como você investigou a causa raiz."
+                    },
+                    {
+                      "label": "Por que escolheu a área de tecnologia:",
+                      "text": "Explique o interesse genuíno por resolver problemas práticos via código."
+                    },
+                    {
+                      "label": "Como lida com prazos sob pressão:",
+                      "text": "Demonstre priorização consciente de tarefas e comunicação preventiva com o time."
+                    },
+                    {
+                      "label": "Quais são seus pontos de melhoria:",
+                      "text": "Aponte um ponto real e a estratégia concreta que você adotou para evoluir."
+                    },
+                    {
+                      "label": "Experiência de trabalho em grupo:",
+                      "text": "Ilustre como lidou com opiniões divergentes em projetos acadêmicos ou voluntários."
+                    },
+                    {
+                      "label": "Onde você se vê nos próximos anos:",
+                      "text": "Mostre vontade de consolidação técnica e absorção contínua de boas práticas."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portfolio-github",
+      "frame": "card",
+      "icon": "layers",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Construção de Presença Profissional: LinkedIn e GitHub",
+      "subtitle": "Como apresentar sua trajetória técnica de forma objetiva sem clichês vazios",
+      "blocks": [
+        {
+          "type": "presenceCards",
+          "items": [
+            {
+              "icon": "linkedin",
+              "title": "Diretrizes para o LinkedIn",
+              "points": [
+                "Utilize título objetivo focado em tecnologias praticadas, por exemplo: Graduando em Sistemas de Informação na Unicamp, foco em Java, Spring Boot e React.",
+                "Descreva projetos acadêmicos detalhando o problema resolvido, as ferramentas utilizadas e os resultados alcançados.",
+                "Conecte-se com veteranos da FT, membros da Atria Jr., Liestag e recrutadores das empresas que participam das feiras universitárias."
+              ]
+            },
+            {
+              "icon": "github",
+              "title": "Diretrizes para o GitHub",
+              "points": [
+                "Mantenha dois ou três repositórios principais fixados no perfil, cada um com instruções claras de instalação e execução local no arquivo README.",
+                "Inclua capturas de tela funcionais e diagramas simples de arquitetura nos repositórios destacados.",
+                "Evite subir projetos compostos apenas por cópias literais de exercícios de aula sem documentação ou testes."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "videoCards",
+          "id": "videos-cv-linkedin",
+          "items": [
+            {
+              "badge": "LinkedIn que Contrata",
+              "title": "Augusto Galego: Como Fazer um LinkedIn que Contrata",
+              "text": "Orientações objetivas sobre posicionamento de perfil, palavras-chave para recrutadores de tecnologia e como expor projetos acadêmicos com relevância.",
+              "action": {
+                "label": "Assistir Aula de LinkedIn",
+                "href": "https://www.youtube.com/watch?v=1VArcBQGTZw",
+                "external": true,
+                "ariaLabel": "Assistir aula de LinkedIn no YouTube em nova janela"
+              }
+            },
+            {
+              "badge": "Estrutura de Currículo",
+              "title": "Vídeo: Estrutura e Formatação de Currículo para TI",
+              "text": "Análise detalhada de erros comuns em currículos de tecnologia, estrutura de tópicos de impacto e formatação limpa que passa nas triagens.",
+              "action": {
+                "label": "Assistir Vídeo sobre Currículo",
+                "href": "https://www.youtube.com/watch?v=8bzgIll_PT0",
+                "external": true,
+                "ariaLabel": "Assistir vídeo de formatação de currículo no YouTube em nova janela"
+              }
+            },
+            {
+              "badge": "Git e GitHub na Prática",
+              "title": "Fernanda Kipper: Guia Prático de Git e GitHub do Zero",
+              "text": "Aprenda comandos essenciais como commit, branch, merge e pull request na prática para versionar projetos acadêmicos e profissionais.",
+              "action": {
+                "label": "Assistir Aula de Git e GitHub",
+                "href": "https://www.youtube.com/watch?v=pyM5QLS2h6M",
+                "external": true,
+                "ariaLabel": "Assistir aula de Git e GitHub da Fernanda Kipper no YouTube em nova janela"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "empresas-mercado",
+      "frame": "card",
+      "icon": "building-2",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "O Ecossistema de Empresas e Modelos de Trabalho",
+      "subtitle": "Onde os estudantes da FT costumam estagiar, particularidades de cada processo seletivo e formatos de atuação",
+      "blocks": [
+        {
+          "type": "companySectors",
+          "items": [
+            {
+              "id": "empresas-remotas-tech",
+              "icon": "laptop",
+              "title": "Empresas de Tecnologia e Trabalho Remoto",
+              "subtitle": "Companhias com cultura de trabalho distribuído, processos estruturados e forte tradição de absorção de talentos da Unicamp",
+              "companies": [
+                {
+                  "name": "CI&T",
+                  "mode": {
+                    "label": "Remoto",
+                    "tone": "remote"
+                  },
+                  "text": "Grande parceira da comunidade acadêmica da Unicamp com seu programa de estágio Next Gen totalmente remoto. Ambiente centrado em métodos ágeis, engenharia de software aplicada e projetos para clientes internacionais de grande porte."
+                },
+                {
+                  "name": "iFood",
+                  "mode": {
+                    "label": "Remoto",
+                    "tone": "remote"
+                  },
+                  "text": "Ecossistema líder de delivery com atuação predominantemente remota. O processo de seleção é altamente competitivo, com filtros rigorosos de fundamentos de programação, lógica analítica e adequação à cultura de velocidade."
+                },
+                {
+                  "name": "Stone",
+                  "mode": {
+                    "label": "Remoto",
+                    "tone": "remote"
+                  },
+                  "text": "Fintech com forte área de tecnologia remota. Possui um processo seletivo claro, transparente e dividido em etapas bem delineadas, valorizando raciocínio lógico estruturado e autonomia de entrega."
+                }
+              ]
+            },
+            {
+              "id": "empresas-financeiras",
+              "icon": "landmark",
+              "title": "Instituições Financeiras e Fintechs",
+              "subtitle": "Bancos e operadoras financeiras com alta remuneração, desafios de escala crítica e diferentes regimes de presença",
+              "companies": [
+                {
+                  "name": "Itaú Unibanco",
+                  "mode": {
+                    "label": "Híbrido",
+                    "tone": "hybrid"
+                  },
+                  "text": "Atuação em formato híbrido com polos em São Paulo e cidades próximas. O fluxo de contratação funciona por inscrição prévia contínua no portal de carreiras do banco, seguida por períodos de triagem, testes e dinâmicas coletivas."
+                },
+                {
+                  "name": "Banco Agibank",
+                  "mode": {
+                    "label": "Presencial",
+                    "tone": "onsite"
+                  },
+                  "text": "Instituição financeira com campus administrativo presencial localizado próximo ao Aeroporto de Viracopos em Campinas. Conta com estrutura própria de apoio a transporte e proximidade logística para alunos residentes em Limeira e região."
+                },
+                {
+                  "name": "EloGroup",
+                  "mode": {
+                    "label": "Híbrido e Remoto",
+                    "tone": "hybrid"
+                  },
+                  "text": "Consultoria de gestão orientada a tecnologia e dados, com projetos de automação de processos, integração de software e estratégia corporativa. Excelente opção para estudantes que buscam visão ampla de negócio."
+                }
+              ]
+            },
+            {
+              "id": "empresas-industrias",
+              "icon": "factory",
+              "title": "Polo Industrial Regional, Consultorias e Startups",
+              "subtitle": "Oportunidades em multinacionais automotivas de Limeira e cidades vizinhas, fábricas de software e ecossistemas empreendedores",
+              "companies": [
+                {
+                  "name": "Hyundai Motor Brasil",
+                  "mode": {
+                    "label": "Piracicaba",
+                    "tone": "onsite"
+                  },
+                  "text": "Grande planta fabril automobilística situada em Piracicaba, próxima de Limeira. Oferece programas de estágio presenciais em tecnologia da informação industrial, automação de processos produtivos e engenharia de sistemas."
+                },
+                {
+                  "name": "ZF do Brasil",
+                  "mode": {
+                    "label": "Limeira",
+                    "tone": "onsite"
+                  },
+                  "text": "Multinacional líder em tecnologia de mobilidade com grande parque fabril estabelecido em Limeira. Proporciona estágios técnicos de longa tradição voltados a redes industriais, sistemas e eletrônica embarcada."
+                },
+                {
+                  "name": "Mahle Metal Leve",
+                  "mode": {
+                    "label": "Limeira",
+                    "tone": "onsite"
+                  },
+                  "text": "Gigante do setor de autopeças e pesquisa automotiva com centros em Limeira e Mogi Mirim. Tradição em formação prática de estagiários em engenharia integrada, suporte corporativo de TI e gestão da manufatura."
+                },
+                {
+                  "name": "Consultorias e Fábricas Tech",
+                  "mode": {
+                    "label": "Flexível",
+                    "tone": "flexible"
+                  },
+                  "text": "Empresas com produtos base de tecnologia ou atuação sob demanda para setores adjacentes. Representam uma porta de entrada comum e frequente para o primeiro estágio de programação de alunos da graduação."
+                },
+                {
+                  "name": "Startups Regionais",
+                  "mode": {
+                    "label": "Híbrido e Remoto",
+                    "tone": "flexible"
+                  },
+                  "text": "Modalidade menos frequente na região em comparação às indústrias tradicionais, porém presente em hubs de inovação e polos tecnológicos. Oferecem vivência direta com o ciclo do produto e grande autonomia."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "tipsCallout",
+          "title": "Dicas Estratégicas para Inscrições no Mercado",
+          "items": [
+            {
+              "label": "Vagas Remotas:",
+              "text": "Mantenha currículo ATS de página única e GitHub com projetos reais documentados e deploy ativo."
+            },
+            {
+              "label": "Bancos e Fintechs:",
+              "text": "Inscreva-se nos bancos de talentos oficiais continuamente, pois as triagens não esperam editais abertos."
+            },
+            {
+              "label": "Indústrias da Região:",
+              "text": "Participe das feiras de carreiras na FT e conecte-se com veteranos para obter indicações diretas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "empresas-tech-programas",
+      "frame": "card",
+      "icon": "building-2",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "Vitrine de Empresas Tech e Carreira Corporativa ou Pesquisa",
+      "subtitle": "Perfis de contratação de referências do setor e análise comparativa entre emprego corporativo e carreira acadêmica",
+      "blocks": [
+        {
+          "type": "leadParagraph",
+          "variant": "lead",
+          "text": "Para além dos modelos gerais de contratação, entender as exigências específicas de empresas que lideram a transformação tecnológica no país permite direcionar seus estudos, projetos de portfólio e decisões de carreira com segurança.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "group",
+          "id": "vitrine-empresas-tech",
+          "spacing": {
+            "top": "2rem"
+          },
+          "blocks": [
+            {
+              "type": "minorHeading",
+              "variant": "compact",
+              "title": "Vitrine de Empresas Líderes em Tecnologia e Seus Programas",
+              "subtitle": "Cultura, trilhas de formação, critérios seletivos e canais oficiais de recrutamento",
+              "subtitleSpacing": "1rem"
+            },
+            {
+              "type": "component",
+              "name": "CompanyShowcase"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "mercado-vs-pesquisa",
+          "spacing": {
+            "top": "2.5rem"
+          },
+          "blocks": [
+            {
+              "type": "minorHeading",
+              "variant": "compact",
+              "title": "Matriz Decisória: Carreira no Mercado Corporativo ou Pesquisa Acadêmica",
+              "subtitle": "Quadro analítico para apoiar a reflexão entre emprego corporativo e pós-graduação estrita",
+              "subtitleSpacing": "1rem"
+            },
+            {
+              "type": "comparisonMatrix",
+              "source": "marketVsResearch",
+              "columns": [
+                "Dimensão Analisada",
+                "Carreira no Mercado Corporativo",
+                "Carreira em Pesquisa e Academia"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "empreendedorismo-inova-desafio",
+      "frame": "card",
+      "icon": "rocket",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Inovação, Agência Inova e o Desafio Unicamp",
+      "subtitle": "Modelagem de negócios, patentes protegidas, mentorias com o mercado e o ecossistema de empresas filhas",
+      "blocks": [
+        {
+          "type": "leadParagraph",
+          "variant": "body",
+          "text": "A Unicamp é uma das universidades mais empreendedoras da América Latina. Por meio da Agência de Inovação Inova Unicamp, os estudantes têm acesso a programas de incentivo à criação de startups de base tecnológica, proteção de propriedade intelectual e competições com premiações expressivas.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "skillCards",
+          "items": [
+            {
+              "id": "inova-unicamp-hub",
+              "icon": {
+                "key": "lightbulb",
+                "tone": "brand"
+              },
+              "badge": {
+                "label": "Inovação"
+              },
+              "title": "Agência de Inovação Inova Unicamp",
+              "paragraphs": [
+                "Responsável por gerir as patentes e marcas registradas da universidade, além de conectar pesquisadores ao setor produtivo. A Inova oferece oficinas de propriedade intelectual, suporte para licenciamento de software e programas contínuos de fomento ao empreendedorismo jovem."
+              ]
+            },
+            {
+              "id": "desafio-unicamp-edicao",
+              "icon": {
+                "key": "award",
+                "tone": "accent"
+              },
+              "badge": {
+                "label": "Competição",
+                "tone": "accent"
+              },
+              "title": "Competição Desafio Unicamp",
+              "paragraphs": [
+                "Competição anual de modelagem de negócios baseada em tecnologias reais patenteadas pela Unicamp. As equipes recebem capacitação com a metodologia Lean Startup, contam com mentoria direta de executivos seniores do mercado e disputam prêmios financeiros e aceleração em incubadoras."
+              ]
+            },
+            {
+              "id": "empresas-filhas-unicamp",
+              "icon": {
+                "key": "building-2",
+                "tone": "purple"
+              },
+              "badge": {
+                "label": "Ecossistema",
+                "tone": "purple"
+              },
+              "title": "Rede de Empresas Filhas da Unicamp",
+              "paragraphs": [
+                "Comunidade formada por startups e multinacionais fundadas por alunos, ex-alunos e docentes da universidade, incluindo casos notáveis como CI e T, Movile, iFood e QuintoAndar. Essa rede mantém parceria ativa com a universidade e contrata centenas de estagiários anualmente."
+              ]
+            },
+            {
+              "id": "si800-disciplina",
+              "icon": {
+                "key": "file-text",
+                "tone": "amber"
+              },
+              "badge": {
+                "label": "Currículo FT",
+                "tone": "amber"
+              },
+              "title": "Conexão Curricular com a Disciplina SI800",
+              "paragraphs": [
+                "A disciplina SI800, intitulada Empreendedorismo e Inovação, integra a grade curricular dos cursos de computação da FT. Nela os estudantes desenvolvem protótipos de produtos viáveis e planos de negócios com créditos de extensão curricularizados, conectando a teoria às iniciativas da Inova."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roadmapCards",
+          "iconSize": 14,
+          "spacing": {
+            "top": "1.5rem"
+          },
+          "items": [
+            {
+              "badge": "Inovação",
+              "title": "Portal Oficial da Inova Unicamp",
+              "text": "Acompanhe editais de inovação, vitrine de tecnologias licenciáveis, programas de mentoria e notícias do ecossistema empreendedor.",
+              "action": {
+                "label": "Acessar Inova Unicamp",
+                "href": "https://www.inova.unicamp.br/",
+                "external": true
+              }
+            },
+            {
+              "badge": "Competição",
+              "title": "Edital do Desafio Unicamp",
+              "text": "Regulamento completo da competição de modelagem de negócios, datas de formação de equipes, catálogo de tecnologias e prêmios.",
+              "action": {
+                "label": "Ver Desafio Unicamp",
+                "href": "https://www.inova.unicamp.br/desafio/",
+                "external": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "idiomas-confucio-cel",
+      "frame": "card",
+      "icon": "globe",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Estudo de Línguas Estrangeiras em Limeira e Barão Geraldo",
+      "subtitle": "Acesso altamente acessível a cursos de Mandarim no Instituto Confúcio e matérias gratuitas de idiomas no CEL da Unicamp",
+      "blocks": [
+        {
+          "type": "leadParagraph",
+          "variant": "body",
+          "text": "O domínio de idiomas é um dos maiores diferenciais competitivos para carreiras globais de tecnologia e intercâmbio acadêmico. Como estudante da Unicamp, você conta com oportunidades presenciais e online de alto nível com subsídio institucional integral ou taxas muito reduzidas.",
+          "spacing": {
+            "bottom": "1.5rem"
+          }
+        },
+        {
+          "type": "skillCards",
+          "items": [
+            {
+              "id": "instituto-confucio-mandarim",
+              "icon": {
+                "key": "languages",
+                "tone": "brand"
+              },
+              "badge": {
+                "label": "Mandarim"
+              },
+              "title": "Instituto Confúcio na Unicamp: Mandarim",
+              "paragraphs": [
+                "Fruto de convênio oficial com o Ministério da Educação da China e a Universidade Jiaotong de Pequim. Oferece turmas de Mandarim lecionadas por professores nativos com material didático internacional. Os alunos da Unicamp contam com valores de matrícula extremamente acessíveis e descontos institucionais."
+              ]
+            },
+            {
+              "id": "cel-idiomas-gratuitos",
+              "icon": {
+                "key": "file-text",
+                "tone": "accent"
+              },
+              "badge": {
+                "label": "Gratuito",
+                "tone": "accent"
+              },
+              "title": "Centro de Ensino de Línguas CEL Unicamp",
+              "paragraphs": [
+                "O CEL oferece disciplinas regulares totalmente gratuitas de Alemão, Espanhol, Francês, Hebraico, Inglês, Italiano, Japonês, Russo e Português Língua Adicional. As matérias são cursadas como disciplinas eletivas livres com créditos contabilizados no histórico escolar, havendo turmas ofertadas em Barão Geraldo e nos campi de Limeira, além de provas semestrais de nivelamento."
+              ]
+            },
+            {
+              "id": "hsk-bolsas-china",
+              "icon": {
+                "key": "award",
+                "tone": "purple"
+              },
+              "badge": {
+                "label": "Bolsas e HSK",
+                "tone": "purple"
+              },
+              "title": "Certificação HSK e Bolsas de Estudo na China",
+              "paragraphs": [
+                "O Instituto Confúcio é centro aplicador oficial dos testes de proficiência HSK e HSKK. Estudantes que se destacam nas aulas podem concorrer a bolsas completas de intercâmbio, incluindo programas de imersão de verão ou semestres letivos em universidades chinesas de ponta."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roadmapCards",
+          "iconSize": 14,
+          "spacing": {
+            "top": "1.5rem"
+          },
+          "items": [
+            {
+              "badge": "Mandarim",
+              "title": "Portal do Instituto Confúcio Unicamp",
+              "text": "Consulte turmas abertas, níveis de Mandarim, cronograma de matrícula com desconto estudantil e calendário dos exames HSK.",
+              "action": {
+                "label": "Acessar Instituto Confúcio",
+                "href": "https://www.institutoconfucio.unicamp.br/",
+                "external": true
+              }
+            },
+            {
+              "badge": "Línguas DAC",
+              "title": "Centro de Ensino de Línguas CEL",
+              "text": "Orientações para testes de nivelamento, oferta semestral de disciplinas de línguas e aproveitamento de créditos eletivos na DAC.",
+              "action": {
+                "label": "Acessar Portal do CEL",
+                "href": "https://www.cel.unicamp.br/",
+                "external": true
+              }
+            },
+            {
+              "badge": "Disciplinas DAC",
+              "title": "Catálogo de Disciplinas CEL",
+              "text": "Consulte a grade horária oficial das turmas de línguas para planejar sua matrícula de eletivas livres via DAC.",
+              "action": {
+                "label": "Disciplinas e Horários",
+                "href": "https://www.cel.unicamp.br/disciplinas/",
+                "external": true
+              }
+            },
+            {
+              "badge": "Instagram",
+              "title": "Instagram Instituto Confúcio",
+              "text": "Avisos rápidos sobre abertura de turmas presenciais e virtuais, eventos culturais, workshops de caligrafia e oportunidades na China.",
+              "action": {
+                "label": "Ver @confucio.unicamp",
+                "href": "https://www.instagram.com/confucio.unicamp/",
+                "external": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computacao-nuvem",
+      "frame": "card",
+      "icon": "cloud",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Computação em Nuvem na Graduação e Vouchers Gratuitos",
+      "subtitle": "Aproveite os convênios universitários para estudar tecnologias de nuvem sem custo",
+      "blocks": [
+        {
+          "type": "cloudCards",
+          "items": [
+            {
+              "title": "Créditos Gratuitos com E-mail DAC",
+              "text": "Seu e-mail institucional dá acesso gratuito a AWS Educate e Google Cloud Innovators para executar laboratórios em nuvem sem exigir cartão de crédito."
+            },
+            {
+              "title": "Projetos Valem Mais que Provas Iniciais",
+              "text": "Certificações de entrada ajudam na triagem, mas o que consolida a contratação técnica é publicar aplicações reais conteinerizadas com Docker na nuvem."
+            },
+            {
+              "title": "Não Pague por Vouchers Básicos",
+              "text": "Maratonas universitárias, eventos acadêmicos e cursos no Coursera for Campus da Unicamp frequentemente distribuem vouchers com gratuidade integral."
+            }
+          ]
+        },
+        {
+          "type": "panelCallout",
+          "title": "AWS Builder Center para Estudantes da Unicamp",
+          "subtitle": "Doze meses de acesso ao AWS Skill Builder Pro, créditos progressivos na nuvem e vouchers integrais de certificação",
+          "action": {
+            "label": "Acessar AWS Builder Center",
+            "href": "https://bit.ly/4w1pxMi",
+            "external": true,
+            "ariaLabel": "Acessar cadastro do AWS Builder Center para estudantes em nova janela"
+          },
+          "text": "Ao se cadastrar na plataforma como estudante da Unicamp, você obtém aprovação sem necessidade de informar cartão de crédito ou dados bancários. O programa integra a comunidade oficial da AWS e disponibiliza uma trilha gamificada com vinte e um badges de engajamento técnico:",
+          "spacing": {
+            "top": "1.5rem"
+          },
+          "blocks": [
+            {
+              "type": "cloudCards",
+              "items": [
+                {
+                  "title": "Doze Meses de Skill Builder Pro",
+                  "text": "Acesso liberado a cursos práticos, laboratórios autoguiados e simulados preparatórios oficiais da Amazon Web Services para aprimorar sua formação técnica."
+                },
+                {
+                  "title": "Créditos Progressivos na Nuvem",
+                  "text": "Ao conquistar sete badges por meio de publicações e comentários em Spaces, você recebe dez dólares em créditos na AWS. Ao atingir catorze badges, ganha mais vinte dólares adicionais."
+                },
+                {
+                  "title": "Voucher Gratuito para Exames",
+                  "text": "Ao completar os vinte e um badges de engajamento, você ganha um voucher integral para realizar certificações de nível foundational em computação em nuvem ou inteligência artificial."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roadmap-sh",
+      "frame": "none",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "blocks": [
+        {
+          "type": "actionCard",
+          "icon": "compass",
+          "tone": "roadmap",
+          "title": "Roadmap.sh: O Que Estudar e Ideias de Projetos Práticos",
+          "subtitle": "Guias comunitários completos por carreira e repositório de ideias de projetos para construir portfólio real",
+          "action": {
+            "label": "Acessar roadmap.sh",
+            "href": "https://roadmap.sh",
+            "external": true,
+            "icon": "compass"
+          },
+          "blocks": [
+            {
+              "type": "roadmapCards",
+              "items": [
+                {
+                  "badge": "Desenvolvimento Web",
+                  "title": "Roadmap Full Stack",
+                  "text": "Trilha unificada com fundamentos de frontend, desenvolvimento de backend, bancos de dados e APIs.",
+                  "action": {
+                    "label": "Acessar Trilha Full Stack",
+                    "href": "https://roadmap.sh/full-stack",
+                    "external": true
+                  }
+                },
+                {
+                  "badge": "Ciência de Dados e IA",
+                  "title": "Roadmap AI e Data Scientist",
+                  "text": "Modelos preditivos, estatística prática, aprendizado de máquina, redes neurais e inteligência artificial aplicada.",
+                  "action": {
+                    "label": "Acessar AI e Data Scientist",
+                    "href": "https://roadmap.sh/ai-data-scientist",
+                    "external": true
+                  }
+                },
+                {
+                  "badge": "Engenharia de Dados",
+                  "title": "Roadmap Data Engineer",
+                  "text": "Arquitetura de pipelines de ingestão, bancos relacionais e colunares, lagos de dados e processamento em lote.",
+                  "action": {
+                    "label": "Acessar Data Engineer",
+                    "href": "https://roadmap.sh/data-engineer",
+                    "external": true
+                  }
+                },
+                {
+                  "badge": "Infraestrutura e Nuvem",
+                  "title": "Roadmap DevOps",
+                  "text": "Esteiras de integração contínua, conteinerização com Docker, orquestração Kubernetes e automação na nuvem.",
+                  "action": {
+                    "label": "Acessar Trilha DevOps",
+                    "href": "https://roadmap.sh/devops",
+                    "external": true
+                  }
+                },
+                {
+                  "id": "projetos-reais",
+                  "badge": "Portfólio Real",
+                  "title": "Projetos com Requisitos Reais",
+                  "text": "Catálogo com especificações técnicas graduais para construir aplicações completas em vez de copiar tutoriais prontos.",
+                  "action": {
+                    "label": "Ver Ideias de Projetos",
+                    "href": "https://roadmap.sh/projects",
+                    "external": true
+                  }
+                },
+                {
+                  "badge": "Fundamentos",
+                  "title": "Ciência da Computação",
+                  "text": "Roteiros de arquitetura de software, design patterns, protocolos de rede, segurança e estruturas de dados essenciais.",
+                  "action": {
+                    "label": "Trilha de Fundamentos",
+                    "href": "https://roadmap.sh/computer-science",
+                    "external": true
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projetos-portfolio",
+      "frame": "card",
+      "icon": "code",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Projetos Praticos e Construcao de Portfolio",
+      "subtitle": "Especificacoes reais para implementar, hospedar e provar sua proficiencia tecnica",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CareerProjects"
+        },
+        {
+          "type": "skillCards",
+          "spacing": {
+            "top": "2rem"
+          },
+          "items": [
+            {
+              "title": "Projetos Reais na Atria Jr.",
+              "paragraphs": [
+                "Em vez de acumular certificados puramente teoricos, ingresse em projetos de desenvolvimento na Atria Jr., empresa junior da Faculdade de Tecnologia que constroi software e consultoria para clientes reais, gerando comprovacao pratica no curriculo."
+              ],
+              "actions": [
+                {
+                  "label": "Portal Atria Jr.",
+                  "href": "https://atriajr.com.br",
+                  "external": true,
+                  "tone": "accent"
+                }
+              ]
+            },
+            {
+              "title": "Roadmap.sh Projects",
+              "paragraphs": [
+                "Explore dezenas de especificacoes arquiteturais prontas no Roadmap.sh para implementar aplicacoes reais de ponta a ponta."
+              ],
+              "actions": [
+                {
+                  "label": "Catalogo de Projetos",
+                  "href": "https://roadmap.sh/projects",
+                  "external": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilhas-aprendizado",
+      "frame": "card",
+      "icon": "code",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Trilhas Tecnológicas: Dev, Cloud AWS, Dados e Portfólio",
+      "subtitle": "Direções técnicas estruturadas para acelerar sua formação prática e inserção no mercado",
+      "blocks": [
+        {
+          "type": "skillCards",
+          "items": [
+            {
+              "icon": {
+                "key": "code",
+                "tone": "brand"
+              },
+              "badge": {
+                "label": "Web e Software"
+              },
+              "title": "Trilha Dev: TypeScript First e Full Stack",
+              "paragraphs": [
+                "Unifique o ecossistema frontend e backend com a mesma sintaxe tipada. Backend em Node com Fastify ou NestJS, frontend com React e Next para produtos digitais ou Java com Spring Boot para corporativo tradicional."
+              ],
+              "tags": [
+                "TypeScript",
+                "React",
+                "Next.js",
+                "NestJS",
+                "Spring Boot"
+              ],
+              "actions": [
+                {
+                  "label": "Roadmap Full Stack",
+                  "href": "https://roadmap.sh/full-stack",
+                  "external": true
+                },
+                {
+                  "label": "Roadmap Backend",
+                  "href": "https://roadmap.sh/backend",
+                  "external": true
+                }
+              ]
+            },
+            {
+              "icon": {
+                "key": "cloud",
+                "tone": "amber"
+              },
+              "badge": {
+                "label": "Cloud e DevOps",
+                "tone": "amber"
+              },
+              "highlight": "aws",
+              "title": "Trilha Cloud: Fundamentos com AWS Builder",
+              "paragraphs": [
+                "Aprenda computação em nuvem na prática com o portal oficial de introdução da Amazon Web Services. Explore conceitos de armazenamento com S3, computação serverless com Lambda, containers e deploy ágil."
+              ],
+              "tags": [
+                "AWS",
+                "Serverless",
+                "S3 e Lambda",
+                "Docker",
+                "CI e CD"
+              ],
+              "actions": [
+                {
+                  "label": "AWS Builder Start",
+                  "href": "https://builder.aws.com/start?trk=b65dcd77-0177-4af3-ab7c-01d949c355a3&sc_channel=sm",
+                  "external": true,
+                  "tone": "aws"
+                },
+                {
+                  "label": "Roadmap DevOps",
+                  "href": "https://roadmap.sh/devops",
+                  "external": true
+                }
+              ]
+            },
+            {
+              "icon": {
+                "key": "database",
+                "tone": "purple"
+              },
+              "badge": {
+                "label": "Dados e IA",
+                "tone": "purple"
+              },
+              "title": "Trilha Dados e IA: Ciência ou Engenharia",
+              "paragraphs": [
+                "Ciência foca em modelagem estatística, hipóteses e algoritmos preditivos. Engenharia foca em pipelines confiáveis e ingestão escalável. Participe da Liga de Ciência de Dados da Unicamp Liga DS para atuar em projetos práticos com dados reais e aproveite a especialização Michigan gratuita via Coursera Unicamp."
+              ],
+              "tags": [
+                "Python",
+                "Pandas",
+                "Liga DS",
+                "Scikit-Learn",
+                "SQL",
+                "Pipelines"
+              ],
+              "actions": [
+                {
+                  "label": "Coursera Michigan",
+                  "href": "https://www.coursera.org/specializations/data-science-python",
+                  "external": true
+                },
+                {
+                  "label": "Ativar Coursera",
+                  "href": "https://www.coursera.org/partners/unicamp",
+                  "external": true,
+                  "tone": "accent"
+                },
+                {
+                  "label": "Roadmap AI",
+                  "href": "https://roadmap.sh/ai-data-scientist",
+                  "external": true
+                },
+                {
+                  "label": "Liga DS Unicamp",
+                  "href": "https://www.instagram.com/ligadsunicamp/",
+                  "external": true,
+                  "ariaLabel": "Acessar Instagram da Liga de Ciencia de Dados da Unicamp em nova janela",
+                  "tone": "purple"
+                }
+              ]
+            },
+            {
+              "icon": {
+                "key": "shield-check",
+                "tone": "accent"
+              },
+              "badge": {
+                "label": "Cibersegurança",
+                "tone": "accent"
+              },
+              "title": "Trilha Segurança: Hacking Ético e Defesa",
+              "paragraphs": [
+                "Proteja infraestruturas e previna ataques descobrindo falhas antes que sejam exploradas. Participe da Liga de Cibersegurança da Unicamp LICS para competir em CTF e aplicar web hacking de forma etica."
+              ],
+              "tags": [
+                "OWASP",
+                "Web Hacking",
+                "CTF",
+                "LICS Unicamp"
+              ],
+              "actions": [
+                {
+                  "label": "Ver Detalhes da Trilha",
+                  "href": "#seguranca-informacao",
+                  "trailingIcon": "shield-check"
+                },
+                {
+                  "label": "Roadmap Cyber",
+                  "href": "https://roadmap.sh/cyber-security",
+                  "external": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devops-infraestrutura",
+      "frame": "card",
+      "icon": "cloud",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "DevOps e Infraestrutura Agil na Universidade",
+      "subtitle": "Praticas de automação de infraestrutura, esteiras de entrega continua e orquestracao de conteineres",
+      "blocks": [
+        {
+          "type": "skillCards",
+          "items": [
+            {
+              "title": "Praticas de DevOps e Containers",
+              "paragraphs": [
+                "Aprenda a padronizar ambientes locais com Docker e Docker Compose, automatizar testes em esteiras de integracao continua e provisionar recursos na nuvem de forma reprodutivel utilizando infraestrutura como codigo."
+              ],
+              "actions": [
+                {
+                  "label": "Roadmap DevOps",
+                  "href": "https://roadmap.sh/devops",
+                  "external": true
+                }
+              ]
+            },
+            {
+              "title": "Nuvem com Beneficio Estudantil",
+              "paragraphs": [
+                "Utilize o email institucional para acessar os programas AWS Educate e Google Cloud Innovators, obtendo creditos gratuitos para executar maquinas virtuais, servicos gerenciados e laboratorios sem custos pessoais."
+              ],
+              "actions": [
+                {
+                  "label": "AWS Educate",
+                  "href": "https://aws.amazon.com/education/awseducate/",
+                  "external": true
+                },
+                {
+                  "label": "Google Innovators",
+                  "href": "https://cloud.google.com/innovators",
+                  "external": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seguranca-informacao",
+      "frame": "card",
+      "icon": "shield-check",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "title": "Trilha de Segurança da Informação e Hacking Ético",
+      "subtitle": "Roadmap técnico, grupos de estudo universitários e fundamentos de computação para ofensiva cibernética",
+      "blocks": [
+        {
+          "type": "skillCards",
+          "columns": 1,
+          "items": [
+            {
+              "title": "Cibersegurança e Recomendação da LICS",
+              "paragraphs": [
+                "Participe da LICS, Liga de Cibersegurança da Unicamp. A iniciativa promove grupos de estudo, treinamentos práticos de segurança defensiva e ofensiva, além de competições de CTF Capture The Flag no cenário nacional."
+              ],
+              "actions": [
+                {
+                  "label": "Portal Oficial LICS",
+                  "href": "https://www.lics.tec.br",
+                  "external": true,
+                  "tone": "accent",
+                  "icon": "shield-check"
+                },
+                {
+                  "label": "@lics.unicamp",
+                  "href": "https://www.instagram.com/lics.unicamp/",
+                  "external": true,
+                  "icon": "instagram"
+                }
+              ]
+            },
+            {
+              "title": "Blog: Cultura Hacker e Curadoria em Red Team",
+              "paragraphs": [
+                "A estruturação avançada desta trilha conta com a curadoria do blog de Brenno M., profissional de destaque em segurança ofensiva. Seu blog e um guia prático para a verdadeira filosofia hacker, que transcende a ideia estereotipada de quebrar sistemas e atua como uma mentalidade de curiosidade insaciável, questionamento e compreensão profunda de como a tecnologia funciona. Nele, você entenderá que executar ferramentas de automação sem dominar as bases da computação e como pilotar um avião sem saber aviação.",
+                "Além de fundamentos técnicos, o blog atua como um filtro crítico contra o ruído da internet. Em meio a conteúdos que prometem \"domínio em horas\" com \"receitas\" simplistas, o autor defende que estudar segurança exige curadoria e higiene de escolha. Os artigos apontam caminhos ancorados em metodo, revisão crítica e validação fundamentada, alertando que métricas de popularidade de plataformas não substituem a verdadeira autoridade tecnica."
+              ],
+              "actions": [
+                {
+                  "label": "Caminho para Hacking",
+                  "href": "https://brennocm.github.io/articles/pt-br/tips/hacking.html",
+                  "external": true,
+                  "icon": "terminal"
+                },
+                {
+                  "label": "Cursos e Conteudos",
+                  "href": "https://brennocm.github.io/articles/pt-br/tips/suggested-courses.html",
+                  "external": true,
+                  "icon": "book-open"
+                },
+                {
+                  "label": "Perfil LinkedIn",
+                  "href": "https://www.linkedin.com/in/brenno-m-a53b75191",
+                  "external": true
+                }
+              ]
+            },
+            {
+              "title": "Fundamentos de Segurança",
+              "paragraphs": [
+                "Nao existe atalho para ciberseguranca sem solidos alicerces técnicos. Antes de executar qualquer ferramenta pronta, o estudante deve compreender a fundo redes corporativas, Active Directory, arquitetura de sistemas e protocolos web."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salarios-2026-mercado",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "SalarySurvey"
+        }
+      ]
+    },
+    {
+      "id": "trabalhar-na-gringa",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "RemoteGlobalWork"
+        }
+      ]
+    },
+    {
+      "id": "bsi-vs-tads-coordenacao",
+      "frame": "none",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "BsiTadsCoordination"
+        }
+      ]
+    },
+    {
+      "id": "mercado-ia-devs-produto",
+      "frame": "none",
+      "stage": {
+        "key": "meio",
+        "label": "Foco: Meio de Curso, 3º ao 6º Semestre"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "AiMarket"
+        }
+      ]
+    },
+    {
+      "id": "carreira-em-y-lideranca",
+      "frame": "none",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CareerYMatrix"
+        }
+      ]
+    },
+    {
+      "id": "canais-recomendados",
+      "frame": "card",
+      "icon": "youtube",
+      "stage": {
+        "key": "calouro",
+        "label": "Foco: Calouro, 1º e 2º Semestres"
+      },
+      "title": "Canais de Tecnologia e Criadores Recomendados",
+      "subtitle": "Conteúdos selecionados com foco em fundamentos sólidos, preparação de carreira e realidade da indústria",
+      "blocks": [
+        {
+          "type": "creatorCards",
+          "id": "canais-nacionais",
+          "title": "Criadores de Conteúdo em Português",
+          "items": [
+            {
+              "badge": "Fundamentos e Carreira",
+              "title": "Fabio Akita",
+              "text": "Série 'Começando aos 40' com lições sobre fundamentos de programação para iniciantes, persistência e maturidade profissional.",
+              "action": {
+                "label": "Assistir Playlist de Carreira",
+                "href": "https://www.youtube.com/watch?v=sx4hAHhO9CY&list=PLdsnXVqbHDUc7htGFobbZoNen3r_wm3ki",
+                "external": true
+              }
+            },
+            {
+              "badge": "Iniciantes e Entrevistas",
+              "title": "Augusto Galego",
+              "text": "Conselhos práticos para quem está dando os primeiros passos em TI, preparação para entrevistas técnicas e cultura de engenharia.",
+              "action": {
+                "label": "Assistir Vídeo para Iniciantes",
+                "href": "https://www.youtube.com/watch?v=QqKqqrMlVNM",
+                "external": true
+              }
+            },
+            {
+              "badge": "Desenvolvimento Prático",
+              "title": "Fernanda Kipper Dev",
+              "text": "Projetos práticos de desenvolvimento web moderno, construções de APIs seguras com Java e Spring Boot, além de interfaces React.",
+              "action": {
+                "label": "Acessar Canal Kipper Dev",
+                "href": "https://www.youtube.com/@kipperdev",
+                "external": true
+              }
+            },
+            {
+              "badge": "Mercado e Rotina",
+              "title": "Mano Deyvin",
+              "text": "Visão bem-humorada e sem filtro da realidade dos times de desenvolvimento, reuniões ágeis e mercado de trabalho em tecnologia.",
+              "action": {
+                "label": "Acessar Canal Mano Deyvin",
+                "href": "https://www.youtube.com/@manodeyvin",
+                "external": true
+              }
+            }
+          ]
+        },
+        {
+          "type": "creatorCards",
+          "id": "canais-internacionais",
+          "title": "Canais e Criadores Internacionais em Inglês",
+          "items": [
+            {
+              "badge": "Cursos Completos",
+              "title": "freeCodeCamp.org",
+              "text": "Aulas e tutoriais aprofundados sobre desenvolvimento web moderno, backend com Python, computação em nuvem e estruturas de dados essenciais.",
+              "action": {
+                "label": "Acessar freeCodeCamp",
+                "href": "https://www.youtube.com/@freecodecamp",
+                "external": true
+              }
+            },
+            {
+              "badge": "Fundamentos de Computação",
+              "title": "Harvard CS50 com David Malan",
+              "text": "Aulas de introdução à ciência da computação de Harvard, explorando raciocínio algorítmico, linguagem C, Python, SQL e abstrações de sistemas.",
+              "action": {
+                "label": "Acessar Harvard CS50",
+                "href": "https://www.youtube.com/@cs50",
+                "external": true
+              }
+            },
+            {
+              "badge": "Algoritmos e Entrevistas",
+              "title": "NeetCode",
+              "text": "Mapeamento visual e sistemático de problemas de estruturas de dados e algoritmos com padrões para preparação de entrevistas técnicas.",
+              "action": {
+                "label": "Acessar NeetCode",
+                "href": "https://www.youtube.com/@NeetCode",
+                "external": true
+              }
+            },
+            {
+              "badge": "Arquitetura e Tendências",
+              "title": "Fireship",
+              "text": "Apresentações dinâmicas de ferramentas emergentes, resumo de ecossistemas em alta velocidade e cobertura de novidades da indústria tech.",
+              "action": {
+                "label": "Acessar Fireship",
+                "href": "https://www.youtube.com/@Fireship",
+                "external": true
+              }
+            },
+            {
+              "badge": "Sistemas Distribuídos",
+              "title": "ByteByteGo",
+              "text": "Diagramas visuais detalhados sobre arquitetura de sistemas de alta escala, mensageria, balanceamento de carga e bancos de dados distribuídos.",
+              "action": {
+                "label": "Acessar ByteByteGo",
+                "href": "https://www.youtube.com/@ByteByteGo",
+                "external": true
+              }
+            },
+            {
+              "badge": "Backend e Protocolos",
+              "title": "Hussein Nasser",
+              "text": "Engenharia de backend profunda, funcionamento interno de protocolos de rede, modelo TCP, concorrência e desempenho de bancos de dados.",
+              "action": {
+                "label": "Acessar Hussein Nasser",
+                "href": "https://www.youtube.com/@hnasr",
+                "external": true
+              }
+            },
+            {
+              "badge": "Sistemas e Produtividade",
+              "title": "ThePrimeagen",
+              "text": "Discussões focadas em performance de código, produtividade no terminal com editores modulares e cultura prática de software.",
+              "action": {
+                "label": "Acessar ThePrimeagen",
+                "href": "https://www.youtube.com/@ThePrimeTimeagen",
+                "external": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trilha-selecao-veteranos",
+      "frame": "card",
+      "icon": "users",
+      "stage": {
+        "key": "formando",
+        "label": "Foco: Formando, 7º e 8º Semestres"
+      },
+      "title": "Fases do Processo Seletivo e Rede de Veteranos",
+      "subtitle": "Entenda a trilha cronologica de etapas de selecao e conecte-se com egressos da FT que ja atuam nas empresas",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "SelectionTrail"
+        }
+      ]
+    }
+  ]
+}

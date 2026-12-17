@@ -59,7 +59,48 @@ import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 
 
+import { PeriodTimeline } from '../PeriodTimeline/PeriodTimeline';
+import { Showcase } from '../Showcase/Showcase';
+import { FairCards } from '../FairCards/FairCards';
+import { IntakeCards } from '../IntakeCards/IntakeCards';
+import { SkillCards } from '../SkillCards/SkillCards';
+import { ChallengePanel } from '../ChallengePanel/ChallengePanel';
+import { SectionLead } from '../SectionLead/SectionLead';
+import { ActionCard } from '../ActionCard/ActionCard';
+import { PitchPanels } from '../PitchPanels/PitchPanels';
+import { PresenceCards } from '../PresenceCards/PresenceCards';
+import { VideoCards } from '../VideoCards/VideoCards';
+import { CompanySectors } from '../CompanySectors/CompanySectors';
+import { TipsCallout } from '../TipsCallout/TipsCallout';
+import { CloudCards } from '../CloudCards/CloudCards';
+import { PanelCallout } from '../PanelCallout/PanelCallout';
+import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
+import { CreatorCards } from '../CreatorCards/CreatorCards';
+import { LeadParagraph } from '../LeadParagraph/LeadParagraph';
+import { MinorHeading } from '../MinorHeading/MinorHeading';
+import { ComparisonMatrix } from '../ComparisonMatrix/ComparisonMatrix';
+import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
+import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
+import { CareerProjects } from '@/components/career/CareerProjects/CareerProjects';
+import { SalarySurvey } from '@/components/career/SalarySurvey/SalarySurvey';
+import { RemoteGlobalWork } from '@/components/career/RemoteGlobalWork/RemoteGlobalWork';
+import { BsiTadsCoordination } from '@/components/career/BsiTadsCoordination/BsiTadsCoordination';
+import { AiMarket } from '@/components/career/AiMarket/AiMarket';
+import { CareerYMatrix } from '@/components/career/CareerYMatrix/CareerYMatrix';
+import { SelectionTrail } from '@/components/career/SelectionTrail/SelectionTrail';
+import { LatexCodeBlock } from '@/components/LatexCodeBlock/LatexCodeBlock';
+
 const domainComponents = {
+  HackathonPrograms,
+  CompanyShowcase,
+  CareerProjects,
+  SalarySurvey,
+  RemoteGlobalWork,
+  BsiTadsCoordination,
+  AiMarket,
+  CareerYMatrix,
+  SelectionTrail,
+  LatexCodeBlock,
   AcademicCalendar,
   ChecklistFormatura,
   CurriculumGrids,
@@ -238,6 +279,66 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <ProgramCards labels={block.labels} />;
     case 'scholarshipCards':
       return <ScholarshipCards labels={block.labels} />;
+    case 'periodTimeline':
+      return <PeriodTimeline id={block.id} headingLevel={block.headingLevel} items={block.items} />;
+    case 'showcase':
+      return (
+        <Showcase id={block.id} title={block.title} description={block.description} style={spacingStyle(block.spacing)}>
+          <BlockList blocks={block.blocks} />
+        </Showcase>
+      );
+    case 'fairCards':
+      return <FairCards items={block.items} />;
+    case 'intakeCards':
+      return <IntakeCards items={block.items} />;
+    case 'skillCards':
+      return <SkillCards columns={block.columns} items={block.items} style={spacingStyle(block.spacing)} />;
+    case 'challengePanel': {
+      const { type: _type, ...props } = block;
+      return <ChallengePanel {...props} />;
+    }
+    case 'sectionLead':
+      return <SectionLead icon={block.icon} title={block.title} subtitle={block.subtitle} />;
+    case 'actionCard': {
+      const { type: _type, blocks, ...props } = block;
+      return (
+        <ActionCard {...props}>
+          <BlockList blocks={blocks} />
+        </ActionCard>
+      );
+    }
+    case 'pitchPanels':
+      return <PitchPanels items={block.items} />;
+    case 'presenceCards':
+      return <PresenceCards items={block.items} />;
+    case 'videoCards':
+      return <VideoCards id={block.id} items={block.items} />;
+    case 'companySectors':
+      return <CompanySectors items={block.items} />;
+    case 'tipsCallout':
+      return <TipsCallout title={block.title} items={block.items} />;
+    case 'cloudCards':
+      return <CloudCards items={block.items} />;
+    case 'panelCallout': {
+      const { type: _type, blocks, spacing, ...props } = block;
+      return (
+        <PanelCallout {...props} style={spacingStyle(spacing)}>
+          <BlockList blocks={blocks} />
+        </PanelCallout>
+      );
+    }
+    case 'roadmapCards':
+      return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
+    case 'creatorCards':
+      return <CreatorCards id={block.id} title={block.title} items={block.items} />;
+    case 'leadParagraph':
+      return <LeadParagraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
+    case 'minorHeading': {
+      const { type: _type, ...props } = block;
+      return <MinorHeading {...props} />;
+    }
+    case 'comparisonMatrix':
+      return <ComparisonMatrix source={block.source} columns={block.columns} />;
     case 'component': {
       if (block.name === 'BsiTadsModule') {
         return <BsiTadsModule variant={block.variant} />;

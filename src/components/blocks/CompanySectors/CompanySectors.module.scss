@@ -1,0 +1,137 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.companySectorsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-2xl;
+  margin-top: $spacing-lg;
+}
+
+.companySectorBlock {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  padding-bottom: $spacing-xl;
+  border-bottom: 1px solid var(--color-border);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+.companySectorHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-md;
+}
+
+.companySectorIcon {
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.companySectorTitleGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.companySectorTitle {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
+}
+
+.companySectorSubtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.companyCardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-md;
+
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond-to('xl') {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.companyEntityCard {
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: $shadow-sm;
+  }
+}
+
+.companyEntityHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: $spacing-xs;
+}
+
+.companyName {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.companyWorkBadge {
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.45rem;
+  border-radius: $radius-sm;
+  white-space: nowrap;
+
+  &.remoto {
+    background-color: var(--palette-sky-100);
+    color: var(--palette-sky-700);
+    border: 1px solid var(--palette-sky-200);
+  }
+
+  &.hibrido {
+    background-color: var(--palette-emerald-50);
+    color: var(--palette-emerald-700);
+    border: 1px solid var(--palette-emerald-200);
+  }
+
+  &.presencial {
+    background-color: var(--palette-amber-100);
+    color: var(--color-warning);
+    border: 1px solid var(--palette-amber-200);
+  }
+
+  &.flexivel {
+    background-color: var(--palette-purple-100);
+    color: var(--palette-purple-800);
+    border: 1px solid var(--palette-purple-200);
+  }
+}
+
+.companyDesc {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
