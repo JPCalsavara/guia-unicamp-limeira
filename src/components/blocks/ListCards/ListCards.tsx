@@ -3,9 +3,9 @@ import type { ListCardsBlock } from '@/content/schema';
 import styles from './ListCards.module.scss';
 
 // Cartoes com titulo, descricao e lista de pontos.
-export function ListCards({ items }: Omit<ListCardsBlock, 'type'>) {
+export function ListCards({ id, items }: Omit<ListCardsBlock, 'type'>) {
   return (
-    <div className={styles.avenuesGrid}>
+    <div id={id} className={styles.avenuesGrid}>
       {items.map((item) => (
         <div key={item.title} className={styles.avenueCard}>
           <h3 className={styles.avenueTitle}>{item.title}</h3>

@@ -164,6 +164,7 @@ export interface PlaceCardsBlock {
 
 export interface ListCardsBlock {
   type: 'listCards';
+  id?: string;
   items: { title: string; description: string; points: string[] }[];
 }
 
@@ -175,6 +176,78 @@ export interface NoteCardsBlock {
 export interface DirectoryCardsBlock {
   type: 'directoryCards';
   items: { title: string; description: string; action: LinkAction }[];
+}
+
+export interface RuleCardsBlock {
+  type: 'ruleCards';
+  id?: string;
+  items: {
+    id?: string;
+    tag?: { label: string; tone: 'brand' | 'accent' | 'neutral' };
+    title: string;
+    text: string;
+  }[];
+}
+
+// Caixa de encaminhamento com titulo, descricao e botoes. Com icone, vira
+// um cartao de download com uma unica acao.
+export interface LinkPanelBlock {
+  type: 'linkPanel';
+  icon?: IconKey;
+  title: string;
+  description: string;
+  actions: LinkAction[];
+}
+
+export interface FigureBlock {
+  type: 'figure';
+  image: { src: string; alt: string; width: number; height: number };
+  caption: string;
+}
+
+export interface AlertBlock {
+  type: 'alert';
+  tone: 'warning' | 'tip' | 'danger';
+  icon: IconKey;
+  title: string;
+  text: string;
+}
+
+export interface SubheadingBlock {
+  type: 'subheading';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  description: string;
+}
+
+export interface ExpandableCardsBlock {
+  type: 'expandableCards';
+  id?: string;
+  items: { title: string; body: string; detail: string; detailLabel: string }[];
+}
+
+// Passo a passo com botao que copia um prompt de src/data/prompts.
+// Paragrafos aceitam destaque com **texto**.
+export interface PromptAutomationBlock {
+  type: 'promptAutomation';
+  id?: string;
+  icon: IconKey;
+  title: string;
+  subtitle: string;
+  paragraphs: string[];
+  stepsTitle: string;
+  steps: LabeledText[];
+  prompt: 'geminiSyllabusPrompt';
+  copy: { label: string; copiedLabel: string; ariaLabel: string };
+  actions: LinkAction[];
+}
+
+export interface ShareWhatsAppBlock {
+  type: 'shareWhatsApp';
+  title: string;
+  sectionId: string;
+  message: string;
 }
 
 // Componente de dominio que traz o proprio conteudo de src/data.
@@ -201,6 +274,14 @@ export type ContentBlock =
   | ListCardsBlock
   | NoteCardsBlock
   | DirectoryCardsBlock
+  | RuleCardsBlock
+  | LinkPanelBlock
+  | FigureBlock
+  | AlertBlock
+  | SubheadingBlock
+  | ExpandableCardsBlock
+  | PromptAutomationBlock
+  | ShareWhatsAppBlock
   | DomainComponentBlock;
 
 export interface ContentSectionData {

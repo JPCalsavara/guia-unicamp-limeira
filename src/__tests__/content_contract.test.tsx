@@ -6,6 +6,7 @@ import { render, screen } from '@testing-library/react';
 import { getGuidePage, guidePageSlugs, validateGuidePage } from '../content';
 import EstudosIaPage from '../app/estudos-ia/page';
 import CampusPage from '../app/campus/page';
+import CalourosPage from '../app/calouros/page';
 
 vi.mock('next/navigation', () => ({
   usePathname: () => '/estudos-ia',
@@ -77,6 +78,7 @@ describe('Contrato de conteudo em JSON', () => {
 const renderedPages = [
   { slug: 'estudos-ia', Page: EstudosIaPage },
   { slug: 'campus', Page: CampusPage },
+  { slug: 'calouros', Page: CalourosPage },
 ] as const;
 
 describe.each(renderedPages)('Pagina $slug renderizada a partir do conteudo', ({ slug, Page }) => {
