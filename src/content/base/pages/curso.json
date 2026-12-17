@@ -1,0 +1,62 @@
+{
+  "slug": "curso",
+  "header": {
+    "badge": { "icon": "graduation-cap", "label": "{unidade}" },
+    "title": "{curso}",
+    "description": "O que é específico de {curso} em Limeira, reunido pela equipe do guia e revisado por quem faz o curso."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "pagina-em-preparacao",
+      "frame": "card",
+      "icon": "users-round",
+      "title": "Página em preparação",
+      "subtitle": "O conteúdo próprio de {sigla} ainda está em revisão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regras do curso, grade, entidades e dicas de veteranos de {curso} entram aqui depois de revisadas. Enquanto isso, os guias gerais abaixo valem para todos os cursos de Limeira."
+        }
+      ]
+    },
+    {
+      "id": "guias-gerais",
+      "frame": "card",
+      "icon": "book-open",
+      "title": "Comece pelos guias gerais",
+      "subtitle": "Conteúdo comum a todos os cursos da FT e da FCA",
+      "blocks": [
+        {
+          "type": "actionCards",
+          "items": [
+            {
+              "badge": "Calouros",
+              "title": "Primeiros passos",
+              "description": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de passar.",
+              "action": { "label": "Abrir guia do calouro", "href": "/calouros" }
+            },
+            {
+              "badge": "Acadêmico",
+              "title": "Vida acadêmica",
+              "description": "Coeficientes, calendário, monitoria, iniciação científica e extensão.",
+              "action": { "label": "Abrir guia acadêmico", "href": "/academico" }
+            },
+            {
+              "badge": "Carreira",
+              "title": "Estágio e mercado",
+              "description": "Quando procurar estágio, como se preparar e onde encontrar vagas.",
+              "action": { "label": "Abrir guia de carreira", "href": "/carreira" }
+            },
+            {
+              "badge": "Campus",
+              "title": "Vida no campus",
+              "description": "Espaços, serviços e rotina nos campi de Limeira.",
+              "action": { "label": "Abrir guia do campus", "href": "/campus" }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

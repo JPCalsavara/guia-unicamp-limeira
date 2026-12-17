@@ -1,0 +1,98 @@
+import React from 'react';
+import { describe, it, expect, vi } from 'vitest';
+import { render, screen } from '@testing-library/react';
+import { fillCourseTokens, getCoursePage, getCoursesIndex, hasOwnCoursePage } from '../content';
+import { coursePages } from '../content/courses';
+import { COURSES, getCourse } from '../data/courses';
+import { CoursePageView } from '../components/layout/CoursePageView/CoursePageView';
+import { CoursesIndex } from '../components/layout/CoursesIndex/CoursesIndex';
+import { PreferencesProvider } from '../modules/preferences';
+import { writePreferencesCookie } from '../modules/preferences/prefsCookie';
+import { generateStaticParams } from '../app/cursos/[slug]/page';
+
+vi.mock('next/navigation', () => ({
+  usePathname: () => '/cursos',
+  notFound: () => {
+    throw new Error('notFound');
+  },
+}));
+
+class IntersectionObserverStub {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+  takeRecords() {
+    return [];
+  }
+}
+vi.stubGlobal('IntersectionObserver', IntersectionObserverStub);
+
+const TOKEN = /\{(curso|sigla|unidade)\}/;
+
+describe('Rotas /cursos/[slug]', () => {
+  it('gera uma rota estatica para cada curso do catalogo', () => {
+    expect(generateStaticParams()).toEqual(COURSES.map((course) => ({ slug: course.id })));
+  });
+
+  it.each(COURSES.map((course) => course.id))('%s tem pagina valida sem tokens pendentes', (id) => {
+    const page = getCoursePage(id);
+    expect(page.header.title.length).toBeGreaterThan(0);
+    expect(JSON.stringify(page)).not.toMatch(TOKEN);
+    if (!hasOwnCoursePage(id)) {
+      expect(page.header.title).toBe(getCourse(id).name);
+    }
+  });
+
+  it('usa o documento proprio do curso quando registrado e mantem o base para os demais', () => {
+    const base = getCoursePage('bsi');
+    coursePages.nutricao = {
+      slug: 'nutricao',
+      header: { badge: { icon: 'graduation-cap', label: '{unidade}' }, title: 'Guia de {sigla}', description: 'Texto revisado' },
+      sections: [{ id: 'estagios', frame: 'card', title: 'Estágios de {curso}', blocks: [] }],
+    };
+    try {
+      const page = getCoursePage('nutricao');
+      expect(page.header.title).toBe(`Guia de ${getCourse('nutricao').shortName}`);
+      expect(page.sections[0].title).toBe(`Estágios de ${getCourse('nutricao').name}`);
+      expect(hasOwnCoursePage('nutricao')).toBe(true);
+      expect(getCoursePage('bsi')).toEqual(base);
+    } finally {
+      delete coursePages.nutricao;
+    }
+  });
+
+  it('troca tokens sem alterar o documento de origem', () => {
+    const source = { title: '{curso}', nested: [{ text: '{sigla} na {unidade}' }] };
+    const filled = fillCourseTokens(source, 'tads');
+    expect(filled.title).toBe(getCourse('tads').name);
+    expect(filled.nested[0].text).toBe(`${getCourse('tads').shortName} na Faculdade de Tecnologia`);
+    expect(source.title).toBe('{curso}');
+  });
+
+  it('renderiza o cabecalho e todas as secoes da pagina do curso', () => {
+    const page = getCoursePage('eng-producao');
+    const { container } = render(<CoursePageView content={page} />);
+    expect(screen.getByRole('heading', { level: 1, name: page.header.title })).toBeDefined();
+    page.sections.forEach((section) => {
+      expect(container.querySelector(`section#${section.id}`)).not.toBeNull();
+    });
+    expect(container.querySelector('a[href="/calouros"]')).not.toBeNull();
+  });
+});
+
+describe('Indice /cursos', () => {
+  it('lista todos os cursos por campus e destaca o curso salvo', () => {
+    writePreferencesCookie({ course: 'nutricao', year: 1 });
+    const { container } = render(
+      <PreferencesProvider>
+        <CoursesIndex />
+      </PreferencesProvider>
+    );
+    expect(screen.getByRole('heading', { level: 1, name: getCoursesIndex().header.title })).toBeDefined();
+    COURSES.forEach((course) => {
+      expect(container.querySelector(`a[href="/cursos/${course.id}"]`)).not.toBeNull();
+    });
+    const current = container.querySelector('a[aria-current="true"]');
+    expect(current?.getAttribute('href')).toBe('/cursos/nutricao');
+  });
+});

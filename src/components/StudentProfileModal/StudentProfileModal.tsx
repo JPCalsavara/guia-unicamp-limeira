@@ -12,6 +12,7 @@ import {
   TrendingUp,
   Award,
   FileText,
+  ArrowRight,
 } from 'lucide-react';
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
 import {
@@ -211,6 +212,11 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
             })}
           </div>
         </div>
+
+        <Link href={`/cursos/${selectedCourse}`} onClick={onClose} className={styles.coursePageLink}>
+          <span>Ver a página de {COURSE_SHORT_NAMES[selectedCourse]}</span>
+          <ArrowRight size={14} aria-hidden="true" />
+        </Link>
 
         {/* Escolha do Ano */}
         <div className={styles.section}>

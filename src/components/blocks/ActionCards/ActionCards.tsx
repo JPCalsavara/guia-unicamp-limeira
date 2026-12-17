@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ArrowRight, ExternalLink } from 'lucide-react';
 import { resolveIcon } from '@/content/icons';
 import type { ActionCardsBlock } from '@/content/schema';
 import { linkProps } from '@/components/blocks/linkProps';
@@ -21,7 +21,12 @@ export function ActionCards({ items }: Omit<ActionCardsBlock, 'type'>) {
             <a {...linkProps(item.action)} className={styles.libraryActionBtn}>
               {Icon ? <Icon size={14} aria-hidden="true" /> : null}
               <span>{item.action.label}</span>
-              <ExternalLink size={14} aria-hidden="true" />
+              {/* Rotas do proprio portal indicam navegacao interna */}
+              {item.action.href.startsWith('/') ? (
+                <ArrowRight size={14} aria-hidden="true" />
+              ) : (
+                <ExternalLink size={14} aria-hidden="true" />
+              )}
             </a>
           </div>
         );
