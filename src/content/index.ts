@@ -6,8 +6,9 @@ import calouros from './base/pages/calouros.json';
 import carreira from './base/pages/carreira.json';
 import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
+import home from './base/pages/home.json';
 import { isIconKey } from './icons';
-import type { ContentBlock, GuidePageContent } from './schema';
+import type { ContentBlock, GuidePageContent, HomePageContent } from './schema';
 
 export type GuidePageSlug = 'academico' | 'calouros' | 'carreira' | 'campus' | 'estudos-ia';
 
@@ -137,3 +138,14 @@ export function getGuidePage(slug: GuidePageSlug): GuidePageContent {
 }
 
 export const guidePageSlugs = Object.keys(guidePages) as GuidePageSlug[];
+
+const homePage = home as HomePageContent;
+collectIcons(homePage).forEach((icon) => {
+  if (!isIconKey(icon)) {
+    throw new Error(`Icone desconhecido ${icon} na pagina inicial`);
+  }
+});
+
+export function getHomePage(): HomePageContent {
+  return homePage;
+}
