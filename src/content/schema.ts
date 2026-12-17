@@ -795,3 +795,64 @@ export interface GuidePageContent {
   };
   sections: ContentSectionData[];
 }
+
+// Pagina inicial: composicao propria, com todo o texto no documento.
+export interface HomePageContent {
+  slug: 'home';
+  hero: {
+    badge: { icon: IconKey; label: string };
+    title: string;
+    description: string;
+    actions: (LinkAction & { icon: IconKey; variant: 'primary' | 'secondary' | 'tertiary' })[];
+    scroll: { label: string; ariaLabel: string };
+  };
+  campusHighlight: {
+    image: { src: string; alt: string; width: number; height: number };
+    badge: string;
+    title: string;
+    text: string;
+    link: LinkAction;
+  };
+  guide: {
+    id: string;
+    badge: { icon: IconKey; label: string };
+    title: string;
+    subtitle: string;
+    // A acao search abre a busca, status apenas informa e link navega
+    resources: {
+      icon: IconKey;
+      title: string;
+      text: string;
+      action: { kind: 'search' | 'status' | 'link'; label: string; href?: string; ariaLabel?: string };
+    }[];
+    stageFilter: {
+      title: string;
+      subtitle: string;
+      tabsAriaLabel: string;
+      topicActionLabel: string;
+      tracks: Record<
+        JourneyStageKey,
+        {
+          label: string;
+          description: string;
+          cta: LinkAction;
+          topics: { tag: string; title: string; text: string; href: string }[];
+        }
+      >;
+    };
+  };
+  manifesto: { icon: IconKey; title: string; text: string };
+  pillars: {
+    title: string;
+    subtitle: string;
+    linkLabel: string;
+    items: { id: string; icon: IconKey; badge: string; tone: 'blue' | 'emerald'; title: string; subtitle: string; description: string; href: string }[];
+  };
+  quickAccess: {
+    icon: IconKey;
+    title: string;
+    subtitle: string;
+    items: { href: string; title: string; description: string }[];
+    allLinks: LinkAction;
+  };
+}

@@ -3,7 +3,9 @@ import fs from 'fs';
 import path from 'path';
 import { describe, it, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
-import { getGuidePage, guidePageSlugs, validateGuidePage } from '../content';
+import { getGuidePage, getHomePage, guidePageSlugs, validateGuidePage } from '../content';
+import { StudentProfileProvider } from '../contexts/StudentProfileContext';
+import HomePage from '../app/page';
 import EstudosIaPage from '../app/estudos-ia/page';
 import CampusPage from '../app/campus/page';
 import CalourosPage from '../app/calouros/page';
@@ -107,6 +109,29 @@ describe.each(renderedPages)('Pagina $slug renderizada a partir do conteudo', ({
       if (section.title) {
         expect(screen.getByRole('heading', { level: 2, name: section.title })).toBeDefined();
       }
+    });
+  });
+});
+
+describe('Pagina inicial renderizada a partir do conteudo', () => {
+  it('exibe hero, pilares, trilha padrao e acessos rapidos do documento JSON', () => {
+    const content = getHomePage();
+    const { container } = render(
+      <StudentProfileProvider>
+        <HomePage />
+      </StudentProfileProvider>
+    );
+
+    expect(screen.getByRole('heading', { level: 1, name: content.hero.title })).toBeDefined();
+    expect(screen.getByRole('heading', { level: 2, name: content.guide.title })).toBeDefined();
+    content.pillars.items.forEach((pillar) => {
+      expect(screen.getByRole('heading', { level: 3, name: pillar.title })).toBeDefined();
+    });
+    content.guide.stageFilter.tracks.calouro.topics.forEach((topic) => {
+      expect(container.querySelector(`a[href="${topic.href}"]`)).not.toBeNull();
+    });
+    content.quickAccess.items.forEach((item) => {
+      expect(container.querySelector(`a[href="${item.href}"]`)).not.toBeNull();
     });
   });
 });
