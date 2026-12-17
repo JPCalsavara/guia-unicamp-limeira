@@ -1,17 +1,31 @@
 // Ponto unico de acesso ao conteudo do Guia.
 // Hoje serve o conteudo base em JSON. A personalizacao por curso entra aqui,
 // sobrepondo o conteudo do curso ao conteudo base.
+import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
 import { isIconKey } from './icons';
 import type { ContentBlock, GuidePageContent } from './schema';
 
-export type GuidePageSlug = 'estudos-ia';
+export type GuidePageSlug = 'campus' | 'estudos-ia';
 
 const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['type']>([
   'textCardGrid',
   'methodCards',
   'comparisonTable',
   'channelCards',
+  'gallery',
+  'leadText',
+  'featureCards',
+  'actionCards',
+  'infoCards',
+  'numberedList',
+  'linkCards',
+  'housingCards',
+  'callout',
+  'placeCards',
+  'listCards',
+  'noteCards',
+  'directoryCards',
   'component',
 ]);
 
@@ -52,6 +66,7 @@ export function validateGuidePage(raw: unknown): GuidePageContent {
 }
 
 const guidePages: Record<GuidePageSlug, GuidePageContent> = {
+  campus: validateGuidePage(campus),
   'estudos-ia': validateGuidePage(estudosIa),
 };
 

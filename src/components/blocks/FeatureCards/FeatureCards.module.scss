@@ -1,0 +1,105 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.libraryGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $spacing-lg;
+  margin-bottom: $spacing-2xl;
+
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.libraryCard {
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: $radius-lg;
+  padding: $spacing-xl;
+  display: flex;
+  flex-direction: column;
+  transition: transform $transition-fast, border-color $transition-fast, box-shadow $transition-fast;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-brand);
+    box-shadow: $shadow-sm;
+  }
+}
+
+.libraryCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: $spacing-md;
+}
+
+.libraryIconWrapper {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: $radius-md;
+  @include flex-center;
+
+  &.blue {
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+  }
+
+  &.green {
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+  }
+
+  &.purple {
+    background-color: color-mix(in srgb, var(--palette-purple-material) 12%, transparent);
+    color: var(--palette-purple-material);
+  }
+
+  &.amber {
+    background-color: color-mix(in srgb, var(--palette-amber-600) 12%, transparent);
+    color: var(--palette-amber-600);
+  }
+}
+
+.libraryBadge {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.25rem 0.625rem;
+  border-radius: $radius-full;
+
+  &.blue {
+    background-color: var(--color-brand-soft);
+    color: var(--color-brand);
+  }
+
+  &.green {
+    background-color: var(--color-accent-soft);
+    color: var(--color-accent);
+  }
+
+  &.purple {
+    background-color: color-mix(in srgb, var(--palette-purple-material) 12%, transparent);
+    color: var(--palette-purple-material);
+  }
+
+  &.amber {
+    background-color: color-mix(in srgb, var(--palette-amber-600) 12%, transparent);
+    color: var(--palette-amber-600);
+  }
+}
+
+.libraryCardTitle {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: $spacing-xs;
+}
+
+.libraryCardDesc {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
