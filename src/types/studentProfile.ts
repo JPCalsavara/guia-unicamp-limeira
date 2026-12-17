@@ -1,4 +1,6 @@
-export type CourseId = 'bsi' | 'tads';
+import { COURSES, getCourseYears, type CourseId } from '@/data/courses';
+
+export type { CourseId } from '@/data/courses';
 
 export type JourneyStage = 'calouro' | 'meio' | 'formando';
 
@@ -13,20 +15,17 @@ export interface StudentProfile {
   stage: JourneyStage | null;
 }
 
-export const COURSE_MAX_YEARS: Record<CourseId, number> = {
-  bsi: 4,
-  tads: 3,
-};
+export const COURSE_MAX_YEARS = Object.fromEntries(
+  COURSES.map((course) => [course.id, getCourseYears(course.id)])
+) as Record<CourseId, number>;
 
+// Primeiro ano e calouro, ultimo ano do curso e formando, o restante e meio.
+// Sem curso informado, assume a duracao de quatro anos.
 export function computeJourneyStageFromYear(year: number | null, course: CourseId | null): JourneyStage | null {
   if (!year) return null;
   if (year === 1) return 'calouro';
-  if (course === 'tads') {
-    if (year === 2) return 'meio';
-    return 'formando';
-  }
-  if (year <= 3) return 'meio';
-  return 'formando';
+  const lastYear = course ? getCourseYears(course) : 4;
+  return year >= lastYear ? 'formando' : 'meio';
 }
 
 export function computeJourneyStage(semester: number | null): JourneyStage | null {
@@ -36,17 +35,14 @@ export function computeJourneyStage(semester: number | null): JourneyStage | nul
   return 'formando';
 }
 
-export const COURSE_NAMES: Record<CourseId, string> = {
-  bsi: 'Sistemas de Informação',
-  tads: 'Analise e Desenvolvimento de Sistemas',
-};
+export const COURSE_NAMES = Object.fromEntries(
+  COURSES.map((course) => [course.id, course.name])
+) as Record<CourseId, string>;
 
-export const COURSE_SHORT_NAMES: Record<CourseId, string> = {
-  bsi: 'BSI',
-  tads: 'TADS',
-};
+export const COURSE_SHORT_NAMES = Object.fromEntries(
+  COURSES.map((course) => [course.id, course.shortName])
+) as Record<CourseId, string>;
 
-export const COURSE_MAX_SEMESTERS: Record<CourseId, number> = {
-  bsi: 8,
-  tads: 6,
-};
+export const COURSE_MAX_SEMESTERS = Object.fromEntries(
+  COURSES.map((course) => [course.id, course.durationSemesters])
+) as Record<CourseId, number>;

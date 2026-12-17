@@ -4,6 +4,9 @@ import {
   StudentPriority,
   StudentAvailability,
 } from '@/types/studentProfile';
+import { CAMPUSES, COURSES, getCourseYears } from '@/data/courses';
+
+const YEARS_IN_WORDS: Record<number, string> = { 3: 'tres', 4: 'quatro', 5: 'cinco', 6: 'seis' };
 
 export type QuizStepId = 'curso' | 'momento' | 'interesse' | 'carga';
 
@@ -50,7 +53,7 @@ export type QuizStep =
 export const quizCourseStep: QuizCourseStep = {
   id: 'curso',
   title: 'Qual e o seu curso',
-  question: 'Escolha a graduacao que voce faz na Faculdade de Tecnologia.',
+  question: 'Escolha a graduacao que voce faz em Limeira, na FT ou na FCA.',
   options: [
     {
       value: 'bsi',
@@ -62,6 +65,11 @@ export const quizCourseStep: QuizCourseStep = {
       label: 'Analise e Desenvolvimento de Sistemas',
       description: 'Tecnologo com tres anos de duracao e foco em desenvolvimento rapido.',
     },
+    ...COURSES.filter((course) => course.id !== 'bsi' && course.id !== 'tads').map((course) => ({
+      value: course.id,
+      label: course.name,
+      description: `${CAMPUSES.find((campus) => campus.id === course.campus)?.name}, ${YEARS_IN_WORDS[getCourseYears(course.id)]} anos de duracao.`,
+    })),
   ],
 };
 

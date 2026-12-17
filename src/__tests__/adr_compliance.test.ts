@@ -231,6 +231,7 @@ describe('Conformidade com ADR 0001: Ausência de Travessão, Parênteses e Emoj
       'docs/adr/0009-adocao-eslint-padronizacao-codigo.md',
       'docs/adr/0010-fluxo-de-branches-git-flow-com-integracao-em-dev-e-promocao-para-main.md',
       'docs/adr/0011-arquitetura-modular-desacoplada-e-orientada-a-dominios.md',
+      'docs/adr/0013-personalizacao-por-curso-com-cookie-e-conteudo-base.md',
       'docs/agents/dev-flow.md',
       'docs/agents/issue-tracker.md',
       'CONTEXT.md'

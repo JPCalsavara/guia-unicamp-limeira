@@ -129,6 +129,51 @@
   }
 }
 
+.campusTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.campusTab {
+  border: 1.5px solid var(--color-border);
+  background-color: var(--color-surface-raised);
+  border-radius: $radius-lg;
+  padding: 0.625rem 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+
+  &:hover {
+    border-color: var(--color-accent);
+  }
+
+  &.active {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent-soft);
+    box-shadow: 0 0 0 2px var(--color-accent);
+
+    .campusShort {
+      color: var(--color-accent);
+    }
+  }
+}
+
+.campusShort {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
+}
+
+.campusFull {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.35;
+}
+
 .courseCard {
   border: 1.5px solid var(--color-border);
   background-color: var(--color-surface-raised);
@@ -173,7 +218,8 @@
 .yearGrid,
 .semesterGrid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  // Cursos de cinco anos usam cinco colunas; os demais mantem quatro
+  grid-template-columns: repeat(var(--year-columns, 4), 1fr);
   gap: 0.5rem;
 
   @media (max-width: $breakpoint-sm) {

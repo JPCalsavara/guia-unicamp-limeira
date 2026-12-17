@@ -5,13 +5,13 @@ import { GuidePage } from '@/components/layout/GuidePage/GuidePage';
 import { ContentSection } from '@/components/layout/ContentSection/ContentSection';
 import { BlockList } from '@/components/blocks/BlockRenderer/BlockRenderer';
 import { getPageTopics } from '@/data/contentCatalog';
-import { getGuidePage } from '@/content';
+import { useGuidePage } from '@/content/useGuidePage';
 import styles from './estudos-ia.module.scss';
 
-const content = getGuidePage('estudos-ia');
 const aiTopics = getPageTopics('estudos-ia');
 
 export default function EstudosIaPage() {
+  const content = useGuidePage('estudos-ia');
   return (
     <GuidePage
       header={content.header}

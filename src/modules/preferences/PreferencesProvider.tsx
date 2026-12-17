@@ -10,6 +10,7 @@ import {
 } from '@/types/studentProfile';
 import { JourneyStage } from '@/components/JourneyFilter/JourneyFilter';
 import { STORAGE_KEYS } from './storageKeys';
+import { migrateLegacyPreferences, updatePreferencesCookie, type StoredPreferences } from './prefsCookie';
 import { applyFontSize, applyColorFilter } from './applyAttributes';
 import type { FontSizeOption, ColorFilterOption } from './types';
 
@@ -59,30 +60,21 @@ const PreferencesContext = createContext<PreferencesContextValue>({
   isJourneyInitialized: false,
 });
 
-function readStoredProfile(): StudentProfile | null {
-  try {
-    const stored = localStorage.getItem(STORAGE_KEYS.STUDENT_PROFILE);
-    if (!stored) return null;
-    const parsed = JSON.parse(stored);
-    if (parsed && (parsed.course === 'bsi' || parsed.course === 'tads')) {
-      const course = parsed.course as CourseId;
-      let year = typeof parsed.year === 'number' ? parsed.year : null;
-      let semester = typeof parsed.semester === 'number' ? parsed.semester : null;
-      if (!year && typeof semester === 'number') {
-        year = Math.min(Math.max(1, Math.ceil(semester / 2)), COURSE_MAX_YEARS[course]);
-      }
-      if (!semester && typeof year === 'number') {
-        semester = year * 2;
-      }
-      const stage = year
-        ? computeJourneyStageFromYear(year, course)
-        : computeJourneyStage(semester);
-      return { course, year, semester, stage };
-    }
-  } catch {
-    // Ignora erro de leitura do armazenamento local
+function profileFromPreferences(prefs: StoredPreferences): StudentProfile | null {
+  const { course } = prefs;
+  if (!course) return null;
+  let year = prefs.year ?? null;
+  let semester = prefs.semester ?? null;
+  if (year) {
+    year = Math.min(year, COURSE_MAX_YEARS[course]);
+  } else if (semester) {
+    year = Math.min(Math.max(1, Math.ceil(semester / 2)), COURSE_MAX_YEARS[course]);
   }
-  return null;
+  if (!semester && year) {
+    semester = year * 2;
+  }
+  const stage = year ? computeJourneyStageFromYear(year, course) : computeJourneyStage(semester);
+  return { course, year, semester, stage };
 }
 
 export function PreferencesProvider({ children }: { children: React.ReactNode }) {
@@ -96,30 +88,22 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
 
   // Leitura inicial do armazenamento e aplicacao dos atributos de dado.
   useEffect(() => {
-    // Acessibilidade
-    try {
-      const savedFont = localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FONT) as FontSizeOption | null;
-      if (savedFont) {
-        setFontSizeState(savedFont);
-        applyFontSize(savedFont);
-      }
-
-      const savedFilter = localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FILTER) as ColorFilterOption | null;
-      if (savedFilter) {
-        setColorFilterState(savedFilter);
-        applyColorFilter(savedFilter);
-      }
-
-      const savedVlibras = localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_VLIBRAS);
-      if (savedVlibras === 'true') {
-        setVlibrasActive(true);
-      }
-    } catch {
-      // Ignora erro de leitura do armazenamento local
+    // Preferencias persistidas no cookie, migrando o localStorage antigo uma vez
+    const prefs = migrateLegacyPreferences();
+    if (prefs.fontSize) {
+      setFontSizeState(prefs.fontSize);
+      applyFontSize(prefs.fontSize);
+    }
+    if (prefs.colorFilter) {
+      setColorFilterState(prefs.colorFilter);
+      applyColorFilter(prefs.colorFilter);
+    }
+    if (prefs.vlibras) {
+      setVlibrasActive(true);
     }
 
     // Perfil do estudante
-    const storedProfile = readStoredProfile();
+    const storedProfile = profileFromPreferences(prefs);
     if (storedProfile) {
       setProfileState(storedProfile);
     }
@@ -159,32 +143,20 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
 
   const setFontSize = useCallback((size: FontSizeOption) => {
     setFontSizeState(size);
-    try {
-      localStorage.setItem(STORAGE_KEYS.ACCESSIBILITY_FONT, size);
-    } catch {
-      // Ignora falha de escrita no armazenamento
-    }
+    updatePreferencesCookie({ fontSize: size });
     applyFontSize(size);
   }, []);
 
   const setColorFilter = useCallback((filter: ColorFilterOption) => {
     setColorFilterState(filter);
-    try {
-      localStorage.setItem(STORAGE_KEYS.ACCESSIBILITY_FILTER, filter);
-    } catch {
-      // Ignora falha de escrita no armazenamento
-    }
+    updatePreferencesCookie({ colorFilter: filter });
     applyColorFilter(filter);
   }, []);
 
   const toggleVlibras = useCallback(() => {
     setVlibrasActive((current) => {
       const next = !current;
-      try {
-        localStorage.setItem(STORAGE_KEYS.ACCESSIBILITY_VLIBRAS, String(next));
-      } catch {
-        // Ignora falha de escrita no armazenamento
-      }
+      updatePreferencesCookie({ vlibras: next });
       return next;
     });
   }, []);
@@ -193,11 +165,7 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     setFontSize('normal');
     setColorFilter('none');
     setVlibrasActive(false);
-    try {
-      localStorage.removeItem(STORAGE_KEYS.ACCESSIBILITY_VLIBRAS);
-    } catch {
-      // Ignora falha de remocao no armazenamento
-    }
+    updatePreferencesCookie({ vlibras: undefined });
   }, [setFontSize, setColorFilter]);
 
   const setProfile = useCallback((course: CourseId, year: number, customSemester?: number | null) => {
@@ -207,11 +175,7 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     const stage = computeJourneyStageFromYear(validYear, course);
     const updated: StudentProfile = { course, year: validYear, semester, stage };
     setProfileState(updated);
-    try {
-      localStorage.setItem(STORAGE_KEYS.STUDENT_PROFILE, JSON.stringify(updated));
-    } catch {
-      // Ignora falha de escrita no armazenamento
-    }
+    updatePreferencesCookie({ course, year: validYear, semester });
     // Deriva a fase da jornada no mesmo estado React, sem CustomEvent global.
     // Nao escreve o parametro fase na URL, mantendo o comportamento anterior.
     if (stage && VALID_JOURNEY_STAGES.includes(stage)) {
@@ -221,11 +185,7 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
 
   const clearProfile = useCallback(() => {
     setProfileState(defaultProfile);
-    try {
-      localStorage.removeItem(STORAGE_KEYS.STUDENT_PROFILE);
-    } catch {
-      // Ignora falha de remocao no armazenamento
-    }
+    updatePreferencesCookie({ course: undefined, year: undefined, semester: undefined });
   }, []);
 
   const selectJourneyStage = useCallback((newStage: JourneyStage) => {

@@ -1,5 +1,6 @@
 import React from 'react';
 import { describe, it, expect, beforeEach } from 'vitest';
+import { readPreferencesCookie } from '../modules/preferences/prefsCookie';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { StudentProfileProvider } from '../contexts/StudentProfileContext';
 import { WelcomeQuizModal } from '../components/WelcomeQuizModal/WelcomeQuizModal';
@@ -122,11 +123,10 @@ describe('Componente WelcomeQuizModal', () => {
 
     fireEvent.click(screen.getByText('Salvar e aplicar'));
 
-    const stored = JSON.parse(localStorage.getItem('ft_student_profile') || '{}');
+    const stored = readPreferencesCookie();
     expect(stored.course).toBe('bsi');
     expect(stored.year).toBe(2);
     expect(stored.semester).toBe(4);
-    expect(stored.stage).toBe('meio');
   });
 
   it('permite pular o diagnostico e fechar o modal', () => {
@@ -138,7 +138,7 @@ describe('Componente WelcomeQuizModal', () => {
 
     fireEvent.click(screen.getByText('Pular diagnostico'));
     expect(screen.queryByText('Qual e o seu curso')).toBeNull();
-    expect(localStorage.getItem('ft_student_profile')).toBeNull();
+    expect(readPreferencesCookie().course).toBeUndefined();
   });
 
   it('nao abre automaticamente quando o quiz ja foi concluido', () => {

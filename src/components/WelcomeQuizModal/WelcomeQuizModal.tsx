@@ -16,6 +16,7 @@ import {
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
 import {
   CourseId,
+  COURSE_MAX_YEARS,
   JourneyStage,
   StudentPriority,
   StudentAvailability,
@@ -169,7 +170,7 @@ export function WelcomeQuizModal() {
   const handleApply = () => {
     if (answers.course && answers.momento && answers.interesse && answers.carga) {
       const year =
-        answers.momento === 'calouro' ? 1 : answers.momento === 'meio' ? 2 : answers.course === 'tads' ? 3 : 4;
+        answers.momento === 'calouro' ? 1 : answers.momento === 'meio' ? 2 : COURSE_MAX_YEARS[answers.course];
       setProfile(answers.course, year);
       setIsOpen(false);
     }

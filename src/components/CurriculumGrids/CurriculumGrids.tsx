@@ -23,7 +23,8 @@ export function CurriculumGrids() {
   const [selectedCourse, setSelectedCourse] = useState<'bsi' | 'tads'>('bsi');
 
   useEffect(() => {
-    if (profile.course) {
+    // So BSI e TADS tem matriz cadastrada; os demais cursos mantem a grade escolhida
+    if (profile.course === 'bsi' || profile.course === 'tads') {
       setSelectedCourse(profile.course);
     }
   }, [profile.course]);
