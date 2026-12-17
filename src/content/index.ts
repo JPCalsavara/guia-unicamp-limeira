@@ -7,10 +7,18 @@ import carreira from './base/pages/carreira.json';
 import campus from './base/pages/campus.json';
 import estudosIa from './base/pages/estudos-ia.json';
 import home from './base/pages/home.json';
+import curso from './base/pages/curso.json';
+import cursos from './base/pages/cursos.json';
 import { isIconKey } from './icons';
-import type { ContentBlock, GuidePageContent, GuidePageOverride, HomePageContent } from './schema';
-import type { CourseId } from '@/data/courses';
-import { courseOverrides } from './courses';
+import type {
+  ContentBlock,
+  CoursesIndexContent,
+  GuidePageContent,
+  GuidePageOverride,
+  HomePageContent,
+} from './schema';
+import { CAMPUSES, getCourse, type CourseId } from '@/data/courses';
+import { courseOverrides, coursePages } from './courses';
 
 export type GuidePageSlug = 'academico' | 'calouros' | 'carreira' | 'campus' | 'estudos-ia';
 
@@ -181,4 +189,44 @@ collectIcons(homePage).forEach((icon) => {
 
 export function getHomePage(): HomePageContent {
   return homePage;
+}
+
+// Troca {curso}, {sigla} e {unidade} em todos os textos de um documento.
+export function fillCourseTokens<T>(value: T, course: CourseId): T {
+  const { name, shortName, campus } = getCourse(course);
+  const unit = CAMPUSES.find((item) => item.id === campus)?.name ?? '';
+  const fill = (item: unknown): unknown => {
+    if (typeof item === 'string') {
+      return item.replaceAll('{curso}', name).replaceAll('{sigla}', shortName).replaceAll('{unidade}', unit);
+    }
+    if (Array.isArray(item)) return item.map(fill);
+    if (item && typeof item === 'object') {
+      return Object.fromEntries(Object.entries(item).map(([key, child]) => [key, fill(child)]));
+    }
+    return item;
+  };
+  return fill(value) as T;
+}
+
+const baseCoursePage = validateGuidePage(curso);
+Object.values(coursePages).forEach((page) => validateGuidePage(page));
+
+// Pagina do curso em /cursos/<curso>; sem documento proprio, usa a pagina base.
+export function getCoursePage(course: CourseId): GuidePageContent {
+  return fillCourseTokens(coursePages[course] ?? baseCoursePage, course);
+}
+
+export function hasOwnCoursePage(course: CourseId): boolean {
+  return Boolean(coursePages[course]);
+}
+
+const coursesIndex = cursos as CoursesIndexContent;
+collectIcons(coursesIndex).forEach((icon) => {
+  if (!isIconKey(icon)) {
+    throw new Error(`Icone desconhecido ${icon} no indice de cursos`);
+  }
+});
+
+export function getCoursesIndex(): CoursesIndexContent {
+  return coursesIndex;
 }

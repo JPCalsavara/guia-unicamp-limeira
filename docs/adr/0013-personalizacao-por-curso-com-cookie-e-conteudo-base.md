@@ -32,6 +32,9 @@ Com a migracao das paginas para documentos JSON em `src/content/base/pages`, o c
 6. Curso em toda a telemetria:
    `trackEvent` acrescenta o curso do cookie a todo evento do Vercel Analytics e de `/api/telemetry` que nao traga o seu, alinhado a ADR 0006.
 
+7. Paginas de curso em `/cursos/<curso>`:
+   Cada curso do catalogo tem uma rota estatica gerada no build, e `/cursos` lista os cursos agrupados por campus com destaque para o curso salvo. O conteudo de cada pagina vem de `src/content/courses/<curso>/curso.json`, escolhido e auditado por uma pessoa da equipe de conteudo e registrado em `coursePages`. Curso sem documento proprio usa `src/content/base/pages/curso.json`. Os textos aceitam os marcadores `{curso}`, `{sigla}` e `{unidade}`, preenchidos a partir do catalogo.
+
 ## Consequencias
 
 Positivas:

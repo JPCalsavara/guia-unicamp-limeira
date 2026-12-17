@@ -867,3 +867,12 @@ export interface HomePageContent {
     allLinks: LinkAction;
   };
 }
+
+// Indice das paginas de curso em /cursos.
+export interface CoursesIndexContent {
+  header: PageHeaderContent;
+  selectedLabel: string;
+  openLabel: string;
+  // {campus} e trocado pelo nome da unidade
+  listAriaLabel: string;
+}
