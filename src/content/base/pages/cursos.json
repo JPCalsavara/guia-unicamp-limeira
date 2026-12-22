@@ -1,6 +1,9 @@
 {
   "header": {
-    "badge": { "icon": "graduation-cap", "label": "Cursos de Limeira" },
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "Cursos de Limeira"
+    },
     "title": "Páginas dos Cursos",
     "description": "Escolha o seu curso para ver o que vale só para ele. O campus serve apenas para organizar a lista."
   },

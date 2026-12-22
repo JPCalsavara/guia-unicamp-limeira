@@ -1,7 +1,10 @@
 {
   "slug": "calouros",
   "header": {
-    "badge": { "icon": "graduation-cap", "label": "Onboarding Oficial do Ingressante" },
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "Onboarding Oficial do Ingressante"
+    },
     "title": "Guia de Sobrevivência do Calouro na Faculdade de Tecnologia",
     "description": "Passo a passo objetivo para quem acabou de ser aprovado na FT Unicamp em Limeira. Tudo sobre matrícula, localização, aulas, bandejão, transporte, monitorias, pesquisa e bolsas."
   },
@@ -42,7 +45,11 @@
           "title": "Sistemas de Matrícula e DAC",
           "description": "Acesse o portal da DAC, sistema SIGA e Grade DAC Online no diretório de links",
           "actions": [
-            { "label": "Links de Matrícula", "href": "/links#categoria-matricula", "ariaLabel": "Ver links de matrícula e vida acadêmica" }
+            {
+              "label": "Links de Matrícula",
+              "href": "/links#categoria-matricula",
+              "ariaLabel": "Ver links de matrícula e vida acadêmica"
+            }
           ]
         }
       ]
@@ -59,12 +66,18 @@
           "id": "diferenca-ft-fca",
           "items": [
             {
-              "tag": { "label": "Campus 1", "tone": "brand" },
+              "tag": {
+                "label": "Campus 1",
+                "tone": "brand"
+              },
               "title": "Faculdade de Tecnologia FT",
               "text": "Rua Paschoal Marmo, 1888, Jardim Nova Itália. Sede de Sistemas de Informação, Análise e Desenvolvimento de Sistemas e Engenharias da FT. Aqui acontecem todas as suas aulas."
             },
             {
-              "tag": { "label": "Campus 2", "tone": "accent" },
+              "tag": {
+                "label": "Campus 2",
+                "tone": "accent"
+              },
               "title": "Faculdade de Ciências Aplicadas FCA",
               "text": "Rua Pedro Zaccaria, 1300, Jardim Santa Luíza. Abriga cursos de administração, ciências do esporte, nutrição e outras engenharias. Fica a cerca de 850 metros da FT, trajeto de 12 minutos a pé e 4 minutos de bicicleta."
             }
@@ -92,7 +105,11 @@
           "title": "Mobilidade e Transporte entre os Campi",
           "description": "Consulte os horários do circular gratuito e linhas de conexão na página de campus",
           "actions": [
-            { "label": "Transporte no Campus", "href": "/campus#circular-fretado", "ariaLabel": "Ver linhas e circulares na página de campus" },
+            {
+              "label": "Transporte no Campus",
+              "href": "/campus#circular-fretado",
+              "ariaLabel": "Ver linhas e circulares na página de campus"
+            },
             {
               "label": "Mapa Google",
               "href": "https://maps.google.com/?q=Faculdade+de+Tecnologia+Unicamp+Limeira",
@@ -114,22 +131,34 @@
           "type": "ruleCards",
           "items": [
             {
-              "tag": { "label": "Recomendado FT", "tone": "brand" },
+              "tag": {
+                "label": "Recomendado FT",
+                "tone": "brand"
+              },
               "title": "Bairros Lado FT",
               "text": "Vila Cristovam, Jardim Nova Itália, Vila Anita e Morro Azul ficam no entorno imediato da faculdade. Morar nessa região permite ir a pé para as aulas todos os dias sem depender de transporte público."
             },
             {
-              "tag": { "label": "Lado FCA", "tone": "neutral" },
+              "tag": {
+                "label": "Lado FCA",
+                "tone": "neutral"
+              },
               "title": "Bairros Lado FCA",
               "text": "Jardim Cidade Universitária I e II e Chácara Antonieta possuem prédios modernos e kitnets novas. Para chegar até a FT, é necessário utilizar o circular gratuito da Unicamp ou linhas municipais."
             },
             {
-              "tag": { "label": "Centro", "tone": "accent" },
+              "tag": {
+                "label": "Centro",
+                "tone": "accent"
+              },
               "title": "Região Central",
               "text": "Forte comércio, terminal urbano e acesso a bancos. Fica a cerca de quinze minutos de caminhada da FT subindo pela Avenida Cônego Manuel Alves."
             },
             {
-              "tag": { "label": "Repúblicas", "tone": "neutral" },
+              "tag": {
+                "label": "Repúblicas",
+                "tone": "neutral"
+              },
               "title": "Repúblicas e Pensionatos",
               "text": "Opção econômica e ideal para convivência e troca de experiências com veteranos. As despesas de aluguel, energia e internet são compartilhadas entre os moradores."
             }
@@ -222,8 +251,16 @@
           "title": "Mapa Completo de Moradia e Bolsas Sociais",
           "description": "Veja o mapa de condomínios no Campus ou confira as bolsas de permanência",
           "actions": [
-            { "label": "Mapa de Moradia no Campus", "href": "/campus#moradia-convivencia", "ariaLabel": "Ver mapa territorial e condomínios na página campus" },
-            { "label": "Bolsas Sociais DEAPE", "href": "/calouros#bolsas-sociais-deape", "ariaLabel": "Ver informações de bolsas sociais da DEAPE" }
+            {
+              "label": "Mapa de Moradia no Campus",
+              "href": "/campus#moradia-convivencia",
+              "ariaLabel": "Ver mapa territorial e condomínios na página campus"
+            },
+            {
+              "label": "Bolsas Sociais DEAPE",
+              "href": "/calouros#bolsas-sociais-deape",
+              "ariaLabel": "Ver informações de bolsas sociais da DEAPE"
+            }
           ]
         },
         {
@@ -268,7 +305,11 @@
           "title": "Entidades Estudantis da Faculdade",
           "description": "Conheça o Centro Acadêmico, a Atlética e as ligas ativas no diretório de entidades",
           "actions": [
-            { "label": "Conhecer Entidades", "href": "/campus#entidades-estudantis", "ariaLabel": "Acessar diretório de organizações na página de campus" }
+            {
+              "label": "Conhecer Entidades",
+              "href": "/campus#entidades-estudantis",
+              "ariaLabel": "Acessar diretório de organizações na página de campus"
+            }
           ]
         }
       ]
@@ -285,23 +326,35 @@
           "id": "laboratorios-tic",
           "items": [
             {
-              "tag": { "label": "PAs", "tone": "brand" },
+              "tag": {
+                "label": "PAs",
+                "tone": "brand"
+              },
               "title": "Prédios Anfiteatros",
               "text": "Espaços maiores em formato de auditório, identificados de PA01 em diante. Destinados a turmas numerosas, aulas inaugurais, palestras magnas e matérias de grande contingente."
             },
             {
-              "tag": { "label": "SAs", "tone": "accent" },
+              "tag": {
+                "label": "SAs",
+                "tone": "accent"
+              },
               "title": "Salas Menores de Aula Teórica",
               "text": "Salas de aula convencionais menores, identificadas como SA01 em diante. Nelas ocorrem as aulas teóricas de turmas regulares de cálculo, física, álgebra e disciplinas específicas."
             },
             {
-              "tag": { "label": "LPs", "tone": "neutral" },
+              "tag": {
+                "label": "LPs",
+                "tone": "neutral"
+              },
               "title": "Laboratórios de Programação",
               "text": "Salas de informática gerenciadas pela TIC, identificadas como LP01 em diante. Equipadas com computadores individuais para aulas práticas de algoritmos, desenvolvimento e bancos de dados."
             },
             {
               "id": "consulta-salas-online",
-              "tag": { "label": "Online", "tone": "neutral" },
+              "tag": {
+                "label": "Online",
+                "tone": "neutral"
+              },
               "title": "Consulta de Salas em Tempo Real",
               "text": "A FT mantém um sistema web na intranet onde você pesquisa o código da sua matéria ou horário e vê exatamente em qual PA, SA ou LP sua aula foi alocada no dia."
             }
@@ -325,7 +378,11 @@
               "external": true,
               "ariaLabel": "Consultar alocação de salas da FT em nova janela"
             },
-            { "label": "Links de Aulas e TIC", "href": "/links#categoria-aulas", "ariaLabel": "Ver recursos e links de aulas e informática" }
+            {
+              "label": "Links de Aulas e TIC",
+              "href": "/links#categoria-aulas",
+              "ariaLabel": "Ver recursos e links de aulas e informática"
+            }
           ]
         }
       ]
@@ -405,7 +462,11 @@
               "external": true,
               "ariaLabel": "Abrir Google AI Studio em nova janela"
             },
-            { "label": "Ver no Guia de IA", "href": "/estudos-ia#prompts-estruturados", "ariaLabel": "Ver prompt detalhado no Guia de Estudos com IA" }
+            {
+              "label": "Ver no Guia de IA",
+              "href": "/estudos-ia#prompts-estruturados",
+              "ariaLabel": "Ver prompt detalhado no Guia de Estudos com IA"
+            }
           ]
         },
         {
@@ -413,8 +474,16 @@
           "title": "Acessar Plataformas e Guia de Estudos com IA",
           "description": "Abra o Moodle, Classroom ou aprenda a usar inteligência artificial com nosso guia",
           "actions": [
-            { "label": "Moodle e Classroom", "href": "/links#categoria-aulas", "ariaLabel": "Ver links oficiais de Moodle e Google Classroom" },
-            { "label": "Guia de Estudos com IA", "href": "/estudos-ia#notebooklm-cerebro", "ariaLabel": "Aprender sobre o uso de IA com NotebookLM" }
+            {
+              "label": "Moodle e Classroom",
+              "href": "/links#categoria-aulas",
+              "ariaLabel": "Ver links oficiais de Moodle e Google Classroom"
+            },
+            {
+              "label": "Guia de Estudos com IA",
+              "href": "/estudos-ia#notebooklm-cerebro",
+              "ariaLabel": "Aprender sobre o uso de IA com NotebookLM"
+            }
           ]
         }
       ]
@@ -460,7 +529,11 @@
               "external": true,
               "ariaLabel": "Acessar tutorial da carteirinha digital do Cotil em nova janela"
             },
-            { "label": "Links de Alimentação", "href": "/links#categoria-alimentacao", "ariaLabel": "Ver links de recarga e cardápio do RU" }
+            {
+              "label": "Links de Alimentação",
+              "href": "/links#categoria-alimentacao",
+              "ariaLabel": "Ver links de recarga e cardápio do RU"
+            }
           ]
         }
       ]
@@ -514,8 +587,16 @@
           "title": "Tabelas e Agendamento do Transporte",
           "description": "Consulte os horários do circular, faça reservas da Linha 84 e solicite o passe escolar",
           "actions": [
-            { "label": "Rotas no Campus", "href": "/campus#circular-fretado", "ariaLabel": "Ver rotas de transporte no campus" },
-            { "label": "Links de Transporte", "href": "/links#categoria-transporte", "ariaLabel": "Ver links de reserva e horários de transporte" }
+            {
+              "label": "Rotas no Campus",
+              "href": "/campus#circular-fretado",
+              "ariaLabel": "Ver rotas de transporte no campus"
+            },
+            {
+              "label": "Links de Transporte",
+              "href": "/links#categoria-transporte",
+              "ariaLabel": "Ver links de reserva e horários de transporte"
+            }
           ]
         }
       ]
@@ -562,8 +643,16 @@
           "title": "Regras de Monitoria e Modelo de Contato Formal",
           "description": "Veja a tabela de comparação do PAD e use o modelo de e-mail pronto para professores",
           "actions": [
-            { "label": "Guia de Monitoria PAD", "href": "/academico#monitoria-pad", "ariaLabel": "Acessar regras completas de monitoria na página acadêmico" },
-            { "label": "Links de Apoio e PMU", "href": "/links#categoria-permanencia", "ariaLabel": "Ver links do PMU e DEAPE" }
+            {
+              "label": "Guia de Monitoria PAD",
+              "href": "/academico#monitoria-pad",
+              "ariaLabel": "Acessar regras completas de monitoria na página acadêmico"
+            },
+            {
+              "label": "Links de Apoio e PMU",
+              "href": "/links#categoria-permanencia",
+              "ariaLabel": "Ver links do PMU e DEAPE"
+            }
           ]
         }
       ]
@@ -700,7 +789,11 @@
           "title": "Ativar Benefícios de Tecnologia",
           "description": "Conheça a trilha da AWS no módulo de carreira e ative suas credenciais gratuitas",
           "actions": [
-            { "label": "Trilha AWS na Carreira", "href": "/carreira#computacao-nuvem", "ariaLabel": "Ver detalhes dos benefícios AWS no módulo de carreira" },
+            {
+              "label": "Trilha AWS na Carreira",
+              "href": "/carreira#computacao-nuvem",
+              "ariaLabel": "Ver detalhes dos benefícios AWS no módulo de carreira"
+            },
             {
               "label": "Ativar AWS Builder",
               "href": "https://bit.ly/4w1pxMi",
@@ -717,7 +810,12 @@
       "icon": "store",
       "title": "Parceiros Locais de Limeira para Calouros",
       "subtitle": "Restaurantes, imobiliarias e pensionatos do entorno da FT com condicoes para estudantes. Consulte sempre precos e detalhes na fonte oficial de cada parceiro",
-      "blocks": [{ "type": "component", "name": "PartnerShowcase" }]
+      "blocks": [
+        {
+          "type": "component",
+          "name": "PartnerShowcase"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,10 @@
 {
   "slug": "campus",
   "header": {
-    "badge": { "icon": "map-pin", "label": "Campus, Infraestrutura e Comunidade" },
+    "badge": {
+      "icon": "map-pin",
+      "label": "Campus, Infraestrutura e Comunidade"
+    },
     "title": "Vida no Campus de Limeira, Gestão de Salas e Organizações Estudantis",
     "description": "Guia prático de reservas de salas, serviços de TI, alimentação, transporte intercampi, entidades estudantis e moradia universitária em Limeira."
   },
@@ -142,17 +145,29 @@
             {
               "title": "Acesso aos Laboratórios da TIC",
               "text": "Login nos computadores físicos com usuário do RA e senha cadastrada na coordenadoria de TIC, distinta da senha central da DAC.",
-              "link": { "label": "Portal da Coordenadoria de TIC", "href": "https://www.ft.unicamp.br", "external": true }
+              "link": {
+                "label": "Portal da Coordenadoria de TIC",
+                "href": "https://www.ft.unicamp.br",
+                "external": true
+              }
             },
             {
               "title": "Rede Sem Fio Eduroam",
               "text": "Rede sem fio acadêmica presente em todos os blocos. Conexão com email institucional completo e senha central Unicamp via instalador oficial do CCUEC.",
-              "link": { "label": "Instalador Eduroam CCUEC", "href": "https://www.ccuec.unicamp.br/ccuec/servicos/eduroam", "external": true }
+              "link": {
+                "label": "Instalador Eduroam CCUEC",
+                "href": "https://www.ccuec.unicamp.br/ccuec/servicos/eduroam",
+                "external": true
+              }
             },
             {
               "title": "Moodle e Intranet",
               "text": "Ambientes virtuais para envio de tarefas práticas, consulta de notas parciais e comunicados docentes com autenticação central Unicamp.",
-              "link": { "label": "Acessar Moodle Unicamp", "href": "https://moodle.unicamp.br", "external": true }
+              "link": {
+                "label": "Acessar Moodle Unicamp",
+                "href": "https://moodle.unicamp.br",
+                "external": true
+              }
             }
           ]
         }
@@ -169,40 +184,83 @@
           "type": "infoCards",
           "items": [
             {
-              "badge": { "label": "Requer Rede Wi-Fi da FT", "tone": "danger" },
+              "badge": {
+                "label": "Requer Rede Wi-Fi da FT",
+                "tone": "danger"
+              },
               "title": "Como Funciona o WifiPrint",
               "text": "Serviço de envio de arquivos para impressão diretamente do seu aparelho conectado à rede local.",
               "steps": [
-                { "label": "Conexão:", "text": "Conecte-se à rede Wifi_FT ou Eduroam no campus da FT." },
-                { "label": "Acesso:", "text": "Leia o QR Code no totem das impressoras ou abra a URL oficial do WifiPrint." },
-                { "label": "Envio:", "text": "Faça upload do arquivo em PDF ou texto e defina o número de cópias." },
-                { "label": "Padrão:", "text": "Impressões realizadas exclusivamente em preto e branco." }
+                {
+                  "label": "Conexão:",
+                  "text": "Conecte-se à rede Wifi_FT ou Eduroam no campus da FT."
+                },
+                {
+                  "label": "Acesso:",
+                  "text": "Leia o QR Code no totem das impressoras ou abra a URL oficial do WifiPrint."
+                },
+                {
+                  "label": "Envio:",
+                  "text": "Faça upload do arquivo em PDF ou texto e defina o número de cópias."
+                },
+                {
+                  "label": "Padrão:",
+                  "text": "Impressões realizadas exclusivamente em preto e branco."
+                }
               ],
               "actions": [
-                { "label": "Acessar WifiPrint FT", "href": "https://ibquota.ft.unicamp.br/wifiprint/", "external": true, "icon": "wifi" }
+                {
+                  "label": "Acessar WifiPrint FT",
+                  "href": "https://ibquota.ft.unicamp.br/wifiprint/",
+                  "external": true,
+                  "icon": "wifi"
+                }
               ],
               "related": [
                 {
                   "title": "Portinari Imóveis",
                   "description": "Apoio em locação imobiliária com portfólio em Limeira",
-                  "action": { "label": "Acessar portal", "href": "https://www.portinarimoveis.com.br/", "external": true }
+                  "action": {
+                    "label": "Acessar portal",
+                    "href": "https://www.portinarimoveis.com.br/",
+                    "external": true
+                  }
                 },
                 {
                   "title": "Sassi Imóveis",
                   "description": "Locação tradicional com atendimento estudantil",
-                  "action": { "label": "Acessar portal", "href": "https://www.sassiimoveis.com.br/", "external": true }
+                  "action": {
+                    "label": "Acessar portal",
+                    "href": "https://www.sassiimoveis.com.br/",
+                    "external": true
+                  }
                 }
               ]
             },
             {
-              "badge": { "label": "Renovação Mensal", "tone": "accent" },
+              "badge": {
+                "label": "Renovação Mensal",
+                "tone": "accent"
+              },
               "title": "Cota Mensal de Impressão",
               "text": "Cota de páginas mensais para trabalhos acadêmicos de estudantes matriculados na Faculdade de Tecnologia.",
               "steps": [
-                { "label": "Créditos Automáticos:", "text": "Cota creditada no primeiro dia do mês." },
-                { "label": "Início do Ano Letivo:", "text": "Reinício da cota para o quantitativo anual regulamentar." },
-                { "label": "Consulta de Saldo:", "text": "Saldo de páginas disponível em tempo real na Intranet FT." },
-                { "label": "Conta de Acesso:", "text": "Login com as credenciais da informática da FT." }
+                {
+                  "label": "Créditos Automáticos:",
+                  "text": "Cota creditada no primeiro dia do mês."
+                },
+                {
+                  "label": "Início do Ano Letivo:",
+                  "text": "Reinício da cota para o quantitativo anual regulamentar."
+                },
+                {
+                  "label": "Consulta de Saldo:",
+                  "text": "Saldo de páginas disponível em tempo real na Intranet FT."
+                },
+                {
+                  "label": "Conta de Acesso:",
+                  "text": "Login com as credenciais da informática da FT."
+                }
               ],
               "actions": [
                 {
@@ -221,17 +279,37 @@
               ]
             },
             {
-              "badge": { "label": "DTIC e Espaços", "tone": "brand" },
+              "badge": {
+                "label": "DTIC e Espaços",
+                "tone": "brand"
+              },
               "title": "Locais e Portal da Informática",
               "text": "Impressoras alocadas nos laboratórios LP01, LP02, LP03, LP09 e LP10 para aulas práticas e estudo livre.",
               "steps": [
-                { "label": "Laboratórios:", "text": "Ambientes equipados com computadores para aulas e estudo." },
-                { "label": "Alocação de Salas:", "text": "Portal com consulta de horários e ocupação de anfiteatros." },
-                { "label": "Suporte:", "text": "Orientações sobre o fretado intercampi, senhas e softwares." }
+                {
+                  "label": "Laboratórios:",
+                  "text": "Ambientes equipados com computadores para aulas e estudo."
+                },
+                {
+                  "label": "Alocação de Salas:",
+                  "text": "Portal com consulta de horários e ocupação de anfiteatros."
+                },
+                {
+                  "label": "Suporte:",
+                  "text": "Orientações sobre o fretado intercampi, senhas e softwares."
+                }
               ],
               "actions": [
-                { "label": "Portal DTIC Informática", "href": "https://wordpress.ft.unicamp.br/informatica/", "external": true },
-                { "label": "Alocação de Salas", "href": "https://sistemas.ft.unicamp.br/salas", "external": true }
+                {
+                  "label": "Portal DTIC Informática",
+                  "href": "https://wordpress.ft.unicamp.br/informatica/",
+                  "external": true
+                },
+                {
+                  "label": "Alocação de Salas",
+                  "href": "https://sistemas.ft.unicamp.br/salas",
+                  "external": true
+                }
               ]
             }
           ]
@@ -251,7 +329,11 @@
             {
               "title": "Consulta em Tempo Real",
               "text": "Quadro de ocupação de salas e anfiteatros disponível em tempo real. Salas livres na grade podem ser ocupadas por grupos de estudantes para estudo silencioso.",
-              "link": { "label": "Acessar Quadro de Salas", "href": "https://sistemas.ft.unicamp.br/salas", "external": true }
+              "link": {
+                "label": "Acessar Quadro de Salas",
+                "href": "https://sistemas.ft.unicamp.br/salas",
+                "external": true
+              }
             },
             {
               "title": "Reserva Formal de Espaço",
@@ -355,7 +437,12 @@
       "icon": "users-round",
       "title": "Diretório de Entidades e Organizações Estudantis",
       "subtitle": "Conheça as empresas juniores, centro acadêmico, atlética, ligas e projetos de extensão",
-      "blocks": [{ "type": "component", "name": "OrganizationDirectory" }]
+      "blocks": [
+        {
+          "type": "component",
+          "name": "OrganizationDirectory"
+        }
+      ]
     },
     {
       "id": "parceiros-locais",
@@ -363,7 +450,12 @@
       "icon": "store",
       "title": "Vitrine de Parceiros Locais de Limeira",
       "subtitle": "Restaurantes, imobiliarias e pensionatos do entorno do campus com condicoes para estudantes da FT. Consulte precos e detalhes sempre na fonte oficial de cada parceiro",
-      "blocks": [{ "type": "component", "name": "PartnerShowcase" }]
+      "blocks": [
+        {
+          "type": "component",
+          "name": "PartnerShowcase"
+        }
+      ]
     },
     {
       "id": "vida-festas",
@@ -376,7 +468,10 @@
           "type": "infoCards",
           "items": [
             {
-              "badge": { "label": "Canal Oficial", "tone": "danger" },
+              "badge": {
+                "label": "Canal Oficial",
+                "tone": "danger"
+              },
               "title": "Perfil Rolimeira",
               "text": "Principal canal de cobertura, avisos de lotes e divulgação das festas e calouradas dos campi de Limeira.",
               "actions": [
@@ -390,22 +485,43 @@
               ]
             },
             {
-              "badge": { "label": "Terças e Quintas", "tone": "accent" },
+              "badge": {
+                "label": "Terças e Quintas",
+                "tone": "accent"
+              },
               "title": "Dias e Espaços Frequentes",
               "text": "As festas acontecem tradicionalmente às terças e quintas-feiras nos principais espaços da cidade.",
               "steps": [
-                { "label": "Nova República:", "text": "Espaço tradicional de eventos com acesso facilitado para os estudantes." },
-                { "label": "Mirage Eventos:", "text": "Casa ampla muito utilizada para grandes integrações e festas temáticas." }
+                {
+                  "label": "Nova República:",
+                  "text": "Espaço tradicional de eventos com acesso facilitado para os estudantes."
+                },
+                {
+                  "label": "Mirage Eventos:",
+                  "text": "Casa ampla muito utilizada para grandes integrações e festas temáticas."
+                }
               ]
             },
             {
-              "badge": { "label": "Segurança e Rotina", "tone": "brand" },
+              "badge": {
+                "label": "Segurança e Rotina",
+                "tone": "brand"
+              },
               "title": "Logística e Volta Segura",
               "text": "Recomendações para aproveitar a integração universitária com tranquilidade:",
               "steps": [
-                { "label": "Transporte e Carona:", "text": "Combine corridas por aplicativo em grupo ou caronas de confiança com motorista da rodada." },
-                { "label": "Hidratação e Pertences:", "text": "Alterne bebidas com água e mantenha documentos e celular em bolsos seguros." },
-                { "label": "Rotina de Aulas:", "text": "Planeje o retorno para não comprometer aulas, provas ou estágios no dia seguinte." }
+                {
+                  "label": "Transporte e Carona:",
+                  "text": "Combine corridas por aplicativo em grupo ou caronas de confiança com motorista da rodada."
+                },
+                {
+                  "label": "Hidratação e Pertences:",
+                  "text": "Alterne bebidas com água e mantenha documentos e celular em bolsos seguros."
+                },
+                {
+                  "label": "Rotina de Aulas:",
+                  "text": "Planeje o retorno para não comprometer aulas, provas ou estágios no dia seguinte."
+                }
               ]
             }
           ]
@@ -415,7 +531,12 @@
     {
       "id": "moradia-mapa",
       "frame": "none",
-      "blocks": [{ "type": "component", "name": "MapMoradia" }]
+      "blocks": [
+        {
+          "type": "component",
+          "name": "MapMoradia"
+        }
+      ]
     },
     {
       "id": "moradia-modalidades",
@@ -428,43 +549,115 @@
           "type": "housingCards",
           "items": [
             {
-              "badge": { "label": "República Estudantil", "tone": "indigo" },
+              "badge": {
+                "label": "República Estudantil",
+                "tone": "indigo"
+              },
               "title": "República Tradicional",
-              "price": { "value": "R$ 450 a R$ 750", "note": "por mês com contas inclusas" },
+              "price": {
+                "value": "R$ 450 a R$ 750",
+                "note": "por mês com contas inclusas"
+              },
               "points": [
-                { "kind": "location", "label": "Localização Típica", "text": "Jardim Nova Itália, Vila Cristovam, Jardim Morro Azul e proximidades do Morar Mais." },
-                { "kind": "pros", "label": "Vantagens", "text": "Menor custo mensal, forte integração social, rede de apoio acadêmico com veteranos e rateio de despesas. Possibilidade de se tornar agregado da casa para participar das atividades e confraternizações sem morar nela." },
-                { "kind": "cons", "label": "Pontos de Atenção", "text": "Rotinas e horários variados entre os moradores, menor privacidade e necessidade de assembleias para gestão da casa." }
+                {
+                  "kind": "location",
+                  "label": "Localização Típica",
+                  "text": "Jardim Nova Itália, Vila Cristovam, Jardim Morro Azul e proximidades do Morar Mais."
+                },
+                {
+                  "kind": "pros",
+                  "label": "Vantagens",
+                  "text": "Menor custo mensal, forte integração social, rede de apoio acadêmico com veteranos e rateio de despesas. Possibilidade de se tornar agregado da casa para participar das atividades e confraternizações sem morar nela."
+                },
+                {
+                  "kind": "cons",
+                  "label": "Pontos de Atenção",
+                  "text": "Rotinas e horários variados entre os moradores, menor privacidade e necessidade de assembleias para gestão da casa."
+                }
               ]
             },
             {
-              "badge": { "label": "Pensionato e Alojamento", "tone": "amber" },
+              "badge": {
+                "label": "Pensionato e Alojamento",
+                "tone": "amber"
+              },
               "title": "Pensionato Universitário",
-              "price": { "value": "R$ 400 a R$ 700", "note": "por mês em quarto individual ou dividido" },
+              "price": {
+                "value": "R$ 400 a R$ 700",
+                "note": "por mês em quarto individual ou dividido"
+              },
               "points": [
-                { "kind": "location", "label": "Localização Típica", "text": "Concentração no Jardim Morro Azul, próximo à Escola Municipal Aldo José Kuhl, com opções no Jardim Paulista e Fátima." },
-                { "kind": "pros", "label": "Vantagens", "text": "Porta de entrada mais econômica para a maior parte dos estudantes, com mobília inclusa. Muitos moradores viram agregados de repúblicas para aliar economia com vida social." },
-                { "kind": "cons", "label": "Pontos de Atenção", "text": "Falta de escolha dos colegas de quarto ou áreas comuns, com regras estritas de visitas e horários de silêncio." }
+                {
+                  "kind": "location",
+                  "label": "Localização Típica",
+                  "text": "Concentração no Jardim Morro Azul, próximo à Escola Municipal Aldo José Kuhl, com opções no Jardim Paulista e Fátima."
+                },
+                {
+                  "kind": "pros",
+                  "label": "Vantagens",
+                  "text": "Porta de entrada mais econômica para a maior parte dos estudantes, com mobília inclusa. Muitos moradores viram agregados de repúblicas para aliar economia com vida social."
+                },
+                {
+                  "kind": "cons",
+                  "label": "Pontos de Atenção",
+                  "text": "Falta de escolha dos colegas de quarto ou áreas comuns, com regras estritas de visitas e horários de silêncio."
+                }
               ]
             },
             {
-              "badge": { "label": "Kitnet ou Studio", "tone": "brand" },
+              "badge": {
+                "label": "Kitnet ou Studio",
+                "tone": "brand"
+              },
               "title": "Kitnet Individual",
-              "price": { "value": "R$ 800 a R$ 2.000", "note": "por mês conforme mobília e conservação" },
+              "price": {
+                "value": "R$ 800 a R$ 2.000",
+                "note": "por mês conforme mobília e conservação"
+              },
               "points": [
-                { "kind": "location", "label": "Localização Típica", "text": "Concentradas no lado da FCA, nos bairros Jardim Cidade Universitária I e II e Chácara Antonieta." },
-                { "kind": "pros", "label": "Vantagens", "text": "Privacidade total, silêncio para dedicação aos estudos e liberdade completa de rotina pessoal. Opção mais comum para quem tem maior orçamento financeiro." },
-                { "kind": "cons", "label": "Pontos de Atenção", "text": "Custo mais elevado, contas pagas integralmente à parte e necessidade de circular ou bicicleta para ir até a FT." }
+                {
+                  "kind": "location",
+                  "label": "Localização Típica",
+                  "text": "Concentradas no lado da FCA, nos bairros Jardim Cidade Universitária I e II e Chácara Antonieta."
+                },
+                {
+                  "kind": "pros",
+                  "label": "Vantagens",
+                  "text": "Privacidade total, silêncio para dedicação aos estudos e liberdade completa de rotina pessoal. Opção mais comum para quem tem maior orçamento financeiro."
+                },
+                {
+                  "kind": "cons",
+                  "label": "Pontos de Atenção",
+                  "text": "Custo mais elevado, contas pagas integralmente à parte e necessidade de circular ou bicicleta para ir até a FT."
+                }
               ]
             },
             {
-              "badge": { "label": "Apartamento em Grupo", "tone": "accent" },
+              "badge": {
+                "label": "Apartamento em Grupo",
+                "tone": "accent"
+              },
               "title": "Locação Compartilhada",
-              "price": { "value": "R$ 500 a R$ 900", "note": "por pessoa dividindo entre dois a quatro colegas" },
+              "price": {
+                "value": "R$ 500 a R$ 900",
+                "note": "por pessoa dividindo entre dois a quatro colegas"
+              },
               "points": [
-                { "kind": "location", "label": "Localização Típica", "text": "Condomínios como Morar Mais, Edifício Bahamas na José Paolillo e Residencial Azaleias na Ciro Scartezini." },
-                { "kind": "pros", "label": "Vantagens", "text": "Escolha direta dos colegas de quarto, ambiente de estudos alinhado e infraestrutura com portaria e segurança." },
-                { "kind": "cons", "label": "Pontos de Atenção", "text": "Custo elevado e responsabilidade solidária. Vale mais a pena morar sozinho no início em vez de dividir direto com desconhecidos, esperando conhecer melhor os colegas de curso." }
+                {
+                  "kind": "location",
+                  "label": "Localização Típica",
+                  "text": "Condomínios como Morar Mais, Edifício Bahamas na José Paolillo e Residencial Azaleias na Ciro Scartezini."
+                },
+                {
+                  "kind": "pros",
+                  "label": "Vantagens",
+                  "text": "Escolha direta dos colegas de quarto, ambiente de estudos alinhado e infraestrutura com portaria e segurança."
+                },
+                {
+                  "kind": "cons",
+                  "label": "Pontos de Atenção",
+                  "text": "Custo elevado e responsabilidade solidária. Vale mais a pena morar sozinho no início em vez de dividir direto com desconhecidos, esperando conhecer melhor os colegas de curso."
+                }
               ]
             }
           ]
@@ -474,10 +667,22 @@
           "tone": "accent",
           "title": "Estratégia Real de Moradia: Pensionatos, Agregados de República e Morar Sozinho",
           "items": [
-            { "label": "Pensionato como Porta de Entrada:", "text": "A maior parte dos calouros começa em pensionatos pelo preço mais baixo da cidade e facilidade de entrada sem fiador tradicional." },
-            { "label": "Ser Agregado de República:", "text": "Você não precisa residir na casa física para vivenciar a comunidade universitária. Virar agregado permite frequentar eventos e ter apoio de veteranos mantendo a privacidade do seu próprio quarto." },
-            { "label": "Kitnets para Maior Orçamento:", "text": "Estudantes com maior poder aquisitivo costumam ir direto para kitnets e studios no lado FCA em busca de autonomia total." },
-            { "label": "Morar Sozinho Primeiro:", "text": "Vale a pena morar sozinho ou em acomodação individual nos primeiros meses em vez de assinar contrato com pessoas desconhecidas. O ideal é esperar conviver com a turma durante o primeiro ano para formar grupos com afinidade real de estudo e convivência." }
+            {
+              "label": "Pensionato como Porta de Entrada:",
+              "text": "A maior parte dos calouros começa em pensionatos pelo preço mais baixo da cidade e facilidade de entrada sem fiador tradicional."
+            },
+            {
+              "label": "Ser Agregado de República:",
+              "text": "Você não precisa residir na casa física para vivenciar a comunidade universitária. Virar agregado permite frequentar eventos e ter apoio de veteranos mantendo a privacidade do seu próprio quarto."
+            },
+            {
+              "label": "Kitnets para Maior Orçamento:",
+              "text": "Estudantes com maior poder aquisitivo costumam ir direto para kitnets e studios no lado FCA em busca de autonomia total."
+            },
+            {
+              "label": "Morar Sozinho Primeiro:",
+              "text": "Vale a pena morar sozinho ou em acomodação individual nos primeiros meses em vez de assinar contrato com pessoas desconhecidas. O ideal é esperar conviver com a turma durante o primeiro ano para formar grupos com afinidade real de estudo e convivência."
+            }
           ]
         }
       ]
@@ -498,9 +703,21 @@
               "address": "Próximo ao anel viário e rodovia",
               "text": "Condomínio fechado com apartamentos de dois e três dormitórios, buscado por grupos que dividem aluguel entre duas a quatro pessoas.",
               "facts": [
-                { "icon": "dollar-sign", "label": "Valores:", "text": "1.500 a 2.500 reais de custo total mensal" },
-                { "icon": "check", "label": "Prós:", "text": "Infraestrutura com piscina, academia, quadras e portaria com segurança 24 horas." },
-                { "icon": "bus", "label": "Logística:", "text": "Afastado do centro. Requer condução própria, carro por aplicativo compartilhado ou circular para aulas e bandeco." }
+                {
+                  "icon": "dollar-sign",
+                  "label": "Valores:",
+                  "text": "1.500 a 2.500 reais de custo total mensal"
+                },
+                {
+                  "icon": "check",
+                  "label": "Prós:",
+                  "text": "Infraestrutura com piscina, academia, quadras e portaria com segurança 24 horas."
+                },
+                {
+                  "icon": "bus",
+                  "label": "Logística:",
+                  "text": "Afastado do centro. Requer condução própria, carro por aplicativo compartilhado ou circular para aulas e bandeco."
+                }
               ]
             },
             {
@@ -509,9 +726,21 @@
               "address": "Edifício Bahamas e torres vizinhas",
               "text": "Prédios residenciais de uma e duas torres no corredor de acesso direto ao campus da FCA.",
               "facts": [
-                { "icon": "dollar-sign", "label": "Valores:", "text": "Médios e compatíveis com locação estudantil" },
-                { "icon": "check", "label": "Prós:", "text": "Acesso a pé ao RU da FCA e ponto de ônibus com circular gratuito para a FT." },
-                { "icon": "bus", "label": "Logística:", "text": "Ideal para economizar com refeições no RU da FCA e subir para a FT via circular gratuito." }
+                {
+                  "icon": "dollar-sign",
+                  "label": "Valores:",
+                  "text": "Médios e compatíveis com locação estudantil"
+                },
+                {
+                  "icon": "check",
+                  "label": "Prós:",
+                  "text": "Acesso a pé ao RU da FCA e ponto de ônibus com circular gratuito para a FT."
+                },
+                {
+                  "icon": "bus",
+                  "label": "Logística:",
+                  "text": "Ideal para economizar com refeições no RU da FCA e subir para a FT via circular gratuito."
+                }
               ]
             },
             {
@@ -520,9 +749,21 @@
               "address": "Rua Doutor Ciro Scartezini, Vila Cristovam",
               "text": "Prédio residencial a poucos passos da portaria principal da FT, ideal para quartos individuais ou apartamentos em grupo.",
               "facts": [
-                { "icon": "dollar-sign", "label": "Valores:", "text": "Quarto individual ou apartamento em grupo" },
-                { "icon": "check", "label": "Prós:", "text": "Elimina gastos com transporte e tempo de trânsito, permitindo ir a pé para aulas, laboratórios e biblioteca." },
-                { "icon": "bus", "label": "Logística:", "text": "Proximidade total com as instalações da FT e com o bandeco local nos dias úteis." }
+                {
+                  "icon": "dollar-sign",
+                  "label": "Valores:",
+                  "text": "Quarto individual ou apartamento em grupo"
+                },
+                {
+                  "icon": "check",
+                  "label": "Prós:",
+                  "text": "Elimina gastos com transporte e tempo de trânsito, permitindo ir a pé para aulas, laboratórios e biblioteca."
+                },
+                {
+                  "icon": "bus",
+                  "label": "Logística:",
+                  "text": "Proximidade total com as instalações da FT e com o bandeco local nos dias úteis."
+                }
               ]
             }
           ]
@@ -671,9 +912,18 @@
           "tone": "brand",
           "title": "Orientações para Contratos e Mobília",
           "items": [
-            { "label": "Garantia Locatícia:", "text": "Consulte se a imobiliária aceita cartão de crédito ou seguro fiança caso não possua fiador com imóvel quitado no estado de São Paulo." },
-            { "label": "Vistoria Inicial:", "text": "Fotografe e filme todos os cômodos, pintura, tomadas e torneiras na entrega das chaves para anexar formalmente ao laudo." },
-            { "label": "Desapego de Formandos:", "text": "Participe dos grupos de repasse e desapego no fim de cada semestre para adquirir móveis e eletrodomésticos com valores simbólicos." }
+            {
+              "label": "Garantia Locatícia:",
+              "text": "Consulte se a imobiliária aceita cartão de crédito ou seguro fiança caso não possua fiador com imóvel quitado no estado de São Paulo."
+            },
+            {
+              "label": "Vistoria Inicial:",
+              "text": "Fotografe e filme todos os cômodos, pintura, tomadas e torneiras na entrega das chaves para anexar formalmente ao laudo."
+            },
+            {
+              "label": "Desapego de Formandos:",
+              "text": "Participe dos grupos de repasse e desapego no fim de cada semestre para adquirir móveis e eletrodomésticos com valores simbólicos."
+            }
           ]
         }
       ]
@@ -692,19 +942,30 @@
               "badge": "Atendimento Discente",
               "title": "Diretoria Acadêmica e Graduação FT",
               "description": "Orientações sobre matrícula, requerimentos de aproveitamento de estudos e procedimentos de formatura.",
-              "action": { "label": "Portal da Graduação", "href": "https://www.ft.unicamp.br", "external": true }
+              "action": {
+                "label": "Portal da Graduação",
+                "href": "https://www.ft.unicamp.br",
+                "external": true
+              }
             },
             {
               "badge": "Suporte Tecnológico",
               "title": "Coordenadoria de TIC da FT",
               "description": "Acesso aos laboratórios de computação, rede sem fio institucional eduroam e contas nos servidores acadêmicos.",
-              "action": { "label": "Portal de TIC", "href": "https://www.ft.unicamp.br", "external": true }
+              "action": {
+                "label": "Portal de TIC",
+                "href": "https://www.ft.unicamp.br",
+                "external": true
+              }
             },
             {
               "badge": "Canal Comunitário",
               "title": "Reporte de Inconsistências do Guia",
               "description": "Canal institucional via Google Chat pelo email j197837@dac.unicamp.br para sugestões de tópicos e correções.",
-              "action": { "label": "Enviar Mensagem", "href": "mailto:j197837@dac.unicamp.br" }
+              "action": {
+                "label": "Enviar Mensagem",
+                "href": "mailto:j197837@dac.unicamp.br"
+              }
             }
           ]
         }
