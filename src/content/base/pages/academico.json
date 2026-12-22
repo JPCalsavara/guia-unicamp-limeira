@@ -627,7 +627,7 @@
           }
         },
         {
-          "type": "dataTable",
+          "type": "table",
           "ariaLabel": "Comparativo entre monitoria PAD com bolsa e sem bolsa",
           "columns": [
             {
@@ -900,7 +900,7 @@
           }
         },
         {
-          "type": "dataTable",
+          "type": "table",
           "ariaLabel": "Quadro comparativo entre Atividades Complementares e Curricularização da Extensão",
           "columns": [
             {
@@ -1183,44 +1183,76 @@
           "title": "Matriz de Modalidades e Compatibilidade com Estágio"
         },
         {
-          "type": "matrixTable",
+          "type": "table",
           "id": "ic-modalidades",
           "columns": [
-            "Modalidade",
-            "Duração e Carga",
-            "Compatibilidade com Estágio",
-            "Requisitos e Benefícios"
+            {
+              "label": "Modalidade"
+            },
+            {
+              "label": "Duração e Carga"
+            },
+            {
+              "label": "Compatibilidade com Estágio"
+            },
+            {
+              "label": "Requisitos e Benefícios"
+            }
           ],
           "rows": [
             {
-              "name": "PIBIC e PIBITI CNPq ou DEAPE Unicamp",
-              "duration": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais.",
-              "compatibility": {
-                "tag": "Permitido com anuência",
-                "tone": "allowed",
-                "note": "As normas do CNPq e da PRP Unicamp autorizam estágio simultâneo, desde que haja compatibilidade comprovada de horários, bom rendimento nas disciplinas e concordância formal por escrito do professor orientador."
-              },
-              "details": "Edital anual unificado com concessão de bolsas do CNPq e da DEAPE Unicamp funcionando sob as mesmas diretrizes. Exige bom rendimento acadêmico. Confere bolsa mensal, pontuação em seleções de mestrado e créditos de atividades complementares."
+              "header": "PIBIC e PIBITI CNPq ou DEAPE Unicamp",
+              "cells": [
+                {
+                  "text": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais."
+                },
+                {
+                  "pill": {
+                    "label": "Permitido com anuência",
+                    "tone": "success"
+                  },
+                  "note": "As normas do CNPq e da PRP Unicamp autorizam estágio simultâneo, desde que haja compatibilidade comprovada de horários, bom rendimento nas disciplinas e concordância formal por escrito do professor orientador."
+                },
+                {
+                  "text": "Edital anual unificado com concessão de bolsas do CNPq e da DEAPE Unicamp funcionando sob as mesmas diretrizes. Exige bom rendimento acadêmico. Confere bolsa mensal, pontuação em seleções de mestrado e créditos de atividades complementares."
+                }
+              ]
             },
             {
-              "name": "FAPESP Fluxo Contínuo",
-              "duration": "6 a 12 meses renováveis. Dedicação exclusiva.",
-              "compatibility": {
-                "tag": "Proibido",
-                "tone": "forbidden",
-                "note": "A FAPESP exige dedicação estrita à pesquisa. É expressamente vedado receber remuneração por estágio profissional, emprego formal ou outra bolsa simultânea."
-              },
-              "details": "Submissão contínua no sistema SAGe. Exige excelente histórico escolar, ausência de reprovações e projeto detalhado. Oferece bolsa com valor superior e reserva técnica."
+              "header": "FAPESP Fluxo Contínuo",
+              "cells": [
+                {
+                  "text": "6 a 12 meses renováveis. Dedicação exclusiva."
+                },
+                {
+                  "pill": {
+                    "label": "Proibido",
+                    "tone": "danger"
+                  },
+                  "note": "A FAPESP exige dedicação estrita à pesquisa. É expressamente vedado receber remuneração por estágio profissional, emprego formal ou outra bolsa simultânea."
+                },
+                {
+                  "text": "Submissão contínua no sistema SAGe. Exige excelente histórico escolar, ausência de reprovações e projeto detalhado. Oferece bolsa com valor superior e reserva técnica."
+                }
+              ]
             },
             {
-              "name": "Iniciação Científica Voluntária no Edital PIBIC",
-              "duration": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais.",
-              "compatibility": {
-                "tag": "Totalmente liberado",
-                "tone": "flexible",
-                "note": "Sem vínculo financeiro de bolsa, não há impedimento legal para estagiar ou trabalhar em regime profissional simultaneamente."
-              },
-              "details": "Integrada ao mesmo edital unificado PIBIC e PIBITI da PRP Unicamp para propostas com mérito aprovado sem cota financeira de bolsa. Garante certificado oficial de pesquisador emitido pela Unicamp e créditos curriculares."
+              "header": "Iniciação Científica Voluntária no Edital PIBIC",
+              "cells": [
+                {
+                  "text": "12 meses, de setembro a agosto. Mínimo de 12 horas semanais."
+                },
+                {
+                  "pill": {
+                    "label": "Totalmente liberado",
+                    "tone": "warning"
+                  },
+                  "note": "Sem vínculo financeiro de bolsa, não há impedimento legal para estagiar ou trabalhar em regime profissional simultaneamente."
+                },
+                {
+                  "text": "Integrada ao mesmo edital unificado PIBIC e PIBITI da PRP Unicamp para propostas com mérito aprovado sem cota financeira de bolsa. Garante certificado oficial de pesquisador emitido pela Unicamp e créditos curriculares."
+                }
+              ]
             }
           ]
         },

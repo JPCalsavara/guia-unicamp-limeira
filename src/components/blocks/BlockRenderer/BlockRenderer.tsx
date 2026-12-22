@@ -11,7 +11,6 @@ import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
 import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
 import { Callout } from '@/components/blocks/Callout/Callout';
 import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
-import { ComparisonTable } from '@/components/blocks/ComparisonTable/ComparisonTable';
 import { DirectoryCards } from '@/components/blocks/DirectoryCards/DirectoryCards';
 import { FeatureCards } from '@/components/blocks/FeatureCards/FeatureCards';
 import { Gallery } from '@/components/blocks/Gallery/Gallery';
@@ -26,14 +25,13 @@ import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { BlockSpacing, ContentBlock } from '@/content/schema';
 import { CaseStudy } from '@/components/blocks/CaseStudy/CaseStudy';
 import { CopyTemplate } from '@/components/blocks/CopyTemplate/CopyTemplate';
-import { DataTable } from '@/components/blocks/DataTable/DataTable';
 import { DocLinks } from '@/components/blocks/DocLinks/DocLinks';
 import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
 import { Group } from '@/components/blocks/Group/Group';
 import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
-import { MatrixTable } from '@/components/blocks/MatrixTable/MatrixTable';
 import { Heading } from '@/components/blocks/Heading/Heading';
 import { Steps } from '@/components/blocks/Steps/Steps';
+import { TableBlockView } from '@/components/blocks/Table/Table';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
 import { ReferenceLinks } from '@/components/blocks/ReferenceLinks/ReferenceLinks';
@@ -61,7 +59,6 @@ import { CompanySectors } from '../CompanySectors/CompanySectors';
 import { CloudCards } from '../CloudCards/CloudCards';
 import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
 import { CreatorCards } from '../CreatorCards/CreatorCards';
-import { ComparisonMatrix } from '../ComparisonMatrix/ComparisonMatrix';
 import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
 import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
 import { CareerProjects } from '@/components/career/CareerProjects/CareerProjects';
@@ -105,15 +102,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <TextCardGrid items={block.items} />;
     case 'methodCards':
       return <MethodCards items={block.items} />;
-    case 'comparisonTable':
-      return (
-        <ComparisonTable
-          ariaLabel={block.ariaLabel}
-          negativeLabel={block.negativeLabel}
-          positiveLabel={block.positiveLabel}
-          rows={block.rows}
-        />
-      );
     case 'channelCards':
       return <ChannelCards items={block.items} />;
     case 'gallery':
@@ -205,12 +193,12 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       const { type: _type, ...props } = block;
       return <Steps {...props} />;
     }
+    case 'table': {
+      const { type: _type, ...props } = block;
+      return <TableBlockView {...props} />;
+    }
     case 'referenceLinks':
       return <ReferenceLinks items={block.items} />;
-    case 'dataTable':
-      return <DataTable ariaLabel={block.ariaLabel} columns={block.columns} rows={block.rows} source={block.source} />;
-    case 'matrixTable':
-      return <MatrixTable id={block.id} columns={block.columns} rows={block.rows} />;
     case 'copyTemplate': {
       const { type: _type, spacing, ...props } = block;
       return <CopyTemplate {...props} style={spacingStyle(spacing)} />;
@@ -271,8 +259,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
     case 'creatorCards':
       return <CreatorCards id={block.id} title={block.title} items={block.items} />;
-    case 'comparisonMatrix':
-      return <ComparisonMatrix source={block.source} columns={block.columns} />;
     case 'component': {
       if (block.name === 'BsiTadsModule') {
         return <BsiTadsModule variant={block.variant} />;

@@ -245,14 +245,24 @@
               "subtitle": "Parâmetros regulatórios, remuneração média e níveis de exigência em cada trilha"
             },
             {
-              "type": "comparisonMatrix",
-              "source": "internshipVsTrainee",
+              "type": "table",
               "columns": [
-                "Critério",
-                "Estágio de Graduação",
-                "Programa de Trainee",
-                "Efetivo Júnior CLT"
-              ]
+                {
+                  "label": "Critério"
+                },
+                {
+                  "label": "Estágio de Graduação"
+                },
+                {
+                  "label": "Programa de Trainee"
+                },
+                {
+                  "label": "Efetivo Júnior CLT"
+                }
+              ],
+              "source": {
+                "dataset": "internshipVsTrainee"
+              }
             }
           ]
         },
@@ -787,13 +797,21 @@
               "subtitle": "Quadro analítico para apoiar a reflexão entre emprego corporativo e pós-graduação estrita"
             },
             {
-              "type": "comparisonMatrix",
-              "source": "marketVsResearch",
+              "type": "table",
               "columns": [
-                "Dimensão Analisada",
-                "Carreira no Mercado Corporativo",
-                "Carreira em Pesquisa e Academia"
-              ]
+                {
+                  "label": "Dimensão Analisada"
+                },
+                {
+                  "label": "Carreira no Mercado Corporativo"
+                },
+                {
+                  "label": "Carreira em Pesquisa e Academia"
+                }
+              ],
+              "source": {
+                "dataset": "marketVsResearch"
+              }
             }
           ]
         }
