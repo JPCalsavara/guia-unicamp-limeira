@@ -9,9 +9,9 @@
 // --section-title-size-md, --section-title-weight, --section-title-line-height,
 // --section-title-spacing, --section-subtitle-size, --section-subtitle-line-height
 
-// O espaco entre secoes e o mesmo em todas as paginas.
+// O espaco entre secoes vem do token global --section-gap.
 .sectionBlock {
-  margin-bottom: $spacing-3xl;
+  margin-bottom: var(--section-gap);
   scroll-margin-top: var(--section-scroll-margin, 0px);
 }
 
