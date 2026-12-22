@@ -160,6 +160,11 @@
   --space-2xl: 3rem;
   --space-3xl: 4rem;
 
+  // Ritmo vertical do site: espaco entre secoes de uma pagina e entre os
+  // blocos dentro de uma secao. Mudar aqui vale para todas as paginas.
+  --section-gap: var(--space-3xl);
+  --block-gap: var(--space-lg);
+
   // Raios de borda
   --radius-xs: 0.25rem;
   --radius-sm: 0.375rem;

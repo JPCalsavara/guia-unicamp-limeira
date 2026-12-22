@@ -176,6 +176,14 @@
   }
 }
 
+// Secoes do portal abaixo da barra de perfil, com o mesmo espaco das
+// secoes das paginas de guia.
+.portalContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+}
+
 // Barra de Eixo de Perfil de Publico
 .audienceAxisSection {
   margin-top: $spacing-xl;
@@ -183,10 +191,6 @@
 }
 
 // Banner com Imagem Real da FT
-.campusHighlightSection {
-  margin-top: $spacing-2xl;
-  margin-bottom: $spacing-3xl;
-}
 
 .campusHighlightCard {
   background-color: var(--color-surface);
@@ -284,9 +288,6 @@
 }
 
 // Manifesto
-.manifestoSection {
-  margin-bottom: $spacing-3xl;
-}
 
 .manifestoCard {
   background-color: var(--color-surface);
@@ -332,9 +333,6 @@
 }
 
 // Pilares
-.pillarsSection {
-  margin-bottom: $spacing-3xl;
-}
 
 .sectionHeader {
   text-align: center;
@@ -445,9 +443,6 @@
 }
 
 // Acesso Rápido
-.quickAccessSection {
-  margin-top: $spacing-2xl;
-}
 
 .quickCard {
   background-color: var(--color-surface);
@@ -522,9 +517,6 @@
 }
 
 // Guia de Uso do Portal e Acessibilidade
-.guideSection {
-  margin-top: $spacing-2xl;
-}
 
 .guideCard {
   background-color: var(--color-surface);

@@ -129,9 +129,9 @@ export default function HomePage() {
         <AudienceAxisBar />
       </section>
 
-      <div id="conteudo-portal">
+      <div id="conteudo-portal" className={styles.portalContent}>
         {/* Banner Visual com Imagem Real da FT */}
-        <section className={styles.campusHighlightSection}>
+        <section>
           <div className={styles.campusHighlightCard}>
             <div className={styles.campusImageWrapper}>
               <Image
@@ -157,7 +157,7 @@ export default function HomePage() {
         </section>
 
         {/* Guia de Uso do Portal, Acessibilidade e Filtros de Jornada */}
-        <section id={guide.id} className={styles.guideSection}>
+        <section id={guide.id}>
           <div className={styles.guideCard}>
             <div className={styles.guideHeader}>
               <div className={styles.guideBadge}>
@@ -236,7 +236,7 @@ export default function HomePage() {
         </section>
 
         {/* Manifesto e Propósito */}
-        <section className={styles.manifestoSection}>
+        <section>
           <div className={styles.manifestoCard}>
             <div className={styles.manifestoIcon}>
               <ManifestoIcon size={28} />
@@ -249,7 +249,7 @@ export default function HomePage() {
         </section>
 
         {/* Grid de Pilares Principais */}
-        <section className={styles.pillarsSection}>
+        <section>
           <div className={styles.sectionHeader}>
             <h2 className={styles.sectionTitle}>{pillars.title}</h2>
             <p className={styles.sectionSubtitle}>{pillars.subtitle}</p>
@@ -288,7 +288,7 @@ export default function HomePage() {
         </section>
 
         {/* Recursos e Acesso Rápido */}
-        <section className={styles.quickAccessSection}>
+        <section>
           <div className={styles.quickCard}>
             <div className={styles.quickHeader}>
               <QuickIcon size={24} className={styles.quickIcon} />
