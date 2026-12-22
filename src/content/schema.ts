@@ -139,11 +139,23 @@ export interface HousingCardsBlock {
   }[];
 }
 
+// Destaque de uma secao. neutral serve para encaminhamentos, brand e accent
+// para orientacoes, tip, warning e danger para avisos. A primeira acao e a
+// principal. track registra a leitura como topico proprio na telemetria.
 export interface CalloutBlock {
   type: 'callout';
-  tone: 'brand' | 'accent';
+  id?: string;
+  tone?: 'neutral' | 'brand' | 'accent' | 'tip' | 'warning' | 'danger';
+  icon?: IconKey;
   title: string;
-  items: LabeledText[];
+  subtitle?: string;
+  text?: string;
+  items?: LabeledText[];
+  actions?: LinkAction[];
+  share?: ShareContent;
+  track?: { topicId: string; topicTitle: string };
+  spacing?: BlockSpacing;
+  blocks?: ContentBlock[];
 }
 
 export interface PlaceCardsBlock {
@@ -184,28 +196,10 @@ export interface RuleCardsBlock {
   }[];
 }
 
-// Caixa de encaminhamento com titulo, descricao e botoes. Com icone, vira
-// um cartao de download com uma unica acao.
-export interface LinkPanelBlock {
-  type: 'linkPanel';
-  icon?: IconKey;
-  title: string;
-  description: string;
-  actions: LinkAction[];
-}
-
 export interface FigureBlock {
   type: 'figure';
   image: { src: string; alt: string; width: number; height: number };
   caption: string;
-}
-
-export interface AlertBlock {
-  type: 'alert';
-  tone: 'warning' | 'tip' | 'danger';
-  icon: IconKey;
-  title: string;
-  text: string;
 }
 
 export interface ExpandableCardsBlock {
@@ -310,14 +304,6 @@ export interface HighlightCardsBlock {
   }[];
 }
 
-export interface LinkBannerBlock {
-  type: 'linkBanner';
-  title: string;
-  description: string;
-  action: LinkAction;
-  spacing?: BlockSpacing;
-}
-
 export interface StepGuideBlock {
   type: 'stepGuide';
   id?: string;
@@ -333,18 +319,6 @@ export interface ShareContent {
   title: string;
   sectionId: string;
   message: string;
-}
-
-export interface AlertCardBlock {
-  type: 'alertCard';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-  text: string;
-  share?: ShareContent;
-  // Registra a leitura do alerta como topico proprio na telemetria
-  track?: { topicId: string; topicTitle: string };
 }
 
 export interface ResourceCardsBlock {
@@ -586,26 +560,9 @@ export interface CompanySectorsBlock {
   }[];
 }
 
-export interface TipsCalloutBlock {
-  type: 'tipsCallout';
-  title: string;
-  items: LabeledText[];
-}
-
 export interface CloudCardsBlock {
   type: 'cloudCards';
   items: { title: string; text: string }[];
-}
-
-// Destaque com cabecalho, acao, texto e blocos proprios.
-export interface PanelCalloutBlock {
-  type: 'panelCallout';
-  title: string;
-  subtitle: string;
-  action: LinkAction;
-  text: string;
-  spacing?: BlockSpacing;
-  blocks: ContentBlock[];
 }
 
 export interface RoadmapCardsBlock {
@@ -673,9 +630,7 @@ export type ContentBlock =
   | NoteCardsBlock
   | DirectoryCardsBlock
   | RuleCardsBlock
-  | LinkPanelBlock
   | FigureBlock
-  | AlertBlock
   | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
@@ -684,9 +639,7 @@ export type ContentBlock =
   | HeadingBlock
   | ParagraphBlock
   | HighlightCardsBlock
-  | LinkBannerBlock
   | StepGuideBlock
-  | AlertCardBlock
   | ResourceCardsBlock
   | StepCardsBlock
   | ReferenceLinksBlock
@@ -713,9 +666,7 @@ export type ContentBlock =
   | PresenceCardsBlock
   | VideoCardsBlock
   | CompanySectorsBlock
-  | TipsCalloutBlock
   | CloudCardsBlock
-  | PanelCalloutBlock
   | RoadmapCardsBlock
   | CreatorCardsBlock
   | ComparisonMatrixBlock

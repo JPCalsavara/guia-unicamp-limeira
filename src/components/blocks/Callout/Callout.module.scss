@@ -1,41 +1,92 @@
-@use '../../../styles/variables' as *;
-@use '../../../styles/mixins' as *;
-
 .callout {
-  --callout-color: var(--color-brand);
+  --callout-color: var(--color-border);
+  --callout-bg: var(--color-surface-raised);
 
-  background-color: var(--color-surface-raised);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--callout-bg);
+  border: 1px solid var(--color-border);
   border-left: 4px solid var(--callout-color);
-  border-radius: 0 $radius-md $radius-md 0;
-  padding: $spacing-lg;
-  margin-top: $spacing-xl;
+  border-radius: var(--radius-md);
+}
 
-  h4 {
-    font-size: var(--font-size-lg);
-    font-weight: var(--font-weight-bold);
-    color: var(--color-text);
-    margin-bottom: $spacing-xs;
-  }
+.neutral {
+  --callout-color: var(--color-brand-border);
+}
 
-  ul {
-    margin-top: $spacing-xs;
-    padding-left: $spacing-md;
-    display: flex;
-    flex-direction: column;
-    gap: $spacing-xs;
-
-    li {
-      font-size: var(--font-size-md);
-      color: var(--color-text-secondary);
-      line-height: 1.5;
-
-      strong {
-        color: var(--color-text);
-      }
-    }
-  }
+.brand {
+  --callout-color: var(--color-brand);
 }
 
 .accent {
   --callout-color: var(--color-accent);
+}
+
+.tip {
+  --callout-color: var(--color-success);
+}
+
+.warning {
+  --callout-color: var(--color-warning);
+  --callout-bg: color-mix(in srgb, var(--color-warning) 6%, var(--color-surface));
+}
+
+.danger {
+  --callout-color: var(--color-danger);
+  --callout-bg: color-mix(in srgb, var(--color-danger) 6%, var(--color-surface));
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.icon {
+  color: var(--callout-color);
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.neutral .icon {
+  color: var(--color-brand);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.danger .title {
+  color: var(--color-danger);
+}
+
+.subtitle,
+.text,
+.items li {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-left: var(--space-md);
+
+  strong {
+    color: var(--color-text);
+  }
 }

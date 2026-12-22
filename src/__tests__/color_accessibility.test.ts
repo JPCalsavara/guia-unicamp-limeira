@@ -107,8 +107,7 @@ describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens
   it('deve garantir que os botoes principais usam o token de texto sobre marca e nao branco estatico', () => {
     const modules = [
       'src/app/page.module.scss',
-      'src/components/blocks/LinkPanel/LinkPanel.module.scss',
-      'src/components/blocks/LinkBanner/LinkBanner.module.scss',
+      'src/components/blocks/ActionButton/ActionButton.module.scss',
       'src/app/links/links.module.scss',
     ];
     modules.forEach((modulePath) => {

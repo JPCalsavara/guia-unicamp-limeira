@@ -41,9 +41,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Sistemas de Matrícula e DAC",
-          "description": "Acesse o portal da DAC, sistema SIGA e Grade DAC Online no diretório de links",
+          "text": "Acesse o portal da DAC, sistema SIGA e Grade DAC Online no diretório de links",
           "actions": [
             {
               "label": "Links de Matrícula",
@@ -94,16 +94,16 @@
           "caption": "Mapa ilustrado do Campus 1 da FT Unicamp com localização dos blocos de aulas, laboratórios TIC, biblioteca e restaurante"
         },
         {
-          "type": "alert",
+          "type": "callout",
           "tone": "warning",
           "icon": "alert-triangle",
           "title": "Atenção no Primeiro Dia de Aula",
           "text": "Calouros da FT devem comparecer exclusivamente ao Campus 1 no Jardim Nova Itália. Não se dirija à FCA, pois suas salas, secretarias e laboratórios ficam todos na FT."
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Mobilidade e Transporte entre os Campi",
-          "description": "Consulte os horários do circular gratuito e linhas de conexão na página de campus",
+          "text": "Consulte os horários do circular gratuito e linhas de conexão na página de campus",
           "actions": [
             {
               "label": "Transporte no Campus",
@@ -241,16 +241,16 @@
           ]
         },
         {
-          "type": "alert",
+          "type": "callout",
           "tone": "tip",
           "icon": "shield-check",
           "title": "Dicas Essenciais para Calouros na Locação",
           "text": "Visite o imóvel pessoalmente antes de fechar contrato para checar ventilação, incidência de sol e silêncio. Confira se o condomínio ou IPTU estão inclusos no anúncio e avalie a modalidade de garantia exigida, como seguro fiança, título de capitalização ou fiador. Para estudantes em vulnerabilidade socioeconômica, consulte os editais da Bolsa Auxílio-Moradia da DEAPE."
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Mapa Completo de Moradia e Bolsas Sociais",
-          "description": "Veja o mapa de condomínios no Campus ou confira as bolsas de permanência",
+          "text": "Veja o mapa de condomínios no Campus ou confira as bolsas de permanência",
           "actions": [
             {
               "label": "Mapa de Moradia no Campus",
@@ -302,9 +302,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Entidades Estudantis da Faculdade",
-          "description": "Conheça o Centro Acadêmico, a Atlética e as ligas ativas no diretório de entidades",
+          "text": "Conheça o Centro Acadêmico, a Atlética e as ligas ativas no diretório de entidades",
           "actions": [
             {
               "label": "Conhecer Entidades",
@@ -362,16 +362,16 @@
           ]
         },
         {
-          "type": "alert",
+          "type": "callout",
           "tone": "tip",
           "icon": "lightbulb",
           "title": "Dica de Ouro dos Professores: Foco em Sala de Aula",
           "text": "O principal desafio apontado pelos docentes da FT é a dispersão com smartphones durante as explicações. Manter o celular guardado, acompanhar o raciocínio da aula e tirar dúvidas diretamente com o professor no momento em que surgem são os hábitos que mais diferenciam os estudantes aprovados de primeira."
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Consulta de Salas e Recursos de Informática",
-          "description": "Acesse o sistema de alocação de salas da FT, portal da TIC e WifiPrint no diretório",
+          "text": "Acesse o sistema de alocação de salas da FT, portal da TIC e WifiPrint no diretório",
           "actions": [
             {
               "label": "Consultar Salas da FT",
@@ -471,9 +471,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Acessar Plataformas e Guia de Estudos com IA",
-          "description": "Abra o Moodle, Classroom ou aprenda a usar inteligência artificial com nosso guia",
+          "text": "Abra o Moodle, Classroom ou aprenda a usar inteligência artificial com nosso guia",
           "actions": [
             {
               "label": "Moodle e Classroom",
@@ -520,9 +520,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Guia da Carteirinha e Cardápio do RU",
-          "description": "Veja o tutorial da carteirinha digital e consulte o cardápio diário da prefeitura",
+          "text": "Veja o tutorial da carteirinha digital e consulte o cardápio diário da prefeitura",
           "actions": [
             {
               "label": "Guia Carteirinha Digital",
@@ -570,10 +570,10 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "icon": "file-text",
           "title": "Horários do Circular Unicamp em PDF",
-          "description": "Consulte a grade completa de viagens entre FT e FCA em dias úteis",
+          "text": "Consulte a grade completa de viagens entre FT e FCA em dias úteis",
           "actions": [
             {
               "label": "Baixar Horários em PDF",
@@ -584,9 +584,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Tabelas e Agendamento do Transporte",
-          "description": "Consulte os horários do circular, faça reservas da Linha 84 e solicite o passe escolar",
+          "text": "Consulte os horários do circular, faça reservas da Linha 84 e solicite o passe escolar",
           "actions": [
             {
               "label": "Rotas no Campus",
@@ -610,7 +610,7 @@
       "subtitle": "Apoio pedagógico com veteranos de turmas anteriores e mentoria individual para ingressantes",
       "blocks": [
         {
-          "type": "alert",
+          "type": "callout",
           "tone": "danger",
           "icon": "alert-triangle",
           "title": "Atenção Calouro: Programação 1 Tranca a Grade Curricular",
@@ -640,9 +640,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Regras de Monitoria e Modelo de Contato Formal",
-          "description": "Veja a tabela de comparação do PAD e use o modelo de e-mail pronto para professores",
+          "text": "Veja a tabela de comparação do PAD e use o modelo de e-mail pronto para professores",
           "actions": [
             {
               "label": "Guia de Monitoria PAD",
@@ -689,9 +689,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Critérios de Permanência e Editais Abertos",
-          "description": "Consulte a tabela de benefícios na página acadêmica e acesse os editais da DEAPE",
+          "text": "Consulte a tabela de benefícios na página acadêmica e acesse os editais da DEAPE",
           "actions": [
             {
               "label": "Guia de Bolsas Sociais",
@@ -738,9 +738,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Diretório de Entidades e Guia de Iniciação Científica",
-          "description": "Conheça todas as ligas da FT e veja o passo a passo completo para conseguir sua IC",
+          "text": "Conheça todas as ligas da FT e veja o passo a passo completo para conseguir sua IC",
           "actions": [
             {
               "label": "Guia Completo de IC",
@@ -786,9 +786,9 @@
           ]
         },
         {
-          "type": "linkPanel",
+          "type": "callout",
           "title": "Ativar Benefícios de Tecnologia",
-          "description": "Conheça a trilha da AWS no módulo de carreira e ative suas credenciais gratuitas",
+          "text": "Conheça a trilha da AWS no módulo de carreira e ative suas credenciais gratuitas",
           "actions": [
             {
               "label": "Trilha AWS na Carreira",

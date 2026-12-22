@@ -716,7 +716,8 @@
           ]
         },
         {
-          "type": "tipsCallout",
+          "type": "callout",
+          "tone": "brand",
           "title": "Dicas Estratégicas para Inscrições no Mercado",
           "items": [
             {
@@ -1057,16 +1058,18 @@
           ]
         },
         {
-          "type": "panelCallout",
+          "type": "callout",
           "title": "AWS Builder Center para Estudantes da Unicamp",
           "subtitle": "Doze meses de acesso ao AWS Skill Builder Pro, créditos progressivos na nuvem e vouchers integrais de certificação",
-          "action": {
-            "label": "Acessar AWS Builder Center",
-            "href": "https://bit.ly/4w1pxMi",
-            "external": true,
-            "ariaLabel": "Acessar cadastro do AWS Builder Center para estudantes em nova janela"
-          },
           "text": "Ao se cadastrar na plataforma como estudante da Unicamp, você obtém aprovação sem necessidade de informar cartão de crédito ou dados bancários. O programa integra a comunidade oficial da AWS e disponibiliza uma trilha gamificada com vinte e um badges de engajamento técnico:",
+          "actions": [
+            {
+              "label": "Acessar AWS Builder Center",
+              "href": "https://bit.ly/4w1pxMi",
+              "external": true,
+              "ariaLabel": "Acessar cadastro do AWS Builder Center para estudantes em nova janela"
+            }
+          ],
           "spacing": {
             "top": "1.5rem"
           },
