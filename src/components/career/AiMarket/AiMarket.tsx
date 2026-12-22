@@ -2,6 +2,7 @@ import React from 'react';
 import { postPandemicAndAiMarketData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Heading } from '@/components/blocks/Heading/Heading';
+import { Flow } from '@/components/blocks/Flow/Flow';
 
 // Mercado pos pandemia e a inteligencia artificial na programacao,
 // lido de src/data/careerExpanded.
@@ -9,25 +10,25 @@ export function AiMarket() {
   const data = postPandemicAndAiMarketData;
   return (
     <SectionCard icon="trending-up" iconSize={24} title={data.title} subtitle={data.description}>
-      <div>
-        {data.pandemiaVsHoje.map((period, idx) => (
-          <div key={idx}>
-            <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.5rem' }}>
-              {period.periodo}
-            </h4>
-            <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.5rem', lineHeight: 1.5 }}>
-              {period.contexto}
-            </p>
-            <p style={{ fontSize: '0.8125rem', color: 'var(--color-brand)', fontWeight: 600 }}>
-              Perfil Buscado: {period.perfilBuscado}
-            </p>
-          </div>
-        ))}
-      </div>
+      <Flow gap="xl">
+        <Flow>
+          {data.pandemiaVsHoje.map((period, idx) => (
+            <div key={idx}>
+              <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.5rem' }}>
+                {period.periodo}
+              </h4>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.5rem', lineHeight: 1.5 }}>
+                {period.contexto}
+              </p>
+              <p style={{ fontSize: '0.8125rem', color: 'var(--color-brand)', fontWeight: 600 }}>
+                Perfil Buscado: {period.perfilBuscado}
+              </p>
+            </div>
+          ))}
+        </Flow>
 
-      <div id="ia-verdade-programacao" style={{ marginTop: '2.5rem' }}>
-        <Heading title="Mitos ou Realidade da Inteligência Artificial na Engenharia" />
-        <div>
+        <Flow id="ia-verdade-programacao">
+          <Heading title="Mitos ou Realidade da Inteligência Artificial na Engenharia" />
           {data.mitosIA.map((item, idx) => (
             <div key={idx}>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--palette-red-600)', textTransform: 'uppercase' }}>
@@ -47,11 +48,9 @@ export function AiMarket() {
               </p>
             </div>
           ))}
-        </div>
-      </div>
+        </Flow>
 
-      <div id="era-devs-produto" style={{ marginTop: '2.5rem' }}>
-        <div>
+        <div id="era-devs-produto">
           <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: 'var(--color-text)', marginBottom: '0.5rem' }}>
             {data.desenvolvedorDeProduto.conceito}
           </h3>
@@ -63,7 +62,7 @@ export function AiMarket() {
             ))}
           </ul>
         </div>
-      </div>
+      </Flow>
     </SectionCard>
   );
 }

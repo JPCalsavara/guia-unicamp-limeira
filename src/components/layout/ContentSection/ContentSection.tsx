@@ -20,23 +20,18 @@ interface SectionCardProps {
 // cartoes aninhados dentro de secoes sem quadro.
 export function SectionCard({ id, icon, iconSize, title, subtitle, style, children }: SectionCardProps) {
   const Icon = icon ? resolveIcon(icon) : null;
-  const heading = (
-    <>
-      {title ? <h2 className={styles.cardTitle}>{title}</h2> : null}
-      {subtitle ? <p className={styles.cardSubtitle}>{subtitle}</p> : null}
-    </>
-  );
 
   return (
     <div id={id} className={styles.blockCard} style={style}>
-      {Icon ? (
+      {Icon || title || subtitle ? (
         <div className={styles.cardHeader}>
-          <Icon size={iconSize ?? 22} className={styles.headerIcon} />
-          <div>{heading}</div>
+          {Icon ? <Icon size={iconSize ?? 22} className={styles.headerIcon} /> : null}
+          <div>
+            {title ? <h2 className={styles.cardTitle}>{title}</h2> : null}
+            {subtitle ? <p className={styles.cardSubtitle}>{subtitle}</p> : null}
+          </div>
         </div>
-      ) : (
-        heading
-      )}
+      ) : null}
       {children}
     </div>
   );

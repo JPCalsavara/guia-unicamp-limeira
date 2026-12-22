@@ -31,9 +31,6 @@
           "type": "panel",
           "id": "grade-curricular",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "component",
@@ -141,10 +138,7 @@
                   "external": true,
                   "ariaLabel": "Acessar Grade DAC Online em nova janela"
                 }
-              ],
-              "spacing": {
-                "top": "1rem"
-              }
+              ]
             },
             {
               "type": "panel",
@@ -271,11 +265,7 @@
           "type": "heading",
           "id": "calculo-canais",
           "icon": "youtube",
-          "title": "Canais Recomendados do Professor Ferretto e Apoio Didático",
-          "spacing": {
-            "top": "2rem",
-            "bottom": "1rem"
-          }
+          "title": "Canais Recomendados do Professor Ferretto e Apoio Didático"
         },
         {
           "type": "cards",
@@ -344,9 +334,6 @@
           "icon": "graduation-cap",
           "title": "Cerimônia de Formatura e Colação de Grau na FT Unicamp",
           "subtitle": "Rito oficial solene, colação extraordinária em gabinete, emissão do diploma digital e distinção com a comissão festiva",
-          "spacing": {
-            "top": "2rem"
-          },
           "blocks": [
             {
               "type": "paragraph",
@@ -371,10 +358,7 @@
                   "external": true,
                   "ariaLabel": "Acessar portal oficial de colação de grau da DAC em nova janela"
                 }
-              ],
-              "spacing": {
-                "top": "1.25rem"
-              }
+              ]
             },
             {
               "type": "shareWhatsApp",
@@ -405,9 +389,6 @@
           "type": "panel",
           "id": "tcc-procedimentos",
           "variant": "plain",
-          "spacing": {
-            "top": "2rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -416,10 +397,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Desde o cadastro da proposta até o depósito da versão final com a ficha catalográfica da Biblioteca da FT, todo o fluxo é documentado no sistema SIGA:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Desde o cadastro da proposta até o depósito da versão final com a ficha catalográfica da Biblioteca da FT, todo o fluxo é documentado no sistema SIGA:"
             },
             {
               "type": "steps",
@@ -435,9 +413,6 @@
           "type": "panel",
           "id": "tcc-substituicao-artigo",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -473,9 +448,6 @@
           "type": "panel",
           "id": "pif-pos-graduacao",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -484,10 +456,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Regulado pela Deliberação CEPE-A-22 de 2001, o PIF é uma oportunidade estratégica para estudantes que almejam carreira em pesquisa acadêmica ou pós-graduação estrita na Unicamp:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Regulado pela Deliberação CEPE-A-22 de 2001, o PIF é uma oportunidade estratégica para estudantes que almejam carreira em pesquisa acadêmica ou pós-graduação estrita na Unicamp:"
             },
             {
               "type": "steps",
@@ -503,9 +472,6 @@
           "type": "panel",
           "id": "pos-graduacao-ft-ic",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -514,10 +480,7 @@
             },
             {
               "type": "paragraph",
-              "text": "A Unicamp oferece programas de pós-graduação estrita com excelência internacional para quem deseja seguir carreira em pesquisa científica ou aprofundamento tecnológico avançado:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "A Unicamp oferece programas de pós-graduação estrita com excelência internacional para quem deseja seguir carreira em pesquisa científica ou aprofundamento tecnológico avançado:"
             },
             {
               "type": "cards",
@@ -536,9 +499,6 @@
           "type": "panel",
           "id": "bolsas-posgraduacao",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -547,10 +507,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Para dedicação integral às pesquisas de mestrado e doutorado, agências de fomento estaduais e federais disponibilizam auxílios financeiros mensais com critérios de mérito acadêmico:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Para dedicação integral às pesquisas de mestrado e doutorado, agências de fomento estaduais e federais disponibilizam auxílios financeiros mensais com critérios de mérito acadêmico:"
             },
             {
               "type": "cards",
@@ -570,9 +527,6 @@
           "type": "panel",
           "id": "tcc-links-oficiais",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -629,18 +583,11 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "O Programa de Apoio Didático viabiliza a atuação de graduandos como monitores em matérias exigentes como Cálculo e Programação. A atividade reforça o aprendizado dos colegas e desenvolve a didática e o domínio do próprio monitor.",
-          "spacing": {
-            "bottom": "1.25rem"
-          }
+          "text": "O Programa de Apoio Didático viabiliza a atuação de graduandos como monitores em matérias exigentes como Cálculo e Programação. A atividade reforça o aprendizado dos colegas e desenvolve a didática e o domínio do próprio monitor."
         },
         {
           "type": "cards",
           "id": "pad-requisitos",
-          "spacing": {
-            "top": "1.5rem",
-            "bottom": "2rem"
-          },
           "items": [
             {
               "title": "Requisitos de Ingresso",
@@ -664,11 +611,7 @@
           "type": "heading",
           "id": "pad-comparativo",
           "icon": "award",
-          "title": "Comparativo: Modalidade com Bolsa versus Modalidade Voluntária",
-          "spacing": {
-            "top": "1.5rem",
-            "bottom": "1rem"
-          }
+          "title": "Comparativo: Modalidade com Bolsa versus Modalidade Voluntária"
         },
         {
           "type": "table",
@@ -698,10 +641,7 @@
           "type": "heading",
           "id": "pad-cronograma",
           "icon": "calendar",
-          "title": "Etapas do Ciclo Semestral e Cronograma da PRG",
-          "spacing": {
-            "top": "2rem"
-          }
+          "title": "Etapas do Ciclo Semestral e Cronograma da PRG"
         },
         {
           "type": "steps",
@@ -731,10 +671,7 @@
               "external": true,
               "ariaLabel": "Consultar cronograma oficial do PAD na PRG em nova janela"
             }
-          ],
-          "spacing": {
-            "top": "1.25rem"
-          }
+          ]
         },
         {
           "type": "copyTemplate",
@@ -749,18 +686,12 @@
             "title": "Monitoria PAD na FT Unicamp: Requisitos e Modelo de E-mail",
             "sectionId": "pad-email",
             "message": "Veja como funciona a monitoria PAD na FT Unicamp com modelo de e-mail pronto para docentes:"
-          },
-          "spacing": {
-            "top": "2rem"
           }
         },
         {
           "type": "panel",
           "id": "mentoria-pmu",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -770,10 +701,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Criado institucionalmente pela Diretoria Executiva de Apoio e Permanência Estudantil, o PMU promove a adaptação e o sucesso dos ingressantes por meio da mentoria entre pares. Veteranos selecionados por edital recebem bolsa mensal para orientar novos alunos sobre sistemas acadêmicos, rotina de estudos e convivência nos campi.",
-              "spacing": {
-                "bottom": "1rem"
-              }
+              "text": "Criado institucionalmente pela Diretoria Executiva de Apoio e Permanência Estudantil, o PMU promove a adaptação e o sucesso dos ingressantes por meio da mentoria entre pares. Veteranos selecionados por edital recebem bolsa mensal para orientar novos alunos sobre sistemas acadêmicos, rotina de estudos e convivência nos campi."
             },
             {
               "type": "cards",
@@ -804,10 +732,7 @@
                   "external": true,
                   "ariaLabel": "Acessar página oficial do PMU na DEAPE Wiki em nova janela"
                 }
-              ],
-              "spacing": {
-                "top": "1.25rem"
-              }
+              ]
             }
           ]
         }
@@ -826,10 +751,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Diretoria Executiva de Apoio e Permanência Estudantil, que sucedeu o antigo SAE, gerencia os programas de assistência estudantil da Unicamp. O objetivo é assegurar condições plenas de permanência, moradia e subsistência para que estudantes de baixa renda concluam seus cursos com excelência.",
-          "spacing": {
-            "bottom": "1.25rem"
-          }
+          "text": "A Diretoria Executiva de Apoio e Permanência Estudantil, que sucedeu o antigo SAE, gerencia os programas de assistência estudantil da Unicamp. O objetivo é assegurar condições plenas de permanência, moradia e subsistência para que estudantes de baixa renda concluam seus cursos com excelência."
         },
         {
           "type": "cards",
@@ -863,10 +785,7 @@
               "external": true,
               "ariaLabel": "Consultar editais de bolsas no portal da DEAPE em nova janela"
             }
-          ],
-          "spacing": {
-            "top": "1.5rem"
-          }
+          ]
         },
         {
           "type": "callout",
@@ -879,10 +798,7 @@
               "external": true,
               "ariaLabel": "Acessar página da BAS na DEAPE Wiki em nova janela"
             }
-          ],
-          "spacing": {
-            "top": "1rem"
-          }
+          ]
         }
       ]
     },
@@ -938,11 +854,7 @@
           "type": "heading",
           "id": "horas-tabela",
           "icon": "award",
-          "title": "Quadro Comparativo: Atividades Complementares, Extensão e Disciplinas da Grade",
-          "spacing": {
-            "top": "2.5rem",
-            "bottom": "1rem"
-          }
+          "title": "Quadro Comparativo: Atividades Complementares, Extensão e Disciplinas da Grade"
         },
         {
           "type": "table",
@@ -1026,10 +938,7 @@
           "type": "heading",
           "id": "horas-regulamentos",
           "icon": "file-text",
-          "title": "Regulamentos Oficiais de Sistemas de Informação em PDF",
-          "spacing": {
-            "top": "2.5rem"
-          }
+          "title": "Regulamentos Oficiais de Sistemas de Informação em PDF"
         },
         {
           "type": "cards",
@@ -1121,9 +1030,6 @@
           "icon": "clipboard-check",
           "title": "Procedimentos Oficiais de Estágio na FT Unicamp",
           "subtitle": "Passo a passo burocrático e prazos regulamentares via sistema da DEAPE para validação legal do termo de compromisso e relatórios semestrais",
-          "spacing": {
-            "top": "2rem"
-          },
           "blocks": [
             {
               "type": "paragraph",
@@ -1148,10 +1054,7 @@
                   "external": true,
                   "ariaLabel": "Acessar portal de procedimentos de estágio da FT Unicamp em nova janela"
                 }
-              ],
-              "spacing": {
-                "top": "1.25rem"
-              }
+              ]
             }
           ]
         }
@@ -1402,10 +1305,7 @@
         {
           "type": "heading",
           "icon": "external-link",
-          "title": "Fontes Oficiais e Regulamentações da Pesquisa",
-          "spacing": {
-            "top": "2.5rem"
-          }
+          "title": "Fontes Oficiais e Regulamentações da Pesquisa"
         },
         {
           "type": "links",
@@ -1457,18 +1357,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Diretoria Executiva de Relações Internacionais coordena convênios com instituições globais. O intercâmbio permite cursar disciplinas avançadas no exterior, praticar outros idiomas e convalidar créditos na FT com isenção de mensalidades estrangeiras.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "A Diretoria Executiva de Relações Internacionais coordena convênios com instituições globais. O intercâmbio permite cursar disciplinas avançadas no exterior, praticar outros idiomas e convalidar créditos na FT com isenção de mensalidades estrangeiras."
         },
         {
           "type": "panel",
           "id": "intercambio-analise-editais",
           "variant": "plain",
-          "spacing": {
-            "bottom": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -1477,10 +1371,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Não existe um regulamento universal para todas as universidades parceiras. Na mobilidade internacional da Unicamp, cada edital rege suas próprias normas, critérios de pontuação, restrições curriculares e prazos de candidatura. É altamente recomendado acessar com frequência o portal oficial da DERI e entrar em contato direto com a equipe para esclarecer particularidades de cada instituição estrangeira.",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Não existe um regulamento universal para todas as universidades parceiras. Na mobilidade internacional da Unicamp, cada edital rege suas próprias normas, critérios de pontuação, restrições curriculares e prazos de candidatura. É altamente recomendado acessar com frequência o portal oficial da DERI e entrar em contato direto com a equipe para esclarecer particularidades de cada instituição estrangeira."
             },
             {
               "type": "cards",
@@ -1556,10 +1447,7 @@
             },
             {
               "type": "paragraph",
-              "text": "O planejamento exige antecedência mínima de um a dois anos antes do embarque. Siga este roteiro em seis fases:",
-              "spacing": {
-                "bottom": "1rem"
-              }
+              "text": "O planejamento exige antecedência mínima de um a dois anos antes do embarque. Siga este roteiro em seis fases:"
             },
             {
               "type": "steps",
@@ -1602,9 +1490,6 @@
           "type": "panel",
           "id": "intercambio-diferenciais",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -1613,10 +1498,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Pequenos detalhes no histórico e na trajetória acadêmica separam os classificados dos suplentes nos editais concorridos:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Pequenos detalhes no histórico e na trajetória acadêmica separam os classificados dos suplentes nos editais concorridos:"
             },
             {
               "type": "cards",
@@ -1669,9 +1551,6 @@
             {
               "type": "cards",
               "headingLevel": "h4",
-              "spacing": {
-                "top": "1.25rem"
-              },
               "items": [
                 {
                   "title": "Isenção Integral de Taxas Acadêmicas",
@@ -1712,9 +1591,6 @@
           "type": "panel",
           "id": "intercambio-bolsas",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -1723,10 +1599,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Mesmo em conjunturas com menor disponibilidade de recursos internos, a DERI oferece canais com bolsas de manutenção e benefícios expressivos:",
-              "spacing": {
-                "bottom": "1.25rem"
-              }
+              "text": "Mesmo em conjunturas com menor disponibilidade de recursos internos, a DERI oferece canais com bolsas de manutenção e benefícios expressivos:"
             },
             {
               "type": "cards",
@@ -1762,10 +1635,7 @@
               "external": true,
               "ariaLabel": "Consultar editais abertos na DERI em nova janela"
             }
-          ],
-          "spacing": {
-            "top": "2rem"
-          }
+          ]
         },
         {
           "type": "callout",
@@ -1778,10 +1648,7 @@
               "external": true,
               "ariaLabel": "Acessar portal da DERI em nova janela"
             }
-          ],
-          "spacing": {
-            "top": "1rem"
-          }
+          ]
         }
       ]
     }

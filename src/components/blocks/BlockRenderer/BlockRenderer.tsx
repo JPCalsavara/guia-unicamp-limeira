@@ -29,7 +29,8 @@ import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
 import { Steps } from '@/components/blocks/Steps/Steps';
 import { TableBlockView } from '@/components/blocks/Table/Table';
-import type { BlockSpacing, ContentBlock } from '@/content/schema';
+import { Flow } from '@/components/blocks/Flow/Flow';
+import type { ContentBlock } from '@/content/schema';
 
 const domainComponents = {
   HackathonPrograms,
@@ -51,18 +52,13 @@ const domainComponents = {
   PromptBox,
 } as const;
 
-function spacingStyle(spacing?: BlockSpacing): React.CSSProperties | undefined {
-  if (!spacing) return undefined;
-  return { marginTop: spacing.top, marginBottom: spacing.bottom };
-}
-
 // Traduz um bloco do conteudo para o componente que o apresenta.
 export function BlockRenderer({ block }: { block: ContentBlock }) {
   switch (block.type) {
     case 'callout': {
-      const { type: _type, blocks, spacing, ...props } = block;
+      const { type: _type, blocks, ...props } = block;
       return (
-        <Callout {...props} style={spacingStyle(spacing)}>
+        <Callout {...props}>
           {blocks ? <BlockList blocks={blocks} /> : null}
         </Callout>
       );
@@ -74,23 +70,23 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     case 'shareWhatsApp':
       return <ShareWhatsAppButton title={block.title} sectionId={block.sectionId} customMessage={block.message} />;
     case 'cards': {
-      const { type: _type, spacing, ...props } = block;
-      return <Cards {...props} style={spacingStyle(spacing)} />;
+      const { type: _type, ...props } = block;
+      return <Cards {...props} />;
     }
     case 'panel': {
-      const { type: _type, blocks, spacing, ...props } = block;
+      const { type: _type, blocks, ...props } = block;
       return (
-        <Panel {...props} style={spacingStyle(spacing)}>
+        <Panel {...props}>
           <BlockList blocks={blocks} />
         </Panel>
       );
     }
     case 'heading': {
-      const { type: _type, spacing, ...props } = block;
-      return <Heading {...props} style={spacingStyle(spacing)} />;
+      const { type: _type, ...props } = block;
+      return <Heading {...props} />;
     }
     case 'paragraph':
-      return <Paragraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
+      return <Paragraph variant={block.variant} text={block.text} />;
     case 'steps': {
       const { type: _type, ...props } = block;
       return <Steps {...props} />;
@@ -102,8 +98,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     case 'media':
       return <Media items={block.items} />;
     case 'copyTemplate': {
-      const { type: _type, spacing, ...props } = block;
-      return <CopyTemplate {...props} style={spacingStyle(spacing)} />;
+      const { type: _type, ...props } = block;
+      return <CopyTemplate {...props} />;
     }
     case 'links':
       return <Links items={block.items} />;
@@ -121,12 +117,13 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
   }
 }
 
+// Lista de blocos com o espacamento vertical padrao do site.
 export function BlockList({ blocks }: { blocks: ContentBlock[] }) {
   return (
-    <>
+    <Flow>
       {blocks.map((block, index) => (
         <BlockRenderer key={`${block.type}-${index}`} block={block} />
       ))}
-    </>
+    </Flow>
   );
 }

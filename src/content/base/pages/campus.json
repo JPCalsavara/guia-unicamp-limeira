@@ -53,10 +53,7 @@
         {
           "type": "paragraph",
           "variant": "lead",
-          "text": "A Biblioteca Setorial da FT atende prioritariamente aos cursos de graduação e pós-graduação da Faculdade de Tecnologia e integra o Sistema de Bibliotecas da Unicamp, coordenado pela Coordenadoria do SBU. O estudante possui acesso tanto ao acervo local quanto aos materiais de todos os campi da universidade por meio de logística integrada e empréstimo unificado.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "A Biblioteca Setorial da FT atende prioritariamente aos cursos de graduação e pós-graduação da Faculdade de Tecnologia e integra o Sistema de Bibliotecas da Unicamp, coordenado pela Coordenadoria do SBU. O estudante possui acesso tanto ao acervo local quanto aos materiais de todos os campi da universidade por meio de logística integrada e empréstimo unificado."
         },
         {
           "type": "cards",

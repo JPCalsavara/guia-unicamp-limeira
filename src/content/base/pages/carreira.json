@@ -144,9 +144,6 @@
           "variant": "divided",
           "title": "Onde e Quando Procurar: Principais Programas de Estágio Estruturados",
           "subtitle": "Conheça a periodicidade dos processos seletivos para planejar suas inscrições com antecedência e não perder as janelas de abertura",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "cards",
@@ -251,18 +248,12 @@
         {
           "type": "paragraph",
           "variant": "lead",
-          "text": "Planejar os passos finais da graduação na FT exige compreender as distinções entre as portas de entrada no mercado corporativo de tecnologia. Enquanto o estágio prioriza aprendizado com carga horária protegida por lei, os programas de trainee buscam acelerar jovens talentos para posições executivas e de liderança técnica sob regime integral.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "Planejar os passos finais da graduação na FT exige compreender as distinções entre as portas de entrada no mercado corporativo de tecnologia. Enquanto o estágio prioriza aprendizado com carga horária protegida por lei, os programas de trainee buscam acelerar jovens talentos para posições executivas e de liderança técnica sob regime integral."
         },
         {
           "type": "panel",
           "id": "comparativo-estagio-trainee-junior",
           "variant": "plain",
-          "spacing": {
-            "top": "2rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -295,9 +286,6 @@
           "type": "panel",
           "id": "processos-seletivos-trainee",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -438,10 +426,7 @@
         {
           "type": "paragraph",
           "variant": "lead",
-          "text": "Hackathons e programas imersivos são os aceleradores mais rápidos de aprendizado prático e portfólio para estudantes de computação da FT. Em vinte e quatro a quarenta e oito horas intensivas, equipes constroem soluções funcionais para desafios reais, estabelecendo contato direto com recrutadores técnicos de grandes empresas.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "Hackathons e programas imersivos são os aceleradores mais rápidos de aprendizado prático e portfólio para estudantes de computação da FT. Em vinte e quatro a quarenta e oito horas intensivas, equipes constroem soluções funcionais para desafios reais, estabelecendo contato direto com recrutadores técnicos de grandes empresas."
         },
         {
           "type": "component",
@@ -824,18 +809,12 @@
         {
           "type": "paragraph",
           "variant": "lead",
-          "text": "Para além dos modelos gerais de contratação, entender as exigências específicas de empresas que lideram a transformação tecnológica no país permite direcionar seus estudos, projetos de portfólio e decisões de carreira com segurança.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "Para além dos modelos gerais de contratação, entender as exigências específicas de empresas que lideram a transformação tecnológica no país permite direcionar seus estudos, projetos de portfólio e decisões de carreira com segurança."
         },
         {
           "type": "panel",
           "id": "vitrine-empresas-tech",
           "variant": "plain",
-          "spacing": {
-            "top": "2rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -852,9 +831,6 @@
           "type": "panel",
           "id": "mercado-vs-pesquisa",
           "variant": "plain",
-          "spacing": {
-            "top": "2.5rem"
-          },
           "blocks": [
             {
               "type": "heading",
@@ -895,10 +871,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "A Unicamp é uma das universidades mais empreendedoras da América Latina. Por meio da Agência de Inovação Inova Unicamp, os estudantes têm acesso a programas de incentivo à criação de startups de base tecnológica, proteção de propriedade intelectual e competições com premiações expressivas.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "A Unicamp é uma das universidades mais empreendedoras da América Latina. Por meio da Agência de Inovação Inova Unicamp, os estudantes têm acesso a programas de incentivo à criação de startups de base tecnológica, proteção de propriedade intelectual e competições com premiações expressivas."
         },
         {
           "type": "cards",
@@ -958,9 +931,6 @@
         },
         {
           "type": "cards",
-          "spacing": {
-            "top": "1.5rem"
-          },
           "items": [
             {
               "badge": {
@@ -1007,10 +977,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "O domínio de idiomas é um dos maiores diferenciais competitivos para carreiras globais de tecnologia e intercâmbio acadêmico. Como estudante da Unicamp, você conta com oportunidades presenciais e online de alto nível com subsídio institucional integral ou taxas muito reduzidas.",
-          "spacing": {
-            "bottom": "1.5rem"
-          }
+          "text": "O domínio de idiomas é um dos maiores diferenciais competitivos para carreiras globais de tecnologia e intercâmbio acadêmico. Como estudante da Unicamp, você conta com oportunidades presenciais e online de alto nível com subsídio institucional integral ou taxas muito reduzidas."
         },
         {
           "type": "cards",
@@ -1057,9 +1024,6 @@
         },
         {
           "type": "cards",
-          "spacing": {
-            "top": "1.5rem"
-          },
           "items": [
             {
               "badge": {
@@ -1162,9 +1126,6 @@
               "ariaLabel": "Acessar cadastro do AWS Builder Center para estudantes em nova janela"
             }
           ],
-          "spacing": {
-            "top": "1.5rem"
-          },
           "blocks": [
             {
               "type": "cards",
@@ -1321,9 +1282,6 @@
         },
         {
           "type": "cards",
-          "spacing": {
-            "top": "2rem"
-          },
           "items": [
             {
               "title": "Projetos Reais na Atria Jr.",

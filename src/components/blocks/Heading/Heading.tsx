@@ -14,13 +14,12 @@ export function Heading({
   title,
   subtitle,
   divider,
-  style,
-}: Omit<HeadingBlock, 'type' | 'spacing'> & { style?: React.CSSProperties }) {
+}: Omit<HeadingBlock, 'type'>) {
   const Tag = TAGS[level];
   const Icon = icon ? resolveIcon(icon) : null;
   const className = [styles.heading, styles[`level${level}`], divider ? styles.divider : ''].filter(Boolean).join(' ');
   return (
-    <div id={id} className={className} style={style}>
+    <div id={id} className={className}>
       {Icon ? <Icon size={level === 4 ? 16 : 20} className={styles.icon} aria-hidden="true" /> : null}
       <div className={styles.text}>
         <Tag className={styles.title}>{title}</Tag>

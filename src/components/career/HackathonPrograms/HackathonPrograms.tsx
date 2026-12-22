@@ -5,6 +5,7 @@ import { Heading } from '@/components/blocks/Heading/Heading';
 import { Card, Cards } from '@/components/blocks/Cards/Cards';
 import { Panel } from '@/components/blocks/Panel/Panel';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
+import { Flow } from '@/components/blocks/Flow/Flow';
 import styles from './HackathonPrograms.module.scss';
 
 // Guia de hackathons, maratona em destaque e Apple Developer Academy,
@@ -14,7 +15,7 @@ export function HackathonPrograms() {
   const academy = appleDeveloperAcademyData;
   return (
     <>
-      <div id="guia-hackathons-squads" style={{ marginTop: '2rem' }}>
+      <Flow id="guia-hackathons-squads">
         <Heading title={hackathonGuideData.title} subtitle={hackathonGuideData.description} />
 
         <div className={styles.squadGrid}>
@@ -30,9 +31,9 @@ export function HackathonPrograms() {
             </div>
           ))}
         </div>
-      </div>
+      </Flow>
 
-      <div id="hackathon-itau-agentes" className={styles.featured}>
+      <div id="hackathon-itau-agentes">
         <Card
           item={{
             tone: 'accent',
@@ -73,15 +74,17 @@ export function HackathonPrograms() {
           },
         ]}
       >
-        <Paragraph text={academy.description} />
-        <Cards
-          columns={2}
-          headingLevel="h4"
-          items={[
-            { title: 'Benefícios e Suporte ao Aluno', points: academy.benefits },
-            { title: 'Competências Desenvolvidas', points: academy.skills },
-          ]}
-        />
+        <Flow>
+          <Paragraph text={academy.description} />
+          <Cards
+            columns={2}
+            headingLevel="h4"
+            items={[
+              { title: 'Benefícios e Suporte ao Aluno', points: academy.benefits },
+              { title: 'Competências Desenvolvidas', points: academy.skills },
+            ]}
+          />
+        </Flow>
       </Panel>
     </>
   );

@@ -4,8 +4,7 @@ import type { PanelBlock } from '@/content/schema';
 import { ActionButton } from '@/components/blocks/ActionButton/ActionButton';
 import styles from './Panel.module.scss';
 
-type PanelProps = Omit<PanelBlock, 'type' | 'blocks' | 'spacing'> & {
-  style?: React.CSSProperties;
+type PanelProps = Omit<PanelBlock, 'type' | 'blocks'> & {
   children: React.ReactNode;
 };
 
@@ -20,13 +19,12 @@ export function Panel({
   subtitle,
   tags,
   actions,
-  style,
   children,
 }: PanelProps) {
   const Heading = headingLevel;
   const Icon = icon ? resolveIcon(icon) : null;
   return (
-    <div id={id} className={`${styles.panel} ${styles[variant]}`} style={style}>
+    <div id={id} className={`${styles.panel} ${styles[variant]}`}>
       {title ? (
         <div className={styles.header}>
           <div className={styles.heading}>

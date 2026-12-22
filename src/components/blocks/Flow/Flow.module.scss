@@ -1,0 +1,23 @@
+// Ritmo vertical unico do site: o espaco entre elementos vem do Flow, e os
+// blocos nao definem margem externa propria.
+.flow {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sm {
+  gap: var(--space-sm);
+}
+
+.md {
+  gap: var(--space-md);
+}
+
+.lg {
+  gap: var(--space-lg);
+}
+
+.xl {
+  gap: var(--space-2xl);
+}
