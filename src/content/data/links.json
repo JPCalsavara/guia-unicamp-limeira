@@ -1,0 +1,974 @@
+{
+  "linksData": [
+    {
+      "id": "ru-info",
+      "title": "Restaurantes Universitários RU",
+      "description": "Informações gerais, valores das refeições e horários de funcionamento no campus",
+      "url": "https://prefeituralimeira.unicamp.br/produto/restaurantes-universitarios/",
+      "category": "alimentacao",
+      "badge": "Alimentação"
+    },
+    {
+      "id": "ru-cardapio",
+      "title": "Cardápio Diário do Bandejão",
+      "description": "Consulta do cardápio do almoço e jantar em tempo real pela Prefeitura de Limeira",
+      "url": "https://sistemas.prefeituralimeira.unicamp.br/RU/view/site/cardapio.php",
+      "category": "alimentacao",
+      "badge": "Cardápio"
+    },
+    {
+      "id": "recarga-ru-funcamp",
+      "title": "Recarga de Saldo RU Funcamp Pix",
+      "description": "Portal de compra e recarga de créditos para refeições via Pix com inserção imediata no saldo",
+      "url": "https://sistemas.funcamp.unicamp.br",
+      "category": "alimentacao",
+      "badge": "Recarga Pix"
+    },
+    {
+      "id": "app-servicos-unicamp",
+      "title": "Aplicativo Serviços Unicamp Carteirinha Digital",
+      "description": "Acesso à identidade estudantil digital com foto para liberação de catracas e serviços do campus",
+      "url": "https://sistemas.unicamp.br",
+      "category": "alimentacao",
+      "badge": "Carteirinha"
+    },
+    {
+      "id": "carteirinha-digital-cotil",
+      "title": "Guia da Carteirinha Digital Unicamp e Recarga",
+      "description": "Manual oficial para baixar o aplicativo da carteirinha digital, recarga via Pix e validação de créditos no totem",
+      "url": "https://www.cotil.unicamp.br/servicos_digitais/carteirinha-digital-unicamp/",
+      "category": "alimentacao",
+      "badge": "Carteirinha RU"
+    },
+    {
+      "id": "circular-info",
+      "title": "Circular Unicamp Limeira",
+      "description": "Ônibus circular gratuito conectando Campus 1 FT e Campus 2 FCA",
+      "url": "https://prefeituralimeira.unicamp.br/produto/circular-unicamp/",
+      "category": "transporte",
+      "badge": "Circular Grátis"
+    },
+    {
+      "id": "circular-horarios",
+      "title": "Horários do Circular",
+      "description": "Tabela de horários e itinerários atualizados do circular entre FT e FCA",
+      "url": "https://prefeituralimeira.unicamp.br/produto/horarios-circular/",
+      "category": "transporte",
+      "badge": "Horários"
+    },
+    {
+      "id": "intercamp-info",
+      "title": "Intercamp Fretado Linha 84",
+      "description": "Transporte intercampi gratuito entre Limeira e Barão Geraldo em Campinas",
+      "url": "https://prefeituralimeira.unicamp.br/produto/intercamp/",
+      "category": "transporte",
+      "badge": "Intercampi"
+    },
+    {
+      "id": "intercamp-reserva",
+      "title": "Sistema de Reserva Intercamp",
+      "description": "Agendamento obrigatório de assentos no fretado intercampi com RA",
+      "url": "https://sistemas.prefeituralimeira.unicamp.br/intercamp/",
+      "category": "transporte",
+      "badge": "Agendamento"
+    },
+    {
+      "id": "sou-limeira-transporte",
+      "title": "SOU Limeira Transporte Urbano e Passe Escolar",
+      "description": "Itinerários das linhas de ônibus da cidade e emissão de passe escolar com meia tarifa estudantil",
+      "url": "https://soulimeira.com.br",
+      "category": "transporte",
+      "badge": "Transporte Urbano"
+    },
+    {
+      "id": "dac-portal",
+      "title": "Diretoria Acadêmica DAC",
+      "description": "Calendário escolar oficial, normas de graduação, trancamento e resoluções acadêmicas",
+      "url": "https://www.dac.unicamp.br",
+      "category": "matricula",
+      "badge": "Graduação"
+    },
+    {
+      "id": "edac-siga",
+      "title": "Portal e-DAC e SIGA Matrícula",
+      "description": "Sistema para confirmação de matrícula, solicitação de disciplinas, relatório de notas e coeficientes",
+      "url": "https://sistemas.dac.unicamp.br/siga/",
+      "category": "matricula",
+      "badge": "Matrícula"
+    },
+    {
+      "id": "dac-caderno-horarios",
+      "title": "Caderno de Horários e Matérias DAC",
+      "description": "Consulta oficial das turmas ofertadas por disciplina, vagas e horários das aulas para planejamento da matrícula",
+      "url": "https://www.dac.unicamp.br/portal/caderno-de-horarios/",
+      "category": "matricula",
+      "badge": "Matrícula"
+    },
+    {
+      "id": "duvidas-frequentes-ft",
+      "title": "Portal de Duvidas Frequentes e Atendimento FT",
+      "description": "Central de perguntas e respostas sobre vida academica, matricula, trancamento e apoio ao estudante",
+      "url": "https://www.ft.unicamp.br/pt-br/graduacao",
+      "category": "matricula",
+      "badge": "Duvidas e FAQ"
+    },
+    {
+      "id": "dac-catalogo-bsi",
+      "title": "Catálogo DAC Sistemas de Informação",
+      "description": "Estrutura curricular completa do Bacharelado em Sistemas de Informação no portal de cursos da DAC",
+      "url": "https://www.dac.unicamp.br/portal/graduacao/cursos",
+      "category": "matricula",
+      "badge": "Currículo BSI"
+    },
+    {
+      "id": "dac-catalogo-tads",
+      "title": "Catálogo DAC Análise e Desenvolvimento de Sistemas",
+      "description": "Estrutura curricular completa do curso tecnológico de ADS no portal de cursos da DAC",
+      "url": "https://www.dac.unicamp.br/portal/graduacao/cursos",
+      "category": "matricula",
+      "badge": "Currículo TADS"
+    },
+    {
+      "id": "ft-curso-bsi",
+      "title": "Curso de Sistemas de Informação na FT",
+      "description": "Página oficial do Bacharelado em Sistemas de Informação no portal institucional da FT Unicamp",
+      "url": "https://www3.ft.unicamp.br/pt-br/graduacao/cursos/bsi",
+      "category": "matricula",
+      "badge": "Graduação"
+    },
+    {
+      "id": "ft-curso-tads",
+      "title": "Curso de Tecnologia em ADS na FT",
+      "description": "Página oficial de Tecnologia em Análise e Desenvolvimento de Sistemas na FT Unicamp",
+      "url": "https://www3.ft.unicamp.br/pt-br/graduacao/cursos/tads",
+      "category": "matricula",
+      "badge": "Graduação"
+    },
+    {
+      "id": "ft-regulamento-si918",
+      "title": "Regulamento de Horas Complementares SI918",
+      "description": "PDF oficial do regulamento de atividades complementares para o catálogo 2018 de Sistemas de Informação",
+      "url": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
+      "category": "matricula",
+      "badge": "Regulamento PDF"
+    },
+    {
+      "id": "ft-regulamento-si919",
+      "title": "Regulamento de Horas Complementares SI919",
+      "description": "PDF oficial da tabela de conversão e requisitos de atividades complementares para o catálogo 2019",
+      "url": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
+      "category": "matricula",
+      "badge": "Regulamento PDF"
+    },
+    {
+      "id": "ft-regulamento-si920",
+      "title": "Regulamento de Extensão e Complementares SI920",
+      "description": "PDF oficial com as regras de curricularização da extensão e atividades complementares para o catálogo 2020 em diante",
+      "url": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
+      "category": "matricula",
+      "badge": "Regulamento PDF"
+    },
+    {
+      "id": "ft-procedimentos-estagio",
+      "title": "Procedimentos de Estágio na FT",
+      "description": "Manual com fluxo oficial de documentação, prazos e relatórios via DEAPE para alunos da FT Unicamp",
+      "url": "https://www3.ft.unicamp.br/graduacao/estagio/procedimentos/alunos",
+      "category": "matricula",
+      "badge": "Estágio"
+    },
+    {
+      "id": "moodle-unicamp",
+      "title": "Moodle Unicamp",
+      "description": "Ambiente virtual principal para acesso a slides, apostilas, tarefas e fóruns das disciplinas",
+      "url": "https://moodle.ggte.unicamp.br",
+      "category": "aulas",
+      "badge": "Aulas"
+    },
+    {
+      "id": "google-classroom-unicamp",
+      "title": "Google Sala de Aula Classroom",
+      "description": "Acesso com e-mail institucional Unicamp para materiais, entregas e avisos complementares de turmas",
+      "url": "https://classroom.google.com",
+      "category": "aulas",
+      "badge": "Google Sala de Aula"
+    },
+    {
+      "id": "ft-salas",
+      "title": "Alocação e Reserva de Salas na FT",
+      "description": "Consulta em tempo real de auditórios PA, salas teóricas SA e laboratórios de programação LP livres ou ocupados",
+      "url": "https://sistemas.ft.unicamp.br/salas",
+      "category": "aulas",
+      "badge": "Espaço Físico"
+    },
+    {
+      "id": "ft-portal",
+      "title": "Portal Oficial da FT",
+      "description": "Notícias institucionais, eventos, secretarias de graduação e corpo docente da faculdade",
+      "url": "https://www.ft.unicamp.br",
+      "category": "aulas",
+      "badge": "Institucional"
+    },
+    {
+      "id": "ft-intranet",
+      "title": "Intranet FT",
+      "description": "Acesso a serviços acadêmicos internos e requerimentos com RA e senha da DAC",
+      "url": "https://sistemas.ft.unicamp.br/intranet",
+      "category": "aulas",
+      "badge": "Sistemas FT"
+    },
+    {
+      "id": "ft-tic",
+      "title": "Coordenadoria de TIC da FT",
+      "description": "Laboratórios de informática, contas de rede local e suporte de computação da faculdade",
+      "url": "https://www.ft.unicamp.br/pt-br/laboratorios",
+      "category": "aulas",
+      "badge": "Informática"
+    },
+    {
+      "id": "ft-wifiprint",
+      "title": "WifiPrint FT Impressão Sem Fio",
+      "description": "Envio de arquivos para impressão monocromática conectado na rede sem fio da faculdade",
+      "url": "https://ibquota.ft.unicamp.br/wifiprint/",
+      "category": "aulas",
+      "badge": "Impressão"
+    },
+    {
+      "id": "ft-cota-impressao",
+      "title": "Cota de Impressão DTIC",
+      "description": "Normas e renovação mensal da cota de páginas nos laboratórios da FT",
+      "url": "https://wordpress.ft.unicamp.br/informatica/cota-de-impressao/",
+      "category": "aulas",
+      "badge": "Impressão"
+    },
+    {
+      "id": "ft-dtic-portal",
+      "title": "Portal de Informática da DTIC",
+      "description": "Informações sobre laboratórios, agendamento de salas de máquinas, redes e conectividade",
+      "url": "https://wordpress.ft.unicamp.br/informatica/",
+      "category": "aulas",
+      "badge": "Informática"
+    },
+    {
+      "id": "eduroam-wifi",
+      "title": "Rede Sem Fio Eduroam",
+      "description": "Configuração de conexão acadêmica mundial segura gerenciada pelo CCUEC",
+      "url": "https://www.ccuec.unicamp.br/ccuec/servicos/eduroam",
+      "category": "aulas",
+      "badge": "Wi-Fi Mundial"
+    },
+    {
+      "id": "sbu-biblioteca",
+      "title": "Sistema de Bibliotecas SBU",
+      "description": "Catálogo de livros físicos, renovação online de empréstimos e acervo da biblioteca da FT",
+      "url": "https://www.sbu.unicamp.br",
+      "category": "aulas",
+      "badge": "Biblioteca SBU"
+    },
+    {
+      "id": "biblioteca-ft-portal",
+      "title": "Portal da Biblioteca da FT",
+      "description": "Serviços locais no campus de Limeira, acervo setorial, salas de estudo e malote intercampi",
+      "url": "https://www3.ft.unicamp.br/pt-br/biblioteca",
+      "category": "aulas",
+      "badge": "Biblioteca FT"
+    },
+    {
+      "id": "biblioteca-ft-instagram",
+      "title": "Instagram da Biblioteca FT CTL",
+      "description": "Canal oficial com avisos de horários especiais, novos títulos, eventos culturais e treinamentos",
+      "url": "https://www.instagram.com/bibliotecaftctl/",
+      "category": "aulas",
+      "badge": "Instagram"
+    },
+    {
+      "id": "deri-intercambio",
+      "title": "Diretoria de Relações Internacionais DERI",
+      "description": "Portal oficial de editais de intercâmbio, bolsas internacionais e parcerias com universidades no exterior",
+      "url": "https://www.internationaloffice.unicamp.br",
+      "category": "intercambio",
+      "badge": "DERI Oficial"
+    },
+    {
+      "id": "deri-projeto-ingresso",
+      "title": "Guia Projeto Ingresso Passaporte para o Mundo DERI",
+      "description": "Documento oficial da DERI orientando novos estudantes sobre planejamento de mobilidade internacional desde o primeiro ano",
+      "url": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2025/02/Projeto-ingresso-1.pdf",
+      "category": "intercambio",
+      "badge": "Guia Ingresso PDF"
+    },
+    {
+      "id": "deri-dicas-orientacoes",
+      "title": "Preparação para o Intercâmbio Dicas e Orientações DERI",
+      "description": "Guia prático oficial com orientações sobre visto, orçamento financeiro, seguro internacional obrigatório e adaptação cultural",
+      "url": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2024/11/Preparacao-para-o-Intercambio_-Dicas-e-Orientacoes-Essenciais.pptx.pdf",
+      "category": "intercambio",
+      "badge": "Orientações PDF"
+    },
+    {
+      "id": "cel-idiomas",
+      "title": "Centro de Ensino de Línguas CEL",
+      "description": "Cursos gratuitos de idiomas para a comunidade acadêmica com aproveitamento em créditos eletivos livres",
+      "url": "https://www.cel.unicamp.br",
+      "category": "intercambio",
+      "badge": "Idiomas CEL"
+    },
+    {
+      "id": "cel-disciplinas",
+      "title": "Catálogo de Disciplinas e Horários do CEL",
+      "description": "Grade horária semestral com turmas de línguas estrangeiras para inscrição via sistema de matrícula da DAC",
+      "url": "https://www.cel.unicamp.br/disciplinas/",
+      "category": "intercambio",
+      "badge": "Disciplinas CEL"
+    },
+    {
+      "id": "prp-pibic",
+      "title": "Pró-Reitoria de Pesquisa e PIBIC",
+      "description": "Editais anuais de Iniciação Científica com concessão de bolsas do CNPq e modalidades voluntárias",
+      "url": "https://prp.unicamp.br/iniciacao-cientifica/",
+      "category": "iniciacao-cientifica",
+      "badge": "PIBIC CNPq"
+    },
+    {
+      "id": "fapesp-sage",
+      "title": "Sistema SAGe FAPESP",
+      "description": "Plataforma oficial para submissão de propostas de bolsas de Iniciação Científica de fluxo contínuo",
+      "url": "https://sage.fapesp.br",
+      "category": "iniciacao-cientifica",
+      "badge": "FAPESP SAGe"
+    },
+    {
+      "id": "deape-bas-social",
+      "title": "Bolsa Auxílio-Social BAS DEAPE",
+      "description": "Programa de permanência estudantil com apoio financeiro mensal, isenção da taxa de alimentação no RU e auxílio transporte",
+      "url": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/bas-bolsa-auxilio-social/",
+      "category": "permanencia",
+      "badge": "Permanência BAS"
+    },
+    {
+      "id": "deape-editais-bolsas",
+      "title": "Editais de Bolsas e Processos Seletivos DEAPE",
+      "description": "Página oficial de publicação de editais de seleção socioeconômica para concessão de bolsas de graduação e auxílios",
+      "url": "https://deape.unicamp.br/processos-seletivos/editais-de-bolsas/",
+      "category": "permanencia",
+      "badge": "Editais DEAPE"
+    },
+    {
+      "id": "pmu-deape",
+      "title": "PMU Programa de Mentoria da Unicamp DEAPE",
+      "description": "Diretrizes, manuais e editais do programa institucional de mentoria entre estudantes veteranos e ingressantes",
+      "url": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/pmu-programa-de-mentoria-da-unicamp/",
+      "category": "permanencia",
+      "badge": "Mentoria PMU"
+    },
+    {
+      "id": "deape-permanencia-portal",
+      "title": "Diretoria Executiva de Apoio e Permanência DEAPE",
+      "description": "Portal oficial para bolsas de assistência social, moradia, alimentação e homologação de estágios da Unicamp",
+      "url": "https://deape.unicamp.br",
+      "category": "permanencia",
+      "badge": "DEAPE Unicamp"
+    },
+    {
+      "id": "prg-cronograma-pad",
+      "title": "Cronograma PAD na PRG",
+      "description": "Prazos de inscrição, homologação e início das atividades de monitoria na graduação",
+      "url": "https://www.prg.unicamp.br/cronograma-pad-2026/",
+      "category": "permanencia",
+      "badge": "Monitoria PAD"
+    },
+    {
+      "id": "portinari-imoveis",
+      "title": "Portinari Imóveis Limeira",
+      "description": "Catálogo de casas e apartamentos para locação residencial na região dos campi de Limeira",
+      "url": "https://www.portinarimoveis.com.br/",
+      "category": "permanencia",
+      "badge": "Moradia"
+    },
+    {
+      "id": "sassi-imoveis",
+      "title": "Sassi Imóveis Limeira",
+      "description": "Locação imobiliária com atendimento para estudantes universitários em Limeira",
+      "url": "https://www.sassiimoveis.com.br/",
+      "category": "permanencia",
+      "badge": "Moradia"
+    },
+    {
+      "id": "imobiliaria-roque",
+      "title": "Imobiliária Roque Limeira",
+      "description": "Catálogo de casas e apartamentos na Vila Cristovam, Jardim Nova Itália e Centro",
+      "url": "https://roqueimoveis.com.br/",
+      "category": "permanencia",
+      "badge": "Moradia"
+    },
+    {
+      "id": "lics-site",
+      "title": "LICS Liga de Cibersegurança Unicamp",
+      "description": "Portal oficial da Liga de Cibersegurança da Unicamp com projetos práticos, competições e workshops",
+      "url": "https://www.lics.tec.br",
+      "category": "organizacoes",
+      "badge": "Cibersegurança"
+    },
+    {
+      "id": "ligads-instagram",
+      "title": "Liga de Ciência de Dados Unicamp Liga DS",
+      "description": "Instagram oficial da Liga de Data Science e Inteligência Artificial da Unicamp",
+      "url": "https://www.instagram.com/ligadsunicamp/",
+      "category": "organizacoes",
+      "badge": "Data Science"
+    },
+    {
+      "id": "cat-limeira-instagram",
+      "title": "Centro Acadêmico de Tecnologia CAT FT",
+      "description": "Instagram oficial do Centro Acadêmico dos cursos de Tecnologia da Faculdade de Tecnologia",
+      "url": "https://www.instagram.com/cat.limeira/",
+      "category": "organizacoes",
+      "badge": "Centro Acadêmico"
+    },
+    {
+      "id": "rolimeira-instagram",
+      "title": "Rolimeira Festas e Eventos Universitários",
+      "description": "Perfil de cobertura e divulgação das festas, calouradas e eventos universitários em Limeira",
+      "url": "https://www.instagram.com/rolimeira_/",
+      "category": "organizacoes",
+      "badge": "Eventos"
+    },
+    {
+      "id": "semeia-code-site",
+      "title": "Semeia Code Portal Oficial",
+      "description": "Site oficial do projeto de extensão universitária da FT para ensino gratuito de programação",
+      "url": "https://semeiacode.vercel.app/",
+      "category": "organizacoes",
+      "badge": "Extensão FT"
+    },
+    {
+      "id": "marsha-pelo-orgulho-link",
+      "title": "Coletivo Marsha Pelo Orgulho",
+      "description": "Instagram oficial do coletivo de acolhimento e representatividade LGBTQIA+ da Unicamp em Limeira",
+      "url": "https://www.instagram.com/marsha_pelo_orgulho/",
+      "category": "organizacoes",
+      "badge": "Coletivo"
+    },
+    {
+      "id": "robocamp-ft-link",
+      "title": "RoboCamp FT Robótica",
+      "description": "Instagram oficial do projeto de robótica e desenvolvimento de hardware da Faculdade de Tecnologia",
+      "url": "https://www.instagram.com/robocamp.ft/",
+      "category": "organizacoes",
+      "badge": "Robótica"
+    },
+    {
+      "id": "aupe-unicamp-link",
+      "title": "AUPE Projetos de Extensão Unicamp",
+      "description": "Instagram oficial da Associação Universitária em Projetos de Extensão com iniciativas sociais e comunitárias em Limeira",
+      "url": "https://www.instagram.com/aupe.unicamp/",
+      "category": "organizacoes",
+      "badge": "Extensão"
+    },
+    {
+      "id": "nexus-girls-unicamp-link",
+      "title": "Nexus Girls Unicamp",
+      "description": "Instagram oficial da frente Nexus Girls da Associação Nexus focada no protagonismo feminino em tecnologia e ciências",
+      "url": "https://www.instagram.com/nexus.girls_unicamp/",
+      "category": "organizacoes",
+      "badge": "Mulheres na Tecnologia"
+    },
+    {
+      "id": "aws-builder-center",
+      "title": "AWS Builder Center para Estudantes",
+      "description": "Acesso gratuito ao AWS Skill Builder Pro por doze meses, missões com badges progressivos, créditos para a nuvem e vouchers de certificação",
+      "url": "https://bit.ly/4w1pxMi",
+      "category": "carreira-tecnologia",
+      "badge": "AWS Estudante"
+    },
+    {
+      "id": "aws-builder-start",
+      "title": "AWS Builder Start Primeiros Passos na Nuvem",
+      "description": "Guia oficial e interativo da Amazon Web Services para iniciantes desenvolverem e realizarem deploy de aplicações na nuvem",
+      "url": "https://builder.aws.com/start?trk=b65dcd77-0177-4af3-ab7c-01d949c355a3&sc_channel=sm",
+      "category": "carreira-tecnologia",
+      "badge": "Cloud"
+    },
+    {
+      "id": "github-education",
+      "title": "GitHub Student Developer Pack",
+      "description": "Benefícios em ferramentas profissionais de programação, IDEs da JetBrains e créditos de nuvem para universitários",
+      "url": "https://education.github.com/pack",
+      "category": "carreira-tecnologia",
+      "badge": "Dev Pack"
+    },
+    {
+      "id": "coursera-unicamp",
+      "title": "Coursera for Campus Unicamp",
+      "description": "Acesso institucional a cursos e certificações gratuitas de universidades globais com e-mail institucional",
+      "url": "https://www.coursera.org/partners/unicamp",
+      "category": "carreira-tecnologia",
+      "badge": "Cursos Online"
+    },
+    {
+      "id": "coursera-michigan-data-science",
+      "title": "Especialização em Ciência de Dados com Python Michigan",
+      "description": "Programa de cinco cursos cobrindo pandas, visualização, aprendizado de máquina e análise de redes sociais no Coursera",
+      "url": "https://www.coursera.org/specializations/data-science-python",
+      "category": "carreira-tecnologia",
+      "badge": "Data Science"
+    },
+    {
+      "id": "notebooklm",
+      "title": "Google NotebookLM",
+      "description": "Plataforma para ancoragem de planos de aula, síntese de slides e simulados com fontes reais",
+      "url": "https://notebooklm.google.com",
+      "category": "carreira-tecnologia",
+      "badge": "Estudos com IA"
+    },
+    {
+      "id": "gemini-studio",
+      "title": "Google AI Studio",
+      "description": "Ambiente gratuito para desenvolvedores executarem prompts avançados e explorarem modelos Gemini",
+      "url": "https://aistudio.google.com",
+      "category": "carreira-tecnologia",
+      "badge": "IA Generativa"
+    },
+    {
+      "id": "overleaf-latex",
+      "title": "Overleaf Editor LaTeX",
+      "description": "Plataforma na nuvem para editar o modelo de currículo de página única e artigos científicos",
+      "url": "https://www.overleaf.com",
+      "category": "carreira-tecnologia",
+      "badge": "LaTeX"
+    },
+    {
+      "id": "devcelio-resume",
+      "title": "devcelio resume template",
+      "description": "Modelo de currículo em LaTeX otimizado para triagens automáticas e sistemas de recrutamento ATS",
+      "url": "https://github.com/devcelio/resume-template",
+      "category": "carreira-tecnologia",
+      "badge": "Currículo"
+    },
+    {
+      "id": "feira-unicamp-limeira",
+      "title": "Feira Unicamp Limeira",
+      "description": "Feira de carreiras e estágios dos campi de Limeira FT e FCA realizada anualmente em agosto",
+      "url": "https://www.instagram.com/feiraunicamplimeira/",
+      "category": "carreira-tecnologia",
+      "badge": "Campus Limeira"
+    },
+    {
+      "id": "feira-workshop-integrativo",
+      "title": "Workshop Integrativo Unicamp WI",
+      "description": "Maior feira de recrutamento estudantil e estágios da Unicamp com estandes de grandes empresas de tecnologia e bancos",
+      "url": "https://www.instagram.com/workshopintegrativo/",
+      "category": "carreira-tecnologia",
+      "badge": "Feira de Carreiras"
+    },
+    {
+      "id": "conferencia-na-pratica",
+      "title": "Conferências Na Prática Fundação Estudar",
+      "description": "Eventos de recrutamento em São Paulo com processo seletivo prévio conectando universitários a recrutadores de grandes empresas",
+      "url": "https://www.instagram.com/napraticaorg/",
+      "category": "carreira-tecnologia",
+      "badge": "Processo Seletivo SP"
+    },
+    {
+      "id": "estagio-agibank",
+      "title": "Programa de Estágio Agibank",
+      "description": "Processo seletivo semestral com duas aberturas ao ano para atuação em tecnologia, produtos e serviços bancários",
+      "url": "https://carreiras.agibank.com.br/estagio",
+      "category": "carreira-tecnologia",
+      "badge": "2 Vezes por Ano"
+    },
+    {
+      "id": "estagio-nubank",
+      "title": "Programa de Estágio Nubank",
+      "description": "Seleção anual com processo estruturado focado em resolução de problemas, lógica e testes práticos de programação",
+      "url": "https://estagio.nubank.com.br/",
+      "category": "carreira-tecnologia",
+      "badge": "1 Vez por Ano"
+    },
+    {
+      "id": "estagio-ciandt",
+      "title": "Programa de Estágio CI e T",
+      "description": "Seleção anual para desenvolvimento de software e soluções digitais com turmas para Campinas e atuação remota",
+      "url": "https://ciandt.com/br/pt-br/carreiras/programa-de-estagio",
+      "category": "carreira-tecnologia",
+      "badge": "1 Vez por Ano"
+    },
+    {
+      "id": "estagio-itau",
+      "title": "Programa de Estágio Corporativo Itaú",
+      "description": "Banco de talentos corporativo com inscrições contínuas durante o ano todo e convocações sob demanda de projetos",
+      "url": "https://carreiras.itau.com.br/vaga/sao-paulo/programa-de-estagio-corporativo-2026/35299/97432985872",
+      "category": "carreira-tecnologia",
+      "badge": "Inscrição Contínua"
+    },
+    {
+      "id": "estagio-verao-btg",
+      "title": "Estágio de Férias BTG Pactual",
+      "description": "Programa imersivo durante as férias de verão e inverno voltado especialmente para alunos de cursos integrais",
+      "url": "https://conteudo.btgpactual.com/estagio-de-ferias",
+      "category": "carreira-tecnologia",
+      "badge": "Estágio de Férias"
+    },
+    {
+      "id": "video-pitch-estagio",
+      "title": "Vídeo: Pitch e Entrevistas de Estágio",
+      "description": "As sete principais perguntas de entrevista de estágio e como estruturar sua apresentação profissional",
+      "url": "https://www.youtube.com/watch?v=9-Lb-OMqXzI",
+      "category": "carreira-tecnologia",
+      "badge": "Carreira"
+    },
+    {
+      "id": "video-cv-estruturacao",
+      "title": "Vídeo: Estrutura e Formatação de Currículo para TI",
+      "description": "Orientações práticas para organizar experiências, projetos acadêmicos e passar na triagem inicial",
+      "url": "https://www.youtube.com/watch?v=8bzgIll_PT0",
+      "category": "carreira-tecnologia",
+      "badge": "Currículo"
+    },
+    {
+      "id": "video-galego-iniciante",
+      "title": "Augusto Galego: Guia para Iniciantes em TI",
+      "description": "Orientações práticas sobre entrevistas técnicas, primeiros passos na faculdade e arquitetura de sistemas",
+      "url": "https://www.youtube.com/watch?v=QqKqqrMlVNM",
+      "category": "carreira-tecnologia",
+      "badge": "Carreira"
+    },
+    {
+      "id": "video-galego-linkedin",
+      "title": "Augusto Galego: Como Fazer um LinkedIn que Contrata",
+      "description": "Estratégia para atrair recrutadores técnicos, posicionamento de perfil e busca de vagas",
+      "url": "https://www.youtube.com/watch?v=1VArcBQGTZw",
+      "category": "carreira-tecnologia",
+      "badge": "LinkedIn"
+    },
+    {
+      "id": "video-kipper-git-github",
+      "title": "Fernanda Kipper: Guia Prático de Git e GitHub do Zero",
+      "description": "Aprenda comandos essenciais como commit, branch, merge e pull request na prática para versionar projetos acadêmicos e profissionais",
+      "url": "https://www.youtube.com/watch?v=pyM5QLS2h6M",
+      "category": "carreira-tecnologia",
+      "badge": "Git e GitHub"
+    },
+    {
+      "id": "video-akita-carreira",
+      "title": "Fabio Akita: Guia de Carreira e Fundamentos",
+      "description": "Playlist essencial sobre fundamentos de computação, persistência e maturidade profissional",
+      "url": "https://www.youtube.com/watch?v=sx4hAHhO9CY&list=PLdsnXVqbHDUc7htGFobbZoNen3r_wm3ki",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "video-dados-vs-eng",
+      "title": "Vídeo: Ciência de Dados vs Engenharia de Dados",
+      "description": "Explicação detalhada sobre as diferenças práticas entre os papéis na área de dados",
+      "url": "https://www.youtube.com/watch?v=UmMBIsW7cMg",
+      "category": "carreira-tecnologia",
+      "badge": "Dados"
+    },
+    {
+      "id": "roadmap-sh",
+      "title": "Roadmaps de Engenharia de Software",
+      "description": "Roteiros visuais de aprendizado para desenvolvimento web, dados, segurança e infraestrutura",
+      "url": "https://roadmap.sh",
+      "category": "carreira-tecnologia",
+      "badge": "Trilhas Tech"
+    },
+    {
+      "id": "roadmap-projects",
+      "title": "Roadmap.sh Ideias de Projetos",
+      "description": "Catálogo de projetos práticos com requisitos reais para portfólio",
+      "url": "https://roadmap.sh/projects",
+      "category": "carreira-tecnologia",
+      "badge": "Portfólio"
+    },
+    {
+      "id": "roadmap-fullstack",
+      "title": "Roadmap Full Stack",
+      "description": "Guia visual e trilha de aprendizado completa para desenvolvimento full stack",
+      "url": "https://roadmap.sh/full-stack",
+      "category": "carreira-tecnologia",
+      "badge": "Full Stack"
+    },
+    {
+      "id": "roadmap-ai-data-scientist",
+      "title": "Roadmap AI e Data Scientist",
+      "description": "Roteiro de estudos para ciência de dados, modelos preditivos e inteligência artificial",
+      "url": "https://roadmap.sh/ai-data-scientist",
+      "category": "carreira-tecnologia",
+      "badge": "Data Science"
+    },
+    {
+      "id": "roadmap-data-engineer",
+      "title": "Roadmap Data Engineer",
+      "description": "Trilha técnica de pipelines, modelagem de dados, lagos de dados e infraestrutura",
+      "url": "https://roadmap.sh/data-engineer",
+      "category": "carreira-tecnologia",
+      "badge": "Data Engineer"
+    },
+    {
+      "id": "roadmap-devops",
+      "title": "Roadmap DevOps",
+      "description": "Roteiro de operações, esteiras de integração contínua, nuvem e conteinerização",
+      "url": "https://roadmap.sh/devops",
+      "category": "carreira-tecnologia",
+      "badge": "DevOps"
+    },
+    {
+      "id": "canal-ferretto-calculo1",
+      "title": "Professor Ferretto: Curso Completo de Calculo 1",
+      "description": "Playlist passo a passo cobrindo limites, derivadas, integrais e técnicas essenciais para superar o primeiro ano na FT",
+      "url": "https://www.youtube.com/watch?v=DkCHV5Kbx4o&list=PLTPg64KdGgYhACfQUtMf3CuhWOfLoTf_a",
+      "category": "carreira-tecnologia",
+      "badge": "Cálculo 1"
+    },
+    {
+      "id": "canal-ferretto-matematica-basica",
+      "title": "Professor Ferretto: Matematica Basica de Nivelamento",
+      "description": "Curso completo de revisão de base algébrica, frações, fatoração e produtos notáveis para fundamentar os estudos em Cálculo 1",
+      "url": "https://www.youtube.com/playlist?list=PLTPg64KdGgYhYpS5nXdFgdqEZMAC5lARB",
+      "category": "carreira-tecnologia",
+      "badge": "Nivelamento"
+    },
+    {
+      "id": "canal-kipper-dev",
+      "title": "Fernanda Kipper Dev",
+      "description": "Canal focado em desenvolvimento web moderno, backend em Java e frontend",
+      "url": "https://www.youtube.com/@kipperdev",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "canal-mano-deyvin",
+      "title": "Mano Deyvin",
+      "description": "Perspectiva realista e descontraída sobre a rotina de trabalho na indústria tech",
+      "url": "https://www.youtube.com/@manodeyvin",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "canal-karpathy-llm",
+      "title": "Andrej Karpathy Redes Neurais e GPT do Zero",
+      "description": "Série de aulas práticas ensinando a construir redes neurais profundas e modelos de linguagem GPT linha por linha",
+      "url": "https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+      "category": "carreira-tecnologia",
+      "badge": "IA e LLMs"
+    },
+    {
+      "id": "canal-3blue1brown",
+      "title": "3Blue1Brown Fundamentos Visuais e Redes Neurais",
+      "description": "Visualizações matemáticas intuitivas sobre álgebra linear, cálculo e funcionamento interno de redes neurais",
+      "url": "https://www.youtube.com/c/3blue1brown",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "canal-statquest",
+      "title": "StatQuest com Josh Starmer",
+      "description": "Explicações didáticas e graduais sobre estatística, aprendizado de máquina e algoritmos de dados",
+      "url": "https://www.youtube.com/@statquest",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "canal-freecodecamp",
+      "title": "freeCodeCamp Cursos Completos de Programação",
+      "description": "Cursos extensos gratuitos abordando desenvolvimento web, Python, estruturas de dados e arquitetura",
+      "url": "https://www.youtube.com/@freecodecamp",
+      "category": "carreira-tecnologia",
+      "badge": "Cursos Tech"
+    },
+    {
+      "id": "canal-cs50",
+      "title": "CS50 de Harvard com David Malan",
+      "description": "Curso clássico de introdução à ciência da computação com ênfase em algoritmos, C, Python e desenvolvimento de software",
+      "url": "https://www.youtube.com/@cs50",
+      "category": "carreira-tecnologia",
+      "badge": "Harvard CS50"
+    },
+    {
+      "id": "canal-neetcode",
+      "title": "NeetCode Algoritmos e Estruturas de Dados",
+      "description": "Resoluções técnicas de problemas de código, padrões de algoritmos e preparação para entrevistas",
+      "url": "https://www.youtube.com/@NeetCode",
+      "category": "carreira-tecnologia",
+      "badge": "Algoritmos"
+    },
+    {
+      "id": "canal-fireship",
+      "title": "Fireship Tecnologias e Arquitetura em Minutos",
+      "description": "Visões rápidas e diretas sobre novas ferramentas, linguagens e conceitos de arquitetura moderna",
+      "url": "https://www.youtube.com/@Fireship",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "canal-hussein-nasser",
+      "title": "Hussein Nasser Engenharia de Backend e Redes",
+      "description": "Análises profundas sobre protocolos de rede, bancos de dados, conexões TCP e sistemas distribuídos",
+      "url": "https://www.youtube.com/@hnasr",
+      "category": "carreira-tecnologia",
+      "badge": "Backend"
+    },
+    {
+      "id": "canal-theprimeagen",
+      "title": "ThePrimeagen Engenharia e Produtividade no Terminal",
+      "description": "Discussões sobre desempenho de sistemas, cultura de engenharia e ferramentas de desenvolvimento ágil",
+      "url": "https://www.youtube.com/@ThePrimeTimeagen",
+      "category": "carreira-tecnologia",
+      "badge": "Canais Tech"
+    },
+    {
+      "id": "tcc-ft-normas",
+      "title": "Normas e Regulamentos de TCC FT Unicamp",
+      "description": "Instruções normativas de Trabalho de Conclusão de Curso para Sistemas de Informação e Análise e Desenvolvimento de Sistemas",
+      "url": "https://www.ft.unicamp.br/pt-br/graduacao/tccestagio",
+      "category": "matricula",
+      "badge": "TCC e Estágio"
+    },
+    {
+      "id": "tcc-procedimentos-siga",
+      "title": "Procedimentos e Tutoriais de TCC no SIGA",
+      "description": "Instruções para alunos e orientadores realizarem cadastro de proposta e submissão de monografia no sistema SIGA",
+      "url": "https://www.ft.unicamp.br/pt-br/graduacao/tcc/procedimentos/alunos",
+      "category": "matricula",
+      "badge": "Tutorial SIGA"
+    },
+    {
+      "id": "pif-dac-programa",
+      "title": "Programa Integrado de Formação PIF DAC",
+      "description": "Normas da DAC para alunos de graduação cursarem disciplinas de pós-graduação como Estudante Especial",
+      "url": "https://www.dac.unicamp.br/portal/estudantes/pif",
+      "category": "matricula",
+      "badge": "Pós-Graduação"
+    },
+    {
+      "id": "inova-unicamp-portal",
+      "title": "Agência de Inovação Inova Unicamp",
+      "description": "Portal oficial da Inova Unicamp para gestão de propriedade intelectual, patentes e ecossistema empreendedor",
+      "url": "https://www.inova.unicamp.br/",
+      "category": "carreira-tecnologia",
+      "badge": "Inovação"
+    },
+    {
+      "id": "desafio-unicamp-startup",
+      "title": "Competição Desafio Unicamp",
+      "description": "Competição de modelagem de negócios baseada em tecnologias protegidas da Unicamp com capacitação e premiações",
+      "url": "https://www.inova.unicamp.br/desafio/",
+      "category": "carreira-tecnologia",
+      "badge": "Competição"
+    },
+    {
+      "id": "instituto-confucio-unicamp",
+      "title": "Instituto Confúcio na Unicamp",
+      "description": "Cursos oficiais de língua chinesa Mandarim com professores nativos, exames HSK e oportunidades de bolsas de estudo na China",
+      "url": "https://www.institutoconfucio.unicamp.br/",
+      "category": "intercambio",
+      "badge": "Mandarim"
+    },
+    {
+      "id": "cel-centro-ensino-linguas",
+      "title": "Centro de Ensino de Línguas CEL Unicamp",
+      "description": "Cursos gratuitos de idiomas com créditos acadêmicos eletivos ofertados para graduação e pós-graduação",
+      "url": "https://www.cel.unicamp.br/",
+      "category": "intercambio",
+      "badge": "Idiomas CEL"
+    },
+    {
+      "id": "maratona-sbc",
+      "title": "Maratona SBC de Programação",
+      "description": "Competição oficial da Sociedade Brasileira de Computação classificatória para a final mundial do ICPC",
+      "url": "https://maratona.sbc.org.br/",
+      "category": "carreira-tecnologia",
+      "badge": "Competição"
+    },
+    {
+      "id": "beecrowd-plataforma",
+      "title": "Plataforma Beecrowd de Exercícios",
+      "description": "Ambiente de juiz online com milhares de problemas algorítmicos em português divididos por nível e categoria",
+      "url": "https://beecrowd.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Juiz Online"
+    },
+    {
+      "id": "codeforces-competitivo",
+      "title": "Codeforces Plataforma Competitiva",
+      "description": "Principal ecossistema global de rounds competitivos rápidos com avaliação de desempenho e divisão por elo",
+      "url": "https://codeforces.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Competição"
+    },
+    {
+      "id": "leetcode-entrevistas",
+      "title": "LeetCode Preparação para Entrevistas",
+      "description": "Catálogo de desafios de código focado no padrão técnico aplicado em processos seletivos de Big Techs",
+      "url": "https://leetcode.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Testes Técnicos"
+    },
+    {
+      "id": "desec-security",
+      "title": "Desec Security Academia de Hacking",
+      "description": "Formação profissional em testes de intrusão, infraestrutura de rede e segurança defensiva com laboratórios práticos no Brasil",
+      "url": "https://desecsecurity.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Hacking Nacional"
+    },
+    {
+      "id": "sec4us-treinamentos",
+      "title": "Sec4US Treinamentos em Segurança",
+      "description": "Cursos avançados em perícia forense, análise de malware, segurança defensiva e resposta a incidentes ministrados por especialistas",
+      "url": "https://sec4us.com.br/",
+      "category": "carreira-tecnologia",
+      "badge": "Forense e Defesa"
+    },
+    {
+      "id": "portswigger-academy",
+      "title": "PortSwigger Web Security Academy",
+      "description": "Laboratórios práticos e gratuitos sobre vulnerabilidades web OWASP mantidos pelos criadores do Burp Suite",
+      "url": "https://portswigger.net/web-security",
+      "category": "carreira-tecnologia",
+      "badge": "Web Hacking Grátis"
+    },
+    {
+      "id": "offsec-training",
+      "title": "OffSec Treinamentos e Certificações",
+      "description": "Treinamento de alto nível prático em segurança ofensiva responsável pela criação do Kali Linux e certificação OSCP",
+      "url": "https://www.offsec.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Certificação Global"
+    },
+    {
+      "id": "hackthebox-academy",
+      "title": "Hack The Box Academy",
+      "description": "Ecossistema gamificado e prático para resolução de máquinas virtuais vulneráveis e trilhas estruturadas de pentest",
+      "url": "https://academy.hackthebox.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Labs e CTF"
+    },
+    {
+      "id": "tryhackme-plataforma",
+      "title": "TryHackMe Plataforma de Aprendizado",
+      "description": "Salas guiadas passo a passo com instâncias de navegadores para praticar fundamentos de redes e computação defensiva",
+      "url": "https://tryhackme.com/",
+      "category": "carreira-tecnologia",
+      "badge": "Iniciantes em Hacking"
+    },
+    {
+      "id": "brenno-artigos-hacking",
+      "title": "Artigos e Roteiros de Cibersegurança por Brenno M.",
+      "description": "Guia editorial com roadmap para quem quer ser hacker, curadoria de cursos sem ruído comercial e dicas de especialização",
+      "url": "https://brennocm.github.io/articles/pt-br/tips/hacking.html",
+      "category": "carreira-tecnologia",
+      "badge": "Curadoria Brenno M."
+    }
+  ],
+  "careerSurveyLink": {
+    "description": "Mapeamento consolidado de faixas salariais, regimes de contratacao e niveis de carreira realizado pelo canal {fonte}",
+    "category": "carreira-tecnologia",
+    "badge": "Salários 2026"
+  },
+  "careerVideoLink": {
+    "description": "Análise em vídeo sobre {tema} apresentada pelo canal {canal}",
+    "category": "carreira-tecnologia",
+    "badge": "Vídeo Recomendado"
+  }
+}

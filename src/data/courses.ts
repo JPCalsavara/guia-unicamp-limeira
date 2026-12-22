@@ -4,6 +4,8 @@
 // As duracoes seguem a matriz regular de cada curso e serao conferidas na
 // coleta por curso da issue 61.
 
+import content from '@/content/data/courses.json';
+
 export type CampusId = 'ft' | 'fca';
 
 export interface CampusDefinition {
@@ -12,36 +14,55 @@ export interface CampusDefinition {
   name: string;
 }
 
-export const CAMPUSES: readonly CampusDefinition[] = [
-  { id: 'ft', shortName: 'FT', name: 'Faculdade de Tecnologia' },
-  { id: 'fca', shortName: 'FCA', name: 'Faculdade de Ciências Aplicadas' },
-];
+// Ids dos cursos: definem o tipo CourseId usado em rotas, cookie e telemetria.
+// Nome, sigla, campus e duracao ficam em src/content/data/courses.json.
+export const COURSE_IDS = [
+  'bsi',
+  'tads',
+  'eng-ambiental',
+  'eng-telecomunicacoes',
+  'eng-transportes',
+  'administracao',
+  'adm-publica',
+  'ciencias-esporte',
+  'eng-manufatura',
+  'eng-producao',
+  'gestao-agronegocio',
+  'gestao-comercio-internacional',
+  'gestao-politicas-publicas',
+  'nutricao',
+] as const;
 
-export const COURSES = [
-  { id: 'bsi', campus: 'ft', shortName: 'BSI', name: 'Sistemas de Informação', durationSemesters: 8 },
-  { id: 'tads', campus: 'ft', shortName: 'TADS', name: 'Analise e Desenvolvimento de Sistemas', durationSemesters: 6 },
-  { id: 'eng-ambiental', campus: 'ft', shortName: 'Eng. Ambiental', name: 'Engenharia Ambiental', durationSemesters: 10 },
-  { id: 'eng-telecomunicacoes', campus: 'ft', shortName: 'Eng. Telecom', name: 'Engenharia de Telecomunicações', durationSemesters: 10 },
-  { id: 'eng-transportes', campus: 'ft', shortName: 'Eng. Transportes', name: 'Engenharia de Transportes', durationSemesters: 10 },
-  { id: 'administracao', campus: 'fca', shortName: 'Administração', name: 'Administração', durationSemesters: 8 },
-  { id: 'adm-publica', campus: 'fca', shortName: 'Adm. Pública', name: 'Administração Pública', durationSemesters: 8 },
-  { id: 'ciencias-esporte', campus: 'fca', shortName: 'Ciências do Esporte', name: 'Ciências do Esporte', durationSemesters: 8 },
-  { id: 'eng-manufatura', campus: 'fca', shortName: 'Eng. Manufatura', name: 'Engenharia de Manufatura', durationSemesters: 10 },
-  { id: 'eng-producao', campus: 'fca', shortName: 'Eng. Produção', name: 'Engenharia de Produção', durationSemesters: 10 },
-  { id: 'gestao-agronegocio', campus: 'fca', shortName: 'Agronegócio', name: 'Gestão do Agronegócio', durationSemesters: 8 },
-  { id: 'gestao-comercio-internacional', campus: 'fca', shortName: 'Comércio Internacional', name: 'Gestão de Comércio Internacional', durationSemesters: 8 },
-  { id: 'gestao-politicas-publicas', campus: 'fca', shortName: 'Políticas Públicas', name: 'Gestão de Políticas Públicas', durationSemesters: 8 },
-  { id: 'nutricao', campus: 'fca', shortName: 'Nutrição', name: 'Nutrição', durationSemesters: 8 },
-] as const satisfies readonly {
-  id: string;
+export type CourseId = (typeof COURSE_IDS)[number];
+
+export interface CourseDefinition {
+  id: CourseId;
   campus: CampusId;
   shortName: string;
   name: string;
   durationSemesters: number;
-}[];
+}
 
-export type CourseDefinition = (typeof COURSES)[number];
-export type CourseId = CourseDefinition['id'];
+export const CAMPUSES: readonly CampusDefinition[] = content.CAMPUSES as CampusDefinition[];
+
+// Confere o catalogo do conteudo contra os ids do codigo, na mesma ordem.
+function validateCourses(raw: unknown): readonly CourseDefinition[] {
+  const list = raw as CourseDefinition[];
+  const campusIds = new Set(CAMPUSES.map((campus) => campus.id));
+  const ids = list.map((course) => course.id);
+  if (ids.join() !== COURSE_IDS.join()) {
+    throw new Error(`Cursos do conteudo diferem de COURSE_IDS: ${ids.join(', ')}`);
+  }
+  list.forEach((course) => {
+    if (!campusIds.has(course.campus)) throw new Error(`Campus desconhecido no curso ${course.id}`);
+    if (!Number.isInteger(course.durationSemesters) || course.durationSemesters <= 0) {
+      throw new Error(`Duracao invalida no curso ${course.id}`);
+    }
+  });
+  return list;
+}
+
+export const COURSES: readonly CourseDefinition[] = validateCourses(content.COURSES);
 
 const courseById = new Map<string, CourseDefinition>(COURSES.map((course) => [course.id, course]));
 

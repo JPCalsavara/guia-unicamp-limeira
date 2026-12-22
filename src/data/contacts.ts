@@ -1,5 +1,6 @@
-export const PROJECT_SUPPORT_EMAIL =
-  process.env.NEXT_PUBLIC_SUPPORT_EMAIL || 'j197837@dac.unicamp.br';
+import content from '@/content/data/contacts.json';
 
-export const PROJECT_CONTRIBUTING_URL =
-  'https://github.com/jpcalsavara/guia-sobrevivencia-ft';
+// O e-mail de suporte pode ser trocado por ambiente; sem a variavel, vale o do conteudo.
+export const PROJECT_SUPPORT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL || content.supportEmail;
+
+export const PROJECT_CONTRIBUTING_URL = content.contributingUrl;
