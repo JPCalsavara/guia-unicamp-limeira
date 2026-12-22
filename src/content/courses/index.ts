@@ -10,7 +10,7 @@
 //   e registre em courseOverrides. Sem entrada, vale o conteudo base.
 //
 // Em todos os textos, {curso}, {sigla} e {unidade} sao trocados pelos dados do
-// catalogo em src/data/courses.ts.
+// catalogo em src/content/data/courses.json.
 import type { CourseId } from '@/data/courses';
 import type { GuidePageContent, GuidePageOverride } from '../schema';
 import type { GuidePageSlug } from '../index';
