@@ -33,6 +33,8 @@ const LEGACY_TYPES = [
   'matrixTable',
   'figure',
   'gallery',
+  'docLinks',
+  'referenceLinks',
 ];
 
 const basePage = {
@@ -155,5 +157,21 @@ describe('Familias de blocos', () => {
     expect(screen.getByText('Legenda do mapa')).toBeTruthy();
     expect(screen.getByRole('heading', { name: 'Biblioteca' })).toBeTruthy();
     expect(screen.getByAltText('B')).toBeTruthy();
+  });
+
+  it('links abre enderecos externos em nova janela e internos pelo roteador', () => {
+    renderBlocks([
+      {
+        type: 'links',
+        items: [
+          { href: 'https://www.dac.unicamp.br', title: 'DAC', description: 'Sistema academico', meta: 'dac.unicamp.br' },
+          { href: '/academico', title: 'Guia academico' },
+        ],
+      },
+    ]);
+    const external = screen.getByRole('link', { name: /DAC/ });
+    expect(external.getAttribute('target')).toBe('_blank');
+    expect(screen.getByText('dac.unicamp.br')).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Guia academico/ }).getAttribute('target')).toBeNull();
   });
 });
