@@ -31,43 +31,63 @@
       "subtitle": "Conteúdo comum a todos os cursos da FT e da FCA",
       "blocks": [
         {
-          "type": "actionCards",
+          "type": "cards",
           "items": [
             {
-              "badge": "Calouros",
+              "badge": {
+                "label": "Calouros"
+              },
               "title": "Primeiros passos",
-              "description": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de passar.",
-              "action": {
-                "label": "Abrir guia do calouro",
-                "href": "/calouros"
-              }
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de passar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
             },
             {
-              "badge": "Acadêmico",
+              "badge": {
+                "label": "Acadêmico"
+              },
               "title": "Vida acadêmica",
-              "description": "Coeficientes, calendário, monitoria, iniciação científica e extensão.",
-              "action": {
-                "label": "Abrir guia acadêmico",
-                "href": "/academico"
-              }
+              "text": "Coeficientes, calendário, monitoria, iniciação científica e extensão.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
             },
             {
-              "badge": "Carreira",
+              "badge": {
+                "label": "Carreira"
+              },
               "title": "Estágio e mercado",
-              "description": "Quando procurar estágio, como se preparar e onde encontrar vagas.",
-              "action": {
-                "label": "Abrir guia de carreira",
-                "href": "/carreira"
-              }
+              "text": "Quando procurar estágio, como se preparar e onde encontrar vagas.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
             },
             {
-              "badge": "Campus",
+              "badge": {
+                "label": "Campus"
+              },
               "title": "Vida no campus",
-              "description": "Espaços, serviços e rotina nos campi de Limeira.",
-              "action": {
-                "label": "Abrir guia do campus",
-                "href": "/campus"
-              }
+              "text": "Espaços, serviços e rotina nos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
             }
           ]
         }

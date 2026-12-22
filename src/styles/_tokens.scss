@@ -110,6 +110,9 @@
   --color-accent-border: rgba(0, 89, 43, 0.25);
   --color-on-accent: var(--palette-white);
 
+  // Terceira cor de destaque, usada nos cartoes de tom highlight
+  --color-highlight: var(--palette-purple-600);
+
   // Cores semanticas: estados
   --color-success: var(--color-accent);
   --color-warning: var(--palette-amber-700);

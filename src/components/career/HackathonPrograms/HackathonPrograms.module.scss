@@ -19,33 +19,6 @@
   padding: $spacing-md $spacing-lg;
 }
 
-.academyCard {
-  background-color: var(--color-surface-raised);
-  border: 2px solid var(--color-brand-border);
-  border-radius: $radius-lg;
-  padding: $spacing-xl;
-  margin-top: $spacing-lg;
-}
-
-.companyLink {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: var(--font-size-sm);
-  font-weight: var(--font-weight-semibold);
-  color: var(--color-accent);
-  text-decoration: none;
-  align-self: flex-start;
-
-  &:hover {
-    text-decoration: underline;
-  }
-}
-
-.featuredBadge {
-  font-size: var(--font-size-xs);
-  font-weight: var(--font-weight-bold);
-  text-transform: uppercase;
-  color: var(--color-accent);
-  margin-bottom: var(--space-xs);
+.featured {
+  margin-top: var(--space-xl);
 }

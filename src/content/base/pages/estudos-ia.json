@@ -18,7 +18,7 @@
       "subtitle": "Como estudar com modelos que operam ancorados exclusivamente nos materiais das disciplinas da FT",
       "blocks": [
         {
-          "type": "textCardGrid",
+          "type": "cards",
           "items": [
             {
               "title": "Ancoragem Estrita em Documentos",
@@ -51,13 +51,12 @@
       "frame": "none",
       "blocks": [
         {
-          "type": "methodCards",
+          "type": "cards",
           "items": [
             {
               "icon": "workflow",
               "title": "Método: Construa na Mão Primeiro, Refatore com IA Depois",
-              "intro": "Evite gerar código do zero com ferramentas automatizadas no aprendizado inicial:",
-              "ordered": true,
+              "text": "Evite gerar código do zero com ferramentas automatizadas no aprendizado inicial:",
               "steps": [
                 {
                   "label": "Etapa 1, Construção Manual:",
@@ -67,13 +66,13 @@
                   "label": "Etapa 2, Refatoração Assistida:",
                   "text": "Submeta o código pronto à IA para avaliar arquitetura, tratamento de exceções, segurança e complexidade assintótica."
                 }
-              ]
+              ],
+              "ordered": true
             },
             {
               "icon": "lightbulb",
               "title": "Método Socrático e Técnica Feynman",
-              "intro": "Utilize a IA como interlocutor crítico para testar a profundidade da compreensão:",
-              "ordered": false,
+              "text": "Utilize a IA como interlocutor crítico para testar a profundidade da compreensão:",
               "steps": [
                 {
                   "label": "Técnica Feynman:",
@@ -161,7 +160,7 @@
       "subtitle": "A evolução de janelas de chat no navegador para ferramentas integradas ao ambiente de trabalho",
       "blocks": [
         {
-          "type": "textCardGrid",
+          "type": "cards",
           "items": [
             {
               "title": "Chatbots no Navegador",
@@ -187,37 +186,49 @@
       "subtitle": "Canais internacionais de referência para compreender a teoria matemática e a engenharia de modelos de linguagem",
       "blocks": [
         {
-          "type": "channelCards",
+          "type": "cards",
           "items": [
             {
-              "badge": "Redes Neurais e LLMs",
+              "badge": {
+                "label": "Redes Neurais e LLMs"
+              },
               "title": "Andrej Karpathy",
-              "description": "Série Neural Networks Zero to Hero, construindo redes neurais, retropropagação e modelos GPT do zero em código Python puro.",
-              "action": {
-                "label": "Assistir Série no YouTube",
-                "href": "https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
-                "external": true
-              }
+              "text": "Série Neural Networks Zero to Hero, construindo redes neurais, retropropagação e modelos GPT do zero em código Python puro.",
+              "actions": [
+                {
+                  "label": "Assistir Série no YouTube",
+                  "href": "https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+                  "external": true
+                }
+              ]
             },
             {
-              "badge": "Matemática Visual",
+              "badge": {
+                "label": "Matemática Visual"
+              },
               "title": "3Blue1Brown",
-              "description": "Animações visuais intuitivas sobre a essência de álgebra linear, cálculo e a geometria de redes neurais profundas.",
-              "action": {
-                "label": "Acessar Canal 3Blue1Brown",
-                "href": "https://www.youtube.com/c/3blue1brown",
-                "external": true
-              }
+              "text": "Animações visuais intuitivas sobre a essência de álgebra linear, cálculo e a geometria de redes neurais profundas.",
+              "actions": [
+                {
+                  "label": "Acessar Canal 3Blue1Brown",
+                  "href": "https://www.youtube.com/c/3blue1brown",
+                  "external": true
+                }
+              ]
             },
             {
-              "badge": "Machine Learning e Estatística",
+              "badge": {
+                "label": "Machine Learning e Estatística"
+              },
               "title": "StatQuest com Josh Starmer",
-              "description": "Fundamentos de estatística, algoritmos de machine learning e redes neurais explicados passo a passo de forma acessível.",
-              "action": {
-                "label": "Acessar Canal StatQuest",
-                "href": "https://www.youtube.com/@statquest",
-                "external": true
-              }
+              "text": "Fundamentos de estatística, algoritmos de machine learning e redes neurais explicados passo a passo de forma acessível.",
+              "actions": [
+                {
+                  "label": "Acessar Canal StatQuest",
+                  "href": "https://www.youtube.com/@statquest",
+                  "external": true
+                }
+              ]
             }
           ]
         }

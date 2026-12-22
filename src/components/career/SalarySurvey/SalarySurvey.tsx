@@ -1,8 +1,7 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
 import { careerSurveyData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
-import creatorStyles from '@/components/blocks/CreatorCards/CreatorCards.module.scss';
+import { ActionButton } from '@/components/blocks/ActionButton/ActionButton';
 
 // Pesquisa salarial de referencia, lida de src/data/careerExpanded.
 export function SalarySurvey() {
@@ -14,16 +13,9 @@ export function SalarySurvey() {
       subtitle={<>Consulte o mapeamento consolidado do mercado nacional realizado pelo {careerSurveyData.source}.</>}
     >
       <div style={{ marginBottom: '1.5rem' }}>
-        <a
-          href={careerSurveyData.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={creatorStyles.channelActionBtn}
-          style={{ display: 'inline-flex', width: 'fit-content' }}
-        >
-          <ExternalLink size={16} />
-          <span>Acessar Relatório da Pesquisa Salarial 2026</span>
-        </a>
+        <ActionButton
+          action={{ label: 'Acessar Relatório da Pesquisa Salarial 2026', href: careerSurveyData.url, external: true }}
+        />
       </div>
 
       <div>

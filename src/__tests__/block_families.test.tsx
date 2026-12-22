@@ -43,6 +43,35 @@ const LEGACY_TYPES = [
   'strategyPanel',
   'challengePanel',
   'stepGuide',
+  'textCardGrid',
+  'noteCards',
+  'cloudCards',
+  'methodCards',
+  'channelCards',
+  'actionCards',
+  'directoryCards',
+  'featureCards',
+  'infoCards',
+  'linkCards',
+  'housingCards',
+  'placeCards',
+  'listCards',
+  'ruleCards',
+  'expandableCards',
+  'highlightCards',
+  'resourceCards',
+  'documentCards',
+  'fairCards',
+  'videoCards',
+  'roadmapCards',
+  'creatorCards',
+  'intakeCards',
+  'skillCards',
+  'presenceCards',
+  'pitchPanels',
+  'companySectors',
+  'programCards',
+  'scholarshipCards',
 ];
 
 const basePage = {
@@ -205,5 +234,51 @@ describe('Familias de blocos', () => {
     const plain = container.querySelector('#ancora');
     expect(plain?.querySelector('h2, h3')).toBeNull();
     expect(plain?.textContent).toBe('Sem moldura');
+  });
+
+  it('cards mostra os campos opcionais de cada cartao e abre o detalhe expansivel', () => {
+    const { container } = renderBlocks([
+      {
+        type: 'cards',
+        headingLevel: 'h4',
+        items: [
+          {
+            icon: 'cpu',
+            tone: 'highlight',
+            badge: { label: 'Novo', tone: 'accent' },
+            title: 'Cartao completo',
+            meta: 'R$ 900 por mes',
+            text: ['Primeiro paragrafo', 'Segundo com **destaque**'],
+            steps: [{ label: 'Passo:', text: 'faca isso' }],
+            ordered: true,
+            points: ['Ponto A'],
+            tags: ['React'],
+            detail: { label: 'Ver mais', text: 'Detalhe escondido' },
+            actions: [{ label: 'Abrir', href: 'https://www.unicamp.br', external: true }],
+          },
+          { title: 'Cartao simples' },
+        ],
+      },
+    ]);
+    expect(screen.getByRole('heading', { level: 4, name: 'Cartao completo' })).toBeTruthy();
+    expect(screen.getByText('Novo')).toBeTruthy();
+    expect(screen.getByText('R$ 900 por mes')).toBeTruthy();
+    expect(screen.getByText('destaque').tagName).toBe('STRONG');
+    expect(container.querySelector('ol')?.textContent).toContain('faca isso');
+    expect(screen.getByText('Ponto A')).toBeTruthy();
+    expect(screen.getByText('React')).toBeTruthy();
+    expect(container.querySelector('details summary')?.textContent).toBe('Ver mais');
+    expect(screen.getByRole('link', { name: /Abrir/ }).getAttribute('target')).toBe('_blank');
+    expect(container.querySelectorAll('article')).toHaveLength(2);
+  });
+
+  it('cards le programas e bolsas de src/data pelo source', () => {
+    const { container } = renderBlocks([
+      { type: 'cards', source: { dataset: 'postgraduatePrograms', labels: { researchLines: 'Linhas:', admission: 'Ingresso:' } } },
+      { type: 'cards', source: { dataset: 'scholarshipTypes', labels: { prefix: 'Bolsa', duration: 'Duracao:', requirements: 'Criterios:' } } },
+    ]);
+    expect(container.querySelectorAll('article').length).toBeGreaterThan(2);
+    expect(container.textContent).toContain('Linhas:');
+    expect(container.textContent).toMatch(/Bolsa \S+/);
   });
 });

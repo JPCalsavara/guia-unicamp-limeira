@@ -55,7 +55,7 @@
       "subtitle": "Entenda as métricas que definem sua prioridade de matrícula e o aproveitamento de créditos",
       "blocks": [
         {
-          "type": "highlightCards",
+          "type": "cards",
           "id": "coeficientes-metricas",
           "items": [
             {
@@ -88,26 +88,32 @@
           "subtitle": "Para integralizar sua graduação, o cumprimento de créditos eletivos divide-se em blocos com finalidades pedagógicas distintas:",
           "blocks": [
             {
-              "type": "expandableCards",
+              "type": "cards",
               "headingLevel": "h4",
               "items": [
                 {
                   "title": "Eletivas de Bloco Específico",
-                  "body": "Disciplinas vinculadas a eixos formativos obrigatórios definidos pelo curso.",
-                  "detail": "Abrangem o bloco de Trabalho de Conclusão de Curso como SI912 e SI913, e o bloco de Estágio Supervisionado como SI916 em BSI ou SI917 em TADS.",
-                  "detailLabel": "Ver detalhes do bloco específico"
+                  "text": "Disciplinas vinculadas a eixos formativos obrigatórios definidos pelo curso.",
+                  "detail": {
+                    "label": "Ver detalhes do bloco específico",
+                    "text": "Abrangem o bloco de Trabalho de Conclusão de Curso como SI912 e SI913, e o bloco de Estágio Supervisionado como SI916 em BSI ou SI917 em TADS."
+                  }
                 },
                 {
                   "title": "Eletivas Livres em Qualquer Unidade da Unicamp",
-                  "body": "Matérias regulares cursadas em faculdades e institutos da Unicamp, como na FCA em Limeira, nos institutos de Barão Geraldo ou no Centro de Ensino de Línguas CEL.",
-                  "detail": "Devem obrigatoriamente possuir aulas teóricas ou práticas, controle de frequência e provas formais, não sendo permitido validar estágio corporativo nem atividades complementares nessa cota.",
-                  "detailLabel": "Ver regras das eletivas livres"
+                  "text": "Matérias regulares cursadas em faculdades e institutos da Unicamp, como na FCA em Limeira, nos institutos de Barão Geraldo ou no Centro de Ensino de Línguas CEL.",
+                  "detail": {
+                    "label": "Ver regras das eletivas livres",
+                    "text": "Devem obrigatoriamente possuir aulas teóricas ou práticas, controle de frequência e provas formais, não sendo permitido validar estágio corporativo nem atividades complementares nessa cota."
+                  }
                 },
                 {
                   "title": "Disciplinas Extracurriculares Marcadas com X",
-                  "body": "Disciplinas cursadas após o preenchimento total das cotas de eletivas exigidas pelo catálogo.",
-                  "detail": "Elas são identificadas com a letra X na tela de integralização do e-DAC e não alteram a carga da grade regular, podendo ser aproveitadas para cumprimento de Atividades Complementares ou Atividades Complementares de Extensão caso tenham carga horária extensionista associada.",
-                  "detailLabel": "Ver uso das disciplinas marcadas com X"
+                  "text": "Disciplinas cursadas após o preenchimento total das cotas de eletivas exigidas pelo catálogo.",
+                  "detail": {
+                    "label": "Ver uso das disciplinas marcadas com X",
+                    "text": "Elas são identificadas com a letra X na tela de integralização do e-DAC e não alteram a carga da grade regular, podendo ser aproveitadas para cumprimento de Atividades Complementares ou Atividades Complementares de Extensão caso tenham carga horária extensionista associada."
+                  }
                 }
               ]
             },
@@ -239,7 +245,7 @@
           }
         },
         {
-          "type": "highlightCards",
+          "type": "cards",
           "items": [
             {
               "id": "calculo-plantoes",
@@ -272,32 +278,48 @@
           }
         },
         {
-          "type": "resourceCards",
+          "type": "cards",
           "items": [
             {
-              "href": "https://www.youtube.com/watch?v=DkCHV5Kbx4o&list=PLTPg64KdGgYhACfQUtMf3CuhWOfLoTf_a",
               "icon": "youtube",
-              "badge": "Cálculo 1",
+              "badge": {
+                "label": "Cálculo 1"
+              },
               "title": "Professor Ferretto: Curso Completo de Cálculo 1",
-              "description": "Playlist passo a passo com aulas graduais cobrindo limites, derivadas, regras da cadeia e técnicas de integração para superar o primeiro ano na FT.",
-              "linkLabel": "Acessar Playlist Oficial"
+              "text": "Playlist passo a passo com aulas graduais cobrindo limites, derivadas, regras da cadeia e técnicas de integração para superar o primeiro ano na FT.",
+              "actions": [
+                {
+                  "label": "Acessar Playlist Oficial",
+                  "href": "https://www.youtube.com/watch?v=DkCHV5Kbx4o&list=PLTPg64KdGgYhACfQUtMf3CuhWOfLoTf_a",
+                  "external": true
+                }
+              ]
             },
             {
-              "href": "https://www.youtube.com/playlist?list=PLTPg64KdGgYhYpS5nXdFgdqEZMAC5lARB",
               "icon": "youtube",
-              "badge": "Nivelamento",
-              "badgeTone": "accent",
+              "badge": {
+                "label": "Nivelamento",
+                "tone": "accent"
+              },
               "title": "Professor Ferretto: Matemática Básica Essencial",
-              "description": "Mais de setenta por cento dos erros em Cálculo decorrem de lacunas em fatoração, produtos notáveis e frações. Esta playlist constrói a base necessária.",
-              "linkLabel": "Acessar Nivelamento"
+              "text": "Mais de setenta por cento dos erros em Cálculo decorrem de lacunas em fatoração, produtos notáveis e frações. Esta playlist constrói a base necessária.",
+              "actions": [
+                {
+                  "label": "Acessar Nivelamento",
+                  "href": "https://www.youtube.com/playlist?list=PLTPg64KdGgYhYpS5nXdFgdqEZMAC5lARB",
+                  "external": true
+                }
+              ]
             },
             {
               "icon": "lightbulb",
-              "badge": "Revisão com IA",
-              "badgeTone": "purple",
+              "badge": {
+                "label": "Revisão com IA",
+                "tone": "highlight"
+              },
               "title": "Simulados Ativos no Google NotebookLM",
-              "description": "Submeta o texto das suas anotações de aula e listas de exercícios ao NotebookLM para gerar questionários interativos e testar seu domínio antes das provas.",
-              "note": "Ferramenta gratuita para autoavaliação"
+              "text": "Submeta o texto das suas anotações de aula e listas de exercícios ao NotebookLM para gerar questionários interativos e testar seu domínio antes das provas.",
+              "meta": "Ferramenta gratuita para autoavaliação"
             }
           ]
         }
@@ -423,23 +445,23 @@
               "title": "Substituição da Monografia por Artigo Científico"
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "items": [
                 {
-                  "tone": "brand",
                   "icon": "award",
+                  "tone": "brand",
                   "title": "Instrução Normativa de Publicação",
                   "text": "A Faculdade de Tecnologia autoriza formalmente que a monografia tradicional de TCC seja substituída por um artigo científico original, desde que aceito para publicação ou submetido a periódico indexado ou congresso qualificado da área de computação."
                 },
                 {
-                  "tone": "accent",
                   "icon": "flask-conical",
+                  "tone": "accent",
                   "title": "Sinergia com Iniciação Científica",
                   "text": "Estudantes que desenvolveram pesquisa com bolsa PIBIC ou FAPESP ao longo da graduação podem aproveitar os resultados experimentais obtidos para submeter o artigo científico com o orientador, otimizando o tempo de conclusão do curso."
                 },
                 {
-                  "tone": "purple",
                   "icon": "check-circle",
+                  "tone": "highlight",
                   "title": "Requisitos para Homologação",
                   "text": "O artigo precisa conter o estudante como autor principal ou coautor de destaque e o docente orientador da FT. O comprovante formal de aceite ou submissão do evento ou revista deve ser anexado ao processo eletrônico no SIGA para validação pela banca."
                 }
@@ -498,11 +520,14 @@
               }
             },
             {
-              "type": "programCards",
-              "source": "postgraduatePrograms",
-              "labels": {
-                "researchLines": "Linhas de Investigação:",
-                "admission": "Ingresso:"
+              "type": "cards",
+              "headingLevel": "h4",
+              "source": {
+                "dataset": "postgraduatePrograms",
+                "labels": {
+                  "researchLines": "Linhas de Investigação:",
+                  "admission": "Ingresso:"
+                }
               }
             }
           ]
@@ -528,12 +553,15 @@
               }
             },
             {
-              "type": "scholarshipCards",
-              "source": "scholarshipTypes",
-              "labels": {
-                "prefix": "Bolsa",
-                "duration": "Duração Máxima:",
-                "requirements": "Critérios:"
+              "type": "cards",
+              "headingLevel": "h4",
+              "source": {
+                "dataset": "scholarshipTypes",
+                "labels": {
+                  "prefix": "Bolsa",
+                  "duration": "Duração Máxima:",
+                  "requirements": "Critérios:"
+                }
               }
             }
           ]
@@ -607,7 +635,7 @@
           }
         },
         {
-          "type": "highlightCards",
+          "type": "cards",
           "id": "pad-requisitos",
           "spacing": {
             "top": "1.5rem",
@@ -748,7 +776,7 @@
               }
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "headingLevel": "h4",
               "items": [
                 {
@@ -804,7 +832,7 @@
           }
         },
         {
-          "type": "highlightCards",
+          "type": "cards",
           "items": [
             {
               "title": "Bolsa Auxílio-Social BAS",
@@ -870,7 +898,7 @@
       "subtitle": "Diferenças conceituais, formas de comprovação e regulamentos oficiais em PDF dos catálogos de Sistemas de Informação",
       "blocks": [
         {
-          "type": "highlightCards",
+          "type": "cards",
           "id": "horas-conceitos",
           "items": [
             {
@@ -898,11 +926,11 @@
               "text": "Ao se matricular na disciplina de atividades complementares, você não precisa ter todos os comprovantes prontos no primeiro dia de aula. A entrega dos certificados pode ser realizada durante todo o semestre letivo, tendo como limite até quinze dias antes do início da semana de estudos. Enviar com antecedência é recomendável para permitir eventuais correções documentais."
             },
             {
-              "tone": "amber",
               "icon": "alert-triangle",
-              "fullWidth": true,
+              "tone": "warning",
               "title": "Alerta Crítico: A Armadilha das Disciplinas Equivalentes sem Extensão",
-              "text": "Muita atenção ao solicitar equivalência de matérias cursadas fora da FT ou em outros institutos da Unicamp. Se uma disciplina obrigatória da FT possui carga horária de extensão e você cursar uma disciplina equivalente que não possua extensão, você não conseguirá colar grau por falta de horas extensionistas. Como o sistema DAC considera a matéria equivalente como já cumprida, não será possível se matricular novamente na matéria original da FT, forçando o estudante a cursar disciplinas extracurriculares adicionais para sanar o déficit de extensão."
+              "text": "Muita atenção ao solicitar equivalência de matérias cursadas fora da FT ou em outros institutos da Unicamp. Se uma disciplina obrigatória da FT possui carga horária de extensão e você cursar uma disciplina equivalente que não possua extensão, você não conseguirá colar grau por falta de horas extensionistas. Como o sistema DAC considera a matéria equivalente como já cumprida, não será possível se matricular novamente na matéria original da FT, forçando o estudante a cursar disciplinas extracurriculares adicionais para sanar o déficit de extensão.",
+              "fullWidth": true
             }
           ]
         },
@@ -1004,28 +1032,49 @@
           }
         },
         {
-          "type": "documentCards",
+          "type": "cards",
           "items": [
             {
-              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
-              "badge": "PDF Oficial",
+              "badge": {
+                "label": "PDF Oficial"
+              },
               "title": "Regulamento SI918, Catálogo 2018",
-              "description": "Tabela de pontuação e critérios de convalidação de horas complementares para estudantes ingressantes no catálogo 2018.",
-              "actionLabel": "Visualizar Documento"
+              "text": "Tabela de pontuação e critérios de convalidação de horas complementares para estudantes ingressantes no catálogo 2018.",
+              "actions": [
+                {
+                  "label": "Visualizar Documento",
+                  "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
+                  "external": true
+                }
+              ]
             },
             {
-              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
-              "badge": "PDF Oficial",
+              "badge": {
+                "label": "PDF Oficial"
+              },
               "title": "Regulamento SI919, Catálogo 2019",
-              "description": "Normativa detalhada com os limites de horas por categoria e documentação exigida para os alunos do catálogo 2019.",
-              "actionLabel": "Visualizar Documento"
+              "text": "Normativa detalhada com os limites de horas por categoria e documentação exigida para os alunos do catálogo 2019.",
+              "actions": [
+                {
+                  "label": "Visualizar Documento",
+                  "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
+                  "external": true
+                }
+              ]
             },
             {
-              "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
-              "badge": "PDF Oficial",
+              "badge": {
+                "label": "PDF Oficial"
+              },
               "title": "Regulamento SI920, Catálogo 2020 em Diante",
-              "description": "Diretrizes completas incorporando a curricularização da extensão universitária e o quadro de horas complementares atualizado.",
-              "actionLabel": "Visualizar Documento"
+              "text": "Diretrizes completas incorporando a curricularização da extensão universitária e o quadro de horas complementares atualizado.",
+              "actions": [
+                {
+                  "label": "Visualizar Documento",
+                  "href": "https://www3.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
+                  "external": true
+                }
+              ]
             }
           ]
         }
@@ -1047,7 +1096,7 @@
           "subtitle": "Entenda como a legislação de estágio e a dinâmica do mercado de tecnologia influenciam o momento ideal de formatura",
           "blocks": [
             {
-              "type": "textCardGrid",
+              "type": "cards",
               "items": [
                 {
                   "title": "A Barreira das Vagas Júnior",
@@ -1120,29 +1169,29 @@
       "subtitle": "Orientações da coordenação sobre a lotação das turmas de TADS, limites do CR e estruturação do estágio no quarto ano",
       "blocks": [
         {
-          "type": "highlightCards",
+          "type": "cards",
           "items": [
             {
-              "tone": "brand",
               "icon": "alert-triangle",
+              "tone": "brand",
               "title": "Lotação Integral das Turmas Noturnas de TADS",
               "text": "As salas do curso noturno de TADS operam com capacidade física máxima preenchida exclusivamente pelos próprios alunos de TADS. Alunos de BSI não conseguem vagas nessas turmas na matrícula ordinária nem em alteração de matrícula, salvo casos excepcionais de choque de horários para quem já reprovou matérias."
             },
             {
-              "tone": "accent",
               "icon": "trending-up",
+              "tone": "accent",
               "title": "O Mito do CR Alto para Vagas Noturnas",
               "text": "Ter um Coeficiente de Rendimento elevado não garante vaga noturna de TADS para alunos de BSI. A prioridade regimental e o espaço físico das turmas pertencem inteiramente a TADS. Supor que o CR alto permitirá migrar a grade para a noite logo no início para antecipar estágio gera frustrações e planos inviáveis."
             },
             {
-              "tone": "purple",
               "icon": "layers",
+              "tone": "highlight",
               "title": "Desestruturação da Matriz e Atraso na Formatura",
               "text": "Tentar puxar matérias noturnas quebra o fluxo planejado do catálogo. Diversas disciplinas do quinto semestre de BSI são oferecidas no primeiro semestre civil, enquanto em TADS ocorrem no segundo semestre civil. Além disso, disciplinas exclusivas de BSI só existem de dia. Inverter a grade resulta em atrasos severos na conclusão do curso."
             },
             {
-              "tone": "amber",
               "icon": "git-merge",
+              "tone": "warning",
               "title": "Planejamento Correto: Estágio no Quarto Ano",
               "text": "O projeto pedagógico de BSI foi desenhado de forma deliberada para o estágio supervisionado ocorrer no quarto ano, sétimo e oitavo semestres. Nesses semestres a carga presencial diurna é reduzida, permitindo estagiar sem desestruturar a grade horária e sem conflitar com aulas obrigatórias."
             }
@@ -1286,7 +1335,7 @@
           "title": "Seleção por Nota: CR, Reprovações e Distribuição de Bolsas"
         },
         {
-          "type": "highlightCards",
+          "type": "cards",
           "id": "ic-selecao",
           "headingLevel": "h4",
           "items": [
@@ -1314,7 +1363,7 @@
           "title": "Preparação, Escolha do Tema e Linhas de Pesquisa"
         },
         {
-          "type": "highlightCards",
+          "type": "cards",
           "id": "ic-contato",
           "headingLevel": "h4",
           "items": [
@@ -1434,7 +1483,7 @@
               }
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "headingLevel": "h4",
               "items": [
                 {
@@ -1461,21 +1510,35 @@
               "title": "Guias Oficiais da DERI para Download e Preparação"
             },
             {
-              "type": "documentCards",
+              "type": "cards",
               "items": [
                 {
-                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2025/02/Projeto-ingresso-1.pdf",
-                  "badge": "Guia Oficial DERI",
+                  "badge": {
+                    "label": "Guia Oficial DERI"
+                  },
                   "title": "Projeto Ingresso: Passaporte para o Mundo",
-                  "description": "Material institucional da DERI com orientações sobre internacionalização em casa, programas de idiomas acessíveis como o IAT e estratégias desde o primeiro ano.",
-                  "actionLabel": "Acessar PDF Oficial"
+                  "text": "Material institucional da DERI com orientações sobre internacionalização em casa, programas de idiomas acessíveis como o IAT e estratégias desde o primeiro ano.",
+                  "actions": [
+                    {
+                      "label": "Acessar PDF Oficial",
+                      "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2025/02/Projeto-ingresso-1.pdf",
+                      "external": true
+                    }
+                  ]
                 },
                 {
-                  "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2024/11/Preparacao-para-o-Intercambio_-Dicas-e-Orientacoes-Essenciais.pptx.pdf",
-                  "badge": "Dicas e Orientações DERI",
+                  "badge": {
+                    "label": "Dicas e Orientações DERI"
+                  },
                   "title": "Preparação para o Intercâmbio: Dicas Essenciais",
-                  "description": "Apresentação oficial cobrindo orçamento em moeda local, planejamento de vistos, exigências do seguro internacional e etiqueta acadêmica no exterior.",
-                  "actionLabel": "Acessar PDF Oficial"
+                  "text": "Apresentação oficial cobrindo orçamento em moeda local, planejamento de vistos, exigências do seguro internacional e etiqueta acadêmica no exterior.",
+                  "actions": [
+                    {
+                      "label": "Acessar PDF Oficial",
+                      "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2024/11/Preparacao-para-o-Intercambio_-Dicas-e-Orientacoes-Essenciais.pptx.pdf",
+                      "external": true
+                    }
+                  ]
                 }
               ]
             }
@@ -1556,7 +1619,7 @@
               }
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "headingLevel": "h4",
               "items": [
                 {
@@ -1604,7 +1667,7 @@
               "text": "Para exemplificar o funcionamento real dos processos seletivos da Unicamp, analisamos o **Edital DERI número 85 de 2026** e o **Factsheet UP 2026 e 2027** referentes ao acordo de cooperação acadêmica com a **Universität Potsdam**, localizada no estado de Brandemburgo, na Alemanha, vizinha a Berlim:"
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "headingLevel": "h4",
               "spacing": {
                 "top": "1.25rem"
@@ -1666,7 +1729,7 @@
               }
             },
             {
-              "type": "highlightCards",
+              "type": "cards",
               "items": [
                 {
                   "title": "Bolsas Santander de Mobilidade Internacional",

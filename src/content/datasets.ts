@@ -3,12 +3,14 @@
 import {
   ftGraduationCeremonyData,
   padComparisonData,
+  postgraduateProgramsData,
+  scholarshipTypesData,
   ftInternshipProceduresData,
   ftTccProceduresData,
   pifGuidelinesData,
 } from '@/data/academic';
 import { internshipVsTraineeData, marketVsResearchData } from '@/data/careerExpanded';
-import type { StepDataset, TableDataset, TableRow } from './schema';
+import type { CardDataset, CardItem, StepDataset, TableDataset, TableRow } from './schema';
 
 export interface StepItem {
   stepNumber: number | string;
@@ -46,6 +48,37 @@ export function tableDatasets(source: TableDataset): TableRow[] {
       return marketVsResearchData.map((row) => ({
         header: row.criterion,
         cells: [{ text: row.mercado }, { text: row.pesquisa }],
+      }));
+  }
+}
+
+// Cartoes montados a partir de um conjunto de src/data.
+export function cardDatasets(source: CardDataset): CardItem[] {
+  switch (source.dataset) {
+    case 'postgraduatePrograms':
+      return postgraduateProgramsData.map((program) => ({
+        id: program.id,
+        icon: 'award',
+        tone: 'brand',
+        title: program.name,
+        meta: `${program.degree}, ${program.unit}`,
+        text: program.description,
+        steps: [
+          { label: source.labels.researchLines, text: program.researchLines.join('; ') },
+          { label: source.labels.admission, text: program.selectionProcess },
+        ],
+      }));
+    case 'scholarshipTypes':
+      return scholarshipTypesData.map((scholarship, index) => ({
+        icon: 'check-circle',
+        tone: index === 0 ? 'accent' : 'highlight',
+        title: `${source.labels.prefix} ${scholarship.agency}`,
+        meta: scholarship.monthlyValue,
+        text: scholarship.fullName,
+        steps: [
+          { label: source.labels.duration, text: scholarship.duration },
+          { label: source.labels.requirements, text: scholarship.requirements },
+        ],
       }));
   }
 }

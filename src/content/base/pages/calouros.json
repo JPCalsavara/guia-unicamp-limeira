@@ -18,7 +18,7 @@
       "subtitle": "Ações obrigatórias para garantir sua vaga e ativar suas credenciais acadêmicas",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "obter-ra-carteirinha",
           "items": [
             {
@@ -62,11 +62,11 @@
       "subtitle": "A Unicamp possui duas faculdades em Limeira com endereços e cursos completamente distintos",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "diferenca-ft-fca",
           "items": [
             {
-              "tag": {
+              "badge": {
                 "label": "Campus 1",
                 "tone": "brand"
               },
@@ -74,7 +74,7 @@
               "text": "Rua Paschoal Marmo, 1888, Jardim Nova Itália. Sede de Sistemas de Informação, Análise e Desenvolvimento de Sistemas e Engenharias da FT. Aqui acontecem todas as suas aulas."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "Campus 2",
                 "tone": "accent"
               },
@@ -132,10 +132,10 @@
       "subtitle": "Guia estratégico para calouros escolherem moradia perto da FT, principais avenidas e imobiliárias locais",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "items": [
             {
-              "tag": {
+              "badge": {
                 "label": "Recomendado FT",
                 "tone": "brand"
               },
@@ -143,7 +143,7 @@
               "text": "Vila Cristovam, Jardim Nova Itália, Vila Anita e Morro Azul ficam no entorno imediato da faculdade. Morar nessa região permite ir a pé para as aulas todos os dias sem depender de transporte público."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "Lado FCA",
                 "tone": "neutral"
               },
@@ -151,7 +151,7 @@
               "text": "Jardim Cidade Universitária I e II e Chácara Antonieta possuem prédios modernos e kitnets novas. Para chegar até a FT, é necessário utilizar o circular gratuito da Unicamp ou linhas municipais."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "Centro",
                 "tone": "accent"
               },
@@ -159,7 +159,7 @@
               "text": "Forte comércio, terminal urbano e acesso a bancos. Fica a cerca de quinze minutos de caminhada da FT subindo pela Avenida Cônego Manuel Alves."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "Repúblicas",
                 "tone": "neutral"
               },
@@ -169,12 +169,12 @@
           ]
         },
         {
-          "type": "listCards",
+          "type": "cards",
           "id": "principais-ruas-limeira",
           "items": [
             {
               "title": "Avenida Cônego Manuel Alves",
-              "description": "Principal artéria de ligação entre a FT e a região central de Limeira.",
+              "text": "Principal artéria de ligação entre a FT e a região central de Limeira.",
               "points": [
                 "Rota preferida para caminhadas e deslocamento de bicicleta até a FT.",
                 "Concentra padarias, restaurantes econômicos por quilo, marmitarias e lanchonetes.",
@@ -183,7 +183,7 @@
             },
             {
               "title": "Avenida Fabrício Vampré",
-              "description": "Grande avenida comercial que conecta os bairros residenciais à malha viária e rodovias.",
+              "text": "Grande avenida comercial que conecta os bairros residenciais à malha viária e rodovias.",
               "points": [
                 "Hipermercados de grande porte, atacarejos e academias completas.",
                 "Agências bancárias, caixas eletrônicos e farmácias com plantão estendido.",
@@ -192,7 +192,7 @@
             },
             {
               "title": "Rua Paschoal Marmo",
-              "description": "Acesso principal à portaria de pedestres e veículos do Campus 1 da FT Unicamp.",
+              "text": "Acesso principal à portaria de pedestres e veículos do Campus 1 da FT Unicamp.",
               "points": [
                 "Ponto de parada oficial do ônibus circular gratuito entre os campi de Limeira.",
                 "Presença de repúblicas tradicionais e kitnets a poucos passos da portaria.",
@@ -210,37 +210,43 @@
           "divider": true
         },
         {
-          "type": "directoryCards",
+          "type": "cards",
           "items": [
             {
               "title": "Imobiliária Roque",
-              "description": "Uma das mais tradicionais de Limeira, com forte catálogo de casas e apartamentos na Vila Cristovam, Nova Itália e Centro.",
-              "action": {
-                "label": "Portal Imobiliária Roque",
-                "href": "https://roqueimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Imobiliária Roque em nova janela"
-              }
+              "text": "Uma das mais tradicionais de Limeira, com forte catálogo de casas e apartamentos na Vila Cristovam, Nova Itália e Centro.",
+              "actions": [
+                {
+                  "label": "Portal Imobiliária Roque",
+                  "href": "https://roqueimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Imobiliária Roque em nova janela"
+                }
+              ]
             },
             {
               "title": "Portinari Imóveis",
-              "description": "Apoio em locação imobiliária com portfólio diversificado em toda a região de Limeira.",
-              "action": {
-                "label": "Portal Portinari Imóveis",
-                "href": "https://www.portinarimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Portinari Imóveis em nova janela"
-              }
+              "text": "Apoio em locação imobiliária com portfólio diversificado em toda a região de Limeira.",
+              "actions": [
+                {
+                  "label": "Portal Portinari Imóveis",
+                  "href": "https://www.portinarimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Portinari Imóveis em nova janela"
+                }
+              ]
             },
             {
               "title": "Sassi Imóveis",
-              "description": "Locação imobiliária tradicional com atendimento para estudantes universitários em Limeira.",
-              "action": {
-                "label": "Portal Sassi Imóveis",
-                "href": "https://www.sassiimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Sassi Imóveis em nova janela"
-              }
+              "text": "Locação imobiliária tradicional com atendimento para estudantes universitários em Limeira.",
+              "actions": [
+                {
+                  "label": "Portal Sassi Imóveis",
+                  "href": "https://www.sassiimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Sassi Imóveis em nova janela"
+                }
+              ]
             }
           ]
         },
@@ -284,7 +290,7 @@
       "subtitle": "Semana de acolhimento estudantil, regras regimentais e cultura solidária na Unicamp",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "trote-solidario-regras",
           "items": [
             {
@@ -327,11 +333,11 @@
       "subtitle": "Entenda a nomenclatura dos espaços físicos: anfiteatros PA, salas menores SA e laboratórios LP",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "laboratorios-tic",
           "items": [
             {
-              "tag": {
+              "badge": {
                 "label": "PAs",
                 "tone": "brand"
               },
@@ -339,7 +345,7 @@
               "text": "Espaços maiores em formato de auditório, identificados de PA01 em diante. Destinados a turmas numerosas, aulas inaugurais, palestras magnas e matérias de grande contingente."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "SAs",
                 "tone": "accent"
               },
@@ -347,7 +353,7 @@
               "text": "Salas de aula convencionais menores, identificadas como SA01 em diante. Nelas ocorrem as aulas teóricas de turmas regulares de cálculo, física, álgebra e disciplinas específicas."
             },
             {
-              "tag": {
+              "badge": {
                 "label": "LPs",
                 "tone": "neutral"
               },
@@ -356,7 +362,7 @@
             },
             {
               "id": "consulta-salas-online",
-              "tag": {
+              "badge": {
                 "label": "Online",
                 "tone": "neutral"
               },
@@ -400,32 +406,40 @@
       "subtitle": "Plataformas digitais oficiais onde professores publicam slides, listas, prazos e notas",
       "blocks": [
         {
-          "type": "expandableCards",
+          "type": "cards",
           "id": "classroom-google-dac",
           "items": [
             {
               "title": "Moodle Unicamp",
-              "body": "Ambiente virtual padrão da universidade para o conteúdo das aulas.",
-              "detail": "Cada matéria cursada no semestre ganha uma página onde os professores disponibilizam cronogramas, PDFs de aulas e fóruns de dúvidas.",
-              "detailLabel": "Ver como o Moodle organiza as matérias"
+              "text": "Ambiente virtual padrão da universidade para o conteúdo das aulas.",
+              "detail": {
+                "label": "Ver como o Moodle organiza as matérias",
+                "text": "Cada matéria cursada no semestre ganha uma página onde os professores disponibilizam cronogramas, PDFs de aulas e fóruns de dúvidas."
+              }
             },
             {
               "title": "Google Sala de Aula",
-              "body": "Plataforma adotada por alguns professores integrada ao e-mail institucional.",
-              "detail": "Serve para envio de listas de exercícios, controle de entregas e avisos rápidos aos estudantes da turma.",
-              "detailLabel": "Ver uso do Google Sala de Aula"
+              "text": "Plataforma adotada por alguns professores integrada ao e-mail institucional.",
+              "detail": {
+                "label": "Ver uso do Google Sala de Aula",
+                "text": "Serve para envio de listas de exercícios, controle de entregas e avisos rápidos aos estudantes da turma."
+              }
             },
             {
               "title": "Acesso com Conta DAC",
-              "body": "O login é sempre feito com seu usuário e senha institucional.",
-              "detail": "Suas turmas são sincronizadas automaticamente após a confirmação da matrícula pela secretaria da faculdade.",
-              "detailLabel": "Ver como funciona a sincronizacao de turmas"
+              "text": "O login é sempre feito com seu usuário e senha institucional.",
+              "detail": {
+                "label": "Ver como funciona a sincronizacao de turmas",
+                "text": "Suas turmas são sincronizadas automaticamente após a confirmação da matrícula pela secretaria da faculdade."
+              }
             },
             {
               "title": "Estudo Estruturado com IA",
-              "body": "Conecte as apostilas e ementas baixadas do Moodle ao Google NotebookLM.",
-              "detail": "Assim você sintetiza leituras longas, gera cartões de memorização e cria simulados pré-prova a partir do próprio material da disciplina.",
-              "detailLabel": "Ver estudo estruturado com IA"
+              "text": "Conecte as apostilas e ementas baixadas do Moodle ao Google NotebookLM.",
+              "detail": {
+                "label": "Ver estudo estruturado com IA",
+                "text": "Assim você sintetiza leituras longas, gera cartões de memorização e cria simulados pré-prova a partir do próprio material da disciplina."
+              }
             }
           ]
         },
@@ -501,7 +515,7 @@
       "subtitle": "Alimentação subsidiada de qualidade com recarga instantânea de saldo via Pix",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "compra-recarga-creditos",
           "items": [
             {
@@ -551,7 +565,7 @@
       "subtitle": "Circular gratuito FT e FCA, fretado intercampi Linha 84 e ônibus urbano municipal",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "fretado-linha-84",
           "items": [
             {
@@ -621,7 +635,7 @@
           "text": "Assim como Cálculo 1 é o gargalo clássico nas engenharias, Programação 1 desempenha esse papel na computação da FT. Se reprovar nesta matéria, você tranca a sequência de pré-requisitos para os semestres seguintes, incluindo Programação 2, Estruturas de Dados e Orientação a Objetos. Utilize os plantões semanais de PAD desde as primeiras semanas para sanar dúvidas e praticar código regularmente."
         },
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "mentoria-pmu-ingressantes",
           "items": [
             {
@@ -670,7 +684,7 @@
       "subtitle": "Apoio financeiro, moradia e alimentação gratuita para estudantes com vulnerabilidade socioeconômica",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "moradia-alimentacao-gratis",
           "items": [
             {
@@ -720,7 +734,7 @@
       "subtitle": "Desenvolvimento profissional em empresas juniores, ligas acadêmicas e pesquisa científica",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "iniciacao-cientifica-calouro",
           "items": [
             {
@@ -768,7 +782,7 @@
       "subtitle": "Vantagens exclusivas desbloqueadas imediatamente com o seu e-mail institucional",
       "blocks": [
         {
-          "type": "ruleCards",
+          "type": "cards",
           "id": "github-pack-google",
           "items": [
             {
