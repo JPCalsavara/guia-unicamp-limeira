@@ -31,6 +31,8 @@ const LEGACY_TYPES = [
   'comparisonTable',
   'comparisonMatrix',
   'matrixTable',
+  'figure',
+  'gallery',
 ];
 
 const basePage = {
@@ -135,5 +137,23 @@ describe('Familias de blocos', () => {
     expect(screen.getByText('Permitido')).toBeTruthy();
     expect(screen.getByText('Com anuencia')).toBeTruthy();
     expect(container.querySelectorAll('table')[1].querySelectorAll('tbody tr').length).toBeGreaterThan(0);
+  });
+
+  it('media mostra uma figura unica com legenda e varias imagens em grade', () => {
+    const image = { src: '/images/mapa-campus-ft.png', alt: 'Mapa', width: 10, height: 10 };
+    const { container } = renderBlocks([
+      { type: 'media', items: [{ image, caption: 'Legenda do mapa' }] },
+      {
+        type: 'media',
+        items: [
+          { image: { ...image, src: '/a.png', alt: 'A' }, tag: 'Estudo', title: 'Biblioteca', description: 'Acervo' },
+          { image: { ...image, src: '/b.png', alt: 'B' }, title: 'Restaurante' },
+        ],
+      },
+    ]);
+    expect(container.querySelectorAll('figure')).toHaveLength(3);
+    expect(screen.getByText('Legenda do mapa')).toBeTruthy();
+    expect(screen.getByRole('heading', { name: 'Biblioteca' })).toBeTruthy();
+    expect(screen.getByAltText('B')).toBeTruthy();
   });
 });

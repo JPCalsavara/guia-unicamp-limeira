@@ -5,7 +5,6 @@ import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { PromptBox } from '@/components/PromptBox/PromptBox';
 import { ShareWhatsAppButton } from '@/components/ShareWhatsAppButton/ShareWhatsAppButton';
 import { ExpandableCards } from '@/components/blocks/ExpandableCards/ExpandableCards';
-import { Figure } from '@/components/blocks/Figure/Figure';
 import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
 import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
 import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
@@ -13,7 +12,6 @@ import { Callout } from '@/components/blocks/Callout/Callout';
 import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
 import { DirectoryCards } from '@/components/blocks/DirectoryCards/DirectoryCards';
 import { FeatureCards } from '@/components/blocks/FeatureCards/FeatureCards';
-import { Gallery } from '@/components/blocks/Gallery/Gallery';
 import { HousingCards } from '@/components/blocks/HousingCards/HousingCards';
 import { InfoCards } from '@/components/blocks/InfoCards/InfoCards';
 import { LinkCards } from '@/components/blocks/LinkCards/LinkCards';
@@ -32,6 +30,7 @@ import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCard
 import { Heading } from '@/components/blocks/Heading/Heading';
 import { Steps } from '@/components/blocks/Steps/Steps';
 import { TableBlockView } from '@/components/blocks/Table/Table';
+import { Media } from '@/components/blocks/Media/Media';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
 import { ReferenceLinks } from '@/components/blocks/ReferenceLinks/ReferenceLinks';
@@ -104,8 +103,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <MethodCards items={block.items} />;
     case 'channelCards':
       return <ChannelCards items={block.items} />;
-    case 'gallery':
-      return <Gallery items={block.items} />;
     case 'featureCards':
       return <FeatureCards items={block.items} />;
     case 'actionCards':
@@ -134,8 +131,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <DirectoryCards items={block.items} />;
     case 'ruleCards':
       return <RuleCards id={block.id} items={block.items} />;
-    case 'figure':
-      return <Figure image={block.image} caption={block.caption} />;
     case 'expandableCards':
       return <ExpandableCards id={block.id} headingLevel={block.headingLevel} items={block.items} />;
     case 'promptAutomation': {
@@ -197,6 +192,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       const { type: _type, ...props } = block;
       return <TableBlockView {...props} />;
     }
+    case 'media':
+      return <Media items={block.items} />;
     case 'referenceLinks':
       return <ReferenceLinks items={block.items} />;
     case 'copyTemplate': {
