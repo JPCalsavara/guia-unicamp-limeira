@@ -1,0 +1,114 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.panel {
+  scroll-margin-top: var(--space-3xl);
+}
+
+.card {
+  margin: var(--space-lg) 0;
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: $shadow-sm;
+
+  @include respond-to('md') {
+    padding: var(--space-xl);
+  }
+}
+
+.divided {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--color-border);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+
+  @include respond-to('md') {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+.heading {
+  display: flex;
+  flex: 1 1 24rem;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.headingText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+  color: var(--color-brand);
+}
+
+.title {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  line-height: 1.35;
+}
+
+.h2 {
+  font-size: var(--font-size-3xl);
+}
+
+.h3 {
+  font-size: var(--font-size-2xl);
+}
+
+.subtitle {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.tag {
+  padding: var(--space-2xs) var(--space-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-bold);
+  border-radius: var(--radius-full);
+}
+
+.tag-brand {
+  color: var(--color-brand);
+  background-color: var(--color-brand-soft);
+}
+
+.tag-accent {
+  color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+}
+
+.tag-warning {
+  color: var(--color-warning);
+  background-color: color-mix(in srgb, var(--color-warning) 10%, var(--color-surface));
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  flex-shrink: 0;
+}

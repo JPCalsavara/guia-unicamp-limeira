@@ -28,8 +28,9 @@
           "variant": "academico"
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "grade-curricular",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -80,11 +81,11 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "coeficientes-eletivas",
           "variant": "divided",
           "title": "Estrutura de Eletivas e Disciplinas Extracurriculares",
-          "description": "Para integralizar sua graduação, o cumprimento de créditos eletivos divide-se em blocos com finalidades pedagógicas distintas:",
+          "subtitle": "Para integralizar sua graduação, o cumprimento de créditos eletivos divide-se em blocos com finalidades pedagógicas distintas:",
           "blocks": [
             {
               "type": "expandableCards",
@@ -140,26 +141,11 @@
               }
             },
             {
-              "type": "stepGuide",
+              "type": "panel",
               "id": "cel-linguas-estrangeiras",
               "icon": "languages",
               "title": "Aulas de Línguas Estrangeiras no Centro de Ensino de Línguas CEL",
               "subtitle": "Disciplinas semestrais gratuitas com créditos eletivos no histórico escolar e catálogo oficial",
-              "text": "Para fazer aulas de língua estrangeira na Unicamp, você se inscreve nas disciplinas do Centro de Ensino de Línguas CEL. O centro oferece turmas regulares de Alemão, Espanhol, Francês, Hebraico, Inglês, Italiano, Japonês, Russo e Português Língua Adicional para estrangeiros.",
-              "steps": [
-                {
-                  "title": "Matrícula Semestral na DAC",
-                  "text": "A inscrição ocorre diretamente no sistema de matrícula de graduação da DAC durante as fases de eletivas livres, sem qualquer cobrança de mensalidade."
-                },
-                {
-                  "title": "Prova de Nivelamento",
-                  "text": "Quem já possui conhecimento prévio no idioma pode realizar a prova de nivelamento semestral do CEL para ingressar diretamente em níveis intermediários ou avançados."
-                },
-                {
-                  "title": "Aproveitamento Curricular",
-                  "text": "Ao ser aprovado, os créditos constam no seu histórico escolar oficial da Unicamp e abatem as exigências de eletivas livres do seu catálogo de curso."
-                }
-              ],
               "actions": [
                 {
                   "label": "Catálogo de Disciplinas e Horários CEL",
@@ -172,6 +158,29 @@
                   "href": "https://www.cel.unicamp.br/",
                   "external": true,
                   "ariaLabel": "Acessar portal institucional do CEL em nova janela"
+                }
+              ],
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Para fazer aulas de língua estrangeira na Unicamp, você se inscreve nas disciplinas do Centro de Ensino de Línguas CEL. O centro oferece turmas regulares de Alemão, Espanhol, Francês, Hebraico, Inglês, Italiano, Japonês, Russo e Português Língua Adicional para estrangeiros."
+                },
+                {
+                  "type": "steps",
+                  "items": [
+                    {
+                      "title": "Matrícula Semestral na DAC",
+                      "text": "A inscrição ocorre diretamente no sistema de matrícula de graduação da DAC durante as fases de eletivas livres, sem qualquer cobrança de mensalidade."
+                    },
+                    {
+                      "title": "Prova de Nivelamento",
+                      "text": "Quem já possui conhecimento prévio no idioma pode realizar a prova de nivelamento semestral do CEL para ingressar diretamente em níveis intermediários ou avançados."
+                    },
+                    {
+                      "title": "Aproveitamento Curricular",
+                      "text": "Ao ser aprovado, os créditos constam no seu histórico escolar oficial da Unicamp e abatem as exigências de eletivas livres do seu catálogo de curso."
+                    }
+                  ]
                 }
               ]
             }
@@ -307,8 +316,9 @@
           "name": "ChecklistFormatura"
         },
         {
-          "type": "card",
+          "type": "panel",
           "id": "cerimonia-formatura-colacao",
+          "headingLevel": "h2",
           "icon": "graduation-cap",
           "title": "Cerimônia de Formatura e Colação de Grau na FT Unicamp",
           "subtitle": "Rito oficial solene, colação extraordinária em gabinete, emissão do diploma digital e distinção com a comissão festiva",
@@ -370,8 +380,9 @@
           "text": "O Trabalho de Conclusão de Curso é o ápice da formação acadêmica e técnica. No Bacharelado em Sistemas de Informação, a entrega e defesa pública de monografia ou artigo científico são obrigatórias, estruturadas em duas disciplinas semestrais. No curso de Análise e Desenvolvimento de Sistemas, o concluinte pode optar entre o projeto de conclusão ou o estágio supervisionado em empresa de tecnologia."
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "tcc-procedimentos",
+          "variant": "plain",
           "spacing": {
             "top": "2rem"
           },
@@ -399,8 +410,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "tcc-substituicao-artigo",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -436,8 +448,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "pif-pos-graduacao",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -465,8 +478,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "pos-graduacao-ft-ic",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -494,8 +508,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "bolsas-posgraduacao",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -524,8 +539,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "tcc-links-oficiais",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -711,8 +727,9 @@
           }
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "mentoria-pmu",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -1023,28 +1040,35 @@
       },
       "blocks": [
         {
-          "type": "strategyPanel",
+          "type": "panel",
+          "headingLevel": "h2",
           "icon": "shield-alert",
           "title": "Estratégia de Curso: Por Que Concluir a Graduação sem Estágio Pode Prejudicar Sua Carreira",
           "subtitle": "Entenda como a legislação de estágio e a dinâmica do mercado de tecnologia influenciam o momento ideal de formatura",
-          "points": [
+          "blocks": [
             {
-              "title": "A Barreira das Vagas Júnior",
-              "text": "Vagas júnior costumam exigir um a dois anos de vivência corporativa prévia. Estágios aceitam estudantes em formação, pagam bolsas competitivas e são a principal porta de efetivação na área de tecnologia."
-            },
-            {
-              "title": "A Lei do Estágio: Lei 11.788 de 2008",
-              "text": "O contrato de estágio exige vínculo estudantil ativo. Ao colar grau, o contrato é cancelado por lei. Se a empresa não efetivar, você perde o direito de concorrer a vagas de estágio e precisa disputar vagas júnior sem bagagem."
-            },
-            {
-              "title": "Prazos Regimentais DAC e Extensão Segura",
-              "text": "O catálogo de BSI fixa teto de quatorze semestres para oito ideais; TADS fixa dez semestres para seis ideais. Cursar duas ou três disciplinas por semestre permite estagiar durante o dia sem risco de jubilamento nem exaustão."
+              "type": "textCardGrid",
+              "items": [
+                {
+                  "title": "A Barreira das Vagas Júnior",
+                  "text": "Vagas júnior costumam exigir um a dois anos de vivência corporativa prévia. Estágios aceitam estudantes em formação, pagam bolsas competitivas e são a principal porta de efetivação na área de tecnologia."
+                },
+                {
+                  "title": "A Lei do Estágio: Lei 11.788 de 2008",
+                  "text": "O contrato de estágio exige vínculo estudantil ativo. Ao colar grau, o contrato é cancelado por lei. Se a empresa não efetivar, você perde o direito de concorrer a vagas de estágio e precisa disputar vagas júnior sem bagagem."
+                },
+                {
+                  "title": "Prazos Regimentais DAC e Extensão Segura",
+                  "text": "O catálogo de BSI fixa teto de quatorze semestres para oito ideais; TADS fixa dez semestres para seis ideais. Cursar duas ou três disciplinas por semestre permite estagiar durante o dia sem risco de jubilamento nem exaustão."
+                }
+              ]
             }
           ]
         },
         {
-          "type": "card",
+          "type": "panel",
           "id": "procedimentos-estagio-ft",
+          "headingLevel": "h2",
           "icon": "clipboard-check",
           "title": "Procedimentos Oficiais de Estágio na FT Unicamp",
           "subtitle": "Passo a passo burocrático e prazos regulamentares via sistema da DEAPE para validação legal do termo de compromisso e relatórios semestrais",
@@ -1390,8 +1414,9 @@
           }
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "intercambio-analise-editais",
+          "variant": "plain",
           "spacing": {
             "bottom": "2.5rem"
           },
@@ -1457,8 +1482,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "intercambio-fluxo",
+          "variant": "plain",
           "blocks": [
             {
               "type": "heading",
@@ -1510,8 +1536,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "intercambio-diferenciais",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -1553,7 +1580,7 @@
           ]
         },
         {
-          "type": "caseStudy",
+          "type": "panel",
           "id": "intercambio-potsdam",
           "icon": "graduation-cap",
           "title": "Estudo de Caso Oficial: Edital DERI 85 de 2026 e Universidade de Potsdam",
@@ -1568,7 +1595,7 @@
             },
             {
               "label": "Nível B2",
-              "tone": "amber"
+              "tone": "warning"
             }
           ],
           "blocks": [
@@ -1619,8 +1646,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "intercambio-bolsas",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },

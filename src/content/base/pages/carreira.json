@@ -80,10 +80,11 @@
           ]
         },
         {
-          "type": "showcase",
+          "type": "panel",
           "id": "feiras-recrutamento-agosto",
+          "variant": "divided",
           "title": "Principais Feiras de Carreiras e Recrutamento em Agosto",
-          "description": "Participe dos maiores eventos de conexões corporativas, entregue currículos e converse diretamente com gestores e recrutadores",
+          "subtitle": "Participe dos maiores eventos de conexões corporativas, entregue currículos e converse diretamente com gestores e recrutadores",
           "blocks": [
             {
               "type": "fairCards",
@@ -126,10 +127,11 @@
           ]
         },
         {
-          "type": "showcase",
+          "type": "panel",
           "id": "programas-estagio-frequencia",
+          "variant": "divided",
           "title": "Onde e Quando Procurar: Principais Programas de Estágio Estruturados",
-          "description": "Conheça a periodicidade dos processos seletivos para planejar suas inscrições com antecedência e não perder as janelas de abertura",
+          "subtitle": "Conheça a periodicidade dos processos seletivos para planejar suas inscrições com antecedência e não perder as janelas de abertura",
           "spacing": {
             "top": "2.5rem"
           },
@@ -233,8 +235,9 @@
           }
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "comparativo-estagio-trainee-junior",
+          "variant": "plain",
           "spacing": {
             "top": "2rem"
           },
@@ -267,8 +270,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "processos-seletivos-trainee",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -338,51 +342,61 @@
           ]
         },
         {
-          "type": "challengePanel",
+          "type": "panel",
           "id": "maratona-programacao",
           "icon": "trophy",
           "title": "Maratona de Programação e Preparação ICPC SBC",
           "subtitle": "Treinamento algorítmico intensivo, raciocínio sob pressão e aceleração para entrevistas de Big Tech",
-          "action": {
-            "label": "Site Oficial SBC",
-            "href": "https://maratona.sbc.org.br/",
-            "external": true
-          },
-          "items": [
+          "actions": [
             {
-              "title": "Regras e Dinâmica da Prova",
-              "text": "Times de três alunos com um computador individual compartilhado por cinco horas ininterruptas. O caderno traz de 10 a 13 problemas desafiadores em ordem mista de complexidade. Cada problema solucionado com resposta aceita concede à equipe um balão colorido representativo."
-            },
-            {
-              "title": "Impacto em Entrevistas de Big Tech",
-              "text": "As fases técnicas de triagem de gigantes como Google, Meta, Uber e Mercado Livre utilizam problemas com matrizes, grafos, busca em largura, filas de prioridade e programação dinâmica idênticos aos exercícios da maratona, exigindo estimativa precisa de complexidade Big O."
-            },
-            {
-              "title": "Plataformas de Treino e Tradição Unicamp",
-              "text": "Utilize o Beecrowd para fixar a base com enunciados em português e o Codeforces ou LeetCode para desafios avançados com limites severos de memória e tempo. A Unicamp possui histórico vitorioso de classificação para a final mundial, com treinos abertos no campus."
-            }
-          ],
-          "linksLabel": "Portais recomendados para praticar:",
-          "links": [
-            {
-              "label": "Beecrowd Brasil",
-              "href": "https://beecrowd.com/",
-              "external": true
-            },
-            {
-              "label": "Codeforces Rounds",
-              "href": "https://codeforces.com/",
-              "external": true
-            },
-            {
-              "label": "LeetCode Interview",
-              "href": "https://leetcode.com/",
-              "external": true
-            },
-            {
-              "label": "SBC Maratona",
+              "label": "Site Oficial SBC",
               "href": "https://maratona.sbc.org.br/",
               "external": true
+            }
+          ],
+          "blocks": [
+            {
+              "type": "textCardGrid",
+              "items": [
+                {
+                  "title": "Regras e Dinâmica da Prova",
+                  "text": "Times de três alunos com um computador individual compartilhado por cinco horas ininterruptas. O caderno traz de 10 a 13 problemas desafiadores em ordem mista de complexidade. Cada problema solucionado com resposta aceita concede à equipe um balão colorido representativo."
+                },
+                {
+                  "title": "Impacto em Entrevistas de Big Tech",
+                  "text": "As fases técnicas de triagem de gigantes como Google, Meta, Uber e Mercado Livre utilizam problemas com matrizes, grafos, busca em largura, filas de prioridade e programação dinâmica idênticos aos exercícios da maratona, exigindo estimativa precisa de complexidade Big O."
+                },
+                {
+                  "title": "Plataformas de Treino e Tradição Unicamp",
+                  "text": "Utilize o Beecrowd para fixar a base com enunciados em português e o Codeforces ou LeetCode para desafios avançados com limites severos de memória e tempo. A Unicamp possui histórico vitorioso de classificação para a final mundial, com treinos abertos no campus."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "level": 4,
+              "title": "Portais recomendados para praticar:"
+            },
+            {
+              "type": "links",
+              "items": [
+                {
+                  "href": "https://beecrowd.com/",
+                  "title": "Beecrowd Brasil"
+                },
+                {
+                  "href": "https://codeforces.com/",
+                  "title": "Codeforces Rounds"
+                },
+                {
+                  "href": "https://leetcode.com/",
+                  "title": "LeetCode Interview"
+                },
+                {
+                  "href": "https://maratona.sbc.org.br/",
+                  "title": "SBC Maratona"
+                }
+              ]
             }
           ]
         }
@@ -443,17 +457,19 @@
       },
       "blocks": [
         {
-          "type": "actionCard",
+          "type": "panel",
+          "headingLevel": "h2",
           "icon": "video",
-          "tone": "video",
           "title": "Vídeo de Apresentação e Entrevistas de Estágio",
           "subtitle": "Como estruturar seu pitch pessoal e dominar as sete perguntas fundamentais de processos seletivos",
-          "action": {
-            "label": "Assistir Vídeo no YouTube",
-            "href": "https://www.youtube.com/watch?v=9-Lb-OMqXzI",
-            "external": true,
-            "icon": "youtube"
-          },
+          "actions": [
+            {
+              "label": "Assistir Vídeo no YouTube",
+              "href": "https://www.youtube.com/watch?v=9-Lb-OMqXzI",
+              "external": true,
+              "icon": "youtube"
+            }
+          ],
           "blocks": [
             {
               "type": "pitchPanels",
@@ -767,8 +783,9 @@
           }
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "vitrine-empresas-tech",
+          "variant": "plain",
           "spacing": {
             "top": "2rem"
           },
@@ -785,8 +802,9 @@
           ]
         },
         {
-          "type": "group",
+          "type": "panel",
           "id": "mercado-vs-pesquisa",
+          "variant": "plain",
           "spacing": {
             "top": "2.5rem"
           },
@@ -1123,17 +1141,19 @@
       },
       "blocks": [
         {
-          "type": "actionCard",
+          "type": "panel",
+          "headingLevel": "h2",
           "icon": "compass",
-          "tone": "roadmap",
           "title": "Roadmap.sh: O Que Estudar e Ideias de Projetos Práticos",
           "subtitle": "Guias comunitários completos por carreira e repositório de ideias de projetos para construir portfólio real",
-          "action": {
-            "label": "Acessar roadmap.sh",
-            "href": "https://roadmap.sh",
-            "external": true,
-            "icon": "compass"
-          },
+          "actions": [
+            {
+              "label": "Acessar roadmap.sh",
+              "href": "https://roadmap.sh",
+              "external": true,
+              "icon": "compass"
+            }
+          ],
           "blocks": [
             {
               "type": "roadmapCards",

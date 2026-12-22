@@ -213,24 +213,19 @@ export type TrackedAction = string;
 
 export type ToneKey = 'brand' | 'accent' | 'purple' | 'amber';
 
-export interface CardBlock {
-  type: 'card';
+// Agrupa blocos sob uma ancora. card envolve em caixa, divided abre com uma
+// divisoria e plain nao desenha moldura. O cabecalho, com icone, subtitulo,
+// etiquetas e acoes opcionais, aparece quando ha titulo.
+export interface PanelBlock {
+  type: 'panel';
   id?: string;
+  variant?: 'card' | 'divided' | 'plain';
+  headingLevel?: 'h2' | 'h3';
   icon?: IconKey;
-  title: string;
-  subtitle?: string;
-  spacing?: BlockSpacing;
-  blocks: ContentBlock[];
-}
-
-// Agrupa blocos sob uma ancora. O modo divided abre o grupo com borda,
-// titulo e descricao.
-export interface GroupBlock {
-  type: 'group';
-  id?: string;
-  variant?: 'plain' | 'divided';
   title?: string;
-  description?: string;
+  subtitle?: string;
+  tags?: { label: string; tone: 'brand' | 'accent' | 'warning' }[];
+  actions?: ButtonAction[];
   spacing?: BlockSpacing;
   blocks: ContentBlock[];
 }
@@ -270,17 +265,6 @@ export interface HighlightCardsBlock {
     text: string;
     fullWidth?: boolean;
   }[];
-}
-
-export interface StepGuideBlock {
-  type: 'stepGuide';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-  text: string;
-  steps: { title: string; text: string }[];
-  actions: LinkAction[];
 }
 
 export interface ShareContent {
@@ -390,23 +374,6 @@ export interface DocumentCardsBlock {
   items: { href: string; badge: string; title: string; description: string; actionLabel: string }[];
 }
 
-export interface StrategyPanelBlock {
-  type: 'strategyPanel';
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-  points: { title: string; text: string }[];
-}
-
-export interface CaseStudyBlock {
-  type: 'caseStudy';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  tags: { label: string; tone: 'brand' | 'accent' | 'amber' }[];
-  blocks: ContentBlock[];
-}
-
 // Links para fontes e documentos oficiais. meta mostra o endereco resumido.
 export interface LinksBlock {
   type: 'links';
@@ -423,16 +390,6 @@ export interface ScholarshipCardsBlock {
   type: 'scholarshipCards';
   source: 'scholarshipTypes';
   labels: { prefix: string; duration: string; requirements: string };
-}
-
-// Vitrine com titulo e descricao que agrupa grades de cartoes.
-export interface ShowcaseBlock {
-  type: 'showcase';
-  id?: string;
-  title: string;
-  description: string;
-  spacing?: BlockSpacing;
-  blocks: ContentBlock[];
 }
 
 export interface FairCardsBlock {
@@ -471,30 +428,6 @@ export interface SkillCardsBlock {
     tags?: string[];
     actions?: SkillAction[];
   }[];
-}
-
-export interface ChallengePanelBlock {
-  type: 'challengePanel';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-  action: LinkAction;
-  items: { title: string; text: string }[];
-  linksLabel: string;
-  links: LinkAction[];
-}
-
-// Cartao com acao no cabecalho e blocos proprios.
-export interface ActionCardBlock {
-  type: 'actionCard';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-  tone: 'video' | 'roadmap';
-  action: LinkAction & { icon: IconKey };
-  blocks: ContentBlock[];
 }
 
 export interface PitchPanelsBlock {
@@ -597,29 +530,22 @@ export type ContentBlock =
   | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
-  | CardBlock
-  | GroupBlock
+  | PanelBlock
   | HeadingBlock
   | ParagraphBlock
   | HighlightCardsBlock
-  | StepGuideBlock
   | ResourceCardsBlock
   | StepsBlock
   | TableBlock
   | MediaBlock
   | CopyTemplateBlock
   | DocumentCardsBlock
-  | StrategyPanelBlock
-  | CaseStudyBlock
   | LinksBlock
   | ProgramCardsBlock
   | ScholarshipCardsBlock
-  | ShowcaseBlock
   | FairCardsBlock
   | IntakeCardsBlock
   | SkillCardsBlock
-  | ChallengePanelBlock
-  | ActionCardBlock
   | PitchPanelsBlock
   | PresenceCardsBlock
   | VideoCardsBlock

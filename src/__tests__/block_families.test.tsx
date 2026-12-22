@@ -35,6 +35,14 @@ const LEGACY_TYPES = [
   'gallery',
   'docLinks',
   'referenceLinks',
+  'card',
+  'group',
+  'showcase',
+  'caseStudy',
+  'actionCard',
+  'strategyPanel',
+  'challengePanel',
+  'stepGuide',
 ];
 
 const basePage = {
@@ -173,5 +181,29 @@ describe('Familias de blocos', () => {
     expect(external.getAttribute('target')).toBe('_blank');
     expect(screen.getByText('dac.unicamp.br')).toBeTruthy();
     expect(screen.getByRole('link', { name: /Guia academico/ }).getAttribute('target')).toBeNull();
+  });
+
+  it('panel agrupa blocos com cabecalho, etiquetas e acoes, e sem titulo nao mostra cabecalho', () => {
+    const { container } = renderBlocks([
+      {
+        type: 'panel',
+        id: 'caso',
+        headingLevel: 'h2',
+        icon: 'cpu',
+        title: 'Estudo de caso',
+        subtitle: 'Resumo',
+        tags: [{ label: 'Edital 85', tone: 'warning' }],
+        actions: [{ label: 'Abrir edital', href: 'https://www.unicamp.br', external: true }],
+        blocks: [{ type: 'paragraph', text: 'Conteudo interno' }],
+      },
+      { type: 'panel', id: 'ancora', variant: 'plain', blocks: [{ type: 'paragraph', text: 'Sem moldura' }] },
+    ]);
+    expect(screen.getByRole('heading', { level: 2, name: 'Estudo de caso' })).toBeTruthy();
+    expect(screen.getByText('Edital 85')).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Abrir edital/ }).getAttribute('target')).toBe('_blank');
+    expect(container.querySelector('#caso')?.textContent).toContain('Conteudo interno');
+    const plain = container.querySelector('#ancora');
+    expect(plain?.querySelector('h2, h3')).toBeNull();
+    expect(plain?.textContent).toBe('Sem moldura');
   });
 });
