@@ -1,0 +1,14 @@
+{
+  "defaultMessage": "{titulo}. Confira no Guia da FT Unicamp: {url}",
+  "whatsapp": {
+    "title": "Compartilhar este tópico no WhatsApp",
+    "ariaLabel": "Compartilhar tópico {titulo} no WhatsApp",
+    "label": "Compartilhar"
+  },
+  "copy": {
+    "title": "Copiar link direto para esta seção",
+    "ariaLabel": "Copiar link direto para o tópico {titulo}",
+    "label": "Copiar Link",
+    "done": "Link Copiado"
+  }
+}

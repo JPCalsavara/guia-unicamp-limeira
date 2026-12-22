@@ -7,20 +7,30 @@ import { quizCourseStep } from '../data/welcomeQuiz';
 import { linksData } from '../data/links';
 import { careerVideosData } from '../data/careerExpanded';
 
-const DATA_DIR = path.resolve(process.cwd(), 'src/content/data');
-const MODULES_DIR = path.resolve(process.cwd(), 'src/data');
+const CONTENT_DIR = path.resolve(process.cwd(), 'src/content');
+const SRC_DIR = path.resolve(process.cwd(), 'src');
 
-describe('Dados de dominio em JSON', () => {
-  it('cada arquivo de src/content/data e lido por um modulo de src/data', () => {
-    const sources = fs
-      .readdirSync(MODULES_DIR)
-      .filter((file) => file.endsWith('.ts'))
-      .map((file) => fs.readFileSync(path.join(MODULES_DIR, file), 'utf8'))
+function listFiles(dir: string, ext: string): string[] {
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return listFiles(full, ext);
+    return entry.name.endsWith(ext) ? [full] : [];
+  });
+}
+
+describe('Dados de dominio e textos de interface em JSON', () => {
+  it('cada JSON de src/content/data e src/content/ui e lido pelo codigo', () => {
+    const sources = [...listFiles(SRC_DIR, '.ts'), ...listFiles(SRC_DIR, '.tsx')]
+      .filter((file) => !file.includes('__tests__'))
+      .map((file) => fs.readFileSync(file, 'utf8'))
       .join('\n');
-    const unused = fs
-      .readdirSync(DATA_DIR)
-      .filter((file) => file.endsWith('.json'))
-      .filter((file) => !sources.includes(`@/content/data/${file}`));
+    const unused = ['data', 'ui'].flatMap((folder) =>
+      fs
+        .readdirSync(path.join(CONTENT_DIR, folder))
+        .filter((file) => file.endsWith('.json'))
+        .map((file) => `@/content/${folder}/${file}`)
+        .filter((ref) => !sources.includes(ref))
+    );
     expect(unused).toEqual([]);
   });
 

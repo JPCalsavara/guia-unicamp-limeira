@@ -1,0 +1,60 @@
+{
+  "ariaLabel": "Rodapé institucional",
+  "brand": {
+    "title": "Guia FT",
+    "subtitle": "Unicamp",
+    "description": "Plataforma de orientação acadêmica e carreira organizada para a comunidade discente da Faculdade de Tecnologia da Universidade Estadual de Campinas, Campus 1 Limeira.",
+    "madeWith": "Construído para a comunidade acadêmica da FT"
+  },
+  "externalAriaLabel": "{label} em nova janela",
+  "columns": [
+    {
+      "title": "Navegação",
+      "ariaLabel": "Links rápidos do guia",
+      "links": [
+        { "label": "Início e Apresentação", "href": "/" },
+        { "label": "Regras Acadêmicas e BSI vs TADS", "href": "/academico" },
+        { "label": "Estágios e Modelo de Currículo", "href": "/carreira" },
+        { "label": "Estudos com Gemini e NotebookLM", "href": "/estudos-ia" },
+        { "label": "Salas, Bandejão e Organizações", "href": "/campus" },
+        { "label": "Portal de Dúvidas Comuns", "href": "/duvidas" },
+        { "label": "Estatísticas e Pesquisa", "href": "/estatisticas" },
+        { "label": "Diretório de Links Oficiais", "href": "/links" },
+        { "label": "Contatos e Atendimento", "href": "/campus#contatos-atendimento" },
+        { "label": "Versões do Portal v{versao}", "href": "/versoes" }
+      ]
+    },
+    {
+      "title": "Sistemas da FT",
+      "ariaLabel": "Sistemas oficiais da FT",
+      "links": [
+        { "label": "Alocação de Salas", "href": "https://sistemas.ft.unicamp.br/salas", "external": true },
+        { "label": "Intranet FT", "href": "https://sistemas.ft.unicamp.br/intranet", "external": true },
+        { "label": "Coordenadoria de TIC", "href": "https://www.ft.unicamp.br", "external": true },
+        { "label": "Portal Oficial da FT", "href": "https://www.ft.unicamp.br", "external": true }
+      ]
+    },
+    {
+      "title": "Sistemas Centrais",
+      "ariaLabel": "Sistemas acadêmicos centrais",
+      "links": [
+        { "label": "Grade DAC Online", "href": "https://grade.daconline.unicamp.br/login/", "external": true },
+        { "label": "Portal e-DAC e SIGA", "href": "https://sistemas.dac.unicamp.br/siga/", "external": true },
+        { "label": "Moodle Unicamp", "href": "https://moodle.ggte.unicamp.br", "external": true },
+        { "label": "Cardápio do Bandejão", "href": "https://sistemas.prefeituralimeira.unicamp.br/RU/view/site/cardapio.php", "external": true },
+        { "label": "Reserva Fretado Linha 84", "href": "https://sistemas.prefeituralimeira.unicamp.br/intercamp/", "external": true }
+      ]
+    }
+  ],
+  "disclaimer": "Guia do Calouro da Faculdade de Tecnologia da Unicamp. Este material é mantido de forma colaborativa e não substitui as normas oficiais publicadas pela Diretoria Acadêmica da Unicamp.",
+  "bugReport": {
+    "before": "Encontrou algum link quebrado ou bug? Envie uma mensagem pelo Google Chat institucional para",
+    "after": "para reportar problemas e solicitar correções."
+  },
+  "credits": {
+    "prefix": "Criado e desenvolvido por",
+    "label": "João Pedro Calsavara no LinkedIn",
+    "ariaLabel": "Perfil de Joao Pedro Calsavara no LinkedIn em nova janela",
+    "href": "https://www.linkedin.com/in/jo%C3%A3o-pedro-leite-calsavara-b951b6230/"
+  }
+}

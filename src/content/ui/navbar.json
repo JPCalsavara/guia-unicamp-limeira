@@ -1,0 +1,33 @@
+{
+  "brand": {
+    "ariaLabel": "Pagina inicial do Guia FT Unicamp",
+    "title": "Guia FT",
+    "subtitle": "Unicamp"
+  },
+  "desktopNavAriaLabel": "Navegacao principal",
+  "mobileNavAriaLabel": "Navegacao movel",
+  "home": "Inicio",
+  "dropdownAriaLabel": "Topicos de {secao}",
+  "viewSection": "Ver secao",
+  "recommendedTag": "Fase",
+  "mobileFullPage": "Acessar pagina completa",
+  "profile": {
+    "ariaLabel": "Definir curso e periodo letivo",
+    "title": "Selecionar curso e semestre academico",
+    "empty": "Meu Curso",
+    "withYear": "{sigla} · {ano}º Ano"
+  },
+  "search": {
+    "ariaLabel": "Abrir busca no guia e assistente de inteligência artificial",
+    "title": "Buscar no guia ou consultar com IA, atalho Ctrl K",
+    "shortcut": "Ctrl K"
+  },
+  "menuToggle": {
+    "open": "Abrir menu de navegacao",
+    "close": "Fechar menu de navegacao"
+  },
+  "contacts": {
+    "label": "Contatos e Atendimento",
+    "href": "/campus#contatos-atendimento"
+  }
+}

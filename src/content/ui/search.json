@@ -1,0 +1,72 @@
+{
+  "title": "Buscar no Guia FT ou Consultar com IA",
+  "quickSuggestions": [
+    "Restaurante Universitário",
+    "BSI versus TADS",
+    "Fretado Intercampi",
+    "Horas Complementares",
+    "Currículo em LaTeX",
+    "Canais de Programação",
+    "Plantões de Cálculo e PAD",
+    "Iniciação Científica"
+  ],
+  "fallbackSummary": "{titulo} na Faculdade de Tecnologia da Unicamp.",
+  "input": {
+    "placeholder": "O que você procura no guia? Digite um termo ou pergunta...",
+    "ariaLabel": "Campo de pesquisa no guia"
+  },
+  "clear": {
+    "ariaLabel": "Limpar termo digitado",
+    "title": "Limpar busca"
+  },
+  "close": {
+    "ariaLabel": "Fechar janela de busca",
+    "title": "Fechar"
+  },
+  "toolbarHint": "Busca instantânea em tópicos e serviços da FT",
+  "ai": {
+    "buttonTitle": "Perguntar ao modelo Gemini usando o catalogo oficial do guia",
+    "loading": "Consultando IA...",
+    "button": "Consultar com IA",
+    "shortcut": "Enter",
+    "genericError": "Falha na comunicacao com o Gemini.",
+    "errorTitle": "Aviso da Consulta de IA",
+    "answerTitle": "Resposta do Assistente Inteligente",
+    "recommendedTitle": "Seções recomendadas para você acessar:"
+  },
+  "key": {
+    "title": "Configuração da Chave Google Gemini",
+    "closeAriaLabel": "Fechar painel de chave",
+    "description": "Sua chave fica salva apenas no seu navegador local, sem envio para servidores intermediários. Obtenha sua credencial gratuita em",
+    "linkLabel": "aistudio.google.com",
+    "linkHref": "https://aistudio.google.com",
+    "placeholder": "Cole sua chave aqui...",
+    "inputAriaLabel": "Chave de API do Google Gemini",
+    "save": "Salvar",
+    "removeTitle": "Remover chave salva",
+    "footerTitle": "Gerenciar chave do Google Gemini",
+    "configured": "Chave IA configurada",
+    "configure": "Configurar Chave IA"
+  },
+  "results": {
+    "title": "Conteúdos Encontrados no Guia",
+    "countOne": "{total} seção",
+    "countMany": "{total} seções",
+    "emptyTitle": "Nenhum resultado direto encontrado para este termo.",
+    "emptyHint": "Tente termos gerais como bandejão, circular, horas, bsi, tads, estágio ou clique no botão Consultar com IA acima."
+  },
+  "initial": {
+    "suggestionsTitle": "Tópicos frequentes para explorar:",
+    "helpLabel": "Como funciona:",
+    "helpText": "Digite termos acadêmicos, dúvidas sobre bolsas, alimentação ou procedimentos. A busca local traz resultados imediatos e você também pode usar o botão Consultar com IA para respostas completas em linguagem natural."
+  },
+  "keyboardHint": "Navegue com o teclado",
+  "escape": "Esc",
+  "assistant": {
+    "instruction": "Voce e o assistente oficial do Guia de Sobrevivencia da Faculdade de Tecnologia da Unicamp em Limeira.\nSua missao e responder as perguntas dos estudantes exclusivamente com base no catalogo oficial do guia fornecido abaixo.\n\nRegra estrita de estilo conforme norma ADR 0001:\nNunca utilize travessoes de qualquer tipo, nunca utilize parenteses e nunca utilize emojis na sua resposta. Use virgulas, pontos e virgulas e pontos finais para estruturar oracoes e detalhamentos.\n\nCatalogo do Guia FT Unicamp:\n{catalogo}\n\nFormato da sua resposta:\nResponda de forma direta e objetiva em um ou dois paragrafos. Ao final, liste na ultima linha os IDs dos documentos relevantes no seguinte formato:\n{marcador} id1, id2",
+    "question": "{instrucao}\n\nPergunta do estudante: {pergunta}",
+    "missingKey": "Chave de API do Gemini não configurada.",
+    "requestError": "Erro na requisicao: status {status}",
+    "emptyAnswer": "Nenhuma resposta gerada."
+  }
+}

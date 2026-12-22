@@ -1,0 +1,42 @@
+{
+  "trigger": {
+    "open": "Abrir preferências de acessibilidade",
+    "close": "Fechar painel de acessibilidade"
+  },
+  "title": "Preferências de Acessibilidade",
+  "closeAriaLabel": "Fechar painel de acessibilidade",
+  "fontSize": {
+    "title": "Tamanho das Fontes",
+    "groupAriaLabel": "Ajustar tamanho das fontes",
+    "options": [
+      { "value": "normal", "label": "Padrão" },
+      { "value": "large", "label": "Grande" },
+      { "value": "extralarge", "label": "Muito Grande" }
+    ]
+  },
+  "colorFilter": {
+    "title": "Modos de Cor e Daltonismo",
+    "groupAriaLabel": "Selecionar modo de cor ou daltonismo",
+    "options": [
+      { "value": "none", "label": "Cores Originais" },
+      { "value": "protanopia", "label": "Protanopia" },
+      { "value": "deuteranopia", "label": "Deuteranopia" },
+      { "value": "tritanopia", "label": "Tritanopia" },
+      { "value": "achromatopsia", "label": "Escala de Cinza" },
+      { "value": "high-contrast-yellow", "label": "Amarelo Intenso" }
+    ]
+  },
+  "vlibras": {
+    "sectionTitle": "Auxílio para Deficiência Auditiva",
+    "label": "Tradutor VLibras",
+    "description": "Ativar avatar oficial para tradução em Língua Brasileira de Sinais",
+    "enableAriaLabel": "Ativar tradutor VLibras",
+    "disableAriaLabel": "Desativar tradutor VLibras",
+    "on": "Ativado",
+    "off": "Desativado"
+  },
+  "reset": {
+    "ariaLabel": "Restaurar configurações padrão de acessibilidade",
+    "label": "Redefinir Tudo"
+  }
+}

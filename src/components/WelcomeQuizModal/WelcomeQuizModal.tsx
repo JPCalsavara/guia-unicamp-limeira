@@ -23,6 +23,8 @@ import {
 } from '@/types/studentProfile';
 import { welcomeQuizSteps } from '@/data/welcomeQuiz';
 import { buildRecommendation } from '@/lib/quizRecommendation';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/welcomeQuizModal.json';
 import styles from './WelcomeQuizModal.module.scss';
 
 export const OPEN_WELCOME_QUIZ_EVENT = 'ft_open_welcome_quiz';
@@ -196,22 +198,20 @@ export function WelcomeQuizModal() {
           <div className={styles.headerTitleGroup}>
             <div className={styles.badge}>
               <Sparkles size={13} aria-hidden="true" />
-              <span>Diagnostico de Perfil</span>
+              <span>{text.badge}</span>
             </div>
             <h2 id="welcome-quiz-title" className={styles.title}>
-              {showResult ? 'Seu plano sugerido' : 'Boas vindas ao Guia FT'}
+              {showResult ? text.resultTitle : text.title}
             </h2>
             <p className={styles.description}>
-              {showResult
-                ? 'Veja por onde comecar e o que evitar neste semestre.'
-                : 'Responda um diagnostico rapido para receber uma trilha personalizada.'}
+              {showResult ? text.resultDescription : text.description}
             </p>
           </div>
           <button
             type="button"
             onClick={closeQuiz}
             className={styles.closeBtn}
-            aria-label="Fechar diagnostico de perfil"
+            aria-label={text.closeAriaLabel}
           >
             <X size={20} aria-hidden="true" />
           </button>
@@ -231,7 +231,7 @@ export function WelcomeQuizModal() {
         {!showResult && (
           <div className={styles.stepContent} key={currentStep.id}>
             <span className={styles.stepCounter}>
-              Passo {stepIndex + 1} de {totalSteps}
+              {fillTemplate(text.stepCounter, { atual: stepIndex + 1, total: totalSteps })}
             </span>
             <h3 className={styles.stepTitle}>{currentStep.title}</h3>
             <p className={styles.stepQuestion}>{currentStep.question}</p>
@@ -266,7 +266,7 @@ export function WelcomeQuizModal() {
             <div className={styles.resultBlock}>
               <div className={styles.resultBlockHeader}>
                 <Compass size={16} aria-hidden="true" />
-                <h3 className={styles.resultBlockTitle}>Secoes para consultar primeiro</h3>
+                <h3 className={styles.resultBlockTitle}>{text.sectionsTitle}</h3>
               </div>
               <ul className={styles.sectionList}>
                 {recommendation.sections.map((section) => (
@@ -284,7 +284,7 @@ export function WelcomeQuizModal() {
             <div className={styles.resultBlock}>
               <div className={styles.resultBlockHeader}>
                 <AlertTriangle size={16} aria-hidden="true" />
-                <h3 className={styles.resultBlockTitle}>Armadilhas para evitar</h3>
+                <h3 className={styles.resultBlockTitle}>{text.pitfallsTitle}</h3>
               </div>
               <ul className={styles.pitfallList}>
                 {recommendation.pitfalls.map((pitfall) => (
@@ -300,7 +300,7 @@ export function WelcomeQuizModal() {
                 <HeartPulse size={18} aria-hidden="true" />
               </div>
               <div className={styles.balanceInfo}>
-                <span className={styles.balanceTitle}>Equilibrio e saude mental</span>
+                <span className={styles.balanceTitle}>{text.balanceTitle}</span>
                 <p className={styles.balanceText}>{recommendation.balanceMessage}</p>
               </div>
             </div>
@@ -310,14 +310,14 @@ export function WelcomeQuizModal() {
         <div className={styles.actions}>
           {!showResult && (
             <button type="button" onClick={closeQuiz} className={styles.skipBtn}>
-              Pular diagnostico
+              {text.skip}
             </button>
           )}
           <div className={styles.actionsRight}>
             {(stepIndex > 0 || showResult) && (
               <button type="button" onClick={goBack} className={styles.backBtn}>
                 <ArrowLeft size={15} aria-hidden="true" />
-                <span>Voltar</span>
+                <span>{text.back}</span>
               </button>
             )}
             {!showResult ? (
@@ -327,18 +327,18 @@ export function WelcomeQuizModal() {
                 className={styles.nextBtn}
                 disabled={!isStepAnswered}
               >
-                <span>{stepIndex === totalSteps - 1 ? 'Ver plano' : 'Avancar'}</span>
+                <span>{stepIndex === totalSteps - 1 ? text.finish : text.next}</span>
                 <ArrowRight size={15} aria-hidden="true" />
               </button>
             ) : (
               <>
                 <button type="button" onClick={restartQuiz} className={styles.restartBtn}>
                   <RotateCcw size={15} aria-hidden="true" />
-                  <span>Refazer</span>
+                  <span>{text.restart}</span>
                 </button>
                 <button type="button" onClick={handleApply} className={styles.saveBtn}>
                   <Check size={16} aria-hidden="true" />
-                  <span>Salvar e aplicar</span>
+                  <span>{text.apply}</span>
                 </button>
               </>
             )}

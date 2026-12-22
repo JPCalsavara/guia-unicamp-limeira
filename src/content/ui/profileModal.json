@@ -1,0 +1,41 @@
+{
+  "badge": "Personalização da Jornada",
+  "title": "Qual é o seu Curso e Ano?",
+  "description": "Informe seu curso e o ano letivo para sincronizar os filtros de conteúdo e receber destaque nos temas mais urgentes.",
+  "closeAriaLabel": "Fechar janela de seleção de perfil",
+  "campus": { "label": "Campus", "ariaLabel": "Selecione seu campus" },
+  "course": { "label": "Curso de Graduação", "ariaLabel": "Selecione seu curso" },
+  "coursePageLink": "Ver a página de {sigla}",
+  "year": {
+    "label": "Ano da Graduação",
+    "ariaLabel": "Selecione seu ano letivo",
+    "option": "{ano}º Ano",
+    "stageTags": { "calouro": "Calouro", "meio": "Cursando", "formando": "Formando" }
+  },
+  "stages": {
+    "calouro": {
+      "icon": "graduation-cap",
+      "title": "Fase Ingressante ou Calouro",
+      "description": "Foco inicial em matrícula, habitação, salas de aula, bandejão e reforço em cálculo e programação."
+    },
+    "meio": {
+      "icon": "trending-up",
+      "title": "Fase Intermediária ou Cursando",
+      "description": "Foco em aceleração de créditos, monitoria PAD, iniciação científica e horas de extensão."
+    },
+    "formando": {
+      "icon": "award",
+      "title": "Fase Final ou Formando",
+      "description": "Foco em estágio supervisionado, TCC, horas complementares e colação de grau oficial."
+    }
+  },
+  "retakeQuiz": "Refazer diagnostico de perfil",
+  "survey": {
+    "title": "Pesquisa Discente e Termômetro",
+    "description": "Compartilhe seus desafios e objetivos de carreira na FT em nosso formulário público.",
+    "button": "Preencher Formulário",
+    "href": "/estatisticas#termometro-discente"
+  },
+  "clear": "Redefinir",
+  "save": "Salvar Preferência"
+}

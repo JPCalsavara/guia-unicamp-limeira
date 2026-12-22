@@ -1,5 +1,6 @@
 import type { TopicItem } from '../components/DocSidebar/DocSidebar';
 import content from '@/content/data/contentCatalog.json';
+import type { IconKey } from '@/content/icons';
 
 export type SearchCategory =
   | 'academico'
@@ -47,6 +48,7 @@ export interface HeaderSubTopic {
 export interface HeaderNavSection {
   id: string;
   label: string;
+  icon: IconKey;
   href: string;
   description: string;
   topics: HeaderSubTopic[];

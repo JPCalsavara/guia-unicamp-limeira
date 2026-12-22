@@ -458,10 +458,13 @@ describe('Conformidade com ADR 0003: Acessibilidade Digital e Recursos Ativos', 
   });
 
   it('o AccessibilityWidget deve prover suporte a daltonismo, escala de fonte e auxilio auditivo', () => {
-    const widgetContent = fs.readFileSync(
-      path.resolve(process.cwd(), 'src/components/AccessibilityWidget/AccessibilityWidget.tsx'),
-      'utf8'
-    );
+    // As opcoes de fonte e de cor ficam no texto de interface do widget.
+    const widgetContent = [
+      'src/components/AccessibilityWidget/AccessibilityWidget.tsx',
+      'src/content/ui/accessibility.json',
+    ]
+      .map((file) => fs.readFileSync(path.resolve(process.cwd(), file), 'utf8'))
+      .join('\n');
     expect(widgetContent).toContain('protanopia');
     expect(widgetContent).toContain('deuteranopia');
     expect(widgetContent).toContain('tritanopia');

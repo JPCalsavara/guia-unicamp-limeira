@@ -1954,6 +1954,7 @@
     {
       "id": "calouros",
       "label": "Calouros",
+      "icon": "graduation-cap",
       "href": "/calouros",
       "description": "Passo a passo completo com matricula, RA, moradia, bandejao, salas de aula e bolsas sociais da DEAPE.",
       "topics": [
@@ -2025,6 +2026,7 @@
     {
       "id": "academico",
       "label": "Academico",
+      "icon": "book-open",
       "href": "/academico",
       "description": "Normas oficiais da DAC, diferencas curriculares, coeficientes CR e CP e regras de formatura.",
       "topics": [
@@ -2121,6 +2123,7 @@
     {
       "id": "carreira",
       "label": "Carreira",
+      "icon": "briefcase",
       "href": "/carreira",
       "description": "Sazonalidade de estagios, curriculo em pagina unica no Overleaf, hackathons e conexao com empresas.",
       "topics": [
@@ -2249,6 +2252,7 @@
     {
       "id": "campus",
       "label": "Campus",
+      "icon": "map-pin",
       "href": "/campus",
       "description": "Infraestrutura de salas, biblioteca, laboratorios TIC, servicos municipais e vida universitaria.",
       "topics": [
@@ -2318,6 +2322,7 @@
     {
       "id": "duvidas",
       "label": "Duvidas",
+      "icon": "help-circle",
       "href": "/duvidas",
       "description": "Respostas rapidas para perguntas recorrentes sobre procedimentos academicos e formulario de suporte.",
       "topics": [
@@ -2348,6 +2353,7 @@
     {
       "id": "estudos-ia",
       "label": "IA",
+      "icon": "cpu",
       "href": "/estudos-ia",
       "description": "Inteligência artificial para acelerar o estudo academico, geracao de cronogramas e domínio de codigo.",
       "topics": [
@@ -2396,6 +2402,7 @@
     {
       "id": "links",
       "label": "Links Uteis",
+      "icon": "link",
       "href": "/links",
       "description": "Central consolidada de acessos rapidos a portais oficiais da Unicamp, DAC e servicos estudantis.",
       "topics": [

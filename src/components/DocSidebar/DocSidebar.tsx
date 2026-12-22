@@ -3,6 +3,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { ChevronDown, ChevronRight, ListFilter, X, FileText } from 'lucide-react';
 import styles from './DocSidebar.module.scss';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/sidebar.json';
 
 export interface SubTopicItem {
   id: string;
@@ -20,7 +22,7 @@ interface DocSidebarProps {
   title?: string;
 }
 
-export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSidebarProps) {
+export function DocSidebar({ topics, title = text.defaultTitle }: DocSidebarProps) {
   const [activeId, setActiveId] = useState<string>('');
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const [showFloatingPill, setShowFloatingPill] = useState(false);
@@ -118,7 +120,7 @@ export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSideba
   });
 
   return (
-    <nav className={styles.sidebarWrapper} aria-label="Sumário da página">
+    <nav className={styles.sidebarWrapper} aria-label={text.navAriaLabel}>
       {/* Botão Gatilho Estático no Topo no Mobile */}
       <button
         type="button"
@@ -129,7 +131,7 @@ export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSideba
       >
         <span className={styles.mobileTriggerLabel}>
           <ListFilter size={16} aria-hidden="true" />
-          <span>Tópicos da Página</span>
+          <span>{text.mobileTrigger}</span>
         </span>
         {activeTopic && (
           <span className={styles.mobileCurrentTopic}>
@@ -146,13 +148,13 @@ export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSideba
           className={styles.floatingPillBtn}
           aria-expanded={isMobileOpen}
           aria-controls="doc-sidebar-tree"
-          aria-label="Abrir sumário rápido de tópicos da página"
+          aria-label={text.floatingAriaLabel}
         >
           <div className={styles.pillIconBadge}>
             <ListFilter size={15} aria-hidden="true" />
           </div>
           <div className={styles.pillContent}>
-            <span className={styles.pillLabel}>Tópico Atual</span>
+            <span className={styles.pillLabel}>{text.currentTopic}</span>
             <span className={styles.pillTopicTitle}>
               {activeTopic ? activeTopic.title : title}
             </span>
@@ -185,7 +187,7 @@ export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSideba
             type="button"
             onClick={() => setIsMobileOpen(false)}
             className={styles.closeMobileBtn}
-            aria-label="Fechar índice de tópicos"
+            aria-label={text.closeAriaLabel}
           >
             <X size={18} />
           </button>
@@ -208,7 +210,7 @@ export function DocSidebar({ topics, title = 'Estrutura da Página' }: DocSideba
                       type="button"
                       onClick={(e) => toggleGroup(topic.id, e)}
                       className={styles.chevronToggleBtn}
-                      aria-label={isCollapsed ? `Expandir ${topic.title}` : `Recolher ${topic.title}`}
+                      aria-label={fillTemplate(isCollapsed ? text.expand : text.collapse, { topico: topic.title })}
                       aria-expanded={!isCollapsed}
                     >
                       {isCollapsed ? (
