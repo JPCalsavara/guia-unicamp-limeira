@@ -1,9 +1,0 @@
-@use '../../../styles/variables' as *;
-@use '../../../styles/mixins' as *;
-
-.libraryIntroText {
-  font-size: var(--font-size-base);
-  line-height: 1.6;
-  color: var(--color-text-secondary);
-  margin-bottom: $spacing-xl;
-}

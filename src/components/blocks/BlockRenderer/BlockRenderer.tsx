@@ -20,7 +20,6 @@ import { FeatureCards } from '@/components/blocks/FeatureCards/FeatureCards';
 import { Gallery } from '@/components/blocks/Gallery/Gallery';
 import { HousingCards } from '@/components/blocks/HousingCards/HousingCards';
 import { InfoCards } from '@/components/blocks/InfoCards/InfoCards';
-import { LeadText } from '@/components/blocks/LeadText/LeadText';
 import { LinkCards } from '@/components/blocks/LinkCards/LinkCards';
 import { ListCards } from '@/components/blocks/ListCards/ListCards';
 import { MethodCards } from '@/components/blocks/MethodCards/MethodCards';
@@ -76,7 +75,6 @@ import { CloudCards } from '../CloudCards/CloudCards';
 import { PanelCallout } from '../PanelCallout/PanelCallout';
 import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
 import { CreatorCards } from '../CreatorCards/CreatorCards';
-import { LeadParagraph } from '../LeadParagraph/LeadParagraph';
 import { MinorHeading } from '../MinorHeading/MinorHeading';
 import { ComparisonMatrix } from '../ComparisonMatrix/ComparisonMatrix';
 import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
@@ -135,8 +133,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <ChannelCards items={block.items} />;
     case 'gallery':
       return <Gallery items={block.items} />;
-    case 'leadText':
-      return <LeadText text={block.text} />;
     case 'featureCards':
       return <FeatureCards items={block.items} />;
     case 'actionCards':
@@ -214,7 +210,7 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     case 'subsectionHeader':
       return <SubsectionHeader icon={block.icon} title={block.title} subtitle={block.subtitle} />;
     case 'paragraph':
-      return <Paragraph text={block.text} style={spacingStyle(block.spacing)} />;
+      return <Paragraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
     case 'highlightCards':
       return (
         <HighlightCards
@@ -331,8 +327,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
     case 'creatorCards':
       return <CreatorCards id={block.id} title={block.title} items={block.items} />;
-    case 'leadParagraph':
-      return <LeadParagraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
     case 'minorHeading': {
       const { type: _type, ...props } = block;
       return <MinorHeading {...props} />;
