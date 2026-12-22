@@ -1,9 +1,9 @@
 import React from 'react';
-import { CheckCircle2, ExternalLink } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
 import { remoteGlobalWorkData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Heading } from '@/components/blocks/Heading/Heading';
-import creatorStyles from '@/components/blocks/CreatorCards/CreatorCards.module.scss';
+import { ActionButton } from '@/components/blocks/ActionButton/ActionButton';
 
 // Guia de trabalho remoto para o exterior, lido de src/data/careerExpanded.
 export function RemoteGlobalWork() {
@@ -39,16 +39,7 @@ export function RemoteGlobalWork() {
               <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.75rem', lineHeight: 1.5 }}>
                 {plat.modelo}
               </p>
-              <a
-                href={plat.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={creatorStyles.channelActionBtn}
-                style={{ display: 'inline-flex', width: 'fit-content' }}
-              >
-                <span>Conhecer Plataforma</span>
-                <ExternalLink size={12} />
-              </a>
+              <ActionButton action={{ label: 'Conhecer Plataforma', href: plat.url, external: true }} variant="link" />
             </div>
           ))}
         </div>

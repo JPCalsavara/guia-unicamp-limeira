@@ -1,9 +1,10 @@
 import React from 'react';
-import { Compass, ExternalLink, Youtube } from 'lucide-react';
+import { Compass } from 'lucide-react';
 import { careerSurveyData, careerVideosData, careerYMatrixData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Heading } from '@/components/blocks/Heading/Heading';
-import creatorStyles from '@/components/blocks/CreatorCards/CreatorCards.module.scss';
+import { Callout } from '@/components/blocks/Callout/Callout';
+import { Cards } from '@/components/blocks/Cards/Cards';
 
 interface TrackRole {
   cargo: string;
@@ -57,58 +58,23 @@ export function CareerYMatrix() {
       <div id="videos-referencia-carreira" style={{ marginTop: '2.5rem' }}>
         <Heading title="Vídeos Recomendados sobre Carreira, IA e Mercado" />
 
-        <div
-          style={{
-            marginBottom: '1.5rem',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            padding: '1.25rem',
-            borderLeft: '4px solid var(--color-brand)',
-          }}
-        >
-          <div>
-            <span className={creatorStyles.channelBadge} style={{ marginBottom: '0.5rem', display: 'inline-block' }}>
-              Pesquisa
-            </span>
-            <h4 className={creatorStyles.channelTitle} style={{ fontSize: '1.05rem', margin: '0 0 0.25rem 0' }}>
-              {careerSurveyData.title}
-            </h4>
-            <p style={{ fontSize: '0.85rem', color: 'var(--color-text-secondary)', margin: 0 }}>Fonte: {careerSurveyData.source}</p>
-          </div>
-          <a
-            href={careerSurveyData.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={creatorStyles.channelActionBtn}
-            style={{ alignSelf: 'center', margin: 0 }}
-          >
-            <ExternalLink size={16} />
-            <span>Abrir pesquisa</span>
-          </a>
-        </div>
+        <Callout
+          tone="brand"
+          title={careerSurveyData.title}
+          subtitle={`Fonte: ${careerSurveyData.source}`}
+          actions={[{ label: 'Abrir pesquisa', href: careerSurveyData.url, external: true }]}
+        />
 
-        <div className={creatorStyles.channelsGrid}>
-          {careerVideosData.map((vid) => (
-            <div key={vid.id} className={creatorStyles.channelCard}>
-              <div className={creatorStyles.channelCardHeader}>
-                <div>
-                  <span className={creatorStyles.channelBadge}>{vid.topic}</span>
-                  <h4 className={creatorStyles.channelTitle} style={{ fontSize: '0.9375rem' }}>
-                    {vid.title}
-                  </h4>
-                  <span style={{ fontSize: '0.75rem', color: 'inherit' }}>{vid.channel}</span>
-                </div>
-                <Youtube size={20} className={creatorStyles.youtubeIcon} />
-              </div>
-              <a href={vid.url} target="_blank" rel="noopener noreferrer" className={creatorStyles.channelActionBtn}>
-                <Youtube size={16} />
-                <span>Assistir no YouTube</span>
-                <ExternalLink size={12} />
-              </a>
-            </div>
-          ))}
-        </div>
+        <Cards
+          headingLevel="h4"
+          items={careerVideosData.map((vid) => ({
+            icon: 'youtube',
+            badge: { label: vid.topic },
+            title: vid.title,
+            meta: vid.channel,
+            actions: [{ label: 'Assistir no YouTube', href: vid.url, external: true }],
+          }))}
+        />
       </div>
     </SectionCard>
   );

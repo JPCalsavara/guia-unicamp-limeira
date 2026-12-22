@@ -16,101 +16,14 @@ export interface LinkAction {
   ariaLabel?: string;
 }
 
-// Blocos de conteudo renderizados dentro de uma secao.
-export interface TextCardGridBlock {
-  type: 'textCardGrid';
-  items: { title: string; text: string }[];
-}
-
-export interface MethodCardsBlock {
-  type: 'methodCards';
-  items: {
-    icon: IconKey;
-    title: string;
-    intro: string;
-    ordered: boolean;
-    steps: { label: string; text: string }[];
-  }[];
-}
-
-export interface ChannelCardsBlock {
-  type: 'channelCards';
-  items: {
-    badge: string;
-    title: string;
-    description: string;
-    action: LinkAction;
-  }[];
-}
-
-// Acao exibida como botao. O icone opcional aparece antes do rotulo.
+// Acao com icone opcional antes do rotulo.
 export interface ButtonAction extends LinkAction {
   icon?: IconKey;
-  tone?: 'accent';
 }
 
 export interface LabeledText {
   label: string;
   text: string;
-}
-
-export type FeatureTone = 'brand' | 'accent' | 'purple' | 'amber';
-
-export interface FeatureCardsBlock {
-  type: 'featureCards';
-  items: {
-    id?: string;
-    icon: IconKey;
-    tone: FeatureTone;
-    badge: string;
-    title: string;
-    description: string;
-  }[];
-}
-
-export interface ActionCardsBlock {
-  type: 'actionCards';
-  items: {
-    badge: string;
-    title: string;
-    description: string;
-    action: ButtonAction;
-  }[];
-}
-
-export interface InfoCardsBlock {
-  type: 'infoCards';
-  items: {
-    badge?: { label: string; tone: 'danger' | 'accent' | 'brand' };
-    title: string;
-    text: string;
-    steps?: LabeledText[];
-    link?: LinkAction;
-    actions?: ButtonAction[];
-    // Cartoes de referencia exibidos ao final do cartao principal
-    related?: { title: string; description: string; action: LinkAction }[];
-  }[];
-}
-
-export interface LinkCardsBlock {
-  type: 'linkCards';
-  items: {
-    id?: string;
-    icon: IconKey;
-    title: string;
-    description: string;
-    links: LinkAction[];
-  }[];
-}
-
-export interface HousingCardsBlock {
-  type: 'housingCards';
-  items: {
-    badge: { label: string; tone: 'indigo' | 'amber' | 'brand' | 'accent' };
-    title: string;
-    price: { value: string; note: string };
-    points: { kind: 'location' | 'pros' | 'cons'; label: string; text: string }[];
-  }[];
 }
 
 // Destaque de uma secao. neutral serve para encaminhamentos, brand e accent
@@ -130,51 +43,6 @@ export interface CalloutBlock {
   track?: { topicId: string; topicTitle: string };
   spacing?: BlockSpacing;
   blocks?: ContentBlock[];
-}
-
-export interface PlaceCardsBlock {
-  type: 'placeCards';
-  items: {
-    tag: string;
-    title: string;
-    address: string;
-    text: string;
-    facts: { icon: IconKey; label: string; text: string }[];
-  }[];
-}
-
-export interface ListCardsBlock {
-  type: 'listCards';
-  id?: string;
-  items: { title: string; description: string; points: string[] }[];
-}
-
-export interface NoteCardsBlock {
-  type: 'noteCards';
-  items: { title: string; text: string }[];
-}
-
-export interface DirectoryCardsBlock {
-  type: 'directoryCards';
-  items: { title: string; description: string; action: LinkAction }[];
-}
-
-export interface RuleCardsBlock {
-  type: 'ruleCards';
-  id?: string;
-  items: {
-    id?: string;
-    tag?: { label: string; tone: 'brand' | 'accent' | 'neutral' };
-    title: string;
-    text: string;
-  }[];
-}
-
-export interface ExpandableCardsBlock {
-  type: 'expandableCards';
-  id?: string;
-  headingLevel?: 'h3' | 'h4';
-  items: { title: string; body: string; detail: string; detailLabel: string }[];
 }
 
 // Passo a passo com botao que copia um prompt de src/data/prompts.
@@ -211,7 +79,47 @@ export interface BlockSpacing {
 // Bloco com secao rastreada: a acao e registrada na telemetria do topico.
 export type TrackedAction = string;
 
-export type ToneKey = 'brand' | 'accent' | 'purple' | 'amber';
+export type CardTone = 'brand' | 'accent' | 'highlight' | 'warning' | 'danger';
+
+// Cartao de uma grade. Alem do titulo, todos os campos sao opcionais. text
+// aceita um paragrafo ou uma lista de paragrafos, com destaque em **texto**.
+// steps e uma lista rotulada, points uma lista simples e detail um trecho
+// que o leitor expande.
+export interface CardItem {
+  id?: string;
+  icon?: IconKey;
+  tone?: CardTone;
+  badge?: { label: string; tone?: CardTone | 'neutral' };
+  title: string;
+  meta?: string;
+  text?: string | string[];
+  steps?: LabeledText[];
+  ordered?: boolean;
+  points?: string[];
+  tags?: string[];
+  detail?: { label: string; text: string };
+  actions?: ButtonAction[];
+  fullWidth?: boolean;
+}
+
+// Conjuntos de src/data que alimentam grades de cartoes. labels traz os
+// rotulos exibidos antes de cada campo.
+export type CardDataset =
+  | { dataset: 'postgraduatePrograms'; labels: { researchLines: string; admission: string } }
+  | { dataset: 'scholarshipTypes'; labels: { prefix: string; duration: string; requirements: string } };
+
+// Grade de cartoes com itens do conteudo ou de um conjunto de src/data. Sem
+// columns, a grade usa uma, duas ou tres colunas conforme a quantidade de
+// itens.
+export interface CardsBlock {
+  type: 'cards';
+  id?: string;
+  columns?: 1 | 2 | 3;
+  headingLevel?: 'h3' | 'h4';
+  spacing?: BlockSpacing;
+  items?: CardItem[];
+  source?: CardDataset;
+}
 
 // Agrupa blocos sob uma ancora. card envolve em caixa, divided abre com uma
 // divisoria e plain nao desenha moldura. O cabecalho, com icone, subtitulo,
@@ -252,39 +160,10 @@ export interface ParagraphBlock {
   spacing?: BlockSpacing;
 }
 
-export interface HighlightCardsBlock {
-  type: 'highlightCards';
-  id?: string;
-  headingLevel?: 'h3' | 'h4';
-  spacing?: BlockSpacing;
-  items: {
-    id?: string;
-    tone?: ToneKey;
-    icon?: IconKey;
-    title: string;
-    text: string;
-    fullWidth?: boolean;
-  }[];
-}
-
 export interface ShareContent {
   title: string;
   sectionId: string;
   message: string;
-}
-
-export interface ResourceCardsBlock {
-  type: 'resourceCards';
-  items: {
-    href?: string;
-    icon: 'youtube' | 'lightbulb';
-    badge: string;
-    badgeTone?: 'accent' | 'purple';
-    title: string;
-    description: string;
-    linkLabel?: string;
-    note?: string;
-  }[];
 }
 
 export type StepDataset = 'internshipProcedures' | 'tccProcedures' | 'pifGuidelines' | 'graduationCeremony';
@@ -369,122 +248,10 @@ export interface CopyTemplateBlock {
   spacing?: BlockSpacing;
 }
 
-export interface DocumentCardsBlock {
-  type: 'documentCards';
-  items: { href: string; badge: string; title: string; description: string; actionLabel: string }[];
-}
-
 // Links para fontes e documentos oficiais. meta mostra o endereco resumido.
 export interface LinksBlock {
   type: 'links';
   items: { href: string; title: string; description?: string; meta?: string }[];
-}
-
-export interface ProgramCardsBlock {
-  type: 'programCards';
-  source: 'postgraduatePrograms';
-  labels: { researchLines: string; admission: string };
-}
-
-export interface ScholarshipCardsBlock {
-  type: 'scholarshipCards';
-  source: 'scholarshipTypes';
-  labels: { prefix: string; duration: string; requirements: string };
-}
-
-export interface FairCardsBlock {
-  type: 'fairCards';
-  items: { badge: string; title: string; text: string; action: LinkAction }[];
-}
-
-export interface IntakeCardsBlock {
-  type: 'intakeCards';
-  items: {
-    frequency: { label: string; tone: 'brand' | 'purple' | 'accent' | 'amber' | 'cyan' };
-    title: string;
-    text: string;
-    action: LinkAction;
-  }[];
-}
-
-export interface SkillAction extends LinkAction {
-  icon?: IconKey;
-  trailingIcon?: IconKey;
-  tone?: 'accent' | 'purple' | 'aws';
-}
-
-export interface SkillCardsBlock {
-  type: 'skillCards';
-  columns?: 1;
-  spacing?: BlockSpacing;
-  items: {
-    id?: string;
-    icon?: { key: IconKey; tone: ToneKey };
-    badge?: { label: string; tone?: Exclude<ToneKey, 'brand'> };
-    highlight?: 'aws';
-    title: string;
-    // Paragrafos do texto, separados por uma linha em branco
-    paragraphs: string[];
-    tags?: string[];
-    actions?: SkillAction[];
-  }[];
-}
-
-export interface PitchPanelsBlock {
-  type: 'pitchPanels';
-  items: {
-    id?: string;
-    icon: IconKey;
-    tone: 'brand' | 'accent';
-    title: string;
-    steps?: LabeledText[];
-    bullets?: LabeledText[];
-  }[];
-}
-
-export interface PresenceCardsBlock {
-  type: 'presenceCards';
-  items: { icon: 'linkedin' | 'github'; title: string; points: string[] }[];
-}
-
-export interface VideoCardsBlock {
-  type: 'videoCards';
-  id?: string;
-  items: { badge: string; title: string; text: string; action: LinkAction }[];
-}
-
-export interface CompanySectorsBlock {
-  type: 'companySectors';
-  items: {
-    id?: string;
-    icon: IconKey;
-    title: string;
-    subtitle: string;
-    companies: {
-      name: string;
-      mode: { label: string; tone: 'remote' | 'hybrid' | 'onsite' | 'flexible' };
-      text: string;
-    }[];
-  }[];
-}
-
-export interface CloudCardsBlock {
-  type: 'cloudCards';
-  items: { title: string; text: string }[];
-}
-
-export interface RoadmapCardsBlock {
-  type: 'roadmapCards';
-  iconSize?: 12 | 14;
-  spacing?: BlockSpacing;
-  items: { id?: string; badge: string; title: string; text: string; action: LinkAction }[];
-}
-
-export interface CreatorCardsBlock {
-  type: 'creatorCards';
-  id?: string;
-  title: string;
-  items: { badge: string; title: string; text: string; action: LinkAction }[];
 }
 
 // Componente de dominio que traz o proprio conteudo de src/data.
@@ -513,46 +280,18 @@ export type DomainComponentBlock =
   | { type: 'component'; name: 'BsiTadsModule'; variant: 'academico' | 'ingressantes' };
 
 export type ContentBlock =
-  | TextCardGridBlock
-  | MethodCardsBlock
-  | ChannelCardsBlock
-  | FeatureCardsBlock
-  | ActionCardsBlock
-  | InfoCardsBlock
-  | LinkCardsBlock
-  | HousingCardsBlock
   | CalloutBlock
-  | PlaceCardsBlock
-  | ListCardsBlock
-  | NoteCardsBlock
-  | DirectoryCardsBlock
-  | RuleCardsBlock
-  | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
+  | CardsBlock
   | PanelBlock
   | HeadingBlock
   | ParagraphBlock
-  | HighlightCardsBlock
-  | ResourceCardsBlock
   | StepsBlock
   | TableBlock
   | MediaBlock
   | CopyTemplateBlock
-  | DocumentCardsBlock
   | LinksBlock
-  | ProgramCardsBlock
-  | ScholarshipCardsBlock
-  | FairCardsBlock
-  | IntakeCardsBlock
-  | SkillCardsBlock
-  | PitchPanelsBlock
-  | PresenceCardsBlock
-  | VideoCardsBlock
-  | CompanySectorsBlock
-  | CloudCardsBlock
-  | RoadmapCardsBlock
-  | CreatorCardsBlock
   | DomainComponentBlock;
 
 export interface ContentSectionData {

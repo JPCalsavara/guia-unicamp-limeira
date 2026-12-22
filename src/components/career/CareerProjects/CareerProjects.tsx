@@ -1,7 +1,7 @@
 import React from 'react';
 import { careerProjectsData } from '@/data/careerExpanded';
 import sectionStyles from '@/components/layout/ContentSection/ContentSection.module.scss';
-import skillStyles from '@/components/blocks/SkillCards/SkillCards.module.scss';
+import { Cards } from '@/components/blocks/Cards/Cards';
 import styles from './CareerProjects.module.scss';
 
 // Catalogo de projetos de portfolio por categoria, lido de src/data/careerExpanded.
@@ -16,28 +16,15 @@ export function CareerProjects() {
               {cat.description}
             </p>
           </div>
-          <div className={styles.projectCardsGrid} role="list" aria-label={`Projetos de ${cat.category}`}>
-            {cat.projects.map((proj, pIdx) => (
-              <article key={pIdx} className={styles.projectCard} role="listitem">
-                <div className={styles.projectCardHeader}>
-                  <h4 className={styles.projectCardTitle}>{proj.title}</h4>
-                  <span className={styles.projectLevelBadge}>{proj.level}</span>
-                </div>
-                <p className={styles.projectCardDesc}>{proj.description}</p>
-                <div
-                  className={skillStyles.skillTagsRow}
-                  style={{ marginTop: 'auto', paddingTop: '0.5rem' }}
-                  aria-label="Tecnologias utilizadas"
-                >
-                  {proj.tools.map((t, i) => (
-                    <span key={i} className={skillStyles.skillTag}>
-                      {t}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            ))}
-          </div>
+          <Cards
+            headingLevel="h4"
+            items={cat.projects.map((proj) => ({
+              badge: { label: proj.level, tone: 'neutral' },
+              title: proj.title,
+              text: proj.description,
+              tags: proj.tools,
+            }))}
+          />
         </div>
       ))}
     </div>

@@ -59,78 +59,98 @@
           }
         },
         {
-          "type": "featureCards",
+          "type": "cards",
           "items": [
             {
               "id": "biblioteca-emprestimo-malote",
               "icon": "repeat",
               "tone": "brand",
-              "badge": "Circulação e Malote",
+              "badge": {
+                "label": "Circulação e Malote"
+              },
               "title": "Empréstimo Unificado e Malote Intercampi",
-              "description": "Com seu RA e senha de biblioteca cadastrados no primeiro acesso, você retira livros físicos em qualquer uma das 29 bibliotecas da Unicamp. Caso a obra de que necessita esteja apenas em Barão Geraldo ou em Piracicaba, você pode solicitar via malote intercampi pelo sistema online e o exemplar chega diretamente ao balcão de atendimento da FT em Limeira. As devoluções também podem ser feitas em qualquer unidade da rede."
+              "text": "Com seu RA e senha de biblioteca cadastrados no primeiro acesso, você retira livros físicos em qualquer uma das 29 bibliotecas da Unicamp. Caso a obra de que necessita esteja apenas em Barão Geraldo ou em Piracicaba, você pode solicitar via malote intercampi pelo sistema online e o exemplar chega diretamente ao balcão de atendimento da FT em Limeira. As devoluções também podem ser feitas em qualquer unidade da rede."
             },
             {
               "id": "biblioteca-estudo-espacos",
               "icon": "building-2",
               "tone": "accent",
-              "badge": "Ambientes",
+              "badge": {
+                "label": "Ambientes"
+              },
               "title": "Espaços de Estudo Individual e Coletivo",
-              "description": "A unidade oferece cabines individuais silenciosas para concentração, mesas amplas com tomadas acessíveis para notebooks, salas fechadas para reuniões e elaboração de trabalhos acadêmicos em grupo, além de computadores integrados à rede universitária para pesquisa de acervo e consultas rápidas."
+              "text": "A unidade oferece cabines individuais silenciosas para concentração, mesas amplas com tomadas acessíveis para notebooks, salas fechadas para reuniões e elaboração de trabalhos acadêmicos em grupo, além de computadores integrados à rede universitária para pesquisa de acervo e consultas rápidas."
             },
             {
               "id": "biblioteca-bases-tcc",
               "icon": "file-text",
-              "tone": "purple",
-              "badge": "Pesquisa e TCC",
+              "tone": "highlight",
+              "badge": {
+                "label": "Pesquisa e TCC"
+              },
               "title": "Bases Digitais, VPN e Ficha Catalográfica",
-              "description": "Acesso aos periódicos da Capes, IEEE Xplore, ScienceDirect e e-books especializados no campus ou remotamente via VPN do CCUEC. Para concluintes, a equipe bibliotecária fornece orientação de normalização ABNT, geração automatizada de ficha catalográfica no padrão SBU e procedimentos de depósito legal no Repositório da Produção Científica e Intelectual da Unicamp."
+              "text": "Acesso aos periódicos da Capes, IEEE Xplore, ScienceDirect e e-books especializados no campus ou remotamente via VPN do CCUEC. Para concluintes, a equipe bibliotecária fornece orientação de normalização ABNT, geração automatizada de ficha catalográfica no padrão SBU e procedimentos de depósito legal no Repositório da Produção Científica e Intelectual da Unicamp."
             },
             {
               "id": "biblioteca-redes-contato",
               "icon": "instagram",
-              "tone": "amber",
-              "badge": "Comunicação",
+              "tone": "warning",
+              "badge": {
+                "label": "Comunicação"
+              },
               "title": "Canal Oficial no Instagram e Atendimento",
-              "description": "O perfil oficial @bibliotecaftctl é o canal mais ágil para acompanhar avisos de horários especiais em períodos de provas ou recessos acadêmicos, chegada de novos títulos para computação e engenharias, ofertas de treinamentos para levantamento bibliográfico e programações culturais do campus."
+              "text": "O perfil oficial @bibliotecaftctl é o canal mais ágil para acompanhar avisos de horários especiais em períodos de provas ou recessos acadêmicos, chegada de novos títulos para computação e engenharias, ofertas de treinamentos para levantamento bibliográfico e programações culturais do campus."
             }
           ]
         },
         {
-          "type": "actionCards",
+          "type": "cards",
           "items": [
             {
-              "badge": "Portal Setorial",
+              "badge": {
+                "label": "Portal Setorial"
+              },
               "title": "Portal Oficial da Biblioteca da FT",
-              "description": "Consulte os serviços locais no campus CTL de Limeira, comissões, canais de contato e formulários de atendimento.",
-              "action": {
-                "label": "Acessar Portal da FT",
-                "href": "https://www3.ft.unicamp.br/pt-br/biblioteca",
-                "external": true,
-                "ariaLabel": "Acessar portal da biblioteca da Faculdade de Tecnologia em nova janela"
-              }
+              "text": "Consulte os serviços locais no campus CTL de Limeira, comissões, canais de contato e formulários de atendimento.",
+              "actions": [
+                {
+                  "label": "Acessar Portal da FT",
+                  "href": "https://www3.ft.unicamp.br/pt-br/biblioteca",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da biblioteca da Faculdade de Tecnologia em nova janela"
+                }
+              ]
             },
             {
-              "badge": "Rede Unicamp",
+              "badge": {
+                "label": "Rede Unicamp"
+              },
               "title": "Sistema de Bibliotecas SBU",
-              "description": "Pesquise no catálogo Acervus, renove seus empréstimos ativos e solicite reservas e materiais via malote entre campi.",
-              "action": {
-                "label": "Acessar Portal do SBU",
-                "href": "https://www.sbu.unicamp.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal central do SBU Unicamp em nova janela"
-              }
+              "text": "Pesquise no catálogo Acervus, renove seus empréstimos ativos e solicite reservas e materiais via malote entre campi.",
+              "actions": [
+                {
+                  "label": "Acessar Portal do SBU",
+                  "href": "https://www.sbu.unicamp.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal central do SBU Unicamp em nova janela"
+                }
+              ]
             },
             {
-              "badge": "Redes Sociais",
+              "badge": {
+                "label": "Redes Sociais"
+              },
               "title": "Instagram Oficial @bibliotecaftctl",
-              "description": "Avisos dinâmicos de funcionamento, eventos, novos livros físicos e digitais e avisos para a comunidade de Limeira.",
-              "action": {
-                "label": "Ver @bibliotecaftctl",
-                "href": "https://www.instagram.com/bibliotecaftctl/",
-                "external": true,
-                "ariaLabel": "Acessar perfil da biblioteca da FT no Instagram em nova janela",
-                "icon": "instagram"
-              }
+              "text": "Avisos dinâmicos de funcionamento, eventos, novos livros físicos e digitais e avisos para a comunidade de Limeira.",
+              "actions": [
+                {
+                  "label": "Ver @bibliotecaftctl",
+                  "href": "https://www.instagram.com/bibliotecaftctl/",
+                  "external": true,
+                  "ariaLabel": "Acessar perfil da biblioteca da FT no Instagram em nova janela",
+                  "icon": "instagram"
+                }
+              ]
             }
           ]
         }
@@ -144,34 +164,40 @@
       "subtitle": "Credenciais de acesso para computadores, laboratórios da TIC e serviços digitais da Unicamp",
       "blocks": [
         {
-          "type": "infoCards",
+          "type": "cards",
           "items": [
             {
               "title": "Acesso aos Laboratórios da TIC",
               "text": "Login nos computadores físicos com usuário do RA e senha cadastrada na coordenadoria de TIC, distinta da senha central da DAC.",
-              "link": {
-                "label": "Portal da Coordenadoria de TIC",
-                "href": "https://www.ft.unicamp.br",
-                "external": true
-              }
+              "actions": [
+                {
+                  "label": "Portal da Coordenadoria de TIC",
+                  "href": "https://www.ft.unicamp.br",
+                  "external": true
+                }
+              ]
             },
             {
               "title": "Rede Sem Fio Eduroam",
               "text": "Rede sem fio acadêmica presente em todos os blocos. Conexão com email institucional completo e senha central Unicamp via instalador oficial do CCUEC.",
-              "link": {
-                "label": "Instalador Eduroam CCUEC",
-                "href": "https://www.ccuec.unicamp.br/ccuec/servicos/eduroam",
-                "external": true
-              }
+              "actions": [
+                {
+                  "label": "Instalador Eduroam CCUEC",
+                  "href": "https://www.ccuec.unicamp.br/ccuec/servicos/eduroam",
+                  "external": true
+                }
+              ]
             },
             {
               "title": "Moodle e Intranet",
               "text": "Ambientes virtuais para envio de tarefas práticas, consulta de notas parciais e comunicados docentes com autenticação central Unicamp.",
-              "link": {
-                "label": "Acessar Moodle Unicamp",
-                "href": "https://moodle.unicamp.br",
-                "external": true
-              }
+              "actions": [
+                {
+                  "label": "Acessar Moodle Unicamp",
+                  "href": "https://moodle.unicamp.br",
+                  "external": true
+                }
+              ]
             }
           ]
         }
@@ -185,7 +211,7 @@
       "subtitle": "Como imprimir documentos pelo celular ou notebook, locais das impressoras e cota mensal da DTIC",
       "blocks": [
         {
-          "type": "infoCards",
+          "type": "cards",
           "items": [
             {
               "badge": {
@@ -212,32 +238,13 @@
                   "text": "Impressões realizadas exclusivamente em preto e branco."
                 }
               ],
+              "ordered": true,
               "actions": [
                 {
                   "label": "Acessar WifiPrint FT",
                   "href": "https://ibquota.ft.unicamp.br/wifiprint/",
                   "external": true,
                   "icon": "wifi"
-                }
-              ],
-              "related": [
-                {
-                  "title": "Portinari Imóveis",
-                  "description": "Apoio em locação imobiliária com portfólio em Limeira",
-                  "action": {
-                    "label": "Acessar portal",
-                    "href": "https://www.portinarimoveis.com.br/",
-                    "external": true
-                  }
-                },
-                {
-                  "title": "Sassi Imóveis",
-                  "description": "Locação tradicional com atendimento estudantil",
-                  "action": {
-                    "label": "Acessar portal",
-                    "href": "https://www.sassiimoveis.com.br/",
-                    "external": true
-                  }
                 }
               ]
             },
@@ -266,13 +273,13 @@
                   "text": "Login com as credenciais da informática da FT."
                 }
               ],
+              "ordered": true,
               "actions": [
                 {
                   "label": "Consultar Cota na Intranet",
                   "href": "https://sistemas.ft.unicamp.br/intranet",
                   "external": true,
-                  "ariaLabel": "Consultar cota de impressão na Intranet em nova janela",
-                  "tone": "accent"
+                  "ariaLabel": "Consultar cota de impressão na Intranet em nova janela"
                 },
                 {
                   "label": "Normas da Cota",
@@ -303,6 +310,7 @@
                   "text": "Orientações sobre o fretado intercampi, senhas e softwares."
                 }
               ],
+              "ordered": true,
               "actions": [
                 {
                   "label": "Portal DTIC Informática",
@@ -312,6 +320,33 @@
                 {
                   "label": "Alocação de Salas",
                   "href": "https://sistemas.ft.unicamp.br/salas",
+                  "external": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "title": "Portinari Imóveis",
+              "text": "Apoio em locação imobiliária com portfólio em Limeira",
+              "actions": [
+                {
+                  "label": "Acessar portal",
+                  "href": "https://www.portinarimoveis.com.br/",
+                  "external": true
+                }
+              ]
+            },
+            {
+              "title": "Sassi Imóveis",
+              "text": "Locação tradicional com atendimento estudantil",
+              "actions": [
+                {
+                  "label": "Acessar portal",
+                  "href": "https://www.sassiimoveis.com.br/",
                   "external": true
                 }
               ]
@@ -328,16 +363,18 @@
       "subtitle": "Como consultar horários vagos, regras de ocupação e procedimentos para solicitar espaços",
       "blocks": [
         {
-          "type": "infoCards",
+          "type": "cards",
           "items": [
             {
               "title": "Consulta em Tempo Real",
               "text": "Quadro de ocupação de salas e anfiteatros disponível em tempo real. Salas livres na grade podem ser ocupadas por grupos de estudantes para estudo silencioso.",
-              "link": {
-                "label": "Acessar Quadro de Salas",
-                "href": "https://sistemas.ft.unicamp.br/salas",
-                "external": true
-              }
+              "actions": [
+                {
+                  "label": "Acessar Quadro de Salas",
+                  "href": "https://sistemas.ft.unicamp.br/salas",
+                  "external": true
+                }
+              ]
             },
             {
               "title": "Reserva Formal de Espaço",
@@ -387,13 +424,13 @@
       "subtitle": "Diretrizes sobre alimentação universitária, transporte circular gratuito e fretado intercampi",
       "blocks": [
         {
-          "type": "linkCards",
+          "type": "cards",
           "items": [
             {
               "icon": "utensils",
               "title": "Restaurante Universitário na FT",
-              "description": "Almoço e jantar nos dias úteis na FT. Aos fins de semana e feriados, atendimento centralizado no RU da FCA. Consulte horários e cardápio na prefeitura universitária.",
-              "links": [
+              "text": "Almoço e jantar nos dias úteis na FT. Aos fins de semana e feriados, atendimento centralizado no RU da FCA. Consulte horários e cardápio na prefeitura universitária.",
+              "actions": [
                 {
                   "label": "Consultar Cardápio Online",
                   "href": "https://sistemas.prefeituralimeira.unicamp.br/RU/view/site/cardapio.php",
@@ -406,8 +443,8 @@
               "id": "circular-fretado",
               "icon": "bus",
               "title": "Circular Gratuito FT e FCA",
-              "description": "Transporte gratuito contínuo entre os campi de Limeira mantido pela Prefeitura Universitária. Grade horária e paradas sofrem ajustes periódicos informados na página oficial.",
-              "links": [
+              "text": "Transporte gratuito contínuo entre os campi de Limeira mantido pela Prefeitura Universitária. Grade horária e paradas sofrem ajustes periódicos informados na página oficial.",
+              "actions": [
                 {
                   "label": "Página Oficial do Circular",
                   "href": "https://prefeituralimeira.unicamp.br/produto/horarios-circular/",
@@ -425,8 +462,8 @@
             {
               "icon": "bus",
               "title": "Fretado Intercampi Linha 84",
-              "description": "Conexão gratuita entre os campi de Limeira e Barão Geraldo em Campinas. Exige agendamento prévio de assento no sistema de transporte da prefeitura universitária.",
-              "links": [
+              "text": "Conexão gratuita entre os campi de Limeira e Barão Geraldo em Campinas. Exige agendamento prévio de assento no sistema de transporte da prefeitura universitária.",
+              "actions": [
                 {
                   "label": "Reservar Assento no Intercamp",
                   "href": "https://sistemas.prefeituralimeira.unicamp.br/intercamp/",
@@ -473,7 +510,7 @@
       "subtitle": "Calendário tradicional, principais casas de eventos e orientações para curtir com segurança em Limeira",
       "blocks": [
         {
-          "type": "infoCards",
+          "type": "cards",
           "items": [
             {
               "badge": {
@@ -508,7 +545,8 @@
                   "label": "Mirage Eventos:",
                   "text": "Casa ampla muito utilizada para grandes integrações e festas temáticas."
                 }
-              ]
+              ],
+              "ordered": true
             },
             {
               "badge": {
@@ -530,7 +568,8 @@
                   "label": "Rotina de Aulas:",
                   "text": "Planeje o retorno para não comprometer aulas, provas ou estágios no dia seguinte."
                 }
-              ]
+              ],
+              "ordered": true
             }
           ]
         }
@@ -554,32 +593,26 @@
       "subtitle": "Comparativo completo entre república, pensionato, kitnet individual e apartamento compartilhado em Limeira",
       "blocks": [
         {
-          "type": "housingCards",
+          "type": "cards",
           "items": [
             {
               "badge": {
                 "label": "República Estudantil",
-                "tone": "indigo"
+                "tone": "highlight"
               },
               "title": "República Tradicional",
-              "price": {
-                "value": "R$ 450 a R$ 750",
-                "note": "por mês com contas inclusas"
-              },
-              "points": [
+              "meta": "R$ 450 a R$ 750 por mês com contas inclusas",
+              "steps": [
                 {
-                  "kind": "location",
-                  "label": "Localização Típica",
+                  "label": "Localização Típica:",
                   "text": "Jardim Nova Itália, Vila Cristovam, Jardim Morro Azul e proximidades do Morar Mais."
                 },
                 {
-                  "kind": "pros",
-                  "label": "Vantagens",
+                  "label": "Vantagens:",
                   "text": "Menor custo mensal, forte integração social, rede de apoio acadêmico com veteranos e rateio de despesas. Possibilidade de se tornar agregado da casa para participar das atividades e confraternizações sem morar nela."
                 },
                 {
-                  "kind": "cons",
-                  "label": "Pontos de Atenção",
+                  "label": "Pontos de Atenção:",
                   "text": "Rotinas e horários variados entre os moradores, menor privacidade e necessidade de assembleias para gestão da casa."
                 }
               ]
@@ -587,27 +620,21 @@
             {
               "badge": {
                 "label": "Pensionato e Alojamento",
-                "tone": "amber"
+                "tone": "warning"
               },
               "title": "Pensionato Universitário",
-              "price": {
-                "value": "R$ 400 a R$ 700",
-                "note": "por mês em quarto individual ou dividido"
-              },
-              "points": [
+              "meta": "R$ 400 a R$ 700 por mês em quarto individual ou dividido",
+              "steps": [
                 {
-                  "kind": "location",
-                  "label": "Localização Típica",
+                  "label": "Localização Típica:",
                   "text": "Concentração no Jardim Morro Azul, próximo à Escola Municipal Aldo José Kuhl, com opções no Jardim Paulista e Fátima."
                 },
                 {
-                  "kind": "pros",
-                  "label": "Vantagens",
+                  "label": "Vantagens:",
                   "text": "Porta de entrada mais econômica para a maior parte dos estudantes, com mobília inclusa. Muitos moradores viram agregados de repúblicas para aliar economia com vida social."
                 },
                 {
-                  "kind": "cons",
-                  "label": "Pontos de Atenção",
+                  "label": "Pontos de Atenção:",
                   "text": "Falta de escolha dos colegas de quarto ou áreas comuns, com regras estritas de visitas e horários de silêncio."
                 }
               ]
@@ -618,24 +645,18 @@
                 "tone": "brand"
               },
               "title": "Kitnet Individual",
-              "price": {
-                "value": "R$ 800 a R$ 2.000",
-                "note": "por mês conforme mobília e conservação"
-              },
-              "points": [
+              "meta": "R$ 800 a R$ 2.000 por mês conforme mobília e conservação",
+              "steps": [
                 {
-                  "kind": "location",
-                  "label": "Localização Típica",
+                  "label": "Localização Típica:",
                   "text": "Concentradas no lado da FCA, nos bairros Jardim Cidade Universitária I e II e Chácara Antonieta."
                 },
                 {
-                  "kind": "pros",
-                  "label": "Vantagens",
+                  "label": "Vantagens:",
                   "text": "Privacidade total, silêncio para dedicação aos estudos e liberdade completa de rotina pessoal. Opção mais comum para quem tem maior orçamento financeiro."
                 },
                 {
-                  "kind": "cons",
-                  "label": "Pontos de Atenção",
+                  "label": "Pontos de Atenção:",
                   "text": "Custo mais elevado, contas pagas integralmente à parte e necessidade de circular ou bicicleta para ir até a FT."
                 }
               ]
@@ -646,24 +667,18 @@
                 "tone": "accent"
               },
               "title": "Locação Compartilhada",
-              "price": {
-                "value": "R$ 500 a R$ 900",
-                "note": "por pessoa dividindo entre dois a quatro colegas"
-              },
-              "points": [
+              "meta": "R$ 500 a R$ 900 por pessoa dividindo entre dois a quatro colegas",
+              "steps": [
                 {
-                  "kind": "location",
-                  "label": "Localização Típica",
+                  "label": "Localização Típica:",
                   "text": "Condomínios como Morar Mais, Edifício Bahamas na José Paolillo e Residencial Azaleias na Ciro Scartezini."
                 },
                 {
-                  "kind": "pros",
-                  "label": "Vantagens",
+                  "label": "Vantagens:",
                   "text": "Escolha direta dos colegas de quarto, ambiente de estudos alinhado e infraestrutura com portaria e segurança."
                 },
                 {
-                  "kind": "cons",
-                  "label": "Pontos de Atenção",
+                  "label": "Pontos de Atenção:",
                   "text": "Custo elevado e responsabilidade solidária. Vale mais a pena morar sozinho no início em vez de dividir direto com desconhecidos, esperando conhecer melhor os colegas de curso."
                 }
               ]
@@ -703,72 +718,69 @@
       "subtitle": "Principais edifícios habitados por estudantes universitários com análise de logística e bandeco",
       "blocks": [
         {
-          "type": "placeCards",
+          "type": "cards",
           "items": [
             {
-              "tag": "Condomínio Clube",
+              "badge": {
+                "label": "Condomínio Clube"
+              },
               "title": "Condomínio Morar Mais Limeira",
-              "address": "Próximo ao anel viário e rodovia",
+              "meta": "Próximo ao anel viário e rodovia",
               "text": "Condomínio fechado com apartamentos de dois e três dormitórios, buscado por grupos que dividem aluguel entre duas a quatro pessoas.",
-              "facts": [
+              "steps": [
                 {
-                  "icon": "dollar-sign",
                   "label": "Valores:",
                   "text": "1.500 a 2.500 reais de custo total mensal"
                 },
                 {
-                  "icon": "check",
                   "label": "Prós:",
                   "text": "Infraestrutura com piscina, academia, quadras e portaria com segurança 24 horas."
                 },
                 {
-                  "icon": "bus",
                   "label": "Logística:",
                   "text": "Afastado do centro. Requer condução própria, carro por aplicativo compartilhado ou circular para aulas e bandeco."
                 }
               ]
             },
             {
-              "tag": "Lado FCA e Bandeco",
+              "badge": {
+                "label": "Lado FCA e Bandeco"
+              },
               "title": "Prédios da Rua José Paolillo",
-              "address": "Edifício Bahamas e torres vizinhas",
+              "meta": "Edifício Bahamas e torres vizinhas",
               "text": "Prédios residenciais de uma e duas torres no corredor de acesso direto ao campus da FCA.",
-              "facts": [
+              "steps": [
                 {
-                  "icon": "dollar-sign",
                   "label": "Valores:",
                   "text": "Médios e compatíveis com locação estudantil"
                 },
                 {
-                  "icon": "check",
                   "label": "Prós:",
                   "text": "Acesso a pé ao RU da FCA e ponto de ônibus com circular gratuito para a FT."
                 },
                 {
-                  "icon": "bus",
                   "label": "Logística:",
                   "text": "Ideal para economizar com refeições no RU da FCA e subir para a FT via circular gratuito."
                 }
               ]
             },
             {
-              "tag": "Colado na FT",
+              "badge": {
+                "label": "Colado na FT"
+              },
               "title": "Residencial Azaleias",
-              "address": "Rua Doutor Ciro Scartezini, Vila Cristovam",
+              "meta": "Rua Doutor Ciro Scartezini, Vila Cristovam",
               "text": "Prédio residencial a poucos passos da portaria principal da FT, ideal para quartos individuais ou apartamentos em grupo.",
-              "facts": [
+              "steps": [
                 {
-                  "icon": "dollar-sign",
                   "label": "Valores:",
                   "text": "Quarto individual ou apartamento em grupo"
                 },
                 {
-                  "icon": "check",
                   "label": "Prós:",
                   "text": "Elimina gastos com transporte e tempo de trânsito, permitindo ir a pé para aulas, laboratórios e biblioteca."
                 },
                 {
-                  "icon": "bus",
                   "label": "Logística:",
                   "text": "Proximidade total com as instalações da FT e com o bandeco local nos dias úteis."
                 }
@@ -786,11 +798,11 @@
       "subtitle": "As duas principais artérias da vida estudantil e a divisão estratégica entre o Lado FT e o Lado FCA",
       "blocks": [
         {
-          "type": "listCards",
+          "type": "cards",
           "items": [
             {
               "title": "Avenida Cônego Manuel Alves",
-              "description": "Principal eixo comercial e gastronômico que atende os estudantes da FT no trajeto até o centro.",
+              "text": "Principal eixo comercial e gastronômico que atende os estudantes da FT no trajeto até o centro.",
               "points": [
                 "Padarias, mercearias, lanchonetes e restaurantes por quilo acessíveis.",
                 "Farmácias e caixas bancários para conveniência dos moradores.",
@@ -799,7 +811,7 @@
             },
             {
               "title": "Avenida Fabrício Vampré",
-              "description": "Artéria comercial ampla com grandes estabelecimentos, hipermercados e conexão com rodovias.",
+              "text": "Artéria comercial ampla com grandes estabelecimentos, hipermercados e conexão com rodovias.",
               "points": [
                 "Redes de supermercados, atacarejos, academias e agências bancárias.",
                 "Saída rápida para viagens intermunicipais rumo a Campinas e São Paulo.",
@@ -809,7 +821,7 @@
           ]
         },
         {
-          "type": "noteCards",
+          "type": "cards",
           "items": [
             {
               "title": "Bairros Lado FT: Jardim Nova Itália, Vila Cristovam, Vila Anita e Morro Azul",
@@ -831,87 +843,103 @@
       "subtitle": "Canais oficiais das imobiliárias mais procuradas por estudantes e recomendações para assinar contrato sem dor de cabeça",
       "blocks": [
         {
-          "type": "directoryCards",
+          "type": "cards",
           "items": [
             {
               "title": "Imobiliária Roque",
-              "description": "Uma das mais tradicionais de Limeira, com ampla oferta de casas e apartamentos na Vila Cristovam, Jardim Nova Itália e Centro.",
-              "action": {
-                "label": "Portal Imobiliária Roque",
-                "href": "https://roqueimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Imobiliária Roque em nova janela"
-              }
+              "text": "Uma das mais tradicionais de Limeira, com ampla oferta de casas e apartamentos na Vila Cristovam, Jardim Nova Itália e Centro.",
+              "actions": [
+                {
+                  "label": "Portal Imobiliária Roque",
+                  "href": "https://roqueimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Imobiliária Roque em nova janela"
+                }
+              ]
             },
             {
               "title": "Bom Jesus Imóveis",
-              "description": "Forte catálogo imobiliário no município de Limeira com opções residenciais variadas para estudantes universitários.",
-              "action": {
-                "label": "Portal Bom Jesus Imóveis",
-                "href": "https://www.bomjesusimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Bom Jesus Imóveis em nova janela"
-              }
+              "text": "Forte catálogo imobiliário no município de Limeira com opções residenciais variadas para estudantes universitários.",
+              "actions": [
+                {
+                  "label": "Portal Bom Jesus Imóveis",
+                  "href": "https://www.bomjesusimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Bom Jesus Imóveis em nova janela"
+                }
+              ]
             },
             {
               "title": "Imobiliária Della Nina",
-              "description": "Imóveis para locação bem situados nos principais eixos de transporte e acesso aos campi universitários.",
-              "action": {
-                "label": "Portal Della Nina Imóveis",
-                "href": "https://www.dellaninaimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Imobiliária Della Nina em nova janela"
-              }
+              "text": "Imóveis para locação bem situados nos principais eixos de transporte e acesso aos campi universitários.",
+              "actions": [
+                {
+                  "label": "Portal Della Nina Imóveis",
+                  "href": "https://www.dellaninaimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Imobiliária Della Nina em nova janela"
+                }
+              ]
             },
             {
               "title": "Imobiliária Boa Vista",
-              "description": "Imóveis residenciais com atendimento direcionado para locação de apartamentos, casas e kitnets na região.",
-              "action": {
-                "label": "Portal Imobiliária Boa Vista",
-                "href": "https://www.boavistaimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Imobiliária Boa Vista em nova janela"
-              }
+              "text": "Imóveis residenciais com atendimento direcionado para locação de apartamentos, casas e kitnets na região.",
+              "actions": [
+                {
+                  "label": "Portal Imobiliária Boa Vista",
+                  "href": "https://www.boavistaimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Imobiliária Boa Vista em nova janela"
+                }
+              ]
             },
             {
               "title": "Portinari Imóveis",
-              "description": "Imobiliária atuante em Limeira com opções residenciais para locação, atendimento ágil e carteira diversificada de apartamentos e casas.",
-              "action": {
-                "label": "Portal Portinari Imóveis",
-                "href": "https://www.portinarimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Portinari Imóveis em nova janela"
-              }
+              "text": "Imobiliária atuante em Limeira com opções residenciais para locação, atendimento ágil e carteira diversificada de apartamentos e casas.",
+              "actions": [
+                {
+                  "label": "Portal Portinari Imóveis",
+                  "href": "https://www.portinarimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Portinari Imóveis em nova janela"
+                }
+              ]
             },
             {
               "title": "Sassi Imóveis",
-              "description": "Imobiliária tradicional da cidade com atendimento para locação de imóveis próximos a vias de acesso rápido aos campi universitários.",
-              "action": {
-                "label": "Portal Sassi Imóveis",
-                "href": "https://www.sassiimoveis.com.br/",
-                "external": true,
-                "ariaLabel": "Acessar portal da Sassi Imóveis em nova janela"
-              }
+              "text": "Imobiliária tradicional da cidade com atendimento para locação de imóveis próximos a vias de acesso rápido aos campi universitários.",
+              "actions": [
+                {
+                  "label": "Portal Sassi Imóveis",
+                  "href": "https://www.sassiimoveis.com.br/",
+                  "external": true,
+                  "ariaLabel": "Acessar portal da Sassi Imóveis em nova janela"
+                }
+              ]
             },
             {
               "title": "QuintoAndar Limeira",
-              "description": "Plataforma digital para alugar sem necessidade de fiador tradicional, com fotos detalhadas e contrato assinado online.",
-              "action": {
-                "label": "Buscar no QuintoAndar",
-                "href": "https://www.quintoandar.com.br/alugar/imovel/limeira-sp-brasil",
-                "external": true,
-                "ariaLabel": "Acessar QuintoAndar Limeira em nova janela"
-              }
+              "text": "Plataforma digital para alugar sem necessidade de fiador tradicional, com fotos detalhadas e contrato assinado online.",
+              "actions": [
+                {
+                  "label": "Buscar no QuintoAndar",
+                  "href": "https://www.quintoandar.com.br/alugar/imovel/limeira-sp-brasil",
+                  "external": true,
+                  "ariaLabel": "Acessar QuintoAndar Limeira em nova janela"
+                }
+              ]
             },
             {
               "title": "Zap Imóveis Limeira",
-              "description": "Portal agregador com filtros específicos por bairro, faixa de preço, número de dormitórios e proximidade da faculdade.",
-              "action": {
-                "label": "Buscar no Zap Imóveis",
-                "href": "https://www.zapimoveis.com.br/aluguel/imoveis/sp+limeira/",
-                "external": true,
-                "ariaLabel": "Acessar Zap Imóveis Limeira em nova janela"
-              }
+              "text": "Portal agregador com filtros específicos por bairro, faixa de preço, número de dormitórios e proximidade da faculdade.",
+              "actions": [
+                {
+                  "label": "Buscar no Zap Imóveis",
+                  "href": "https://www.zapimoveis.com.br/aluguel/imoveis/sp+limeira/",
+                  "external": true,
+                  "ariaLabel": "Acessar Zap Imóveis Limeira em nova janela"
+                }
+              ]
             }
           ]
         },
@@ -944,36 +972,49 @@
       "subtitle": "Canais de suporte discente, coordenações, biblioteca, suporte técnico e reporte de inconsistências",
       "blocks": [
         {
-          "type": "actionCards",
+          "type": "cards",
           "items": [
             {
-              "badge": "Atendimento Discente",
+              "badge": {
+                "label": "Atendimento Discente"
+              },
               "title": "Diretoria Acadêmica e Graduação FT",
-              "description": "Orientações sobre matrícula, requerimentos de aproveitamento de estudos e procedimentos de formatura.",
-              "action": {
-                "label": "Portal da Graduação",
-                "href": "https://www.ft.unicamp.br",
-                "external": true
-              }
+              "text": "Orientações sobre matrícula, requerimentos de aproveitamento de estudos e procedimentos de formatura.",
+              "actions": [
+                {
+                  "label": "Portal da Graduação",
+                  "href": "https://www.ft.unicamp.br",
+                  "external": true
+                }
+              ]
             },
             {
-              "badge": "Suporte Tecnológico",
+              "badge": {
+                "label": "Suporte Tecnológico"
+              },
               "title": "Coordenadoria de TIC da FT",
-              "description": "Acesso aos laboratórios de computação, rede sem fio institucional eduroam e contas nos servidores acadêmicos.",
-              "action": {
-                "label": "Portal de TIC",
-                "href": "https://www.ft.unicamp.br",
-                "external": true
-              }
+              "text": "Acesso aos laboratórios de computação, rede sem fio institucional eduroam e contas nos servidores acadêmicos.",
+              "actions": [
+                {
+                  "label": "Portal de TIC",
+                  "href": "https://www.ft.unicamp.br",
+                  "external": true
+                }
+              ]
             },
             {
-              "badge": "Canal Comunitário",
+              "badge": {
+                "label": "Canal Comunitário"
+              },
               "title": "Reporte de Inconsistências do Guia",
-              "description": "Canal institucional via Google Chat pelo email j197837@dac.unicamp.br para sugestões de tópicos e correções.",
-              "action": {
-                "label": "Enviar Mensagem",
-                "href": "mailto:j197837@dac.unicamp.br"
-              }
+              "text": "Canal institucional via Google Chat pelo email j197837@dac.unicamp.br para sugestões de tópicos e correções.",
+              "actions": [
+                {
+                  "label": "Enviar Mensagem",
+                  "href": "mailto:j197837@dac.unicamp.br",
+                  "external": true
+                }
+              ]
             }
           ]
         }

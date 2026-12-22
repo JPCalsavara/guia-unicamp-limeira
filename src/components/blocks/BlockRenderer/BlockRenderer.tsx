@@ -1,65 +1,35 @@
 import React from 'react';
+import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
+import { AiMarket } from '@/components/career/AiMarket/AiMarket';
+import { BsiTadsCoordination } from '@/components/career/BsiTadsCoordination/BsiTadsCoordination';
+import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
+import { CareerProjects } from '@/components/career/CareerProjects/CareerProjects';
+import { CareerYMatrix } from '@/components/career/CareerYMatrix/CareerYMatrix';
+import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
+import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
+import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
+import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
+import { LatexCodeBlock } from '@/components/LatexCodeBlock/LatexCodeBlock';
 import { MapMoradia } from '@/components/MapMoradia/MapMoradia';
 import { OrganizationDirectory } from '@/components/OrganizationDirectory/OrganizationDirectory';
 import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { PromptBox } from '@/components/PromptBox/PromptBox';
+import { RemoteGlobalWork } from '@/components/career/RemoteGlobalWork/RemoteGlobalWork';
+import { SalarySurvey } from '@/components/career/SalarySurvey/SalarySurvey';
+import { SelectionTrail } from '@/components/career/SelectionTrail/SelectionTrail';
 import { ShareWhatsAppButton } from '@/components/ShareWhatsAppButton/ShareWhatsAppButton';
-import { ExpandableCards } from '@/components/blocks/ExpandableCards/ExpandableCards';
-import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
-import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
-import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
 import { Callout } from '@/components/blocks/Callout/Callout';
-import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
-import { DirectoryCards } from '@/components/blocks/DirectoryCards/DirectoryCards';
-import { FeatureCards } from '@/components/blocks/FeatureCards/FeatureCards';
-import { HousingCards } from '@/components/blocks/HousingCards/HousingCards';
-import { InfoCards } from '@/components/blocks/InfoCards/InfoCards';
-import { LinkCards } from '@/components/blocks/LinkCards/LinkCards';
-import { ListCards } from '@/components/blocks/ListCards/ListCards';
-import { MethodCards } from '@/components/blocks/MethodCards/MethodCards';
-import { NoteCards } from '@/components/blocks/NoteCards/NoteCards';
-import { PlaceCards } from '@/components/blocks/PlaceCards/PlaceCards';
-import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
-import type { BlockSpacing, ContentBlock } from '@/content/schema';
+import { Cards } from '@/components/blocks/Cards/Cards';
 import { CopyTemplate } from '@/components/blocks/CopyTemplate/CopyTemplate';
-import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
-import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
 import { Heading } from '@/components/blocks/Heading/Heading';
-import { Steps } from '@/components/blocks/Steps/Steps';
-import { TableBlockView } from '@/components/blocks/Table/Table';
-import { Media } from '@/components/blocks/Media/Media';
 import { Links } from '@/components/blocks/Links/Links';
+import { Media } from '@/components/blocks/Media/Media';
 import { Panel } from '@/components/blocks/Panel/Panel';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
-import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
-import { ResourceCards } from '@/components/blocks/ResourceCards/ResourceCards';
-import { ScholarshipCards } from '@/components/blocks/ScholarshipCards/ScholarshipCards';
-import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
-import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
-import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
-import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
-
-
-import { FairCards } from '../FairCards/FairCards';
-import { IntakeCards } from '../IntakeCards/IntakeCards';
-import { SkillCards } from '../SkillCards/SkillCards';
-import { PitchPanels } from '../PitchPanels/PitchPanels';
-import { PresenceCards } from '../PresenceCards/PresenceCards';
-import { VideoCards } from '../VideoCards/VideoCards';
-import { CompanySectors } from '../CompanySectors/CompanySectors';
-import { CloudCards } from '../CloudCards/CloudCards';
-import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
-import { CreatorCards } from '../CreatorCards/CreatorCards';
-import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
-import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
-import { CareerProjects } from '@/components/career/CareerProjects/CareerProjects';
-import { SalarySurvey } from '@/components/career/SalarySurvey/SalarySurvey';
-import { RemoteGlobalWork } from '@/components/career/RemoteGlobalWork/RemoteGlobalWork';
-import { BsiTadsCoordination } from '@/components/career/BsiTadsCoordination/BsiTadsCoordination';
-import { AiMarket } from '@/components/career/AiMarket/AiMarket';
-import { CareerYMatrix } from '@/components/career/CareerYMatrix/CareerYMatrix';
-import { SelectionTrail } from '@/components/career/SelectionTrail/SelectionTrail';
-import { LatexCodeBlock } from '@/components/LatexCodeBlock/LatexCodeBlock';
+import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
+import { Steps } from '@/components/blocks/Steps/Steps';
+import { TableBlockView } from '@/components/blocks/Table/Table';
+import type { BlockSpacing, ContentBlock } from '@/content/schema';
 
 const domainComponents = {
   HackathonPrograms,
@@ -89,22 +59,6 @@ function spacingStyle(spacing?: BlockSpacing): React.CSSProperties | undefined {
 // Traduz um bloco do conteudo para o componente que o apresenta.
 export function BlockRenderer({ block }: { block: ContentBlock }) {
   switch (block.type) {
-    case 'textCardGrid':
-      return <TextCardGrid items={block.items} />;
-    case 'methodCards':
-      return <MethodCards items={block.items} />;
-    case 'channelCards':
-      return <ChannelCards items={block.items} />;
-    case 'featureCards':
-      return <FeatureCards items={block.items} />;
-    case 'actionCards':
-      return <ActionCards items={block.items} />;
-    case 'infoCards':
-      return <InfoCards items={block.items} />;
-    case 'linkCards':
-      return <LinkCards items={block.items} />;
-    case 'housingCards':
-      return <HousingCards items={block.items} />;
     case 'callout': {
       const { type: _type, blocks, spacing, ...props } = block;
       return (
@@ -113,24 +67,16 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
         </Callout>
       );
     }
-    case 'placeCards':
-      return <PlaceCards items={block.items} />;
-    case 'listCards':
-      return <ListCards id={block.id} items={block.items} />;
-    case 'noteCards':
-      return <NoteCards items={block.items} />;
-    case 'directoryCards':
-      return <DirectoryCards items={block.items} />;
-    case 'ruleCards':
-      return <RuleCards id={block.id} items={block.items} />;
-    case 'expandableCards':
-      return <ExpandableCards id={block.id} headingLevel={block.headingLevel} items={block.items} />;
     case 'promptAutomation': {
       const { type: _type, ...props } = block;
       return <PromptAutomation {...props} />;
     }
     case 'shareWhatsApp':
       return <ShareWhatsAppButton title={block.title} sectionId={block.sectionId} customMessage={block.message} />;
+    case 'cards': {
+      const { type: _type, spacing, ...props } = block;
+      return <Cards {...props} style={spacingStyle(spacing)} />;
+    }
     case 'panel': {
       const { type: _type, blocks, spacing, ...props } = block;
       return (
@@ -145,17 +91,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     }
     case 'paragraph':
       return <Paragraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
-    case 'highlightCards':
-      return (
-        <HighlightCards
-          id={block.id}
-          headingLevel={block.headingLevel}
-          items={block.items}
-          style={spacingStyle(block.spacing)}
-        />
-      );
-    case 'resourceCards':
-      return <ResourceCards items={block.items} />;
     case 'steps': {
       const { type: _type, ...props } = block;
       return <Steps {...props} />;
@@ -170,34 +105,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       const { type: _type, spacing, ...props } = block;
       return <CopyTemplate {...props} style={spacingStyle(spacing)} />;
     }
-    case 'documentCards':
-      return <DocumentCards items={block.items} />;
     case 'links':
       return <Links items={block.items} />;
-    case 'programCards':
-      return <ProgramCards labels={block.labels} />;
-    case 'scholarshipCards':
-      return <ScholarshipCards labels={block.labels} />;
-    case 'fairCards':
-      return <FairCards items={block.items} />;
-    case 'intakeCards':
-      return <IntakeCards items={block.items} />;
-    case 'skillCards':
-      return <SkillCards columns={block.columns} items={block.items} style={spacingStyle(block.spacing)} />;
-    case 'pitchPanels':
-      return <PitchPanels items={block.items} />;
-    case 'presenceCards':
-      return <PresenceCards items={block.items} />;
-    case 'videoCards':
-      return <VideoCards id={block.id} items={block.items} />;
-    case 'companySectors':
-      return <CompanySectors items={block.items} />;
-    case 'cloudCards':
-      return <CloudCards items={block.items} />;
-    case 'roadmapCards':
-      return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
-    case 'creatorCards':
-      return <CreatorCards id={block.id} title={block.title} items={block.items} />;
     case 'component': {
       if (block.name === 'BsiTadsModule') {
         return <BsiTadsModule variant={block.variant} />;
