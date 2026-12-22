@@ -1,0 +1,22 @@
+@use '../../../styles/mixins' as *;
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.cols2,
+.cols3 {
+  @include respond-to('md') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.cols3 {
+  @include respond-to('xl') {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

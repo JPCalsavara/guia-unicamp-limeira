@@ -321,9 +321,12 @@
               "text": "A colação de grau é o ato acadêmico obrigatório pelo qual a universidade outorga formalmente o título universitário ao estudante que concluiu com aprovação todos os requisitos de integralização do currículo. A solenidade oficial é gratuita e pública, organizada pela Diretoria da FT e pela Secretaria de Graduação em Limeira."
             },
             {
-              "type": "stepCards",
-              "source": "graduationCeremony",
-              "badgePrefix": "Etapa"
+              "type": "steps",
+              "headingLevel": "h3",
+              "source": {
+                "dataset": "graduationCeremony",
+                "badgePrefix": "Etapa"
+              }
             },
             {
               "type": "callout",
@@ -386,9 +389,12 @@
               }
             },
             {
-              "type": "stepCards",
-              "source": "tccProcedures",
-              "badgePrefix": "Etapa"
+              "type": "steps",
+              "headingLevel": "h3",
+              "source": {
+                "dataset": "tccProcedures",
+                "badgePrefix": "Etapa"
+              }
             }
           ]
         },
@@ -449,9 +455,12 @@
               }
             },
             {
-              "type": "stepCards",
-              "source": "pifGuidelines",
-              "badgePrefix": "Fase"
+              "type": "steps",
+              "headingLevel": "h3",
+              "source": {
+                "dataset": "pifGuidelines",
+                "badgePrefix": "Fase"
+              }
             }
           ]
         },
@@ -651,7 +660,7 @@
           }
         },
         {
-          "type": "numberedSteps",
+          "type": "steps",
           "items": [
             {
               "title": "Manifestação de Interesse e Alinhamento",
@@ -1048,9 +1057,12 @@
               "text": "Todo estágio realizado por estudantes da Faculdade de Tecnologia precisa obrigatoriamente ser formalizado antes do início efetivo das atividades laborais. A tramitação é realizada através do sistema de estágio da DEAPE. Para integralização nas disciplinas SI916 em BSI ou SI917 em TADS, o estágio remunerado deve ocorrer de forma concomitante com a matrícula no mesmo semestre letivo. No caso de estudantes com contrato de trabalho formal CLT, a atividade profissional não pode ser cadastrada diretamente como estágio remunerado pela mesma empresa. Para cumprir o requisito da disciplina, o estudante deve abrir termo de estágio obrigatório não remunerado de dez semanas em BSI ou seis semanas em TADS, respeitando o limite legal de até dois anos de estágio na mesma empresa."
             },
             {
-              "type": "stepCards",
-              "source": "internshipProcedures",
-              "badgePrefix": "Etapa"
+              "type": "steps",
+              "headingLevel": "h3",
+              "source": {
+                "dataset": "internshipProcedures",
+                "badgePrefix": "Etapa"
+              }
             },
             {
               "type": "callout",
@@ -1135,7 +1147,7 @@
           "title": "Linha do Tempo Anual da Iniciação Científica"
         },
         {
-          "type": "timelineCards",
+          "type": "steps",
           "id": "ic-cronograma",
           "items": [
             {
@@ -1429,7 +1441,7 @@
               }
             },
             {
-              "type": "phaseCards",
+              "type": "steps",
               "items": [
                 {
                   "badge": "Fase 1: Idioma",

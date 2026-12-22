@@ -350,10 +350,14 @@
           ]
         },
         {
-          "type": "numberedList",
+          "type": "heading",
           "id": "justificativas-salas",
           "title": "Como Justificar uma Sala Maior para Poucas Pessoas perante a Administração",
           "subtitle": "Pedidos com foco apenas em número de presentes costumam ser alocados em salas menores. Utilize justificativas técnicas aceitas pela Seção de Apoio Didático e Logístico da FT:",
+          "divider": true
+        },
+        {
+          "type": "steps",
           "items": [
             {
               "title": "Necessidade de Tomadas e Bancadas Individuais",

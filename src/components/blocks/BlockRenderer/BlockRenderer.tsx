@@ -21,7 +21,6 @@ import { LinkCards } from '@/components/blocks/LinkCards/LinkCards';
 import { ListCards } from '@/components/blocks/ListCards/ListCards';
 import { MethodCards } from '@/components/blocks/MethodCards/MethodCards';
 import { NoteCards } from '@/components/blocks/NoteCards/NoteCards';
-import { NumberedList } from '@/components/blocks/NumberedList/NumberedList';
 import { PlaceCards } from '@/components/blocks/PlaceCards/PlaceCards';
 import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { BlockSpacing, ContentBlock } from '@/content/schema';
@@ -33,18 +32,15 @@ import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
 import { Group } from '@/components/blocks/Group/Group';
 import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
 import { MatrixTable } from '@/components/blocks/MatrixTable/MatrixTable';
-import { NumberedSteps } from '@/components/blocks/NumberedSteps/NumberedSteps';
 import { Heading } from '@/components/blocks/Heading/Heading';
+import { Steps } from '@/components/blocks/Steps/Steps';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
-import { PhaseCards } from '@/components/blocks/PhaseCards/PhaseCards';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
 import { ReferenceLinks } from '@/components/blocks/ReferenceLinks/ReferenceLinks';
 import { ResourceCards } from '@/components/blocks/ResourceCards/ResourceCards';
 import { ScholarshipCards } from '@/components/blocks/ScholarshipCards/ScholarshipCards';
-import { StepCards } from '@/components/blocks/StepCards/StepCards';
 import { StepGuide } from '@/components/blocks/StepGuide/StepGuide';
 import { StrategyPanel } from '@/components/blocks/StrategyPanel/StrategyPanel';
-import { TimelineCards } from '@/components/blocks/TimelineCards/TimelineCards';
 import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
 import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
 import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
@@ -52,7 +48,6 @@ import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 
 
-import { PeriodTimeline } from '../PeriodTimeline/PeriodTimeline';
 import { Showcase } from '../Showcase/Showcase';
 import { FairCards } from '../FairCards/FairCards';
 import { IntakeCards } from '../IntakeCards/IntakeCards';
@@ -129,8 +124,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <ActionCards items={block.items} />;
     case 'infoCards':
       return <InfoCards items={block.items} />;
-    case 'numberedList':
-      return <NumberedList id={block.id} title={block.title} subtitle={block.subtitle} items={block.items} />;
     case 'linkCards':
       return <LinkCards items={block.items} />;
     case 'housingCards':
@@ -208,8 +201,10 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     }
     case 'resourceCards':
       return <ResourceCards items={block.items} />;
-    case 'stepCards':
-      return <StepCards source={block.source} badgePrefix={block.badgePrefix} />;
+    case 'steps': {
+      const { type: _type, ...props } = block;
+      return <Steps {...props} />;
+    }
     case 'referenceLinks':
       return <ReferenceLinks items={block.items} />;
     case 'dataTable':
@@ -220,18 +215,12 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       const { type: _type, spacing, ...props } = block;
       return <CopyTemplate {...props} style={spacingStyle(spacing)} />;
     }
-    case 'timelineCards':
-      return <TimelineCards id={block.id} items={block.items} />;
-    case 'numberedSteps':
-      return <NumberedSteps items={block.items} />;
     case 'documentCards':
       return <DocumentCards items={block.items} />;
     case 'strategyPanel': {
       const { type: _type, ...props } = block;
       return <StrategyPanel {...props} />;
     }
-    case 'phaseCards':
-      return <PhaseCards items={block.items} />;
     case 'caseStudy':
       return (
         <CaseStudy id={block.id} icon={block.icon} title={block.title} tags={block.tags}>
@@ -244,8 +233,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <ProgramCards labels={block.labels} />;
     case 'scholarshipCards':
       return <ScholarshipCards labels={block.labels} />;
-    case 'periodTimeline':
-      return <PeriodTimeline id={block.id} headingLevel={block.headingLevel} items={block.items} />;
     case 'showcase':
       return (
         <Showcase id={block.id} title={block.title} description={block.description} style={spacingStyle(block.spacing)}>

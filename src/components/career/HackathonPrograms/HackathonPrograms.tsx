@@ -3,7 +3,6 @@ import { ExternalLink, Globe, Instagram, Users } from 'lucide-react';
 import { appleDeveloperAcademyData, hackathonGuideData } from '@/data/careerExpanded';
 import { Heading } from '@/components/blocks/Heading/Heading';
 import skillStyles from '@/components/blocks/SkillCards/SkillCards.module.scss';
-import timelineStyles from '@/components/blocks/PeriodTimeline/PeriodTimeline.module.scss';
 import styles from './HackathonPrograms.module.scss';
 
 // Guia de hackathons, maratona em destaque e Apple Developer Academy,
@@ -35,7 +34,7 @@ export function HackathonPrograms() {
         <div className={skillStyles.skillItem} style={{ borderLeft: '4px solid var(--color-accent)' }}>
           <div className={skillStyles.skillItemHeader}>
             <div>
-              <span className={timelineStyles.periodBadge}>Maratona em Destaque</span>
+              <span className={styles.featuredBadge}>Maratona em Destaque</span>
               <h3 className={skillStyles.skillTitle} style={{ marginTop: '0.25rem' }}>
                 {featured.title}
               </h3>
