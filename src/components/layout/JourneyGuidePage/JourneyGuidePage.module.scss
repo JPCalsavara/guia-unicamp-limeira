@@ -12,7 +12,7 @@
     padding: $spacing-lg;
     background-color: var(
       --journey-highlight-bg,
-      color-mix(in srgb, var(--palette-unicamp-blue) 3%, transparent)
+      color-mix(in srgb, var(--color-brand) 3%, transparent)
     );
     border: 2px solid var(--journey-highlight-border, var(--color-brand));
     box-shadow: 0 0 0 4px var(--journey-highlight-ring, var(--color-brand-soft));

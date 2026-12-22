@@ -40,7 +40,8 @@ function listJsonFiles(dir: string): string[] {
 
 function collectTexts(value: unknown, key = '', found: string[] = []): string[] {
   if (typeof value === 'string') {
-    if (!NON_TEXT_KEYS.has(key)) found.push(value);
+    // Chaves iniciadas por -- sao tokens de tema, valores CSS e nao texto exibido
+    if (!NON_TEXT_KEYS.has(key) && !key.startsWith('--')) found.push(value);
   } else if (Array.isArray(value)) {
     value.forEach((item) => collectTexts(item, key, found));
   } else if (value && typeof value === 'object') {

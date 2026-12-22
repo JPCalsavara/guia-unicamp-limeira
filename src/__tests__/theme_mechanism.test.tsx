@@ -1,0 +1,112 @@
+import React from 'react';
+import fs from 'fs';
+import path from 'path';
+import { describe, it, expect, beforeEach } from 'vitest';
+import { render, screen, fireEvent } from '@testing-library/react';
+import {
+  THEMES,
+  DERIVED_TOKENS,
+  THEME_ATTRIBUTE,
+  buildThemeCss,
+  getThemeIdForCourse,
+  validateTheme,
+  ThemeScope,
+} from '../modules/theme';
+import { PreferencesProvider, usePreferences } from '../modules/preferences';
+import { COURSE_IDS } from '../data/courses';
+
+describe('Mecanismo de temas, contrato', () => {
+  it('aceita um tema com tokens do contrato e valores no formato do tipo', () => {
+    const theme = validateTheme(
+      { id: 'teste', name: 'Teste', tokens: { '--color-brand': '#123456', '--radius-md': '1rem' } },
+      'teste',
+    );
+    expect(theme.tokens['--color-brand']).toBe('#123456');
+  });
+
+  it('recusa token fora do contrato', () => {
+    expect(() =>
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--font-sans': 'Comic Sans' } }, 'teste'),
+    ).toThrow(/nao faz parte do contrato/);
+  });
+
+  it('recusa valor que poderia escapar do seletor do tema', () => {
+    expect(() =>
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--color-brand': 'red} body{display:none' } }, 'teste'),
+    ).toThrow(/valor invalido/);
+    expect(() =>
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--shadow-sm': '0 0 1px red; color: blue' } }, 'teste'),
+    ).toThrow(/valor invalido/);
+  });
+
+  it('os aliases derivados espelham os tokens base', () => {
+    const source = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/_tokens.scss'), 'utf8');
+    Object.entries(DERIVED_TOKENS).forEach(([name, value]) => {
+      expect(source).toContain(`${name}: ${value};`);
+    });
+  });
+});
+
+describe('Mecanismo de temas, registro', () => {
+  it('liga Engenharia Ambiental ao tema ambiental e deixa os demais cursos no tema base', () => {
+    expect(getThemeIdForCourse('eng-ambiental')).toBe('ambiental');
+    COURSE_IDS.filter((id) => id !== 'eng-ambiental').forEach((id) => {
+      expect(getThemeIdForCourse(id)).toBeNull();
+    });
+    expect(getThemeIdForCourse(null)).toBeNull();
+  });
+
+  it('gera um seletor por tema com os aliases e os tokens do tema', () => {
+    const css = buildThemeCss(THEMES);
+    expect(css).toContain(`[${THEME_ATTRIBUTE}='ambiental'] {`);
+    expect(css).toContain('--color-brand: #1b6b43;');
+    expect(css).not.toMatch(/[<>]/);
+  });
+});
+
+function ThemeConsumer() {
+  const { setProfile, clearProfile } = usePreferences();
+  return (
+    <div>
+      <button type="button" onClick={() => setProfile('eng-ambiental', 1)}>set-ambiental</button>
+      <button type="button" onClick={() => setProfile('bsi', 1)}>set-bsi</button>
+      <button type="button" onClick={clearProfile}>clear</button>
+    </div>
+  );
+}
+
+describe('Mecanismo de temas, aplicacao pelo curso salvo', () => {
+  beforeEach(() => {
+    document.documentElement.removeAttribute(THEME_ATTRIBUTE);
+    document.cookie = 'ft_prefs=; Path=/; Max-Age=0';
+    localStorage.clear();
+  });
+
+  it('marca o html com o tema do curso e remove ao trocar para curso sem tema', () => {
+    render(
+      <PreferencesProvider>
+        <ThemeConsumer />
+      </PreferencesProvider>,
+    );
+    fireEvent.click(screen.getByText('set-ambiental'));
+    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('ambiental');
+
+    fireEvent.click(screen.getByText('set-bsi'));
+    expect(document.documentElement.hasAttribute(THEME_ATTRIBUTE)).toBe(false);
+
+    fireEvent.click(screen.getByText('set-ambiental'));
+    fireEvent.click(screen.getByText('clear'));
+    expect(document.documentElement.hasAttribute(THEME_ATTRIBUTE)).toBe(false);
+  });
+
+  it('ThemeScope aplica o tema so ao trecho envolvido', () => {
+    const { container } = render(
+      <ThemeScope themeId="ambiental">
+        <p>conteudo</p>
+      </ThemeScope>,
+    );
+    const scope = container.firstElementChild as HTMLElement;
+    expect(scope.getAttribute(THEME_ATTRIBUTE)).toBe('ambiental');
+    expect(scope.style.display).toBe('contents');
+  });
+});

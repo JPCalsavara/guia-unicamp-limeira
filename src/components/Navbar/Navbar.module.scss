@@ -9,6 +9,7 @@
   max-width: 1200px;
   margin: 0 auto;
   height: var(--header-height);
+  border-top: var(--navbar-stripe, none);
   border-bottom: 1px solid var(--color-border);
   background: var(--color-surface-glass);
   backdrop-filter: blur(16px);

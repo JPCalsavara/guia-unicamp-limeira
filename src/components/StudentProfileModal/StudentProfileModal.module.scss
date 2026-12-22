@@ -267,7 +267,7 @@
     border-color: var(--color-accent);
     background-color: var(--color-accent);
     color: var(--color-on-accent, var(--palette-white));
-    box-shadow: 0 4px 12px color-mix(in srgb, var(--palette-green-legacy) 25%, transparent);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--color-accent) 25%, transparent);
 
     .yearTitle,
     .yearSubtitle {
@@ -313,7 +313,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 2px 8px color-mix(in srgb, var(--palette-green-legacy) 15%, transparent);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--color-accent) 15%, transparent);
 }
 
 .stageInfo {
@@ -457,7 +457,7 @@
   align-items: center;
   justify-content: center;
   gap: 0.375rem;
-  box-shadow: 0 2px 10px color-mix(in srgb, var(--palette-green-legacy) 20%, transparent);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--color-accent) 20%, transparent);
 
   &:hover {
     background-color: var(--color-accent-hover);

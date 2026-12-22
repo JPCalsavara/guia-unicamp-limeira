@@ -26,7 +26,7 @@
   border-radius: $radius-full;
   background-color: var(--color-accent-soft);
   color: var(--color-accent);
-  border: 1px solid color-mix(in srgb, var(--palette-green-legacy) 20%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-semibold);
   margin-bottom: $spacing-md;
@@ -302,7 +302,7 @@
 
   &:hover {
     border-color: var(--color-accent);
-    background-color: color-mix(in srgb, var(--palette-green-legacy) 4%, transparent);
+    background-color: color-mix(in srgb, var(--color-accent) 4%, transparent);
   }
 
   &.selected {

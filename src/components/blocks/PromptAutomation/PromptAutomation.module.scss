@@ -2,8 +2,8 @@
 @use '../../../styles/mixins' as *;
 
 .calendarAutomationBox {
-  background: linear-gradient(135deg, color-mix(in srgb, var(--palette-unicamp-blue) 4%, transparent) 0%, color-mix(in srgb, var(--palette-green-legacy) 4%, transparent) 100%);
-  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 22%, transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--color-brand) 4%, transparent) 0%, color-mix(in srgb, var(--color-accent) 4%, transparent) 100%);
+  border: 1px solid color-mix(in srgb, var(--color-brand) 22%, transparent);
   border-radius: $radius-lg;
   padding: $spacing-lg;
 
@@ -146,7 +146,7 @@
   border-radius: $radius-sm;
   background-color: var(--color-surface);
   color: var(--color-brand);
-  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 25%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-brand) 25%, transparent);
   text-decoration: none;
   transition: all $transition-fast;
 

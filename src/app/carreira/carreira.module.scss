@@ -3,11 +3,11 @@
 .page {
   --page-header-badge-bg: var(--color-accent-soft);
   --page-header-badge-color: var(--color-accent);
-  --page-header-badge-border: color-mix(in srgb, var(--palette-green-legacy) 20%, transparent);
+  --page-header-badge-border: color-mix(in srgb, var(--color-accent) 20%, transparent);
 
   --section-icon-color: var(--color-accent);
 
-  --journey-highlight-bg: color-mix(in srgb, var(--palette-green-legacy) 3%, transparent);
+  --journey-highlight-bg: color-mix(in srgb, var(--color-accent) 3%, transparent);
   --journey-highlight-border: var(--color-accent);
   --journey-highlight-ring: var(--color-accent-soft);
   --journey-badge-bg: var(--color-accent-soft);

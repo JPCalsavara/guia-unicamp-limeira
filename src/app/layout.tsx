@@ -6,6 +6,7 @@ import { Footer } from '@/components/Footer/Footer';
 import { AccessibilityWidget } from '@/components/AccessibilityWidget/AccessibilityWidget';
 import { WelcomeQuizModal } from '@/components/WelcomeQuizModal/WelcomeQuizModal';
 import { PreferencesProvider } from '@/modules/preferences';
+import { ThemeStyles } from '@/modules/theme';
 import '@/styles/globals.scss';
 import text from '@/content/ui/site.json';
 
@@ -38,6 +39,9 @@ export default function RootLayout({
       className={`${inter.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <ThemeStyles />
+      </head>
       <body suppressHydrationWarning>
         <a href="#main-content" className="skipLink">
           {text.skipLink}

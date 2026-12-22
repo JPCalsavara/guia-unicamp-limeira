@@ -17,7 +17,7 @@
 .tone-highlight,
 .tone-warning,
 .tone-danger {
-  border-top: 3px solid var(--card-tone);
+  border-top: var(--card-tone-width, 3px) solid var(--card-tone);
 }
 
 .tone-accent {

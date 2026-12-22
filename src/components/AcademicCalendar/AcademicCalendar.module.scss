@@ -113,7 +113,7 @@
   &:focus {
     outline: none;
     border-color: var(--color-brand);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--palette-blue-deep) 15%, transparent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand) 15%, transparent);
   }
 
   &::placeholder {
@@ -221,7 +221,7 @@
   letter-spacing: 0.05em;
   padding: 0.2rem 0.5rem;
   border-radius: $radius-sm;
-  background-color: color-mix(in srgb, var(--palette-blue-deep) 10%, transparent);
+  background-color: color-mix(in srgb, var(--color-brand) 10%, transparent);
   color: var(--color-brand);
 }
 
