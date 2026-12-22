@@ -536,7 +536,7 @@
               "title": "Links Oficiais e Manuais de TCC e PIF"
             },
             {
-              "type": "referenceLinks",
+              "type": "links",
               "items": [
                 {
                   "href": "https://www.ft.unicamp.br/pt-br/graduacao/tccestagio",
@@ -1335,7 +1335,7 @@
           }
         },
         {
-          "type": "referenceLinks",
+          "type": "links",
           "items": [
             {
               "href": "https://www.www.prp.unicamp.br/pibic",
@@ -1602,7 +1602,7 @@
               ]
             },
             {
-              "type": "docLinks",
+              "type": "links",
               "items": [
                 {
                   "href": "https://www.internationaloffice.unicamp.br/wp-content/uploads/sites/26/2026/09/Potsdam-852026.pdf",

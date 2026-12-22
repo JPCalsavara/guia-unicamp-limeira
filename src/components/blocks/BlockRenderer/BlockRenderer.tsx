@@ -23,7 +23,6 @@ import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { BlockSpacing, ContentBlock } from '@/content/schema';
 import { CaseStudy } from '@/components/blocks/CaseStudy/CaseStudy';
 import { CopyTemplate } from '@/components/blocks/CopyTemplate/CopyTemplate';
-import { DocLinks } from '@/components/blocks/DocLinks/DocLinks';
 import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
 import { Group } from '@/components/blocks/Group/Group';
 import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
@@ -31,9 +30,9 @@ import { Heading } from '@/components/blocks/Heading/Heading';
 import { Steps } from '@/components/blocks/Steps/Steps';
 import { TableBlockView } from '@/components/blocks/Table/Table';
 import { Media } from '@/components/blocks/Media/Media';
+import { Links } from '@/components/blocks/Links/Links';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
-import { ReferenceLinks } from '@/components/blocks/ReferenceLinks/ReferenceLinks';
 import { ResourceCards } from '@/components/blocks/ResourceCards/ResourceCards';
 import { ScholarshipCards } from '@/components/blocks/ScholarshipCards/ScholarshipCards';
 import { StepGuide } from '@/components/blocks/StepGuide/StepGuide';
@@ -194,8 +193,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     }
     case 'media':
       return <Media items={block.items} />;
-    case 'referenceLinks':
-      return <ReferenceLinks items={block.items} />;
     case 'copyTemplate': {
       const { type: _type, spacing, ...props } = block;
       return <CopyTemplate {...props} style={spacingStyle(spacing)} />;
@@ -212,8 +209,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
           <BlockList blocks={block.blocks} />
         </CaseStudy>
       );
-    case 'docLinks':
-      return <DocLinks items={block.items} />;
+    case 'links':
+      return <Links items={block.items} />;
     case 'programCards':
       return <ProgramCards labels={block.labels} />;
     case 'scholarshipCards':

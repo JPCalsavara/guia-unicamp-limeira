@@ -336,11 +336,6 @@ export interface MediaBlock {
   }[];
 }
 
-export interface ReferenceLinksBlock {
-  type: 'referenceLinks';
-  items: { href: string; title: string; description: string; meta: string }[];
-}
-
 export type TableTone = 'brand' | 'accent' | 'success' | 'danger' | 'warning';
 
 export interface TableColumn {
@@ -412,9 +407,10 @@ export interface CaseStudyBlock {
   blocks: ContentBlock[];
 }
 
-export interface DocLinksBlock {
-  type: 'docLinks';
-  items: { href: string; title: string; description: string }[];
+// Links para fontes e documentos oficiais. meta mostra o endereco resumido.
+export interface LinksBlock {
+  type: 'links';
+  items: { href: string; title: string; description?: string; meta?: string }[];
 }
 
 export interface ProgramCardsBlock {
@@ -611,12 +607,11 @@ export type ContentBlock =
   | StepsBlock
   | TableBlock
   | MediaBlock
-  | ReferenceLinksBlock
   | CopyTemplateBlock
   | DocumentCardsBlock
   | StrategyPanelBlock
   | CaseStudyBlock
-  | DocLinksBlock
+  | LinksBlock
   | ProgramCardsBlock
   | ScholarshipCardsBlock
   | ShowcaseBlock
