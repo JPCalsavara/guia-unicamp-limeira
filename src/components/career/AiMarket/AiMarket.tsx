@@ -1,7 +1,7 @@
 import React from 'react';
 import { postPandemicAndAiMarketData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
-import { MinorHeading } from '@/components/blocks/MinorHeading/MinorHeading';
+import { Heading } from '@/components/blocks/Heading/Heading';
 
 // Mercado pos pandemia e a inteligencia artificial na programacao,
 // lido de src/data/careerExpanded.
@@ -26,7 +26,7 @@ export function AiMarket() {
       </div>
 
       <div id="ia-verdade-programacao" style={{ marginTop: '2.5rem' }}>
-        <MinorHeading variant="wide" title="Mitos ou Realidade da Inteligência Artificial na Engenharia" />
+        <Heading title="Mitos ou Realidade da Inteligência Artificial na Engenharia" />
         <div>
           {data.mitosIA.map((item, idx) => (
             <div key={idx}>

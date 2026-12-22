@@ -2,7 +2,7 @@ import React from 'react';
 import { CheckCircle2, ExternalLink } from 'lucide-react';
 import { remoteGlobalWorkData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
-import { MinorHeading } from '@/components/blocks/MinorHeading/MinorHeading';
+import { Heading } from '@/components/blocks/Heading/Heading';
 import creatorStyles from '@/components/blocks/CreatorCards/CreatorCards.module.scss';
 
 // Guia de trabalho remoto para o exterior, lido de src/data/careerExpanded.
@@ -10,7 +10,7 @@ export function RemoteGlobalWork() {
   return (
     <SectionCard icon="globe" iconSize={24} title={remoteGlobalWorkData.title} subtitle={remoteGlobalWorkData.description}>
       <div id="requisitos-vagas-gringa">
-        <MinorHeading variant="wide" title="Requisitos Eliminatorios para Vagas Internacionais" />
+        <Heading title="Requisitos Eliminatorios para Vagas Internacionais" />
         <div>
           {remoteGlobalWorkData.requisitos.map((req, idx) => (
             <div key={idx}>
@@ -29,7 +29,7 @@ export function RemoteGlobalWork() {
       </div>
 
       <div style={{ marginTop: '2.5rem' }}>
-        <MinorHeading variant="wide" title="Plataformas Recomendadas para Candidatura" />
+        <Heading title="Plataformas Recomendadas para Candidatura" />
         <div>
           {remoteGlobalWorkData.plataformas.map((plat, idx) => (
             <div key={idx}>
@@ -55,7 +55,7 @@ export function RemoteGlobalWork() {
       </div>
 
       <div id="tributacao-pj-exterior" style={{ marginTop: '2.5rem' }}>
-        <MinorHeading variant="wide" title="Aspectos Tributarios e Fechamento de Cambio no Brasil" />
+        <Heading title="Aspectos Tributarios e Fechamento de Cambio no Brasil" />
         <div>
           {remoteGlobalWorkData.tributacao.map((trib, idx) => (
             <div key={idx}>
