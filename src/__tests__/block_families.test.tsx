@@ -21,6 +21,12 @@ const LEGACY_TYPES = [
   'panelCallout',
   'linkBanner',
   'linkPanel',
+  'phaseCards',
+  'timelineCards',
+  'periodTimeline',
+  'numberedSteps',
+  'numberedList',
+  'stepCards',
 ];
 
 const basePage = {
@@ -95,5 +101,18 @@ describe('Familias de blocos', () => {
     expect(internal.getAttribute('href')).toBe('/academico');
     expect(internal.getAttribute('target')).toBeNull();
     expect(external.className).not.toBe(internal.className);
+  });
+
+  it('steps numera itens sem selo, usa o selo quando existe e le conjuntos de procedimentos', () => {
+    const { container } = renderBlocks([
+      { type: 'steps', items: [{ title: 'Primeira', text: 'a' }, { title: 'Segunda', text: 'b' }] },
+      { type: 'steps', headingLevel: 'h3', items: [{ badge: '1o ano', title: 'Base', text: 'c' }] },
+      { type: 'steps', source: { dataset: 'internshipProcedures', badgePrefix: 'Etapa' } },
+    ]);
+    expect(screen.getByText('1')).toBeTruthy();
+    expect(screen.getByText('2')).toBeTruthy();
+    expect(screen.getByText('1o ano')).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 3, name: 'Base' })).toBeTruthy();
+    expect(container.textContent).toMatch(/Etapa 1/);
   });
 });

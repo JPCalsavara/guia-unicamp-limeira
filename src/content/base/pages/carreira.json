@@ -53,7 +53,8 @@
       "subtitle": "O calendário anual das principais empresas de tecnologia e instituições financeiras",
       "blocks": [
         {
-          "type": "periodTimeline",
+          "type": "steps",
+          "headingLevel": "h3",
           "items": [
             {
               "badge": "Agosto a Outubro",
@@ -268,7 +269,7 @@
               "subtitle": "Etapas eliminatórias, dinâmicas de grupo, resolução de casos de negócio e painéis executivos"
             },
             {
-              "type": "periodTimeline",
+              "type": "steps",
               "headingLevel": "h4",
               "items": [
                 {

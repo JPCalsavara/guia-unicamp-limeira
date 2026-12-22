@@ -110,14 +110,6 @@ export interface InfoCardsBlock {
   }[];
 }
 
-export interface NumberedListBlock {
-  type: 'numberedList';
-  id?: string;
-  title: string;
-  subtitle: string;
-  items: { title: string; text: string }[];
-}
-
 export interface LinkCardsBlock {
   type: 'linkCards';
   items: {
@@ -337,10 +329,15 @@ export interface ResourceCardsBlock {
 
 export type StepDataset = 'internshipProcedures' | 'tccProcedures' | 'pifGuidelines' | 'graduationCeremony';
 
-export interface StepCardsBlock {
-  type: 'stepCards';
-  source: StepDataset;
-  badgePrefix: string;
+// Etapas, fases ou periodos em sequencia. Os itens vem do conteudo ou de um
+// conjunto de procedimentos de src/data indicado em source. Sem selo, o
+// marcador e o numero da etapa.
+export interface StepsBlock {
+  type: 'steps';
+  id?: string;
+  headingLevel?: 'h3' | 'h4';
+  items?: { id?: string; badge?: string; title: string; text: string; detail?: string }[];
+  source?: { dataset: StepDataset; badgePrefix: string };
 }
 
 export interface ReferenceLinksBlock {
@@ -387,17 +384,6 @@ export interface CopyTemplateBlock {
   spacing?: BlockSpacing;
 }
 
-export interface TimelineCardsBlock {
-  type: 'timelineCards';
-  id?: string;
-  items: { badge: string; title: string; text: string }[];
-}
-
-export interface NumberedStepsBlock {
-  type: 'numberedSteps';
-  items: { title: string; text: string }[];
-}
-
 export interface DocumentCardsBlock {
   type: 'documentCards';
   items: { href: string; badge: string; title: string; description: string; actionLabel: string }[];
@@ -409,11 +395,6 @@ export interface StrategyPanelBlock {
   title: string;
   subtitle: string;
   points: { title: string; text: string }[];
-}
-
-export interface PhaseCardsBlock {
-  type: 'phaseCards';
-  items: { badge: string; title: string; text: string }[];
 }
 
 export interface CaseStudyBlock {
@@ -440,14 +421,6 @@ export interface ScholarshipCardsBlock {
   type: 'scholarshipCards';
   source: 'scholarshipTypes';
   labels: { prefix: string; duration: string; requirements: string };
-}
-
-// Blocos da familia visual de carreira.
-export interface PeriodTimelineBlock {
-  type: 'periodTimeline';
-  id?: string;
-  headingLevel?: 'h3' | 'h4';
-  items: { id?: string; badge: string; title: string; text: string }[];
 }
 
 // Vitrine com titulo e descricao que agrupa grades de cartoes.
@@ -621,7 +594,6 @@ export type ContentBlock =
   | FeatureCardsBlock
   | ActionCardsBlock
   | InfoCardsBlock
-  | NumberedListBlock
   | LinkCardsBlock
   | HousingCardsBlock
   | CalloutBlock
@@ -641,21 +613,17 @@ export type ContentBlock =
   | HighlightCardsBlock
   | StepGuideBlock
   | ResourceCardsBlock
-  | StepCardsBlock
+  | StepsBlock
   | ReferenceLinksBlock
   | DataTableBlock
   | MatrixTableBlock
   | CopyTemplateBlock
-  | TimelineCardsBlock
-  | NumberedStepsBlock
   | DocumentCardsBlock
   | StrategyPanelBlock
-  | PhaseCardsBlock
   | CaseStudyBlock
   | DocLinksBlock
   | ProgramCardsBlock
   | ScholarshipCardsBlock
-  | PeriodTimelineBlock
   | ShowcaseBlock
   | FairCardsBlock
   | IntakeCardsBlock
