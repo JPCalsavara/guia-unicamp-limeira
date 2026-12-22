@@ -72,11 +72,6 @@ export interface GalleryBlock {
   }[];
 }
 
-export interface LeadTextBlock {
-  type: 'leadText';
-  text: string;
-}
-
 export type FeatureTone = 'brand' | 'accent' | 'purple' | 'amber';
 
 export interface FeatureCardsBlock {
@@ -302,9 +297,11 @@ export interface SubsectionHeaderBlock {
   subtitle: string;
 }
 
-// Paragrafo corrido. Aceita destaque com **texto**.
+// Paragrafo corrido. Aceita destaque com **texto**. A variante lead usa a
+// tipografia maior de abertura de secao.
 export interface ParagraphBlock {
   type: 'paragraph';
+  variant?: 'lead';
   text: string;
   spacing?: BlockSpacing;
 }
@@ -643,14 +640,6 @@ export interface CreatorCardsBlock {
   items: { badge: string; title: string; text: string; action: LinkAction }[];
 }
 
-// Paragrafo de abertura. lead usa a tipografia de introducao, body a de texto.
-export interface LeadParagraphBlock {
-  type: 'leadParagraph';
-  variant: 'lead' | 'body';
-  text: string;
-  spacing?: BlockSpacing;
-}
-
 export interface MinorHeadingBlock {
   type: 'minorHeading';
   variant: 'compact' | 'wide';
@@ -698,7 +687,6 @@ export type ContentBlock =
   | ComparisonTableBlock
   | ChannelCardsBlock
   | GalleryBlock
-  | LeadTextBlock
   | FeatureCardsBlock
   | ActionCardsBlock
   | InfoCardsBlock
@@ -759,7 +747,6 @@ export type ContentBlock =
   | PanelCalloutBlock
   | RoadmapCardsBlock
   | CreatorCardsBlock
-  | LeadParagraphBlock
   | MinorHeadingBlock
   | ComparisonMatrixBlock
   | DomainComponentBlock;

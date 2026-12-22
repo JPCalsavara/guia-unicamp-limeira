@@ -1,7 +1,10 @@
 {
   "slug": "estudos-ia",
   "header": {
-    "badge": { "icon": "cpu", "label": "Metodologia de Estudos e Ferramentas Inteligentes" },
+    "badge": {
+      "icon": "cpu",
+      "label": "Metodologia de Estudos e Ferramentas Inteligentes"
+    },
     "title": "Uso Estratégico de Inteligência Artificial nos Estudos e no Desenvolvimento",
     "description": "Aprenda a usar NotebookLM e Google Gemini como mentores de estudo ativo, extraia planos de aula e domine a transição para agentes de código."
   },
@@ -36,7 +39,12 @@
     {
       "id": "prompts-estruturados",
       "frame": "none",
-      "blocks": [{ "type": "component", "name": "PromptBox" }]
+      "blocks": [
+        {
+          "type": "component",
+          "name": "PromptBox"
+        }
+      ]
     },
     {
       "id": "metodologias-estudo",

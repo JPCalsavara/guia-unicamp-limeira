@@ -224,7 +224,7 @@
       "subtitle": "Diferenciação de momentos na graduação, regimes de trabalho, faixas de remuneração e objetivos de carreira",
       "blocks": [
         {
-          "type": "leadParagraph",
+          "type": "paragraph",
           "variant": "lead",
           "text": "Planejar os passos finais da graduação na FT exige compreender as distinções entre as portas de entrada no mercado corporativo de tecnologia. Enquanto o estágio prioriza aprendizado com carga horária protegida por lei, os programas de trainee buscam acelerar jovens talentos para posições executivas e de liderança técnica sob regime integral.",
           "spacing": {
@@ -393,7 +393,7 @@
       "subtitle": "Maratonas de desenvolvimento de fim de semana, squads multidisciplinares e capacitação avançada em ecossistema Apple",
       "blocks": [
         {
-          "type": "leadParagraph",
+          "type": "paragraph",
           "variant": "lead",
           "text": "Hackathons e programas imersivos são os aceleradores mais rápidos de aprendizado prático e portfólio para estudantes de computação da FT. Em vinte e quatro a quarenta e oito horas intensivas, equipes constroem soluções funcionais para desafios reais, estabelecendo contato direto com recrutadores técnicos de grandes empresas.",
           "spacing": {
@@ -750,7 +750,7 @@
       "subtitle": "Perfis de contratação de referências do setor e análise comparativa entre emprego corporativo e carreira acadêmica",
       "blocks": [
         {
-          "type": "leadParagraph",
+          "type": "paragraph",
           "variant": "lead",
           "text": "Para além dos modelos gerais de contratação, entender as exigências específicas de empresas que lideram a transformação tecnológica no país permite direcionar seus estudos, projetos de portfólio e decisões de carreira com segurança.",
           "spacing": {
@@ -816,8 +816,7 @@
       "subtitle": "Modelagem de negócios, patentes protegidas, mentorias com o mercado e o ecossistema de empresas filhas",
       "blocks": [
         {
-          "type": "leadParagraph",
-          "variant": "body",
+          "type": "paragraph",
           "text": "A Unicamp é uma das universidades mais empreendedoras da América Latina. Por meio da Agência de Inovação Inova Unicamp, os estudantes têm acesso a programas de incentivo à criação de startups de base tecnológica, proteção de propriedade intelectual e competições com premiações expressivas.",
           "spacing": {
             "bottom": "1.5rem"
@@ -930,8 +929,7 @@
       "subtitle": "Acesso altamente acessível a cursos de Mandarim no Instituto Confúcio e matérias gratuitas de idiomas no CEL da Unicamp",
       "blocks": [
         {
-          "type": "leadParagraph",
-          "variant": "body",
+          "type": "paragraph",
           "text": "O domínio de idiomas é um dos maiores diferenciais competitivos para carreiras globais de tecnologia e intercâmbio acadêmico. Como estudante da Unicamp, você conta com oportunidades presenciais e online de alto nível com subsídio institucional integral ou taxas muito reduzidas.",
           "spacing": {
             "bottom": "1.5rem"

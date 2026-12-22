@@ -1,7 +1,10 @@
 {
   "slug": "curso",
   "header": {
-    "badge": { "icon": "graduation-cap", "label": "{unidade}" },
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
     "title": "{curso}",
     "description": "O que é específico de {curso} em Limeira, reunido pela equipe do guia e revisado por quem faz o curso."
   },
@@ -34,25 +37,37 @@
               "badge": "Calouros",
               "title": "Primeiros passos",
               "description": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de passar.",
-              "action": { "label": "Abrir guia do calouro", "href": "/calouros" }
+              "action": {
+                "label": "Abrir guia do calouro",
+                "href": "/calouros"
+              }
             },
             {
               "badge": "Acadêmico",
               "title": "Vida acadêmica",
               "description": "Coeficientes, calendário, monitoria, iniciação científica e extensão.",
-              "action": { "label": "Abrir guia acadêmico", "href": "/academico" }
+              "action": {
+                "label": "Abrir guia acadêmico",
+                "href": "/academico"
+              }
             },
             {
               "badge": "Carreira",
               "title": "Estágio e mercado",
               "description": "Quando procurar estágio, como se preparar e onde encontrar vagas.",
-              "action": { "label": "Abrir guia de carreira", "href": "/carreira" }
+              "action": {
+                "label": "Abrir guia de carreira",
+                "href": "/carreira"
+              }
             },
             {
               "badge": "Campus",
               "title": "Vida no campus",
               "description": "Espaços, serviços e rotina nos campi de Limeira.",
-              "action": { "label": "Abrir guia do campus", "href": "/campus" }
+              "action": {
+                "label": "Abrir guia do campus",
+                "href": "/campus"
+              }
             }
           ]
         }
