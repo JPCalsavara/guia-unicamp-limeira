@@ -1,7 +1,7 @@
 import React from 'react';
 import { bsiVsTadsCoordinatorData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
-import matrixStyles from '@/components/blocks/ComparisonMatrix/ComparisonMatrix.module.scss';
+import { Table } from '@/components/blocks/Table/Table';
 
 // Comparativo entre BSI e TADS com orientacao da coordenacao,
 // lido de src/data/careerExpanded.
@@ -13,30 +13,19 @@ export function BsiTadsCoordination() {
       title={bsiVsTadsCoordinatorData.title}
       subtitle={bsiVsTadsCoordinatorData.description}
     >
-      <div id="comparativo-matrizes-tempo" className={matrixStyles.comparisonTableWrapper}>
-        <table className={matrixStyles.comparisonTable}>
-          <thead>
-            <tr>
-              <th>Eixo Avaliado</th>
-              <th>Bacharelado em Sistemas de Informação</th>
-              <th>Tecnologia em Análise e Desenvolvimento de Sistemas</th>
-              <th>Orientacao da Coordenacao</th>
-            </tr>
-          </thead>
-          <tbody>
-            {bsiVsTadsCoordinatorData.comparativos.map((row, idx) => (
-              <tr key={idx}>
-                <td>
-                  <strong>{row.eixo}</strong>
-                </td>
-                <td>{row.bsi}</td>
-                <td>{row.tads}</td>
-                <td style={{ color: 'var(--color-accent)', fontWeight: 600 }}>{row.recomendacaoCoordenador}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <Table
+        id="comparativo-matrizes-tempo"
+        columns={[
+          { label: 'Eixo Avaliado' },
+          { label: 'Bacharelado em Sistemas de Informação' },
+          { label: 'Tecnologia em Análise e Desenvolvimento de Sistemas' },
+          { label: 'Orientacao da Coordenacao', tone: 'accent' },
+        ]}
+        rows={bsiVsTadsCoordinatorData.comparativos.map((row) => ({
+          header: row.eixo,
+          cells: [{ text: row.bsi }, { text: row.tads }, { text: row.recomendacaoCoordenador }],
+        }))}
+      />
     </SectionCard>
   );
 }

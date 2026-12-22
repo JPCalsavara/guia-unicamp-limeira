@@ -27,6 +27,10 @@ const LEGACY_TYPES = [
   'numberedSteps',
   'numberedList',
   'stepCards',
+  'dataTable',
+  'comparisonTable',
+  'comparisonMatrix',
+  'matrixTable',
 ];
 
 const basePage = {
@@ -114,5 +118,22 @@ describe('Familias de blocos', () => {
     expect(screen.getByText('1o ano')).toBeTruthy();
     expect(screen.getByRole('heading', { level: 3, name: 'Base' })).toBeTruthy();
     expect(container.textContent).toMatch(/Etapa 1/);
+  });
+
+  it('table monta cabecalho de linha, etiquetas, notas e linhas de conjuntos de dados', () => {
+    const { container } = renderBlocks([
+      {
+        type: 'table',
+        ariaLabel: 'Tabela de teste',
+        columns: [{ label: 'Modalidade' }, { label: 'Estagio', tone: 'accent' }],
+        rows: [{ header: 'PIBIC', cells: [{ pill: { label: 'Permitido', tone: 'success' }, note: 'Com anuencia' }] }],
+      },
+      { type: 'table', columns: [{ label: 'Criterio' }, { label: 'Mercado' }, { label: 'Pesquisa' }], source: { dataset: 'marketVsResearch' } },
+    ]);
+    expect(screen.getByRole('table', { name: 'Tabela de teste' })).toBeTruthy();
+    expect(screen.getByRole('rowheader', { name: 'PIBIC' })).toBeTruthy();
+    expect(screen.getByText('Permitido')).toBeTruthy();
+    expect(screen.getByText('Com anuencia')).toBeTruthy();
+    expect(container.querySelectorAll('table')[1].querySelectorAll('tbody tr').length).toBeGreaterThan(0);
   });
 });

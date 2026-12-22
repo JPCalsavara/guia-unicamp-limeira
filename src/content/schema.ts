@@ -33,14 +33,6 @@ export interface MethodCardsBlock {
   }[];
 }
 
-export interface ComparisonTableBlock {
-  type: 'comparisonTable';
-  ariaLabel: string;
-  negativeLabel: string;
-  positiveLabel: string;
-  rows: { negative: string; positive: string }[];
-}
-
 export interface ChannelCardsBlock {
   type: 'channelCards';
   items: {
@@ -345,30 +337,40 @@ export interface ReferenceLinksBlock {
   items: { href: string; title: string; description: string; meta: string }[];
 }
 
+export type TableTone = 'brand' | 'accent' | 'success' | 'danger' | 'warning';
+
+export interface TableColumn {
+  label: string;
+  tone?: TableTone;
+}
+
+// Celula com texto, etiqueta e nota opcionais.
 export interface TableCell {
-  pill?: { label: string; tone: 'brand' | 'accent' };
-  text: string;
+  text?: string;
+  pill?: { label: string; tone: TableTone };
+  note?: string;
 }
 
-export interface DataTableBlock {
-  type: 'dataTable';
-  ariaLabel: string;
-  columns: { label: string; tone?: 'brand' | 'accent' }[];
-  // Linhas declaradas no conteudo ou lidas de um conjunto de src/data
-  rows?: { header: string; cells: TableCell[] }[];
-  source?: { dataset: 'padComparison'; pills: [string, string] };
+// header vira o cabecalho da linha na primeira coluna.
+export interface TableRow {
+  header?: string;
+  cells: TableCell[];
 }
 
-export interface MatrixTableBlock {
-  type: 'matrixTable';
+// Conjuntos de src/data que alimentam tabelas.
+export type TableDataset =
+  | { dataset: 'padComparison'; pills: [string, string] }
+  | { dataset: 'internshipVsTrainee' }
+  | { dataset: 'marketVsResearch' };
+
+// Tabela com linhas do conteudo ou de um conjunto de src/data.
+export interface TableBlock {
+  type: 'table';
   id?: string;
-  columns: string[];
-  rows: {
-    name: string;
-    duration: string;
-    compatibility: { tag: string; tone: 'allowed' | 'forbidden' | 'flexible'; note: string };
-    details: string;
-  }[];
+  ariaLabel?: string;
+  columns: TableColumn[];
+  rows?: TableRow[];
+  source?: TableDataset;
 }
 
 export interface CopyTemplateBlock {
@@ -552,14 +554,6 @@ export interface CreatorCardsBlock {
   items: { badge: string; title: string; text: string; action: LinkAction }[];
 }
 
-export type ComparisonDataset = 'internshipVsTrainee' | 'marketVsResearch';
-
-export interface ComparisonMatrixBlock {
-  type: 'comparisonMatrix';
-  source: ComparisonDataset;
-  columns: string[];
-}
-
 // Componente de dominio que traz o proprio conteudo de src/data.
 export type DomainComponentBlock =
   | {
@@ -588,7 +582,6 @@ export type DomainComponentBlock =
 export type ContentBlock =
   | TextCardGridBlock
   | MethodCardsBlock
-  | ComparisonTableBlock
   | ChannelCardsBlock
   | GalleryBlock
   | FeatureCardsBlock
@@ -614,9 +607,8 @@ export type ContentBlock =
   | StepGuideBlock
   | ResourceCardsBlock
   | StepsBlock
+  | TableBlock
   | ReferenceLinksBlock
-  | DataTableBlock
-  | MatrixTableBlock
   | CopyTemplateBlock
   | DocumentCardsBlock
   | StrategyPanelBlock
@@ -637,7 +629,6 @@ export type ContentBlock =
   | CloudCardsBlock
   | RoadmapCardsBlock
   | CreatorCardsBlock
-  | ComparisonMatrixBlock
   | DomainComponentBlock;
 
 export interface ContentSectionData {

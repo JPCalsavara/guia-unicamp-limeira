@@ -25,7 +25,6 @@ export type GuidePageSlug = 'academico' | 'calouros' | 'carreira' | 'campus' | '
 const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['type']>([
   'textCardGrid',
   'methodCards',
-  'comparisonTable',
   'channelCards',
   'gallery',
   'featureCards',
@@ -51,9 +50,8 @@ const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['ty
   'stepGuide',
   'resourceCards',
   'steps',
+  'table',
   'referenceLinks',
-  'dataTable',
-  'matrixTable',
   'copyTemplate',
   'documentCards',
   'strategyPanel',
@@ -74,7 +72,6 @@ const KNOWN_BLOCKS: ReadonlySet<ContentBlock['type']> = new Set<ContentBlock['ty
   'cloudCards',
   'roadmapCards',
   'creatorCards',
-  'comparisonMatrix',
   'component',
 ]);
 

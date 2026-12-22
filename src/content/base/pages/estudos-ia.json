@@ -96,26 +96,58 @@
       "subtitle": "Como potencializar seu aprendizado sem atrofiar seu raciocínio crítico e capacidade técnica",
       "blocks": [
         {
-          "type": "comparisonTable",
+          "type": "table",
           "ariaLabel": "Comparativo de boas práticas no uso acadêmico de inteligência artificial",
-          "negativeLabel": "Prática Prejudicial",
-          "positiveLabel": "Prática Recomendada",
+          "columns": [
+            {
+              "label": "Prática Prejudicial",
+              "tone": "danger"
+            },
+            {
+              "label": "Prática Recomendada",
+              "tone": "success"
+            }
+          ],
           "rows": [
             {
-              "negative": "Pedir solução pronta de listas de exercícios para entrega no Moodle.",
-              "positive": "Resolver primeiro no papel e solicitar à IA apenas indicação do ponto de partida lógico."
+              "cells": [
+                {
+                  "text": "Pedir solução pronta de listas de exercícios para entrega no Moodle."
+                },
+                {
+                  "text": "Resolver primeiro no papel e solicitar à IA apenas indicação do ponto de partida lógico."
+                }
+              ]
             },
             {
-              "negative": "Copiar blocos inteiros de código sem compreender os parâmetros internos.",
-              "positive": "Solicitar explicação detalhada sobre cada parâmetro e comportamento de bibliotecas novas."
+              "cells": [
+                {
+                  "text": "Copiar blocos inteiros de código sem compreender os parâmetros internos."
+                },
+                {
+                  "text": "Solicitar explicação detalhada sobre cada parâmetro e comportamento de bibliotecas novas."
+                }
+              ]
             },
             {
-              "negative": "Usar modelos abertos sem o contexto específico da disciplina da FT.",
-              "positive": "Ancorar o contexto diretamente nos slides oficiais fornecidos pelo docente via NotebookLM."
+              "cells": [
+                {
+                  "text": "Usar modelos abertos sem o contexto específico da disciplina da FT."
+                },
+                {
+                  "text": "Ancorar o contexto diretamente nos slides oficiais fornecidos pelo docente via NotebookLM."
+                }
+              ]
             },
             {
-              "negative": "Delegar a escrita integral de relatórios de laboratório e monografias.",
-              "positive": "Escrever o texto autoral e utilizar a IA apenas para revisão sintática e consistência gramatical."
+              "cells": [
+                {
+                  "text": "Delegar a escrita integral de relatórios de laboratório e monografias."
+                },
+                {
+                  "text": "Escrever o texto autoral e utilizar a IA apenas para revisão sintática e consistência gramatical."
+                }
+              ]
             }
           ]
         }
