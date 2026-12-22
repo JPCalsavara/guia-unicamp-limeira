@@ -3,6 +3,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { TopicItem } from '../DocSidebar/DocSidebar';
 import styles from './MobileTopicPills.module.scss';
+import text from '@/content/ui/sidebar.json';
 
 interface MobileTopicPillsProps {
   topics: TopicItem[];
@@ -49,7 +50,7 @@ export function MobileTopicPills({ topics }: MobileTopicPillsProps) {
   if (!topics || topics.length === 0) return null;
 
   return (
-    <nav className={styles.pillsWrapper} aria-label="Navegação rápida por tópicos em dispositivos móveis">
+    <nav className={styles.pillsWrapper} aria-label={text.mobilePillsAriaLabel}>
       <div className={styles.scrollArea} ref={scrollRef}>
         {topics.map((topic) => {
           const isActive = activeId === topic.id;

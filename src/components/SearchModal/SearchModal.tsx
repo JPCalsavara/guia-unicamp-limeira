@@ -23,6 +23,8 @@ import {
   AiSearchResult
 } from '@/services/searchEngine';
 import { SearchDocument } from '@/data/searchIndex';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/search.json';
 import styles from './SearchModal.module.scss';
 
 interface SearchModalProps {
@@ -32,20 +34,9 @@ interface SearchModalProps {
 
 const searchEngine = createSearchEngine();
 
-const QUICK_SUGGESTIONS = [
-  'Restaurante Universitário',
-  'BSI versus TADS',
-  'Fretado Intercampi',
-  'Horas Complementares',
-  'Currículo em LaTeX',
-  'Canais de Programação',
-  'Plantões de Cálculo e PAD',
-  'Iniciação Científica'
-];
-
 function formatCleanSummary(doc: SearchDocument): string {
   if (!doc.summary || doc.summary.includes('id=') || doc.summary.includes('style=') || doc.summary.includes('className=')) {
-    return `${doc.title} na Faculdade de Tecnologia da Unicamp.`;
+    return fillTemplate(text.fallbackSummary, { titulo: doc.title });
   }
   return doc.summary;
 }
@@ -123,7 +114,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
       const result = await searchEngine.ask(query);
       setAiResult(result);
     } catch (err: unknown) {
-      const errorMsg = err instanceof Error ? err.message : 'Falha na comunicacao com o Gemini.';
+      const errorMsg = err instanceof Error ? err.message : text.ai.genericError;
       setAiError(errorMsg);
     } finally {
       setIsSearchingAi(false);
@@ -157,7 +148,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
       <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
         {/* Titulo acessivel para leitores de tela */}
         <h2 id="search-modal-title" className={styles.visuallyHidden}>
-          Buscar no Guia FT ou Consultar com IA
+          {text.title}
         </h2>
 
         {/* Cabecalho de busca com campo de largura total */}
@@ -167,14 +158,14 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             ref={inputRef}
             type="text"
             className={styles.searchInput}
-            placeholder="O que você procura no guia? Digite um termo ou pergunta..."
+            placeholder={text.input.placeholder}
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
               setAiError(null);
             }}
             onKeyDown={handleKeyDownInput}
-            aria-label="Campo de pesquisa no guia"
+            aria-label={text.input.ariaLabel}
           />
           {query && (
             <button
@@ -186,8 +177,8 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                 inputRef.current?.focus();
               }}
               className={styles.clearButton}
-              aria-label="Limpar termo digitado"
-              title="Limpar busca"
+              aria-label={text.clear.ariaLabel}
+              title={text.clear.title}
             >
               <X size={18} />
             </button>
@@ -196,8 +187,8 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             type="button"
             onClick={onClose}
             className={styles.closeButton}
-            aria-label="Fechar janela de busca"
-            title="Fechar"
+            aria-label={text.close.ariaLabel}
+            title={text.close.title}
           >
             <X size={20} />
           </button>
@@ -206,7 +197,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
         {/* Barra superior de acoes */}
         <div className={styles.toolbar}>
           <div className={styles.toolbarHint}>
-            <span>Busca instantânea em tópicos e serviços da FT</span>
+            <span>{text.toolbarHint}</span>
           </div>
 
           <button
@@ -214,18 +205,18 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             onClick={handleTriggerAiSearch}
             disabled={isSearchingAi || !query.trim()}
             className={styles.aiButton}
-            title="Perguntar ao modelo Gemini usando o catalogo oficial do guia"
+            title={text.ai.buttonTitle}
           >
             {isSearchingAi ? (
               <>
                 <Loader2 size={14} className="animate-spin" />
-                <span>Consultando IA...</span>
+                <span>{text.ai.loading}</span>
               </>
             ) : (
               <>
                 <Sparkles size={14} />
-                <span>Consultar com IA</span>
-                <span className={styles.aiKbd}>Enter</span>
+                <span>{text.ai.button}</span>
+                <span className={styles.aiKbd}>{text.ai.shortcut}</span>
               </>
             )}
           </button>
@@ -239,26 +230,22 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               <div className={styles.keyConfigHeader}>
                 <div className={styles.keyConfigTitle}>
                   <ShieldCheck size={16} color="var(--color-accent)" />
-                  <span>Configuração da Chave Google Gemini</span>
+                  <span>{text.key.title}</span>
                 </div>
                 <button
                   type="button"
                   onClick={() => setShowKeyConfig(false)}
                   className={styles.clearButton}
-                  aria-label="Fechar painel de chave"
+                  aria-label={text.key.closeAriaLabel}
                 >
                   <X size={16} />
                 </button>
               </div>
 
               <p className={styles.keyConfigDesc}>
-                Sua chave fica salva apenas no seu navegador local, sem envio para servidores intermediários. Obtenha sua credencial gratuita em{' '}
-                <a
-                  href="https://aistudio.google.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  aistudio.google.com
+                {text.key.description}{' '}
+                <a href={text.key.linkHref} target="_blank" rel="noopener noreferrer">
+                  {text.key.linkLabel}
                 </a>
                 .
               </p>
@@ -267,24 +254,24 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
                 <input
                   type="password"
                   className={styles.keyInputField}
-                  placeholder="Cole sua chave aqui..."
+                  placeholder={text.key.placeholder}
                   value={tempKeyInput}
                   onChange={(e) => setTempKeyInput(e.target.value)}
-                  aria-label="Chave de API do Google Gemini"
+                  aria-label={text.key.inputAriaLabel}
                 />
                 <button
                   type="button"
                   onClick={handleSaveKey}
                   className={styles.saveKeyBtn}
                 >
-                  {keySavedFeedback ? <Check size={14} /> : 'Salvar'}
+                  {keySavedFeedback ? <Check size={14} /> : text.key.save}
                 </button>
                 {apiKey && (
                   <button
                     type="button"
                     onClick={handleClearKey}
                     className={styles.clearKeyBtn}
-                    title="Remover chave salva"
+                    title={text.key.removeTitle}
                   >
                     <Trash2 size={14} />
                   </button>
@@ -297,7 +284,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {aiError && (
             <div className={styles.aiResponseBlock} style={{ borderLeftColor: 'var(--color-danger)', borderColor: 'rgba(220, 38, 38, 0.3)' }}>
               <div className={styles.aiResponseHeader} style={{ color: 'var(--color-danger)' }}>
-                <span>Aviso da Consulta de IA</span>
+                <span>{text.ai.errorTitle}</span>
               </div>
               <p className={styles.aiResponseText}>{aiError}</p>
             </div>
@@ -308,13 +295,13 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             <div className={styles.aiResponseBlock}>
               <div className={styles.aiResponseHeader}>
                 <Sparkles size={16} />
-                <span>Resposta do Assistente Inteligente</span>
+                <span>{text.ai.answerTitle}</span>
               </div>
               <div className={styles.aiResponseText}>{aiResult.answer}</div>
 
               {aiResult.recommendedDocs.length > 0 && (
                 <div className={styles.aiLinksSection}>
-                  <span className={styles.aiLinksTitle}>Seções recomendadas para você acessar:</span>
+                  <span className={styles.aiLinksTitle}>{text.ai.recommendedTitle}</span>
                   <div className={styles.aiLinksGrid}>
                     {aiResult.recommendedDocs.map((doc) => (
                       <Link
@@ -337,9 +324,11 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {query.trim() && (
             <div>
               <div className={styles.resultsHeader}>
-                <span className={styles.sectionTitle}>Conteúdos Encontrados no Guia</span>
+                <span className={styles.sectionTitle}>{text.results.title}</span>
                 <span className={styles.resultsCount}>
-                  {localResults.length} {localResults.length === 1 ? 'seção' : 'seções'}
+                  {fillTemplate(localResults.length === 1 ? text.results.countOne : text.results.countMany, {
+                    total: localResults.length,
+                  })}
                 </span>
               </div>
 
@@ -370,9 +359,9 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
               ) : (
                 !isSearchingAi && (
                   <div className={styles.emptyState}>
-                    <p>Nenhum resultado direto encontrado para este termo.</p>
+                    <p>{text.results.emptyTitle}</p>
                     <p style={{ marginTop: '0.35rem', color: 'var(--color-text-muted)' }}>
-                      Tente termos gerais como bandejão, circular, horas, bsi, tads, estágio ou clique no botão Consultar com IA acima.
+                      {text.results.emptyHint}
                     </p>
                   </div>
                 )
@@ -383,10 +372,10 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {/* Estado inicial quando o campo esta vazio */}
           {!query.trim() && !aiResult && (
             <div className={styles.initialStateWrapper}>
-              <span className={styles.suggestionsTitle}>Tópicos frequentes para explorar:</span>
+              <span className={styles.suggestionsTitle}>{text.initial.suggestionsTitle}</span>
 
               <div className={styles.suggestionsGrid}>
-                {QUICK_SUGGESTIONS.map((item) => (
+                {text.quickSuggestions.map((item) => (
                   <button
                     key={item}
                     type="button"
@@ -400,7 +389,7 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
               <div className={styles.helpTip}>
                 <p>
-                  <strong>Como funciona:</strong> Digite termos acadêmicos, dúvidas sobre bolsas, alimentação ou procedimentos. A busca local traz resultados imediatos e você também pode usar o botão Consultar com IA para respostas completas em linguagem natural.
+                  <strong>{text.initial.helpLabel}</strong> {text.initial.helpText}
                 </p>
               </div>
             </div>
@@ -413,15 +402,15 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             type="button"
             onClick={() => setShowKeyConfig(!showKeyConfig)}
             className={styles.keyConfigFooterBtn}
-            title="Gerenciar chave do Google Gemini"
+            title={text.key.footerTitle}
           >
             <Key size={13} />
-            <span>{apiKey ? 'Chave IA configurada' : 'Configurar Chave IA'}</span>
+            <span>{apiKey ? text.key.configured : text.key.configure}</span>
           </button>
 
           <div className={styles.footerShortcuts}>
-            <span>Navegue com o teclado</span>
-            <span className={styles.kbd}>Esc</span>
+            <span>{text.keyboardHint}</span>
+            <span className={styles.kbd}>{text.escape}</span>
           </div>
         </div>
       </div>

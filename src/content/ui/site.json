@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "Guia da Faculdade de Tecnologia Unicamp | FT Limeira",
+    "description": "Guia completo de orientação acadêmica, carreira e vida no campus para estudantes da Faculdade de Tecnologia da Unicamp em Limeira.",
+    "pageTitle": "{titulo} | Guia Limeira"
+  },
+  "skipLink": "Pular para o conteúdo principal",
+  "notFound": {
+    "title": "Página Não Encontrada",
+    "description": "O conteúdo procurado não foi localizado ou o endereço digitado está incorreto. Navegue pelo menu superior ou retorne à página inicial.",
+    "action": "Voltar ao Início"
+  }
+}

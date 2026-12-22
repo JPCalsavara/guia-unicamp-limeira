@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Home, Compass } from 'lucide-react';
 import styles from './page.module.scss';
+import text from '@/content/ui/site.json';
 
 export default function NotFound() {
   return (
@@ -10,11 +11,11 @@ export default function NotFound() {
       </div>
 
       <h1 style={{ fontSize: '2rem', fontWeight: 800, color: 'var(--color-text)', marginBottom: '0.75rem' }}>
-        Página Não Encontrada
+        {text.notFound.title}
       </h1>
 
       <p style={{ fontSize: '1rem', color: 'var(--color-text-secondary)', maxWidth: '480px', marginBottom: '2rem', lineHeight: 1.6 }}>
-        O conteúdo procurado não foi localizado ou o endereço digitado está incorreto. Navegue pelo menu superior ou retorne à página inicial.
+        {text.notFound.description}
       </p>
 
       <Link
@@ -32,7 +33,7 @@ export default function NotFound() {
         }}
       >
         <Home size={18} aria-hidden="true" />
-        <span>Voltar ao Início</span>
+        <span>{text.notFound.action}</span>
       </Link>
     </div>
   );

@@ -1,0 +1,11 @@
+{
+  "defaultTitle": "Estrutura da Página",
+  "navAriaLabel": "Sumário da página",
+  "mobileTrigger": "Tópicos da Página",
+  "floatingAriaLabel": "Abrir sumário rápido de tópicos da página",
+  "currentTopic": "Tópico Atual",
+  "closeAriaLabel": "Fechar índice de tópicos",
+  "expand": "Expandir {topico}",
+  "collapse": "Recolher {topico}",
+  "mobilePillsAriaLabel": "Navegação rápida por tópicos em dispositivos móveis"
+}

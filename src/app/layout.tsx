@@ -8,6 +8,7 @@ import { WelcomeQuizModal } from '@/components/WelcomeQuizModal/WelcomeQuizModal
 import { PreferencesProvider } from '@/modules/preferences';
 import { ThemeStyles } from '@/modules/theme';
 import '@/styles/globals.scss';
+import text from '@/content/ui/site.json';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -22,8 +23,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Guia da Faculdade de Tecnologia Unicamp | FT Limeira',
-  description: 'Guia completo de orientação acadêmica, carreira e vida no campus para estudantes da Faculdade de Tecnologia da Unicamp em Limeira.',
+  title: text.metadata.title,
+  description: text.metadata.description,
 };
 
 export default function RootLayout({
@@ -43,7 +44,7 @@ export default function RootLayout({
       </head>
       <body suppressHydrationWarning>
         <a href="#main-content" className="skipLink">
-          Pular para o conteúdo principal
+          {text.skipLink}
         </a>
         <PreferencesProvider>
           <Navbar />

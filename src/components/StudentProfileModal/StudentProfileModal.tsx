@@ -2,18 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import {
-  X,
-  GraduationCap,
-  Sparkles,
-  Check,
-  RotateCcw,
-  BookOpen,
-  TrendingUp,
-  Award,
-  FileText,
-  ArrowRight,
-} from 'lucide-react';
+import { X, Sparkles, Check, RotateCcw, FileText, ArrowRight } from 'lucide-react';
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
 import {
   CourseId,
@@ -24,6 +13,9 @@ import {
 } from '@/types/studentProfile';
 import { CAMPUSES, getCourse, getCoursesByCampus, type CampusId } from '@/data/courses';
 import { OPEN_WELCOME_QUIZ_EVENT } from '@/components/WelcomeQuizModal/WelcomeQuizModal';
+import { resolveIcon, type IconKey } from '@/content/icons';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/profileModal.json';
 import styles from './StudentProfileModal.module.scss';
 
 interface StudentProfileModalProps {
@@ -82,30 +74,8 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
 
   const currentStage = computeJourneyStageFromYear(validYear, selectedCourse);
 
-  const getStageDescription = () => {
-    if (currentStage === 'calouro') {
-      return {
-        title: 'Fase Ingressante ou Calouro',
-        desc: 'Foco inicial em matrícula, habitação, salas de aula, bandejão e reforço em cálculo e programação.',
-        icon: GraduationCap,
-      };
-    }
-    if (currentStage === 'meio') {
-      return {
-        title: 'Fase Intermediária ou Cursando',
-        desc: 'Foco em aceleração de créditos, monitoria PAD, iniciação científica e horas de extensão.',
-        icon: TrendingUp,
-      };
-    }
-    return {
-      title: 'Fase Final ou Formando',
-      desc: 'Foco em estágio supervisionado, TCC, horas complementares e colação de grau oficial.',
-      icon: Award,
-    };
-  };
-
-  const stageMeta = getStageDescription();
-  const StageIcon = stageMeta.icon;
+  const stageMeta = text.stages[currentStage ?? 'formando'];
+  const StageIcon = resolveIcon(stageMeta.icon as IconKey);
 
   const handleSave = () => {
     setProfile(selectedCourse, validYear);
@@ -146,20 +116,20 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
           <div className={styles.headerTitleGroup}>
             <div className={styles.badge}>
               <Sparkles size={13} aria-hidden="true" />
-              <span>Personalização da Jornada</span>
+              <span>{text.badge}</span>
             </div>
             <h2 id="student-profile-modal-title" className={styles.title}>
-              Qual é o seu Curso e Ano?
+              {text.title}
             </h2>
             <p className={styles.description}>
-              Informe seu curso e o ano letivo para sincronizar os filtros de conteúdo e receber destaque nos temas mais urgentes.
+              {text.description}
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
             className={styles.closeBtn}
-            aria-label="Fechar janela de seleção de perfil"
+            aria-label={text.closeAriaLabel}
           >
             <X size={20} aria-hidden="true" />
           </button>
@@ -167,8 +137,8 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
 
         {/* Escolha do Campus, usada apenas para filtrar os cursos */}
         <div className={styles.section}>
-          <label className={styles.sectionLabel}>Campus</label>
-          <div className={styles.campusTabs} role="radiogroup" aria-label="Selecione seu campus">
+          <label className={styles.sectionLabel}>{text.campus.label}</label>
+          <div className={styles.campusTabs} role="radiogroup" aria-label={text.campus.ariaLabel}>
             {CAMPUSES.map((campus) => {
               const isSelected = selectedCampus === campus.id;
               return (
@@ -190,8 +160,8 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
 
         {/* Escolha do Curso */}
         <div className={styles.section}>
-          <label className={styles.sectionLabel}>Curso de Graduação</label>
-          <div className={styles.courseGrid} role="radiogroup" aria-label="Selecione seu curso">
+          <label className={styles.sectionLabel}>{text.course.label}</label>
+          <div className={styles.courseGrid} role="radiogroup" aria-label={text.course.ariaLabel}>
             {getCoursesByCampus(selectedCampus).map(({ id: courseId }) => {
               const isSelected = selectedCourse === courseId;
               return (
@@ -214,24 +184,23 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
         </div>
 
         <Link href={`/cursos/${selectedCourse}`} onClick={onClose} className={styles.coursePageLink}>
-          <span>Ver a página de {COURSE_SHORT_NAMES[selectedCourse]}</span>
+          <span>{fillTemplate(text.coursePageLink, { sigla: COURSE_SHORT_NAMES[selectedCourse] })}</span>
           <ArrowRight size={14} aria-hidden="true" />
         </Link>
 
         {/* Escolha do Ano */}
         <div className={styles.section}>
-          <label className={styles.sectionLabel}>Ano da Graduação</label>
+          <label className={styles.sectionLabel}>{text.year.label}</label>
           <div
             className={styles.yearGrid}
             role="group"
-            aria-label="Selecione seu ano letivo"
+            aria-label={text.year.ariaLabel}
             style={{ '--year-columns': Math.max(4, maxYears) } as React.CSSProperties}
           >
             {Array.from({ length: maxYears }, (_, i) => i + 1).map((year) => {
               const isSelected = validYear === year;
               const yearStage = computeJourneyStageFromYear(year, selectedCourse);
-              const stageTag =
-                yearStage === 'calouro' ? 'Calouro' : yearStage === 'formando' ? 'Formando' : 'Cursando';
+              const stageTag = text.year.stageTags[yearStage ?? 'meio'];
               return (
                 <button
                   key={year}
@@ -240,7 +209,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
                   onClick={() => setSelectedYear(year)}
                   aria-pressed={isSelected}
                 >
-                  <span className={styles.yearTitle}>{year}º Ano</span>
+                  <span className={styles.yearTitle}>{fillTemplate(text.year.option, { ano: year })}</span>
                   <span className={styles.yearSubtitle}>{stageTag}</span>
                 </button>
               );
@@ -255,7 +224,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
           </div>
           <div className={styles.stageInfo}>
             <span className={styles.stageTitle}>{stageMeta.title}</span>
-            <span className={styles.stageDesc}>{stageMeta.desc}</span>
+            <span className={styles.stageDesc}>{stageMeta.description}</span>
           </div>
         </div>
 
@@ -266,24 +235,24 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
           className={styles.retakeQuizBtn}
         >
           <RotateCcw size={15} aria-hidden="true" />
-          <span>Refazer diagnostico de perfil</span>
+          <span>{text.retakeQuiz}</span>
         </button>
 
         {/* Banner do Formulário de Pesquisa Discente */}
         <div className={styles.surveyBanner}>
           <div className={styles.surveyBannerText}>
-            <span className={styles.surveyBannerTitle}>Pesquisa Discente e Termômetro</span>
+            <span className={styles.surveyBannerTitle}>{text.survey.title}</span>
             <span className={styles.surveyBannerDesc}>
-              Compartilhe seus desafios e objetivos de carreira na FT em nosso formulário público.
+              {text.survey.description}
             </span>
           </div>
           <Link
-            href="/estatisticas#termometro-discente"
+            href={text.survey.href}
             onClick={onClose}
             className={styles.surveyBannerBtn}
           >
             <FileText size={14} aria-hidden="true" />
-            <span>Preencher Formulário</span>
+            <span>{text.survey.button}</span>
           </Link>
         </div>
 
@@ -294,7 +263,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
             onClick={handleClear}
             className={styles.clearBtn}
           >
-            Redefinir
+            {text.clear}
           </button>
           <button
             type="button"
@@ -302,7 +271,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
             className={styles.saveBtn}
           >
             <Check size={16} aria-hidden="true" />
-            <span>Salvar Preferência</span>
+            <span>{text.save}</span>
           </button>
         </div>
       </div>

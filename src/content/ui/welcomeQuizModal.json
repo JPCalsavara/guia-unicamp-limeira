@@ -1,0 +1,18 @@
+{
+  "badge": "Diagnostico de Perfil",
+  "title": "Boas vindas ao Guia FT",
+  "description": "Responda um diagnostico rapido para receber uma trilha personalizada.",
+  "resultTitle": "Seu plano sugerido",
+  "resultDescription": "Veja por onde comecar e o que evitar neste semestre.",
+  "closeAriaLabel": "Fechar diagnostico de perfil",
+  "stepCounter": "Passo {atual} de {total}",
+  "sectionsTitle": "Secoes para consultar primeiro",
+  "pitfallsTitle": "Armadilhas para evitar",
+  "balanceTitle": "Equilibrio e saude mental",
+  "skip": "Pular diagnostico",
+  "back": "Voltar",
+  "next": "Avancar",
+  "finish": "Ver plano",
+  "restart": "Refazer",
+  "apply": "Salvar e aplicar"
+}
