@@ -239,11 +239,9 @@
           },
           "blocks": [
             {
-              "type": "minorHeading",
-              "variant": "compact",
+              "type": "heading",
               "title": "Matriz Comparativa das Modalidades de Contratação",
-              "subtitle": "Parâmetros regulatórios, remuneração média e níveis de exigência em cada trilha",
-              "subtitleSpacing": "1rem"
+              "subtitle": "Parâmetros regulatórios, remuneração média e níveis de exigência em cada trilha"
             },
             {
               "type": "comparisonMatrix",
@@ -265,11 +263,9 @@
           },
           "blocks": [
             {
-              "type": "minorHeading",
-              "variant": "compact",
+              "type": "heading",
               "title": "Estrutura dos Processos Seletivos de Trainee e Foco em Liderança",
-              "subtitle": "Etapas eliminatórias, dinâmicas de grupo, resolução de casos de negócio e painéis executivos",
-              "subtitleSpacing": "1.25rem"
+              "subtitle": "Etapas eliminatórias, dinâmicas de grupo, resolução de casos de negócio e painéis executivos"
             },
             {
               "type": "periodTimeline",
@@ -415,7 +411,8 @@
       },
       "blocks": [
         {
-          "type": "sectionLead",
+          "type": "heading",
+          "level": 2,
           "icon": "file-text",
           "title": "Modelo de Currículo em LaTeX: Formato devcelio resume template",
           "subtitle": "Currículo de página única compatível com leitores automáticos de triagem ATS, estruturado com macros modulares e educação no topo para estudantes"
@@ -765,11 +762,9 @@
           },
           "blocks": [
             {
-              "type": "minorHeading",
-              "variant": "compact",
+              "type": "heading",
               "title": "Vitrine de Empresas Líderes em Tecnologia e Seus Programas",
-              "subtitle": "Cultura, trilhas de formação, critérios seletivos e canais oficiais de recrutamento",
-              "subtitleSpacing": "1rem"
+              "subtitle": "Cultura, trilhas de formação, critérios seletivos e canais oficiais de recrutamento"
             },
             {
               "type": "component",
@@ -785,11 +780,9 @@
           },
           "blocks": [
             {
-              "type": "minorHeading",
-              "variant": "compact",
+              "type": "heading",
               "title": "Matriz Decisória: Carreira no Mercado Corporativo ou Pesquisa Acadêmica",
-              "subtitle": "Quadro analítico para apoiar a reflexão entre emprego corporativo e pós-graduação estrita",
-              "subtitleSpacing": "1rem"
+              "subtitle": "Quadro analítico para apoiar a reflexão entre emprego corporativo e pós-graduação estrita"
             },
             {
               "type": "comparisonMatrix",

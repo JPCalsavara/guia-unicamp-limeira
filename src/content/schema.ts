@@ -208,14 +208,6 @@ export interface AlertBlock {
   text: string;
 }
 
-export interface SubheadingBlock {
-  type: 'subheading';
-  id?: string;
-  icon: IconKey;
-  title: string;
-  description: string;
-}
-
 export interface ExpandableCardsBlock {
   type: 'expandableCards';
   id?: string;
@@ -281,20 +273,17 @@ export interface GroupBlock {
   blocks: ContentBlock[];
 }
 
-export interface SectionHeadingBlock {
-  type: 'sectionHeading';
+// Titulo interno de uma secao. level 2 abre uma secao sem cartao, 3 e o
+// padrao e 4 marca um subtopico menor. divider separa o titulo com uma borda.
+export interface HeadingBlock {
+  type: 'heading';
   id?: string;
-  variant?: 'category' | 'minor';
+  level?: 2 | 3 | 4;
   icon?: IconKey;
   title: string;
+  subtitle?: string;
+  divider?: boolean;
   spacing?: BlockSpacing;
-}
-
-export interface SubsectionHeaderBlock {
-  type: 'subsectionHeader';
-  icon: IconKey;
-  title: string;
-  subtitle: string;
 }
 
 // Paragrafo corrido. Aceita destaque com **texto**. A variante lead usa a
@@ -547,13 +536,6 @@ export interface ChallengePanelBlock {
   links: LinkAction[];
 }
 
-export interface SectionLeadBlock {
-  type: 'sectionLead';
-  icon: IconKey;
-  title: string;
-  subtitle: string;
-}
-
 // Cartao com acao no cabecalho e blocos proprios.
 export interface ActionCardBlock {
   type: 'actionCard';
@@ -640,14 +622,6 @@ export interface CreatorCardsBlock {
   items: { badge: string; title: string; text: string; action: LinkAction }[];
 }
 
-export interface MinorHeadingBlock {
-  type: 'minorHeading';
-  variant: 'compact' | 'wide';
-  title: string;
-  subtitle?: string;
-  subtitleSpacing?: RemValue;
-}
-
 export type ComparisonDataset = 'internshipVsTrainee' | 'marketVsResearch';
 
 export interface ComparisonMatrixBlock {
@@ -702,14 +676,12 @@ export type ContentBlock =
   | LinkPanelBlock
   | FigureBlock
   | AlertBlock
-  | SubheadingBlock
   | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
   | CardBlock
   | GroupBlock
-  | SectionHeadingBlock
-  | SubsectionHeaderBlock
+  | HeadingBlock
   | ParagraphBlock
   | HighlightCardsBlock
   | LinkBannerBlock
@@ -736,7 +708,6 @@ export type ContentBlock =
   | IntakeCardsBlock
   | SkillCardsBlock
   | ChallengePanelBlock
-  | SectionLeadBlock
   | ActionCardBlock
   | PitchPanelsBlock
   | PresenceCardsBlock
@@ -747,7 +718,6 @@ export type ContentBlock =
   | PanelCalloutBlock
   | RoadmapCardsBlock
   | CreatorCardsBlock
-  | MinorHeadingBlock
   | ComparisonMatrixBlock
   | DomainComponentBlock;
 

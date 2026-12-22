@@ -198,11 +198,12 @@
           ]
         },
         {
-          "type": "subheading",
+          "type": "heading",
           "id": "imobiliarias-e-contratos",
           "icon": "key",
           "title": "Principais Imobiliárias de Limeira para Estudantes",
-          "description": "Imobiliárias mais utilizadas por universitários da FT para locação de apartamentos, casas e kitnets"
+          "subtitle": "Imobiliárias mais utilizadas por universitários da FT para locação de apartamentos, casas e kitnets",
+          "divider": true
         },
         {
           "type": "directoryCards",

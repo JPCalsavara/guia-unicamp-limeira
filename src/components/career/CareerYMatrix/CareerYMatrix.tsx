@@ -2,7 +2,7 @@ import React from 'react';
 import { Compass, ExternalLink, Youtube } from 'lucide-react';
 import { careerSurveyData, careerVideosData, careerYMatrixData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
-import { MinorHeading } from '@/components/blocks/MinorHeading/MinorHeading';
+import { Heading } from '@/components/blocks/Heading/Heading';
 import creatorStyles from '@/components/blocks/CreatorCards/CreatorCards.module.scss';
 
 interface TrackRole {
@@ -43,7 +43,7 @@ export function CareerYMatrix() {
       </div>
 
       <div id="autoavaliacao-trilha-y" style={{ marginTop: '2.5rem' }}>
-        <MinorHeading variant="wide" title="Autoavaliacao para Reflexao de Carreira" />
+        <Heading title="Autoavaliacao para Reflexao de Carreira" />
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
           {careerYMatrixData.perguntasAutoavaliacao.map((q, idx) => (
             <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
@@ -55,7 +55,7 @@ export function CareerYMatrix() {
       </div>
 
       <div id="videos-referencia-carreira" style={{ marginTop: '2.5rem' }}>
-        <MinorHeading variant="wide" title="Vídeos Recomendados sobre Carreira, IA e Mercado" />
+        <Heading title="Vídeos Recomendados sobre Carreira, IA e Mercado" />
 
         <div
           style={{

@@ -10,7 +10,6 @@ import { Figure } from '@/components/blocks/Figure/Figure';
 import { LinkPanel } from '@/components/blocks/LinkPanel/LinkPanel';
 import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
 import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
-import { Subheading } from '@/components/blocks/Subheading/Subheading';
 import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
 import { Callout } from '@/components/blocks/Callout/Callout';
 import { ChannelCards } from '@/components/blocks/ChannelCards/ChannelCards';
@@ -39,17 +38,16 @@ import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCard
 import { LinkBanner } from '@/components/blocks/LinkBanner/LinkBanner';
 import { MatrixTable } from '@/components/blocks/MatrixTable/MatrixTable';
 import { NumberedSteps } from '@/components/blocks/NumberedSteps/NumberedSteps';
+import { Heading } from '@/components/blocks/Heading/Heading';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { PhaseCards } from '@/components/blocks/PhaseCards/PhaseCards';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
 import { ReferenceLinks } from '@/components/blocks/ReferenceLinks/ReferenceLinks';
 import { ResourceCards } from '@/components/blocks/ResourceCards/ResourceCards';
 import { ScholarshipCards } from '@/components/blocks/ScholarshipCards/ScholarshipCards';
-import { SectionHeading } from '@/components/blocks/SectionHeading/SectionHeading';
 import { StepCards } from '@/components/blocks/StepCards/StepCards';
 import { StepGuide } from '@/components/blocks/StepGuide/StepGuide';
 import { StrategyPanel } from '@/components/blocks/StrategyPanel/StrategyPanel';
-import { SubsectionHeader } from '@/components/blocks/SubsectionHeader/SubsectionHeader';
 import { TimelineCards } from '@/components/blocks/TimelineCards/TimelineCards';
 import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
 import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
@@ -64,7 +62,6 @@ import { FairCards } from '../FairCards/FairCards';
 import { IntakeCards } from '../IntakeCards/IntakeCards';
 import { SkillCards } from '../SkillCards/SkillCards';
 import { ChallengePanel } from '../ChallengePanel/ChallengePanel';
-import { SectionLead } from '../SectionLead/SectionLead';
 import { ActionCard } from '../ActionCard/ActionCard';
 import { PitchPanels } from '../PitchPanels/PitchPanels';
 import { PresenceCards } from '../PresenceCards/PresenceCards';
@@ -75,7 +72,6 @@ import { CloudCards } from '../CloudCards/CloudCards';
 import { PanelCallout } from '../PanelCallout/PanelCallout';
 import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
 import { CreatorCards } from '../CreatorCards/CreatorCards';
-import { MinorHeading } from '../MinorHeading/MinorHeading';
 import { ComparisonMatrix } from '../ComparisonMatrix/ComparisonMatrix';
 import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
 import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
@@ -163,8 +159,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <Figure image={block.image} caption={block.caption} />;
     case 'alert':
       return <Alert tone={block.tone} icon={block.icon} title={block.title} text={block.text} />;
-    case 'subheading':
-      return <Subheading id={block.id} icon={block.icon} title={block.title} description={block.description} />;
     case 'expandableCards':
       return <ExpandableCards id={block.id} headingLevel={block.headingLevel} items={block.items} />;
     case 'promptAutomation': {
@@ -197,18 +191,10 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
           <BlockList blocks={block.blocks} />
         </Group>
       );
-    case 'sectionHeading':
-      return (
-        <SectionHeading
-          id={block.id}
-          variant={block.variant}
-          icon={block.icon}
-          title={block.title}
-          style={spacingStyle(block.spacing)}
-        />
-      );
-    case 'subsectionHeader':
-      return <SubsectionHeader icon={block.icon} title={block.title} subtitle={block.subtitle} />;
+    case 'heading': {
+      const { type: _type, spacing, ...props } = block;
+      return <Heading {...props} style={spacingStyle(spacing)} />;
+    }
     case 'paragraph':
       return <Paragraph variant={block.variant} text={block.text} style={spacingStyle(block.spacing)} />;
     case 'highlightCards':
@@ -293,8 +279,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       const { type: _type, ...props } = block;
       return <ChallengePanel {...props} />;
     }
-    case 'sectionLead':
-      return <SectionLead icon={block.icon} title={block.title} subtitle={block.subtitle} />;
     case 'actionCard': {
       const { type: _type, blocks, ...props } = block;
       return (
@@ -327,10 +311,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
     case 'creatorCards':
       return <CreatorCards id={block.id} title={block.title} items={block.items} />;
-    case 'minorHeading': {
-      const { type: _type, ...props } = block;
-      return <MinorHeading {...props} />;
-    }
     case 'comparisonMatrix':
       return <ComparisonMatrix source={block.source} columns={block.columns} />;
     case 'component': {

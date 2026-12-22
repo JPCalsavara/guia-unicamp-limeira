@@ -248,7 +248,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "id": "calculo-canais",
           "icon": "youtube",
           "title": "Canais Recomendados do Professor Ferretto e Apoio Didático",
@@ -367,7 +367,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "clipboard-check",
               "title": "Procedimentos Oficiais de TCC no SIGA DAC"
             },
@@ -393,7 +393,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "file-text",
               "title": "Substituição da Monografia por Artigo Científico"
             },
@@ -430,7 +430,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "graduation-cap",
               "title": "Programa Integrado de Formação PIF: Adiantando o Mestrado na Graduação"
             },
@@ -456,7 +456,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "graduation-cap",
               "title": "Estrutura de Mestrado e Doutorado na FT e no IC"
             },
@@ -485,7 +485,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "flask-conical",
               "title": "Bolsas de Pós-Graduação CAPES, CNPq e FAPESP"
             },
@@ -515,7 +515,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "external-link",
               "title": "Links Oficiais e Manuais de TCC e PIF"
             },
@@ -601,7 +601,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "id": "pad-comparativo",
           "icon": "award",
           "title": "Comparativo: Modalidade com Bolsa versus Modalidade Voluntária",
@@ -635,7 +635,7 @@
           }
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "id": "pad-cronograma",
           "icon": "calendar",
           "title": "Etapas do Ciclo Semestral e Cronograma da PRG",
@@ -700,7 +700,7 @@
           },
           "blocks": [
             {
-              "type": "subsectionHeader",
+              "type": "heading",
               "icon": "users",
               "title": "PMU: Programa de Mentoria da Unicamp e Apoio ao Ingressante",
               "subtitle": "Iniciativa da DEAPE que conecta veteranos bolsistas aos calouros para acolhimento e orientação acadêmica"
@@ -866,7 +866,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "id": "horas-tabela",
           "icon": "award",
           "title": "Quadro Comparativo: Atividades Complementares, Extensão e Disciplinas da Grade",
@@ -954,7 +954,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "id": "horas-regulamentos",
           "icon": "file-text",
           "title": "Regulamentos Oficiais de Sistemas de Informação em PDF",
@@ -1113,7 +1113,7 @@
       "subtitle": "Linha do tempo oficial, compatibilidade com estágio, preparação de projetos e abordagem de orientadores",
       "blocks": [
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "icon": "calendar",
           "title": "Linha do Tempo Anual da Iniciação Científica"
         },
@@ -1149,7 +1149,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "icon": "clock",
           "title": "Matriz de Modalidades e Compatibilidade com Estágio"
         },
@@ -1196,7 +1196,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "icon": "award",
           "title": "Seleção por Nota: CR, Reprovações e Distribuição de Bolsas"
         },
@@ -1224,7 +1224,7 @@
           ]
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "icon": "file-text",
           "title": "Preparação, Escolha do Tema e Linhas de Pesquisa"
         },
@@ -1266,7 +1266,7 @@
           }
         },
         {
-          "type": "sectionHeading",
+          "type": "heading",
           "icon": "external-link",
           "title": "Fontes Oficiais e Regulamentações da Pesquisa",
           "spacing": {
@@ -1336,7 +1336,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "globe",
               "title": "Como Analisar os Editais da DERI: Cada Caso é Singular"
             },
@@ -1370,8 +1370,8 @@
               ]
             },
             {
-              "type": "sectionHeading",
-              "variant": "minor",
+              "type": "heading",
+              "level": 4,
               "title": "Guias Oficiais da DERI para Download e Preparação"
             },
             {
@@ -1400,7 +1400,7 @@
           "id": "intercambio-fluxo",
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "check-circle",
               "title": "Fluxo Passo a Passo para Realizar Intercâmbio na Unicamp"
             },
@@ -1456,7 +1456,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "award",
               "title": "Diferenciais Competitivos para Conquistar a Vaga e Bolsas"
             },
@@ -1565,7 +1565,7 @@
           },
           "blocks": [
             {
-              "type": "sectionHeading",
+              "type": "heading",
               "icon": "globe",
               "title": "Modalidades de Bolsas e Auxílios Financeiros de Intercâmbio"
             },

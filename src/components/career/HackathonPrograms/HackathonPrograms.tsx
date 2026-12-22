@@ -1,7 +1,7 @@
 import React from 'react';
 import { ExternalLink, Globe, Instagram, Users } from 'lucide-react';
 import { appleDeveloperAcademyData, hackathonGuideData } from '@/data/careerExpanded';
-import { MinorHeading } from '@/components/blocks/MinorHeading/MinorHeading';
+import { Heading } from '@/components/blocks/Heading/Heading';
 import skillStyles from '@/components/blocks/SkillCards/SkillCards.module.scss';
 import timelineStyles from '@/components/blocks/PeriodTimeline/PeriodTimeline.module.scss';
 import styles from './HackathonPrograms.module.scss';
@@ -14,12 +14,7 @@ export function HackathonPrograms() {
   return (
     <>
       <div id="guia-hackathons-squads" style={{ marginTop: '2rem' }}>
-        <MinorHeading
-          variant="compact"
-          title={hackathonGuideData.title}
-          subtitle={hackathonGuideData.description}
-          subtitleSpacing="1rem"
-        />
+        <Heading title={hackathonGuideData.title} subtitle={hackathonGuideData.description} />
 
         <div className={styles.squadGrid}>
           {hackathonGuideData.squadRoles.map((item, idx) => (
