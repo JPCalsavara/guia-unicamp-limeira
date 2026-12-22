@@ -14,6 +14,7 @@ import { MuralFilters } from './MuralFilters';
 import { MuralQuestionCard } from './MuralQuestionCard';
 import { NewQuestionForm } from './NewQuestionForm';
 import styles from './mural.module.scss';
+import text from '@/content/ui/mural.json';
 
 interface MuralBoardProps {
   seedData: MuralQuestion[];
@@ -64,9 +65,9 @@ export function MuralBoard({ seedData }: MuralBoardProps) {
         </div>
       ) : (
         <div className={styles.emptyState}>
-          <h3 className={styles.emptyStateTitle}>Nenhuma duvida encontrada no mural</h3>
+          <h3 className={styles.emptyStateTitle}>{text.empty.title}</h3>
           <p className={styles.emptyStateDesc}>
-            Ajuste os filtros ou publique uma nova duvida para a comunidade da FT abaixo.
+            {text.empty.description}
           </p>
         </div>
       )}

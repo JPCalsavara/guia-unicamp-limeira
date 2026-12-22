@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import content from '@/content/data/pesquisa.json';
 
 export interface PesquisaResposta {
   momentoCurso: 'calouro' | 'meio' | 'formando';
@@ -18,23 +19,11 @@ export interface PesquisaAggregates {
 export const DATA_DIR = path.resolve(process.cwd(), 'data');
 export const PESQUISA_FILE = path.join(DATA_DIR, 'pesquisa_respostas.json');
 
-export const MOMENTO_LABELS: Record<string, string> = {
-  calouro: 'Calouro: 1º e 2º semestres',
-  meio: 'Meio de curso: 3º ao 6º semestres',
-  formando: 'Formando: 7º e 8º semestres',
-};
+export const MOMENTO_LABELS: Record<string, string> = content.momentoLabels;
 
-export const DESAFIO_LABELS: Record<string, string> = {
-  materias_exatas: 'Cálculo e Programação 1',
-  transporte_moradia: 'Transporte e Moradia em Limeira',
-  conciliacao_estagio: 'Conciliação entre Estudos e Estágio',
-};
+export const DESAFIO_LABELS: Record<string, string> = content.desafioLabels;
 
-export const CARREIRA_LABELS: Record<string, string> = {
-  mercado_bigtech: 'Mercado Corporativo e Big Techs',
-  startups_negocios: 'Empreendedorismo e Startups',
-  posgrad_pesquisa: 'Pós-Graduação e Pesquisa Acadêmica',
-};
+export const CARREIRA_LABELS: Record<string, string> = content.carreiraLabels;
 
 // Dados representativos de partida para o termômetro inicial da FT
 export const INITIAL_BENCHMARK_VOTES: PesquisaResposta[] = [

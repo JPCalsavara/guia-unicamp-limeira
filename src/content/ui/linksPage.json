@@ -1,0 +1,29 @@
+{
+  "header": {
+    "badge": "Diretório de Links Oficiais",
+    "title": "Índice Central de Sistemas, Portais e Serviços da Unicamp",
+    "description": "Catálogo unificado por temas cobrindo alimentação, transporte, matrícula, aulas, intercâmbio, pesquisa e ferramentas de estudo."
+  },
+  "report": {
+    "before": "Encontrou algum link fora do ar ou bug no portal? Envie uma mensagem pelo Google Chat institucional para",
+    "after": "para que possamos corrigir rapidamente."
+  },
+  "duvidas": {
+    "title": "Precisa de orientacoes especificas ou tem duvidas?",
+    "description": "Consulte nossa Central de Duvidas com respostas sobre matricula, coeficientes e prazos.",
+    "action": "Acessar Duvidas",
+    "href": "/duvidas"
+  },
+  "sidebarTitle": "Temas de Links",
+  "filters": {
+    "ariaLabel": "Filtros de busca",
+    "placeholder": "Buscar por nome de sistema, serviço ou assunto...",
+    "inputAriaLabel": "Buscar por nome de sistema ou serviço",
+    "groupAriaLabel": "Filtrar recursos por categoria",
+    "all": "Todos os Recursos",
+    "status": "{total} recursos disponíveis"
+  },
+  "categoryAriaLabel": "Catálogo de links da categoria {categoria}",
+  "externalAriaLabel": "{titulo} em nova janela",
+  "empty": "Nenhum recurso encontrado para o termo pesquisado."
+}

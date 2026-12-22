@@ -1,4 +1,60 @@
 {
+  "categories": [
+    {
+      "id": "alimentacao",
+      "label": "Alimentação e Restaurante Universitário",
+      "filterLabel": "Alimentação e RU",
+      "subtitle": "Cardápio diário, compra de créditos via Pix pela Funcamp e aplicativo de carteirinha digital"
+    },
+    {
+      "id": "transporte",
+      "label": "Transporte e Mobilidade",
+      "filterLabel": "Transporte",
+      "subtitle": "Circular gratuito FT e FCA, fretado intercampi Linha 84, reservas e passe escolar SOU Limeira"
+    },
+    {
+      "id": "matricula",
+      "label": "Matrícula e Vida Acadêmica",
+      "filterLabel": "Matrícula e DAC",
+      "subtitle": "Portal da Diretoria Acadêmica, matrícula virtual no SIGA, caderno de matérias e suporte ao estudante"
+    },
+    {
+      "id": "aulas",
+      "label": "Aulas e Ambientes Virtuais",
+      "filterLabel": "Aulas e Ambientes",
+      "subtitle": "Moodle, Google Sala de Aula, alocação de salas em tempo real na FT, laboratórios e Wi-Fi Eduroam"
+    },
+    {
+      "id": "intercambio",
+      "label": "Intercâmbio e Mobilidade Internacional",
+      "filterLabel": "Intercâmbio DERI",
+      "subtitle": "Diretoria de Relações Internacionais DERI, guias oficiais de planejamento e editais no exterior"
+    },
+    {
+      "id": "iniciacao-cientifica",
+      "label": "Iniciação Científica e Pesquisa",
+      "filterLabel": "Iniciação Científica",
+      "subtitle": "Editais anuais PIBIC com bolsas do CNPq, Pró-Reitoria de Pesquisa e fluxo contínuo na FAPESP"
+    },
+    {
+      "id": "permanencia",
+      "label": "Permanência e Apoio Estudantil",
+      "filterLabel": "Permanência DEAPE",
+      "subtitle": "Bolsa Auxílio-Social BAS, editais de seleção socioeconômica, mentoria PMU da DEAPE e moradia"
+    },
+    {
+      "id": "organizacoes",
+      "label": "Organizações Estudantis",
+      "filterLabel": "Organizações",
+      "subtitle": "Centros acadêmicos, atlética universitária, empresas juniores e ligas de tecnologia em Limeira"
+    },
+    {
+      "id": "carreira-tecnologia",
+      "label": "Carreira, Tecnologia e Ferramentas",
+      "filterLabel": "Carreira e Tech",
+      "subtitle": "AWS Builder Center para alunos, GitHub Student Developer Pack, Overleaf, roadmaps e canais de estudo"
+    }
+  ],
   "linksData": [
     {
       "id": "ru-info",
