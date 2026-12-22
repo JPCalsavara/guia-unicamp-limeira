@@ -21,35 +21,28 @@ import { NoteCards } from '@/components/blocks/NoteCards/NoteCards';
 import { PlaceCards } from '@/components/blocks/PlaceCards/PlaceCards';
 import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { BlockSpacing, ContentBlock } from '@/content/schema';
-import { CaseStudy } from '@/components/blocks/CaseStudy/CaseStudy';
 import { CopyTemplate } from '@/components/blocks/CopyTemplate/CopyTemplate';
 import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
-import { Group } from '@/components/blocks/Group/Group';
 import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
 import { Heading } from '@/components/blocks/Heading/Heading';
 import { Steps } from '@/components/blocks/Steps/Steps';
 import { TableBlockView } from '@/components/blocks/Table/Table';
 import { Media } from '@/components/blocks/Media/Media';
 import { Links } from '@/components/blocks/Links/Links';
+import { Panel } from '@/components/blocks/Panel/Panel';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { ProgramCards } from '@/components/blocks/ProgramCards/ProgramCards';
 import { ResourceCards } from '@/components/blocks/ResourceCards/ResourceCards';
 import { ScholarshipCards } from '@/components/blocks/ScholarshipCards/ScholarshipCards';
-import { StepGuide } from '@/components/blocks/StepGuide/StepGuide';
-import { StrategyPanel } from '@/components/blocks/StrategyPanel/StrategyPanel';
 import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
 import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
 import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
 import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
-import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 
 
-import { Showcase } from '../Showcase/Showcase';
 import { FairCards } from '../FairCards/FairCards';
 import { IntakeCards } from '../IntakeCards/IntakeCards';
 import { SkillCards } from '../SkillCards/SkillCards';
-import { ChallengePanel } from '../ChallengePanel/ChallengePanel';
-import { ActionCard } from '../ActionCard/ActionCard';
 import { PitchPanels } from '../PitchPanels/PitchPanels';
 import { PresenceCards } from '../PresenceCards/PresenceCards';
 import { VideoCards } from '../VideoCards/VideoCards';
@@ -138,30 +131,14 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     }
     case 'shareWhatsApp':
       return <ShareWhatsAppButton title={block.title} sectionId={block.sectionId} customMessage={block.message} />;
-    case 'card':
+    case 'panel': {
+      const { type: _type, blocks, spacing, ...props } = block;
       return (
-        <SectionCard
-          id={block.id}
-          icon={block.icon}
-          title={block.title}
-          subtitle={block.subtitle}
-          style={spacingStyle(block.spacing)}
-        >
-          <BlockList blocks={block.blocks} />
-        </SectionCard>
+        <Panel {...props} style={spacingStyle(spacing)}>
+          <BlockList blocks={blocks} />
+        </Panel>
       );
-    case 'group':
-      return (
-        <Group
-          id={block.id}
-          variant={block.variant}
-          title={block.title}
-          description={block.description}
-          style={spacingStyle(block.spacing)}
-        >
-          <BlockList blocks={block.blocks} />
-        </Group>
-      );
+    }
     case 'heading': {
       const { type: _type, spacing, ...props } = block;
       return <Heading {...props} style={spacingStyle(spacing)} />;
@@ -177,10 +154,6 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
           style={spacingStyle(block.spacing)}
         />
       );
-    case 'stepGuide': {
-      const { type: _type, ...props } = block;
-      return <StepGuide {...props} />;
-    }
     case 'resourceCards':
       return <ResourceCards items={block.items} />;
     case 'steps': {
@@ -199,46 +172,18 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     }
     case 'documentCards':
       return <DocumentCards items={block.items} />;
-    case 'strategyPanel': {
-      const { type: _type, ...props } = block;
-      return <StrategyPanel {...props} />;
-    }
-    case 'caseStudy':
-      return (
-        <CaseStudy id={block.id} icon={block.icon} title={block.title} tags={block.tags}>
-          <BlockList blocks={block.blocks} />
-        </CaseStudy>
-      );
     case 'links':
       return <Links items={block.items} />;
     case 'programCards':
       return <ProgramCards labels={block.labels} />;
     case 'scholarshipCards':
       return <ScholarshipCards labels={block.labels} />;
-    case 'showcase':
-      return (
-        <Showcase id={block.id} title={block.title} description={block.description} style={spacingStyle(block.spacing)}>
-          <BlockList blocks={block.blocks} />
-        </Showcase>
-      );
     case 'fairCards':
       return <FairCards items={block.items} />;
     case 'intakeCards':
       return <IntakeCards items={block.items} />;
     case 'skillCards':
       return <SkillCards columns={block.columns} items={block.items} style={spacingStyle(block.spacing)} />;
-    case 'challengePanel': {
-      const { type: _type, ...props } = block;
-      return <ChallengePanel {...props} />;
-    }
-    case 'actionCard': {
-      const { type: _type, blocks, ...props } = block;
-      return (
-        <ActionCard {...props}>
-          <BlockList blocks={blocks} />
-        </ActionCard>
-      );
-    }
     case 'pitchPanels':
       return <PitchPanels items={block.items} />;
     case 'presenceCards':
