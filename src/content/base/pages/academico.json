@@ -111,26 +111,30 @@
               ]
             },
             {
-              "type": "linkBanner",
+              "type": "callout",
               "title": "Consulta de turmas no Caderno de Horários da DAC",
-              "description": "No momento de fazer sua matrícula, acesse este portal para pesquisar as disciplinas e conferir qual é a sua turma",
-              "action": {
-                "label": "Caderno de Horários",
-                "href": "https://www.dac.unicamp.br/portal/caderno-de-horarios/",
-                "external": true,
-                "ariaLabel": "Acessar Caderno de Horários da DAC em nova janela"
-              }
+              "text": "No momento de fazer sua matrícula, acesse este portal para pesquisar as disciplinas e conferir qual é a sua turma",
+              "actions": [
+                {
+                  "label": "Caderno de Horários",
+                  "href": "https://www.dac.unicamp.br/portal/caderno-de-horarios/",
+                  "external": true,
+                  "ariaLabel": "Acessar Caderno de Horários da DAC em nova janela"
+                }
+              ]
             },
             {
-              "type": "linkBanner",
+              "type": "callout",
               "title": "Acompanhe seu histórico oficial na Grade DAC Online",
-              "description": "Consulte quais créditos já foram validados e o que falta integralizar",
-              "action": {
-                "label": "Acessar Grade DAC",
-                "href": "https://grade.daconline.unicamp.br/login/",
-                "external": true,
-                "ariaLabel": "Acessar Grade DAC Online em nova janela"
-              },
+              "text": "Consulte quais créditos já foram validados e o que falta integralizar",
+              "actions": [
+                {
+                  "label": "Acessar Grade DAC",
+                  "href": "https://grade.daconline.unicamp.br/login/",
+                  "external": true,
+                  "ariaLabel": "Acessar Grade DAC Online em nova janela"
+                }
+              ],
               "spacing": {
                 "top": "1rem"
               }
@@ -208,8 +212,9 @@
       "subtitle": "Método prático para superar as maiores taxas de reprovação e evitar o travamento da grade curricular",
       "blocks": [
         {
-          "type": "alertCard",
+          "type": "callout",
           "id": "alerta-prog1-tranca-tudo",
+          "tone": "danger",
           "icon": "alert-triangle",
           "title": "Atenção Crítica: Reprovar em Programação 1 Tranca Toda a Grade de TI",
           "subtitle": "O papel de gargalo que Cálculo 1 exerce nas engenharias é exatamente o papel de Programação 1 nos cursos de tecnologia",
@@ -321,15 +326,17 @@
               "badgePrefix": "Etapa"
             },
             {
-              "type": "linkBanner",
+              "type": "callout",
               "title": "Portal de Colação e Diplomas da DAC Unicamp",
-              "description": "Consulte calendários oficiais de colação de grau, validação de diplomas digitais e orientações da Secretaria Geral",
-              "action": {
-                "label": "Portal de Colação da DAC",
-                "href": "https://www.dac.unicamp.br",
-                "external": true,
-                "ariaLabel": "Acessar portal oficial de colação de grau da DAC em nova janela"
-              },
+              "text": "Consulte calendários oficiais de colação de grau, validação de diplomas digitais e orientações da Secretaria Geral",
+              "actions": [
+                {
+                  "label": "Portal de Colação da DAC",
+                  "href": "https://www.dac.unicamp.br",
+                  "external": true,
+                  "ariaLabel": "Acessar portal oficial de colação de grau da DAC em nova janela"
+                }
+              ],
               "spacing": {
                 "top": "1.25rem"
               }
@@ -661,15 +668,17 @@
           ]
         },
         {
-          "type": "linkBanner",
+          "type": "callout",
           "title": "Cronograma Oficial do Programa PAD na PRG",
-          "description": "Consulte as datas vigentes de submissão de projetos, inscrição de alunos monitores e homologação da DAC",
-          "action": {
-            "label": "Ver Cronograma na PRG",
-            "href": "https://www.prg.unicamp.br/cronograma-pad-2026/",
-            "external": true,
-            "ariaLabel": "Consultar cronograma oficial do PAD na PRG em nova janela"
-          },
+          "text": "Consulte as datas vigentes de submissão de projetos, inscrição de alunos monitores e homologação da DAC",
+          "actions": [
+            {
+              "label": "Ver Cronograma na PRG",
+              "href": "https://www.prg.unicamp.br/cronograma-pad-2026/",
+              "external": true,
+              "ariaLabel": "Consultar cronograma oficial do PAD na PRG em nova janela"
+            }
+          ],
           "spacing": {
             "top": "1.25rem"
           }
@@ -731,15 +740,17 @@
               ]
             },
             {
-              "type": "linkBanner",
+              "type": "callout",
               "title": "Portal Oficial do PMU na DEAPE Wiki",
-              "description": "Consulte as resoluções vigentes, manuais de orientação e editais abertos para seleção de mentores",
-              "action": {
-                "label": "Acessar DEAPE Wiki PMU",
-                "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/pmu-programa-de-mentoria-da-unicamp/",
-                "external": true,
-                "ariaLabel": "Acessar página oficial do PMU na DEAPE Wiki em nova janela"
-              },
+              "text": "Consulte as resoluções vigentes, manuais de orientação e editais abertos para seleção de mentores",
+              "actions": [
+                {
+                  "label": "Acessar DEAPE Wiki PMU",
+                  "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/pmu-programa-de-mentoria-da-unicamp/",
+                  "external": true,
+                  "ariaLabel": "Acessar página oficial do PMU na DEAPE Wiki em nova janela"
+                }
+              ],
               "spacing": {
                 "top": "1.25rem"
               }
@@ -788,29 +799,33 @@
           ]
         },
         {
-          "type": "linkBanner",
+          "type": "callout",
           "title": "Editais de Bolsas e Processos Seletivos DEAPE",
-          "description": "Acesse o calendário oficial de inscrições, editais para calouros e veteranos e comunicados do serviço social",
-          "action": {
-            "label": "Ver Editais de Bolsas",
-            "href": "https://deape.unicamp.br/processos-seletivos/editais-de-bolsas/",
-            "external": true,
-            "ariaLabel": "Consultar editais de bolsas no portal da DEAPE em nova janela"
-          },
+          "text": "Acesse o calendário oficial de inscrições, editais para calouros e veteranos e comunicados do serviço social",
+          "actions": [
+            {
+              "label": "Ver Editais de Bolsas",
+              "href": "https://deape.unicamp.br/processos-seletivos/editais-de-bolsas/",
+              "external": true,
+              "ariaLabel": "Consultar editais de bolsas no portal da DEAPE em nova janela"
+            }
+          ],
           "spacing": {
             "top": "1.5rem"
           }
         },
         {
-          "type": "linkBanner",
+          "type": "callout",
           "title": "Bolsa Auxílio-Social BAS na DEAPE Wiki",
-          "description": "Consulte as regras completas, documentação exigida e benefícios associados na página informativa oficial",
-          "action": {
-            "label": "Manual da BAS na DEAPE",
-            "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/bas-bolsa-auxilio-social/",
-            "external": true,
-            "ariaLabel": "Acessar página da BAS na DEAPE Wiki em nova janela"
-          },
+          "text": "Consulte as regras completas, documentação exigida e benefícios associados na página informativa oficial",
+          "actions": [
+            {
+              "label": "Manual da BAS na DEAPE",
+              "href": "https://deape.unicamp.br/deape-wiki/bolsas-e-programas/bas-bolsa-auxilio-social/",
+              "external": true,
+              "ariaLabel": "Acessar página da BAS na DEAPE Wiki em nova janela"
+            }
+          ],
           "spacing": {
             "top": "1rem"
           }
@@ -1038,15 +1053,17 @@
               "badgePrefix": "Etapa"
             },
             {
-              "type": "linkBanner",
+              "type": "callout",
               "title": "Portal Oficial de Estágios da FT Unicamp",
-              "description": "Acesse o manual completo de procedimentos, orientações para envio de relatórios e canais de contato da Comissão Setorial de Estágios",
-              "action": {
-                "label": "Manual de Estágio da FT",
-                "href": "https://www3.ft.unicamp.br/graduacao/estagio/procedimentos/alunos",
-                "external": true,
-                "ariaLabel": "Acessar portal de procedimentos de estágio da FT Unicamp em nova janela"
-              },
+              "text": "Acesse o manual completo de procedimentos, orientações para envio de relatórios e canais de contato da Comissão Setorial de Estágios",
+              "actions": [
+                {
+                  "label": "Manual de Estágio da FT",
+                  "href": "https://www3.ft.unicamp.br/graduacao/estagio/procedimentos/alunos",
+                  "external": true,
+                  "ariaLabel": "Acessar portal de procedimentos de estágio da FT Unicamp em nova janela"
+                }
+              ],
               "spacing": {
                 "top": "1.25rem"
               }
@@ -1600,29 +1617,33 @@
           ]
         },
         {
-          "type": "linkBanner",
+          "type": "callout",
           "title": "Consulta de Editais Abertos de Intercâmbio na DERI",
-          "description": "Acesse a lista atualizada de editais de mobilidade internacional com inscrições em andamento",
-          "action": {
-            "label": "Ver Editais Abertos",
-            "href": "https://www.internationaloffice.unicamp.br/intercambio/editais/",
-            "external": true,
-            "ariaLabel": "Consultar editais abertos na DERI em nova janela"
-          },
+          "text": "Acesse a lista atualizada de editais de mobilidade internacional com inscrições em andamento",
+          "actions": [
+            {
+              "label": "Ver Editais Abertos",
+              "href": "https://www.internationaloffice.unicamp.br/intercambio/editais/",
+              "external": true,
+              "ariaLabel": "Consultar editais abertos na DERI em nova janela"
+            }
+          ],
           "spacing": {
             "top": "2rem"
           }
         },
         {
-          "type": "linkBanner",
+          "type": "callout",
           "title": "Portal Oficial da Diretoria Executiva de Relações Internacionais DERI",
-          "description": "Consulte os convênios vigentes, orientações de visto e boletins informativos da Diretoria",
-          "action": {
-            "label": "Acessar Portal DERI",
-            "href": "https://www.internationaloffice.unicamp.br/",
-            "external": true,
-            "ariaLabel": "Acessar portal da DERI em nova janela"
-          },
+          "text": "Consulte os convênios vigentes, orientações de visto e boletins informativos da Diretoria",
+          "actions": [
+            {
+              "label": "Acessar Portal DERI",
+              "href": "https://www.internationaloffice.unicamp.br/",
+              "external": true,
+              "ariaLabel": "Acessar portal da DERI em nova janela"
+            }
+          ],
           "spacing": {
             "top": "1rem"
           }

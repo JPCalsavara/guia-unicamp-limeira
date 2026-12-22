@@ -1,0 +1,57 @@
+@use '../../../styles/variables' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color $transition-fast, color $transition-fast, transform $transition-fast;
+}
+
+.primary,
+.secondary {
+  padding: 0.625rem 1.125rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.primary {
+  background-color: var(--color-brand);
+  color: var(--color-on-brand);
+
+  &:hover {
+    background-color: var(--color-brand-hover);
+    color: var(--color-on-brand);
+  }
+}
+
+.secondary {
+  background-color: var(--color-surface);
+  color: var(--color-brand);
+  border-color: var(--color-brand-border);
+
+  &:hover {
+    background-color: var(--color-brand-soft);
+  }
+}
+
+.link {
+  color: var(--color-brand);
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}

@@ -4,10 +4,8 @@ import { OrganizationDirectory } from '@/components/OrganizationDirectory/Organi
 import { PartnerShowcase } from '@/components/PartnerShowcase/PartnerShowcase';
 import { PromptBox } from '@/components/PromptBox/PromptBox';
 import { ShareWhatsAppButton } from '@/components/ShareWhatsAppButton/ShareWhatsAppButton';
-import { Alert } from '@/components/blocks/Alert/Alert';
 import { ExpandableCards } from '@/components/blocks/ExpandableCards/ExpandableCards';
 import { Figure } from '@/components/blocks/Figure/Figure';
-import { LinkPanel } from '@/components/blocks/LinkPanel/LinkPanel';
 import { PromptAutomation } from '@/components/blocks/PromptAutomation/PromptAutomation';
 import { RuleCards } from '@/components/blocks/RuleCards/RuleCards';
 import { ActionCards } from '@/components/blocks/ActionCards/ActionCards';
@@ -27,7 +25,6 @@ import { NumberedList } from '@/components/blocks/NumberedList/NumberedList';
 import { PlaceCards } from '@/components/blocks/PlaceCards/PlaceCards';
 import { TextCardGrid } from '@/components/blocks/TextCardGrid/TextCardGrid';
 import type { BlockSpacing, ContentBlock } from '@/content/schema';
-import { AlertCard } from '@/components/blocks/AlertCard/AlertCard';
 import { CaseStudy } from '@/components/blocks/CaseStudy/CaseStudy';
 import { CopyTemplate } from '@/components/blocks/CopyTemplate/CopyTemplate';
 import { DataTable } from '@/components/blocks/DataTable/DataTable';
@@ -35,7 +32,6 @@ import { DocLinks } from '@/components/blocks/DocLinks/DocLinks';
 import { DocumentCards } from '@/components/blocks/DocumentCards/DocumentCards';
 import { Group } from '@/components/blocks/Group/Group';
 import { HighlightCards } from '@/components/blocks/HighlightCards/HighlightCards';
-import { LinkBanner } from '@/components/blocks/LinkBanner/LinkBanner';
 import { MatrixTable } from '@/components/blocks/MatrixTable/MatrixTable';
 import { NumberedSteps } from '@/components/blocks/NumberedSteps/NumberedSteps';
 import { Heading } from '@/components/blocks/Heading/Heading';
@@ -67,9 +63,7 @@ import { PitchPanels } from '../PitchPanels/PitchPanels';
 import { PresenceCards } from '../PresenceCards/PresenceCards';
 import { VideoCards } from '../VideoCards/VideoCards';
 import { CompanySectors } from '../CompanySectors/CompanySectors';
-import { TipsCallout } from '../TipsCallout/TipsCallout';
 import { CloudCards } from '../CloudCards/CloudCards';
-import { PanelCallout } from '../PanelCallout/PanelCallout';
 import { RoadmapCards } from '../RoadmapCards/RoadmapCards';
 import { CreatorCards } from '../CreatorCards/CreatorCards';
 import { ComparisonMatrix } from '../ComparisonMatrix/ComparisonMatrix';
@@ -141,8 +135,14 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <LinkCards items={block.items} />;
     case 'housingCards':
       return <HousingCards items={block.items} />;
-    case 'callout':
-      return <Callout tone={block.tone} title={block.title} items={block.items} />;
+    case 'callout': {
+      const { type: _type, blocks, spacing, ...props } = block;
+      return (
+        <Callout {...props} style={spacingStyle(spacing)}>
+          {blocks ? <BlockList blocks={blocks} /> : null}
+        </Callout>
+      );
+    }
     case 'placeCards':
       return <PlaceCards items={block.items} />;
     case 'listCards':
@@ -153,12 +153,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <DirectoryCards items={block.items} />;
     case 'ruleCards':
       return <RuleCards id={block.id} items={block.items} />;
-    case 'linkPanel':
-      return <LinkPanel icon={block.icon} title={block.title} description={block.description} actions={block.actions} />;
     case 'figure':
       return <Figure image={block.image} caption={block.caption} />;
-    case 'alert':
-      return <Alert tone={block.tone} icon={block.icon} title={block.title} text={block.text} />;
     case 'expandableCards':
       return <ExpandableCards id={block.id} headingLevel={block.headingLevel} items={block.items} />;
     case 'promptAutomation': {
@@ -206,22 +202,9 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
           style={spacingStyle(block.spacing)}
         />
       );
-    case 'linkBanner':
-      return (
-        <LinkBanner
-          title={block.title}
-          description={block.description}
-          action={block.action}
-          style={spacingStyle(block.spacing)}
-        />
-      );
     case 'stepGuide': {
       const { type: _type, ...props } = block;
       return <StepGuide {...props} />;
-    }
-    case 'alertCard': {
-      const { type: _type, ...props } = block;
-      return <AlertCard {...props} />;
     }
     case 'resourceCards':
       return <ResourceCards items={block.items} />;
@@ -295,18 +278,8 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       return <VideoCards id={block.id} items={block.items} />;
     case 'companySectors':
       return <CompanySectors items={block.items} />;
-    case 'tipsCallout':
-      return <TipsCallout title={block.title} items={block.items} />;
     case 'cloudCards':
       return <CloudCards items={block.items} />;
-    case 'panelCallout': {
-      const { type: _type, blocks, spacing, ...props } = block;
-      return (
-        <PanelCallout {...props} style={spacingStyle(spacing)}>
-          <BlockList blocks={blocks} />
-        </PanelCallout>
-      );
-    }
     case 'roadmapCards':
       return <RoadmapCards iconSize={block.iconSize} items={block.items} style={spacingStyle(block.spacing)} />;
     case 'creatorCards':

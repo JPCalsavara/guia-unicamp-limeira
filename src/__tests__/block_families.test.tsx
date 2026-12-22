@@ -15,6 +15,12 @@ const LEGACY_TYPES = [
   'subheading',
   'sectionLead',
   'minorHeading',
+  'alert',
+  'alertCard',
+  'tipsCallout',
+  'panelCallout',
+  'linkBanner',
+  'linkPanel',
 ];
 
 const basePage = {
@@ -58,5 +64,36 @@ describe('Familias de blocos', () => {
     expect(screen.getByText('Resumo da secao')).toBeTruthy();
     expect(screen.getByRole('heading', { level: 3, name: 'Padrao' }).closest('#ancora')).toBeTruthy();
     expect(screen.getByRole('heading', { level: 4, name: 'Menor' })).toBeTruthy();
+  });
+
+  it('callout reune texto, itens, blocos internos e acoes com a primeira como principal', () => {
+    renderBlocks([
+      {
+        type: 'callout',
+        tone: 'warning',
+        icon: 'cpu',
+        title: 'Aviso',
+        subtitle: 'Leia antes',
+        text: 'Corpo do aviso',
+        items: [{ label: 'Prazo:', text: 'ate sexta' }],
+        actions: [
+          { label: 'Abrir sistema', href: 'https://www.dac.unicamp.br', external: true },
+          { label: 'Ver guia', href: '/academico' },
+        ],
+        blocks: [{ type: 'paragraph', text: 'Bloco interno' }],
+      },
+    ]);
+    expect(screen.getByRole('heading', { level: 4, name: 'Aviso' })).toBeTruthy();
+    expect(screen.getByText('Leia antes')).toBeTruthy();
+    expect(screen.getByText('Corpo do aviso')).toBeTruthy();
+    expect(screen.getByText('Prazo:')).toBeTruthy();
+    expect(screen.getByText('Bloco interno')).toBeTruthy();
+    const external = screen.getByRole('link', { name: /Abrir sistema/ });
+    expect(external.getAttribute('target')).toBe('_blank');
+    expect(external.getAttribute('rel')).toContain('noopener');
+    const internal = screen.getByRole('link', { name: /Ver guia/ });
+    expect(internal.getAttribute('href')).toBe('/academico');
+    expect(internal.getAttribute('target')).toBeNull();
+    expect(external.className).not.toBe(internal.className);
   });
 });
