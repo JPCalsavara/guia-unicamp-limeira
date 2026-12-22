@@ -84,14 +84,18 @@
           ]
         },
         {
-          "type": "figure",
-          "image": {
-            "src": "/images/mapa-campus-ft.png",
-            "alt": "Mapa da Faculdade de Tecnologia da Unicamp com indicacao dos predios e salas",
-            "width": 1024,
-            "height": 770
-          },
-          "caption": "Mapa ilustrado do Campus 1 da FT Unicamp com localização dos blocos de aulas, laboratórios TIC, biblioteca e restaurante"
+          "type": "media",
+          "items": [
+            {
+              "image": {
+                "src": "/images/mapa-campus-ft.png",
+                "alt": "Mapa da Faculdade de Tecnologia da Unicamp com indicacao dos predios e salas",
+                "width": 1024,
+                "height": 770
+              },
+              "caption": "Mapa ilustrado do Campus 1 da FT Unicamp com localização dos blocos de aulas, laboratórios TIC, biblioteca e restaurante"
+            }
+          ]
         },
         {
           "type": "callout",

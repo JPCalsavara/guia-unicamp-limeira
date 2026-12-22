@@ -54,16 +54,6 @@ export interface LabeledText {
   text: string;
 }
 
-export interface GalleryBlock {
-  type: 'gallery';
-  items: {
-    image: { src: string; alt: string; width: number; height: number };
-    tag: string;
-    title: string;
-    description: string;
-  }[];
-}
-
 export type FeatureTone = 'brand' | 'accent' | 'purple' | 'amber';
 
 export interface FeatureCardsBlock {
@@ -178,12 +168,6 @@ export interface RuleCardsBlock {
     title: string;
     text: string;
   }[];
-}
-
-export interface FigureBlock {
-  type: 'figure';
-  image: { src: string; alt: string; width: number; height: number };
-  caption: string;
 }
 
 export interface ExpandableCardsBlock {
@@ -330,6 +314,26 @@ export interface StepsBlock {
   headingLevel?: 'h3' | 'h4';
   items?: { id?: string; badge?: string; title: string; text: string; detail?: string }[];
   source?: { dataset: StepDataset; badgePrefix: string };
+}
+
+export interface ImageContent {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
+// Imagens com legenda. Um item ocupa a largura toda; varios formam uma grade.
+// caption e a legenda curta; tag, title e description descrevem um local.
+export interface MediaBlock {
+  type: 'media';
+  items: {
+    image: ImageContent;
+    caption?: string;
+    tag?: string;
+    title?: string;
+    description?: string;
+  }[];
 }
 
 export interface ReferenceLinksBlock {
@@ -583,7 +587,6 @@ export type ContentBlock =
   | TextCardGridBlock
   | MethodCardsBlock
   | ChannelCardsBlock
-  | GalleryBlock
   | FeatureCardsBlock
   | ActionCardsBlock
   | InfoCardsBlock
@@ -595,7 +598,6 @@ export type ContentBlock =
   | NoteCardsBlock
   | DirectoryCardsBlock
   | RuleCardsBlock
-  | FigureBlock
   | ExpandableCardsBlock
   | PromptAutomationBlock
   | ShareWhatsAppBlock
@@ -608,6 +610,7 @@ export type ContentBlock =
   | ResourceCardsBlock
   | StepsBlock
   | TableBlock
+  | MediaBlock
   | ReferenceLinksBlock
   | CopyTemplateBlock
   | DocumentCardsBlock
