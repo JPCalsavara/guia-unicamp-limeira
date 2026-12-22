@@ -9,7 +9,6 @@
   --page-header-spacing: var(--space-2xl);
   --page-header-badge-border: color-mix(in srgb, var(--palette-unicamp-blue-alt) 20%, transparent);
 
-  --section-spacing: 0px;
   --section-scroll-margin: 5.5rem;
   --section-card-radius: var(--radius-xl);
   --section-card-padding-md: var(--space-2xl);
@@ -24,29 +23,4 @@
   --section-title-spacing: 0.35rem;
   --section-subtitle-size: var(--font-size-base);
   --section-subtitle-line-height: 1.5;
-
-  --list-cards-gap: var(--space-md);
-  --list-cards-margin-top: var(--space-md);
-  --list-cards-columns-md: 3;
-  --list-card-bg: var(--color-surface);
-  --list-card-padding: var(--space-md);
-  --list-card-title-size: var(--font-size-lg);
-  --list-card-desc-size: var(--font-size-sm);
-  --list-card-desc-line-height: 1.5;
-  --list-card-desc-spacing: var(--space-sm);
-  --list-card-points-line-height: 1.45;
-
-  --directory-gap: var(--space-md);
-  --directory-card-bg: var(--color-surface);
-  --directory-card-padding: var(--space-md);
-  --directory-card-gap: var(--space-sm);
-  --directory-name-size: var(--font-size-base);
-  --directory-desc-line-height: 1.45;
-  --directory-action-bg: transparent;
-  --directory-action-color: var(--color-brand);
-  --directory-action-border: color-mix(in srgb, var(--palette-unicamp-blue) 25%, transparent);
-  --directory-action-justify: space-between;
-  --directory-action-gap: 0.5rem;
-  --directory-action-hover-bg: var(--color-brand);
-  --directory-action-hover-color: var(--palette-white);
 }

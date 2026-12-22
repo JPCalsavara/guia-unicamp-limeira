@@ -18,8 +18,7 @@ export function CopyTemplate({
   template,
   trackAction,
   share,
-  style,
-}: Omit<CopyTemplateBlock, 'type' | 'spacing'> & { style?: React.CSSProperties }) {
+}: Omit<CopyTemplateBlock, 'type'>) {
   const { copied, copy } = useClipboardCopy();
   const recordInteraction = useTopicAction();
 
@@ -29,7 +28,7 @@ export function CopyTemplate({
   };
 
   return (
-    <div id={id} className={styles.emailBox} style={style}>
+    <div id={id} className={styles.emailBox}>
       <div className={styles.emailHeader}>
         <div className={styles.emailHeaderTitle}>
           <Mail size={18} />

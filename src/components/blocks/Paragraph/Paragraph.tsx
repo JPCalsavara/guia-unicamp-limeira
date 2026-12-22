@@ -8,10 +8,9 @@ import styles from './Paragraph.module.scss';
 export function Paragraph({
   variant,
   text,
-  style,
-}: Omit<ParagraphBlock, 'type' | 'spacing'> & { style?: React.CSSProperties }) {
+}: Omit<ParagraphBlock, 'type'>) {
   return (
-    <p className={variant === 'lead' ? styles.lead : styles.text} style={style}>
+    <p className={variant === 'lead' ? styles.lead : styles.text}>
       {renderEmphasis(text)}
     </p>
   );

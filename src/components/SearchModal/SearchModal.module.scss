@@ -81,6 +81,12 @@
   font-family: inherit;
   width: 100%;
 
+  // Sobrescreve o foco visivel global (:focus-visible) neste campo
+  &:focus,
+  &:focus-visible {
+    outline: none;
+  }
+
   &::placeholder {
     color: var(--color-text-muted);
     font-weight: var(--font-weight-regular);

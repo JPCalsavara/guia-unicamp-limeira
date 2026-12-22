@@ -1,4 +1,6 @@
 import React from 'react';
+import fs from 'fs';
+import path from 'path';
 import { describe, it, expect } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { validateGuidePage } from '../content';
@@ -280,5 +282,30 @@ describe('Familias de blocos', () => {
     expect(container.querySelectorAll('article').length).toBeGreaterThan(2);
     expect(container.textContent).toContain('Linhas:');
     expect(container.textContent).toMatch(/Bolsa \S+/);
+  });
+
+  it('lista de blocos fica numa unica coluna com espacamento padrao', () => {
+    const blocks: ContentBlock[] = [
+      { type: 'paragraph', text: 'Primeiro' },
+      { type: 'heading', title: 'Titulo' },
+      { type: 'paragraph', text: 'Segundo' },
+    ];
+    const { container } = render(<BlockList blocks={blocks} />);
+    const flow = container.firstElementChild as HTMLElement;
+    expect(container.children).toHaveLength(1);
+    expect(flow.className).toMatch(/flow/);
+    expect(flow.children).toHaveLength(3);
+  });
+
+  it('conteudo nao define espacamento proprio: o ritmo vertical vem do layout', () => {
+    const contentDir = path.resolve(process.cwd(), 'src/content');
+    const list = (dir: string): string[] =>
+      fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) return list(full);
+        return entry.name.endsWith('.json') ? [full] : [];
+      });
+    const withSpacing = list(contentDir).filter((file) => /"spacing"\s*:/.test(fs.readFileSync(file, 'utf8')));
+    expect(withSpacing).toEqual([]);
   });
 });

@@ -5,7 +5,6 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: $spacing-lg;
-  margin-top: $spacing-lg;
 
   @include respond-to('md') {
     grid-template-columns: repeat(2, 1fr);

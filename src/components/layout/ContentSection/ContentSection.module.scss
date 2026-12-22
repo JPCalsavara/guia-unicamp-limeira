@@ -2,15 +2,16 @@
 @use '../../../styles/mixins' as *;
 
 // Tokens de componente com valores padrao:
-// --section-spacing, --section-scroll-margin, --section-card-radius,
+// --section-scroll-margin, --section-card-radius,
 // --section-card-padding, --section-card-padding-md, --section-card-shadow,
 // --section-header-align, --section-header-padding, --section-header-border,
 // --section-icon-color, --section-icon-offset, --section-title-size,
 // --section-title-size-md, --section-title-weight, --section-title-line-height,
 // --section-title-spacing, --section-subtitle-size, --section-subtitle-line-height
 
+// O espaco entre secoes e o mesmo em todas as paginas.
 .sectionBlock {
-  margin-bottom: var(--section-spacing, #{$spacing-3xl});
+  margin-bottom: $spacing-3xl;
   scroll-margin-top: var(--section-scroll-margin, 0px);
 }
 

@@ -9,8 +9,7 @@ import type { CalloutBlock } from '@/content/schema';
 import { useTopicTracker } from '@/hooks/useTopicTracker';
 import styles from './Callout.module.scss';
 
-type CalloutProps = Omit<CalloutBlock, 'type' | 'blocks' | 'spacing'> & {
-  style?: React.CSSProperties;
+type CalloutProps = Omit<CalloutBlock, 'type' | 'blocks'> & {
   children?: React.ReactNode;
 };
 
@@ -24,13 +23,12 @@ function CalloutBody({
   items,
   actions,
   share,
-  style,
   children,
   boxRef,
 }: Omit<CalloutProps, 'track'> & { boxRef?: React.Ref<HTMLDivElement> }) {
   const Icon = icon ? resolveIcon(icon) : null;
   return (
-    <div id={id} ref={boxRef} className={`${styles.callout} ${styles[tone]}`} style={style}>
+    <div id={id} ref={boxRef} className={`${styles.callout} ${styles[tone]}`}>
       <div className={styles.header}>
         {Icon ? <Icon size={20} className={styles.icon} aria-hidden="true" /> : null}
         <div className={styles.heading}>

@@ -2,7 +2,12 @@
   display: flex;
   align-items: flex-start;
   gap: var(--space-sm);
-  margin-bottom: var(--space-md);
+}
+
+// O espaco entre blocos vem do Flow; o titulo ganha um respiro extra acima
+// para separar o assunto anterior.
+.heading:not(:first-child) {
+  margin-top: var(--space-md);
 }
 
 .text {
@@ -38,17 +43,11 @@
   font-size: var(--font-size-2xl);
 }
 
-.level4 {
-  margin-top: var(--space-lg);
-  margin-bottom: var(--space-sm);
-}
-
 .level4 .title {
   font-size: var(--font-size-lg);
 }
 
 .divider {
-  margin-top: var(--space-lg);
   padding-bottom: var(--space-sm);
   border-bottom: 1px solid var(--color-border);
 }

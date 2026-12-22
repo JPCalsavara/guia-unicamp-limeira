@@ -41,7 +41,6 @@ export interface CalloutBlock {
   actions?: LinkAction[];
   share?: ShareContent;
   track?: { topicId: string; topicTitle: string };
-  spacing?: BlockSpacing;
   blocks?: ContentBlock[];
 }
 
@@ -66,14 +65,6 @@ export interface ShareWhatsAppBlock {
   title: string;
   sectionId: string;
   message: string;
-}
-
-// Espacamento externo opcional de um bloco, em rem, para preservar o ritmo
-// vertical das paginas migradas.
-export type RemValue = `${number}rem`;
-export interface BlockSpacing {
-  top?: RemValue;
-  bottom?: RemValue;
 }
 
 // Bloco com secao rastreada: a acao e registrada na telemetria do topico.
@@ -116,7 +107,6 @@ export interface CardsBlock {
   id?: string;
   columns?: 1 | 2 | 3;
   headingLevel?: 'h3' | 'h4';
-  spacing?: BlockSpacing;
   items?: CardItem[];
   source?: CardDataset;
 }
@@ -134,7 +124,6 @@ export interface PanelBlock {
   subtitle?: string;
   tags?: { label: string; tone: 'brand' | 'accent' | 'warning' }[];
   actions?: ButtonAction[];
-  spacing?: BlockSpacing;
   blocks: ContentBlock[];
 }
 
@@ -148,7 +137,6 @@ export interface HeadingBlock {
   title: string;
   subtitle?: string;
   divider?: boolean;
-  spacing?: BlockSpacing;
 }
 
 // Paragrafo corrido. Aceita destaque com **texto**. A variante lead usa a
@@ -157,7 +145,6 @@ export interface ParagraphBlock {
   type: 'paragraph';
   variant?: 'lead';
   text: string;
-  spacing?: BlockSpacing;
 }
 
 export interface ShareContent {
@@ -245,7 +232,6 @@ export interface CopyTemplateBlock {
   template: string;
   trackAction?: TrackedAction;
   share?: ShareContent;
-  spacing?: BlockSpacing;
 }
 
 // Links para fontes e documentos oficiais. meta mostra o endereco resumido.

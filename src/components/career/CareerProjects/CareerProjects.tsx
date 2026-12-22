@@ -1,21 +1,16 @@
 import React from 'react';
 import { careerProjectsData } from '@/data/careerExpanded';
-import sectionStyles from '@/components/layout/ContentSection/ContentSection.module.scss';
+import { Heading } from '@/components/blocks/Heading/Heading';
 import { Cards } from '@/components/blocks/Cards/Cards';
-import styles from './CareerProjects.module.scss';
+import { Flow } from '@/components/blocks/Flow/Flow';
 
 // Catalogo de projetos de portfolio por categoria, lido de src/data/careerExpanded.
 export function CareerProjects() {
   return (
-    <div>
-      {careerProjectsData.map((cat, idx) => (
-        <div key={idx}>
-          <div>
-            <h3>{cat.category}</h3>
-            <p className={sectionStyles.cardSubtitle} style={{ marginTop: '0.5rem', marginBottom: '1rem' }}>
-              {cat.description}
-            </p>
-          </div>
+    <Flow gap="xl">
+      {careerProjectsData.map((cat) => (
+        <Flow key={cat.category}>
+          <Heading title={cat.category} subtitle={cat.description} />
           <Cards
             headingLevel="h4"
             items={cat.projects.map((proj) => ({
@@ -25,8 +20,8 @@ export function CareerProjects() {
               tags: proj.tools,
             }))}
           />
-        </div>
+        </Flow>
       ))}
-    </div>
+    </Flow>
   );
 }

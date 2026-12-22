@@ -4,14 +4,15 @@ import { remoteGlobalWorkData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Heading } from '@/components/blocks/Heading/Heading';
 import { ActionButton } from '@/components/blocks/ActionButton/ActionButton';
+import { Flow } from '@/components/blocks/Flow/Flow';
 
 // Guia de trabalho remoto para o exterior, lido de src/data/careerExpanded.
 export function RemoteGlobalWork() {
   return (
     <SectionCard icon="globe" iconSize={24} title={remoteGlobalWorkData.title} subtitle={remoteGlobalWorkData.description}>
-      <div id="requisitos-vagas-gringa">
-        <Heading title="Requisitos Eliminatorios para Vagas Internacionais" />
-        <div>
+      <Flow gap="xl">
+        <Flow id="requisitos-vagas-gringa">
+          <Heading title="Requisitos Eliminatorios para Vagas Internacionais" />
           {remoteGlobalWorkData.requisitos.map((req, idx) => (
             <div key={idx}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
@@ -25,12 +26,10 @@ export function RemoteGlobalWork() {
               </p>
             </div>
           ))}
-        </div>
-      </div>
+        </Flow>
 
-      <div style={{ marginTop: '2.5rem' }}>
-        <Heading title="Plataformas Recomendadas para Candidatura" />
-        <div>
+        <Flow>
+          <Heading title="Plataformas Recomendadas para Candidatura" />
           {remoteGlobalWorkData.plataformas.map((plat, idx) => (
             <div key={idx}>
               <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.35rem' }}>
@@ -42,12 +41,10 @@ export function RemoteGlobalWork() {
               <ActionButton action={{ label: 'Conhecer Plataforma', href: plat.url, external: true }} variant="link" />
             </div>
           ))}
-        </div>
-      </div>
+        </Flow>
 
-      <div id="tributacao-pj-exterior" style={{ marginTop: '2.5rem' }}>
-        <Heading title="Aspectos Tributarios e Fechamento de Cambio no Brasil" />
-        <div>
+        <Flow id="tributacao-pj-exterior">
+          <Heading title="Aspectos Tributarios e Fechamento de Cambio no Brasil" />
           {remoteGlobalWorkData.tributacao.map((trib, idx) => (
             <div key={idx}>
               <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-brand)', marginBottom: '0.35rem' }}>
@@ -58,8 +55,8 @@ export function RemoteGlobalWork() {
               </p>
             </div>
           ))}
-        </div>
-      </div>
+        </Flow>
+      </Flow>
     </SectionCard>
   );
 }

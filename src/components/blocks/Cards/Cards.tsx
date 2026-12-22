@@ -96,16 +96,13 @@ export function Cards({
   headingLevel,
   items: contentItems,
   source,
-  style,
-}: Omit<CardsBlock, 'type' | 'spacing'> & { style?: React.CSSProperties }) {
+}: Omit<CardsBlock, 'type'>) {
   const items = source ? cardDatasets(source) : (contentItems ?? []);
   return (
-    <div style={style}>
-      <Grid id={id} columns={columns ?? defaultColumns(items.length)}>
-        {items.map((item) => (
-          <Card key={item.id ?? item.title} item={item} headingLevel={headingLevel} />
-        ))}
-      </Grid>
-    </div>
+    <Grid id={id} columns={columns ?? defaultColumns(items.length)}>
+      {items.map((item) => (
+        <Card key={item.id ?? item.title} item={item} headingLevel={headingLevel} />
+      ))}
+    </Grid>
   );
 }
