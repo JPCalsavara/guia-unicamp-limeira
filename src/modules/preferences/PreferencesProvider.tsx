@@ -11,7 +11,8 @@ import {
 import { JourneyStage } from '@/components/JourneyFilter/JourneyFilter';
 import { STORAGE_KEYS } from './storageKeys';
 import { migrateLegacyPreferences, updatePreferencesCookie, type StoredPreferences } from './prefsCookie';
-import { applyFontSize, applyColorFilter } from './applyAttributes';
+import { applyFontSize, applyColorFilter, applyCourseTheme } from './applyAttributes';
+import { getThemeIdForCourse } from '@/modules/theme/registry';
 import type { FontSizeOption, ColorFilterOption } from './types';
 
 interface PreferencesContextValue {
@@ -140,6 +141,13 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     }
     setIsJourneyInitialized(true);
   }, []);
+
+  // Tema visual segue o curso salvo. Espera a leitura do cookie para nao
+  // apagar o tema que o script anterior a pintura ja aplicou.
+  useEffect(() => {
+    if (!isLoaded) return;
+    applyCourseTheme(getThemeIdForCourse(profile.course));
+  }, [isLoaded, profile.course]);
 
   const setFontSize = useCallback((size: FontSizeOption) => {
     setFontSizeState(size);

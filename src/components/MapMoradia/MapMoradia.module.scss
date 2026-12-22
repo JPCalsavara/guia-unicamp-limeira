@@ -12,7 +12,7 @@
   transition: border-color $transition-normal;
 
   &:hover {
-    border-color: color-mix(in srgb, var(--palette-blue-glow) 40%, transparent);
+    border-color: color-mix(in srgb, var(--color-brand) 40%, transparent);
   }
 
   @include respond-to('lg') {
@@ -479,7 +479,7 @@
   transition: border-color $transition-fast;
 
   &:hover {
-    border-color: color-mix(in srgb, var(--palette-blue-glow) 35%, transparent);
+    border-color: color-mix(in srgb, var(--color-brand) 35%, transparent);
   }
 
   &.metricFullWidth {

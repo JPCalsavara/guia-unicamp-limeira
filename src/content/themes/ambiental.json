@@ -1,0 +1,39 @@
+{
+  "id": "ambiental",
+  "name": "Engenharia Ambiental",
+  "tokens": {
+    "--color-bg": "#f4f8f5",
+    "--color-surface-raised": "#ebf3ee",
+    "--color-border": "#c3d6ca",
+    "--color-text": "#0c1a12",
+    "--color-text-secondary": "#263a2f",
+    "--color-text-muted": "#4d6157",
+
+    "--color-brand": "#1b6b43",
+    "--color-brand-hover": "#124d30",
+    "--color-brand-soft": "#e1f0e6",
+    "--color-brand-border": "#a9cbb6",
+    "--color-accent": "#0b6577",
+    "--color-accent-hover": "#084a57",
+    "--color-accent-soft": "#dcf0f3",
+    "--color-accent-border": "#9fcdd6",
+    "--color-highlight": "#8a4a10",
+    "--color-success": "var(--color-brand)",
+
+    "--radius-sm": "0.5rem",
+    "--radius-md": "0.75rem",
+    "--radius-lg": "1.25rem",
+    "--radius-xl": "1.5rem",
+    "--shadow-sm": "0 1px 3px 0 rgba(27, 107, 67, 0.08)",
+    "--shadow-md": "0 6px 16px -4px rgba(27, 107, 67, 0.14), 0 2px 4px -2px rgba(27, 107, 67, 0.08)",
+
+    "--navbar-stripe": "4px solid var(--color-brand)",
+    "--page-header-title-color": "#124d30",
+    "--section-card-shadow": "0 6px 16px -4px rgba(27, 107, 67, 0.14), 0 2px 4px -2px rgba(27, 107, 67, 0.08)",
+    "--section-header-border": "1px dashed var(--color-brand-border)",
+    "--section-header-padding": "1rem",
+    "--section-icon-bg": "var(--color-brand-soft)",
+    "--section-icon-padding": "0.5rem",
+    "--card-tone-width": "5px"
+  }
+}

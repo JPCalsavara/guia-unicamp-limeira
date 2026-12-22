@@ -1,8 +1,9 @@
 // Design tokens do Guia em CSS Custom Properties.
 // Unica fonte de valores visuais do portal. Os modulos SCSS consomem apenas
 // tokens semanticos ou da paleta, nunca valores literais de cor.
-// O tema claro e o unico ativo. Temas por curso sobrescrevem os tokens
-// semanticos de marca e destaque em um seletor de atributo proprio.
+// Este arquivo e o tema base. Temas por curso sao documentos JSON em
+// src/content/themes que trocam tokens listados no contrato de
+// src/modules/theme/contract.ts, aplicados pelo atributo data-course-theme.
 
 :root {
   // Paleta primitiva, referenciada apenas por tokens semanticos ou por

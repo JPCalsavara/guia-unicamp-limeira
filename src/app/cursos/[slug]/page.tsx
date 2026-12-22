@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { CoursePageView } from '@/components/layout/CoursePageView/CoursePageView';
 import { getCoursePage } from '@/content';
 import { COURSES, getCourse, isCourseId } from '@/data/courses';
+import { ThemeScope, getThemeIdForCourse } from '@/modules/theme';
 
 interface CoursePageProps {
   params: Promise<{ slug: string }>;
@@ -24,5 +25,10 @@ export async function generateMetadata({ params }: CoursePageProps): Promise<Met
 export default async function CoursePage({ params }: CoursePageProps) {
   const { slug } = await params;
   if (!isCourseId(slug)) notFound();
-  return <CoursePageView content={getCoursePage(slug)} />;
+  // A pagina do curso usa o tema do proprio curso, qualquer que seja o curso salvo.
+  return (
+    <ThemeScope themeId={getThemeIdForCourse(slug)}>
+      <CoursePageView content={getCoursePage(slug)} />
+    </ThemeScope>
+  );
 }

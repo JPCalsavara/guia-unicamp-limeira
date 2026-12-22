@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'fs';
 import path from 'path';
+import { THEMES } from '../modules/theme';
 
 function hexToRgb(hex: string): [number, number, number] {
   const cleanHex = hex.replace('#', '').trim();
@@ -53,19 +54,23 @@ function readTokens(source: string): Map<string, string> {
 const tokens = readTokens(tokensSource);
 
 // Resolve referencias var() ate chegar a um valor hexadecimal declarado nos tokens
-function token(name: string): string {
-  let value = tokens.get(name);
+function resolveToken(source: Map<string, string>, name: string): string {
+  let value = source.get(name);
   const visited = new Set<string>();
   while (value && value.startsWith('var(')) {
     const ref = value.slice(4, -1).split(',')[0].trim();
     if (visited.has(ref)) throw new Error(`Referencia circular em ${name}`);
     visited.add(ref);
-    value = tokens.get(ref);
+    value = source.get(ref);
   }
   if (!value || !/^#[0-9a-f]{6}$/i.test(value)) {
     throw new Error(`Token ${name} nao resolve para hexadecimal: ${value}`);
   }
   return value;
+}
+
+function token(name: string): string {
+  return resolveToken(tokens, name);
 }
 
 describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens', () => {
@@ -133,5 +138,46 @@ describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens
     };
     walk(path.resolve(process.cwd(), 'src'));
     expect(offenders).toEqual([]);
+  });
+});
+
+// Cada tema registrado e o tema base com os seus tokens por cima. As mesmas
+// exigencias de contraste do tema base valem para todos os temas de curso.
+const THEME_CONTRAST_PAIRS: Array<[string, string, number]> = [
+  ['--color-text', '--color-bg', 7.0],
+  ['--color-text', '--color-surface', 7.0],
+  ['--color-text-secondary', '--color-surface', 7.0],
+  ['--color-text-muted', '--color-bg', 4.5],
+  ['--color-text-muted', '--color-surface', 4.5],
+  ['--color-text-muted', '--color-surface-raised', 4.5],
+  ['--color-brand', '--color-on-brand', 4.5],
+  ['--color-brand', '--color-brand-soft', 4.5],
+  ['--color-brand', '--color-bg', 4.5],
+  ['--color-brand-hover', '--color-on-brand', 4.5],
+  ['--color-accent', '--color-on-accent', 3.0],
+  ['--color-accent', '--color-accent-soft', 4.5],
+  ['--color-accent-hover', '--color-on-accent', 4.5],
+  ['--color-highlight', '--color-surface', 4.5],
+  ['--color-success', '--color-surface', 4.5],
+  ['--color-warning', '--color-surface', 4.5],
+  ['--color-danger', '--color-surface', 4.5],
+];
+
+describe.each(THEMES.map((theme) => [theme.id, theme] as const))('Contraste WCAG do tema %s', (_id, theme) => {
+  const themed = new Map(tokens);
+  Object.entries(theme.tokens).forEach(([name, value]) => themed.set(name, value as string));
+
+  it.each(THEME_CONTRAST_PAIRS)('%s sobre %s atinge %s:1', (foreground, background, minimum) => {
+    const ratio = getContrastRatio(resolveToken(themed, foreground), resolveToken(themed, background));
+    expect(ratio).toBeGreaterThanOrEqual(minimum);
+  });
+
+  it('o titulo do cabecalho de pagina mantem contraste AAA quando o tema o troca', () => {
+    if (!theme.tokens['--page-header-title-color']) return;
+    const ratio = getContrastRatio(
+      resolveToken(themed, '--page-header-title-color'),
+      resolveToken(themed, '--color-bg'),
+    );
+    expect(ratio).toBeGreaterThanOrEqual(7.0);
   });
 });

@@ -301,7 +301,7 @@
   background-color: var(--color-brand-soft);
   padding: 0.35rem 0.75rem;
   border-radius: $radius-sm;
-  border: 1px solid color-mix(in srgb, var(--palette-unicamp-blue) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-brand) 15%, transparent);
   text-decoration: none;
   transition: all $transition-fast;
 
