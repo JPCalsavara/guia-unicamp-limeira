@@ -5,6 +5,7 @@ import { Send, CheckCircle2 } from 'lucide-react';
 import { muralCategories } from '@/data/mural';
 import { validateQuestionInput } from '@/lib/mural';
 import styles from './mural.module.scss';
+import text from '@/content/ui/mural.json';
 
 const categoriasSelecionaveis = muralCategories.filter((cat) => cat.id !== 'todas');
 
@@ -38,16 +39,16 @@ export function NewQuestionForm() {
   return (
     <section className={styles.formSection} aria-labelledby="mural-form-title">
       <h3 id="mural-form-title" className={styles.formTitle}>
-        Nao achou sua duvida? Publique no mural
+        {text.form.title}
       </h3>
       <p className={styles.formSubtitle}>
-        Compartilhe sua pergunta com a comunidade da FT. A gestao acompanha o mural e responde oficialmente as duvidas mais apoiadas.
+        {text.form.subtitle}
       </p>
 
       <form onSubmit={handleSubmit} className={styles.form} noValidate>
         {errors.length > 0 && (
           <div className={styles.errorAlert} role="alert">
-            <span>Corrija os campos abaixo para publicar sua duvida.</span>
+            <span>{text.form.errorsTitle}</span>
             <ul className={styles.errorList}>
               {errors.map((message) => (
                 <li key={message}>{message}</li>
@@ -63,21 +64,21 @@ export function NewQuestionForm() {
               aria-hidden="true"
               style={{ marginRight: '0.4rem', verticalAlign: 'middle' }}
             />
-            <span>Duvida validada e pronta para ser enviada ao mural.</span>
+            <span>{text.form.success}</span>
           </div>
         )}
 
         <div className={styles.formGrid}>
           <div className={styles.fieldGroup}>
             <label htmlFor="mural-titulo" className={styles.label}>
-              Titulo da duvida
-              <span className={styles.requiredBadge}>Obrigatorio</span>
+              {text.form.titleLabel}
+              <span className={styles.requiredBadge}>{text.form.required}</span>
             </label>
             <input
               id="mural-titulo"
               type="text"
               className={styles.input}
-              placeholder="Resuma sua duvida em uma frase"
+              placeholder={text.form.titlePlaceholder}
               value={titulo}
               onChange={(event) => setTitulo(event.target.value)}
             />
@@ -85,14 +86,14 @@ export function NewQuestionForm() {
 
           <div className={styles.fieldGroup}>
             <label htmlFor="mural-autor" className={styles.label}>
-              Seu nome ou apelido
-              <span className={styles.optionalBadge}>Opcional</span>
+              {text.form.authorLabel}
+              <span className={styles.optionalBadge}>{text.form.optional}</span>
             </label>
             <input
               id="mural-autor"
               type="text"
               className={styles.input}
-              placeholder="Como quer ser identificado"
+              placeholder={text.form.authorPlaceholder}
               value={autor}
               onChange={(event) => setAutor(event.target.value)}
             />
@@ -101,7 +102,7 @@ export function NewQuestionForm() {
 
         <div className={styles.fieldGroup}>
           <label htmlFor="mural-categoria" className={styles.label}>
-            Categoria
+            {text.form.categoryLabel}
           </label>
           <select
             id="mural-categoria"
@@ -119,14 +120,14 @@ export function NewQuestionForm() {
 
         <div className={styles.fieldGroup}>
           <label htmlFor="mural-descricao" className={styles.label}>
-            Descreva sua duvida
-            <span className={styles.requiredBadge}>Obrigatorio</span>
+            {text.form.descriptionLabel}
+            <span className={styles.requiredBadge}>{text.form.required}</span>
           </label>
           <textarea
             id="mural-descricao"
             rows={4}
             className={styles.textarea}
-            placeholder="Detalhe o contexto da sua duvida para a comunidade"
+            placeholder={text.form.descriptionPlaceholder}
             value={descricao}
             onChange={(event) => setDescricao(event.target.value)}
           />
@@ -134,7 +135,7 @@ export function NewQuestionForm() {
 
         <button type="submit" className={styles.submitBtn}>
           <Send size={16} aria-hidden="true" />
-          <span>Publicar no mural</span>
+          <span>{text.form.submit}</span>
         </button>
       </form>
     </section>

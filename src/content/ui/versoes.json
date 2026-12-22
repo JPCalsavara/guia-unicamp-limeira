@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Historico de Versoes e Apoio | Guia FT",
+    "description": "Acompanhe o historico de versoes, notas de lancamento e descubra formas de apoiar o desenvolvimento continuo do Guia de Sobrevivencia da FT Unicamp."
+  },
+  "header": {
+    "badge": "Releases e Ciclo Semantico",
+    "title": "Historico de Versoes do Projeto",
+    "description": "Consulte o registro cronologico de cada atualizacao publicada no Guia de Sobrevivencia da FT, com melhorias, adicoes de conteudo e correcoes validadas pela comunidade academica da Faculdade de Tecnologia da Unicamp."
+  },
+  "timelineAriaLabel": "Linha do tempo de versoes",
+  "releaseLink": {
+    "label": "Ver release completa no GitHub",
+    "ariaLabel": "Ver release {tag} no GitHub em nova janela"
+  },
+  "support": {
+    "ariaLabel": "Como apoiar o projeto",
+    "title": "Como Apoiar e Ajudar o Projeto",
+    "description": "O Guia de Sobrevivencia da FT e uma iniciativa estudantil de codigo aberto feita por alunos e para alunos da Unicamp. Seu apoio e essencial para manter o catalogo atualizado, corrigir links quebrados e enriquecer os roteiros academicos.",
+    "contribute": {
+      "title": "Contribuir com Codigo ou Conteudo",
+      "text": "Abra uma issue para sugerir novos recursos, relatar correcoes ou enviar um Pull Request no repositorio oficial do projeto.",
+      "action": "Abrir Repositorio no GitHub"
+    },
+    "contact": {
+      "title": "Canal de Apoio e Contato Institucional",
+      "text": "Envie suas sugestoes, correcoes de disciplinas, duvidas ou propostas de colaboracao institucional diretamente por email.",
+      "action": "Enviar Email de Contato Institucional",
+      "emailSubject": "Apoio ao Guia de Sobrevivencia FT"
+    }
+  }
+}

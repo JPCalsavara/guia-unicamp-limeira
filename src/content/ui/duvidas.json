@@ -1,0 +1,29 @@
+{
+  "header": {
+    "badge": "Central de Orientação Discente",
+    "title": "Portal de Dúvidas Comuns da FT",
+    "description": "Respostas diretas e consolidadas para as perguntas mais recorrentes da comunidade acadêmica sobre matrículas na DAC, regras de reprovação, bandejão, transporte intercampi, estágios, moradia e formatura na Faculdade de Tecnologia da Unicamp."
+  },
+  "filters": {
+    "ariaLabel": "Filtros e busca de dúvidas",
+    "placeholder": "Buscar por assunto, palavra-chave ou dúvida...",
+    "inputAriaLabel": "Buscar nas dúvidas frequentes",
+    "clearAriaLabel": "Limpar campo de busca",
+    "categoriesAriaLabel": "Categorias de dúvidas"
+  },
+  "results": {
+    "countOne": "Exibindo {total} dúvida respondida",
+    "countMany": "Exibindo {total} dúvidas respondidas",
+    "query": "para a busca \"{busca}\""
+  },
+  "relatedLinks": "Links e Guias Relacionados",
+  "externalAriaLabel": "{label} em nova janela",
+  "empty": {
+    "title": "Nenhuma dúvida encontrada",
+    "description": "Não encontramos perguntas correspondentes aos termos digitados. Experimente buscar palavras diferentes ou registre sua pergunta no formulário logo abaixo."
+  },
+  "mural": {
+    "title": "Mural Interativo de Dúvidas",
+    "description": "Vote nas dúvidas que você também tem, acompanhe as respostas oficiais da gestão e comente para ajudar a comunidade da Faculdade de Tecnologia. As perguntas mais apoiadas ganham prioridade de resposta."
+  }
+}

@@ -12,6 +12,16 @@ export type LinkCategory =
   | 'organizacoes'
   | 'carreira-tecnologia';
 
+export interface LinkCategoryInfo {
+  id: LinkCategory;
+  label: string;
+  filterLabel: string;
+  subtitle: string;
+}
+
+// Categorias na ordem de exibicao, com nome, nome curto do filtro e subtitulo.
+export const linkCategories = content.categories as LinkCategoryInfo[];
+
 export interface ResourceLink {
   id: string;
   title: string;

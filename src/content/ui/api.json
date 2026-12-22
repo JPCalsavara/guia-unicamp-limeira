@@ -1,0 +1,21 @@
+{
+  "duvidas": {
+    "defaultCategory": "Geral",
+    "defaultName": "Estudante",
+    "missingFields": "Email e pergunta sao campos obrigatorios",
+    "tooShort": "A pergunta deve conter ao menos dez caracteres",
+    "received": "Duvida recebida e registrada com sucesso",
+    "internalError": "Falha interna ao processar envio da duvida"
+  },
+  "mural": {
+    "invalidAction": "Tipo de acao invalido. Use nova-questao ou nova-resposta",
+    "internalError": "Falha interna ao processar a solicitacao do mural"
+  },
+  "pesquisa": {
+    "missingFields": "Campos obrigatorios ausentes",
+    "internalError": "Erro ao registrar voto na pesquisa"
+  },
+  "estatisticas": {
+    "defaultTopic": "Topico Geral"
+  }
+}

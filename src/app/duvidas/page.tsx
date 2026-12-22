@@ -18,6 +18,8 @@ import { faqData, faqCategories, FaqItem } from '@/data/faq';
 import { muralSeedData } from '@/data/mural';
 import { DuvidasForm } from './DuvidasForm';
 import { MuralBoard } from '@/components/Mural/MuralBoard';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/duvidas.json';
 import styles from './duvidas.module.scss';
 
 export default function DuvidasPage() {
@@ -47,39 +49,39 @@ export default function DuvidasPage() {
       <header className={styles.pageHeader}>
         <div className={styles.headerBadge}>
           <MessageCircleQuestion size={14} aria-hidden="true" />
-          <span>Central de Orientação Discente</span>
+          <span>{text.header.badge}</span>
         </div>
-        <h1 className={styles.pageTitle}>Portal de Dúvidas Comuns da FT</h1>
+        <h1 className={styles.pageTitle}>{text.header.title}</h1>
         <p className={styles.pageDescription}>
-          Respostas diretas e consolidadas para as perguntas mais recorrentes da comunidade acadêmica sobre matrículas na DAC, regras de reprovação, bandejão, transporte intercampi, estágios, moradia e formatura na Faculdade de Tecnologia da Unicamp.
+          {text.header.description}
         </p>
       </header>
 
       {/* Barra de Busca e Filtro por Categorias */}
-      <section className={styles.searchAndFilterBar} aria-label="Filtros e busca de dúvidas">
+      <section className={styles.searchAndFilterBar} aria-label={text.filters.ariaLabel}>
         <div className={styles.searchBox}>
           <Search size={18} className={styles.searchIcon} aria-hidden="true" />
           <input
             type="text"
             className={styles.searchInput}
-            placeholder="Buscar por assunto, palavra-chave ou dúvida..."
+            placeholder={text.filters.placeholder}
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            aria-label="Buscar nas dúvidas frequentes"
+            aria-label={text.filters.inputAriaLabel}
           />
           {searchQuery && (
             <button
               type="button"
               className={styles.searchClearBtn}
               onClick={() => setSearchQuery('')}
-              aria-label="Limpar campo de busca"
+              aria-label={text.filters.clearAriaLabel}
             >
               <X size={16} aria-hidden="true" />
             </button>
           )}
         </div>
 
-        <div className={styles.categoriesScroll} role="tablist" aria-label="Categorias de dúvidas">
+        <div className={styles.categoriesScroll} role="tablist" aria-label={text.filters.categoriesAriaLabel}>
           {faqCategories.map((cat) => {
             const count =
               cat.id === 'todas'
@@ -106,8 +108,12 @@ export default function DuvidasPage() {
 
       {/* Contador de Resultados */}
       <div className={styles.resultsCount} aria-live="polite">
-        <span>Exibindo {filteredItems.length} {filteredItems.length === 1 ? 'dúvida respondida' : 'dúvidas respondidas'}</span>
-        {searchQuery && <span>para a busca &quot;{searchQuery}&quot;</span>}
+        <span>
+          {fillTemplate(filteredItems.length === 1 ? text.results.countOne : text.results.countMany, {
+            total: filteredItems.length,
+          })}
+        </span>
+        {searchQuery && <span>{fillTemplate(text.results.query, { busca: searchQuery })}</span>}
       </div>
 
       {/* Lista de Dúvidas em Accordion */}
@@ -132,7 +138,7 @@ export default function DuvidasPage() {
 
                 {item.links && item.links.length > 0 && (
                   <div className={styles.faqLinksContainer}>
-                    <span className={styles.faqLinksTitle}>Links e Guias Relacionados</span>
+                    <span className={styles.faqLinksTitle}>{text.relatedLinks}</span>
                     <ul className={styles.faqLinksList}>
                       {item.links.map((link, lIndex) => (
                         <li key={lIndex}>
@@ -142,7 +148,7 @@ export default function DuvidasPage() {
                               target="_blank"
                               rel="noopener noreferrer"
                               className={styles.faqLinkItem}
-                              aria-label={`${link.label} em nova janela`}
+                              aria-label={fillTemplate(text.externalAriaLabel, { label: link.label })}
                             >
                               <span>{link.label}</span>
                               <ExternalLink size={12} aria-hidden="true" />
@@ -164,9 +170,9 @@ export default function DuvidasPage() {
       ) : (
         <div className={styles.emptyState}>
           <HelpCircle size={36} style={{ color: 'var(--color-text-muted)', marginBottom: '0.75rem' }} aria-hidden="true" />
-          <h3 className={styles.emptyStateTitle}>Nenhuma dúvida encontrada</h3>
+          <h3 className={styles.emptyStateTitle}>{text.empty.title}</h3>
           <p className={styles.emptyStateDesc}>
-            Não encontramos perguntas correspondentes aos termos digitados. Experimente buscar palavras diferentes ou registre sua pergunta no formulário logo abaixo.
+            {text.empty.description}
           </p>
         </div>
       )}
@@ -175,10 +181,10 @@ export default function DuvidasPage() {
       <section id="mural-interativo" aria-labelledby="mural-interativo-title">
         <header className={styles.pageHeader}>
           <h2 id="mural-interativo-title" className={styles.pageTitle}>
-            Mural Interativo de Dúvidas
+            {text.mural.title}
           </h2>
           <p className={styles.pageDescription}>
-            Vote nas dúvidas que você também tem, acompanhe as respostas oficiais da gestão e comente para ajudar a comunidade da Faculdade de Tecnologia. As perguntas mais apoiadas ganham prioridade de resposta.
+            {text.mural.description}
           </p>
         </header>
         <MuralBoard seedData={muralSeedData} />
