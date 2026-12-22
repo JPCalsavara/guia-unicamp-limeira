@@ -13,6 +13,8 @@ import {
   Info
 } from 'lucide-react';
 import styles from './MapMoradia.module.scss';
+import content from '@/content/data/moradia.json';
+import text from '@/content/ui/mapMoradia.json';
 
 interface RegionData {
   id: string;
@@ -28,60 +30,7 @@ interface RegionData {
   priceRange: string;
 }
 
-const REGIONS: RegionData[] = [
-  {
-    id: 'kitnets',
-    name: 'Polo de Kitnets e Studios',
-    badge: 'Lado FCA e Cidade Universitária',
-    tagColor: 'blue',
-    description: 'Área concentrada nos bairros Jardim Cidade Universitária I e II e Chácara Antonieta, próxima à Avenida Cônego Manoel Alves e ao campus da FCA.',
-    ftDistance: 'Cerca de dez a quinze minutos de ônibus circular gratuito ou bicicleta.',
-    fcaDistance: 'Acesso imediato a pé em menos de cinco minutos.',
-    bandecoAccess: 'Excelente proximidade com o Restaurante Universitário da FCA.',
-    transportInfo: 'Ponto do circular gratuito da Unicamp e linhas municipais na porta.',
-    typicalProfile: 'Estudantes que buscam privacidade total para os estudos ou que dividem kitnets duplas.',
-    priceRange: 'R$ 800 a R$ 2.000 mensais conforme a mobília e a conservação.',
-  },
-  {
-    id: 'predios',
-    name: 'Corredor de Prédios e Edifícios',
-    badge: 'Rua José Paolillo e Torres Vizinhas',
-    tagColor: 'purple',
-    description: 'Corredor residencial com edifícios como o Bahamas e condomínios fechados de médio e grande porte ligando a região universitária à malha central.',
-    ftDistance: 'Aproximadamente doze minutos via circular gratuito ou cinco minutos de carro.',
-    fcaDistance: 'Caminhada rápida de cerca de três a sete minutos até as salas de aula.',
-    bandecoAccess: 'Permite bandecar a pé no campus da FCA todos os dias úteis.',
-    transportInfo: 'Corredor direto para embarque no transporte circular da universidade.',
-    typicalProfile: 'Grupos de amigos da FT ou FCA que dividem apartamento de dois a três dormitórios.',
-    priceRange: 'R$ 500 a R$ 900 por morador em apartamentos compartilhados.',
-  },
-  {
-    id: 'pensionatos',
-    name: 'Bairros Tradicionais e Pensionatos',
-    badge: 'Entorno Imediato da FT e Morro Azul',
-    tagColor: 'green',
-    description: 'Vila Cristovam, Jardim Morro Azul, Vila Anita e imediações da Praça Doutor Milton Silveira e Colégio Técnico COTIL, colados à portaria da FT.',
-    ftDistance: 'Acesso a pé imediato entre dois a oito minutos de caminhada tranquila.',
-    fcaDistance: 'Cerca de quinze minutos utilizando o transporte circular gratuito.',
-    bandecoAccess: 'Acesso a pé ao Restaurante Universitário da FT nos almoços e jantares de dias úteis.',
-    transportInfo: 'Dispensa gastos com transporte diário para frequentar as aulas na FT.',
-    typicalProfile: 'Estudantes que priorizam acordar perto das aulas, economizar em transporte e desfrutar de quartos individuais ou duplos prontos.',
-    priceRange: 'R$ 400 a R$ 750 mensais com água, luz e internet frequentemente inclusas.',
-  },
-  {
-    id: 'morarmais',
-    name: 'Complexo Residencial Morar Mais',
-    badge: 'Avenida Fabrício Vampré e Anel Viário',
-    tagColor: 'amber',
-    description: 'Grande condomínio vertical fechado com infraestrutura de lazer, portaria vinte e quatro horas e acesso ágil à rodovia e grandes supermercados.',
-    ftDistance: 'Cerca de oito minutos de carro ou corrida compartilhada, ou quinze minutos de ônibus.',
-    fcaDistance: 'Aproximadamente dez minutos de condução até o campus da FCA.',
-    bandecoAccess: 'Requer planejamento logístico ou transporte para as refeições universitárias.',
-    transportInfo: 'Ideal para quem dispõe de veículo próprio, bicicleta ou divide corridas por aplicativo.',
-    typicalProfile: 'Grupos de veteranos e pós-graduandos que buscam segurança de condomínio fechado e lazer.',
-    priceRange: 'R$ 1.500 a R$ 2.500 de custo total mensal dividido entre os ocupantes.',
-  },
-];
+const REGIONS: RegionData[] = content.regions as RegionData[];
 
 export function MapMoradia() {
   const [selectedRegionId, setSelectedRegionId] = useState<string>('kitnets');
@@ -98,10 +47,10 @@ export function MapMoradia() {
             <Compass size={22} aria-hidden="true" />
           </div>
           <div>
-            <span className={styles.sectionBadge}>Geografia Universitária</span>
-            <h2 className={styles.title}>Mapa Territorial de Moradia e Habitação em Limeira</h2>
+            <span className={styles.sectionBadge}>{text.badge}</span>
+            <h2 className={styles.title}>{text.title}</h2>
             <p className={styles.subtitle}>
-              Localização visual dos principais polos de kitnets, pensionatos, prédios e condomínios em relação aos campi da FT e da FCA
+              {text.subtitle}
             </p>
           </div>
         </div>
@@ -110,11 +59,11 @@ export function MapMoradia() {
           type="button"
           onClick={() => setIsModalOpen(true)}
           className={styles.fullscreenBtn}
-          aria-label="Abrir mapa em tela cheia com zoom"
-          title="Visualizar mapa em alta resolução"
+          aria-label={text.fullscreen.ariaLabel}
+          title={text.fullscreen.title}
         >
           <Maximize2 size={16} aria-hidden="true" />
-          <span>Ver em Tela Cheia</span>
+          <span>{text.fullscreen.label}</span>
         </button>
       </div>
 
@@ -132,11 +81,11 @@ export function MapMoradia() {
                 setIsModalOpen(true);
               }
             }}
-            aria-label="Clique para ampliar o mapa territorial de moradia"
+            aria-label={text.map.ariaLabel}
           >
             <Image
-              src="/images/mapa-região-unicamp.png"
-              alt="Mapa territorial de Limeira destacando as áreas de kitnets, prédios, pensionatos e condomínio Morar Mais em relação à FT e FCA"
+              src={text.map.src}
+              alt={text.map.alt}
               width={1101}
               height={888}
               priority
@@ -144,18 +93,18 @@ export function MapMoradia() {
             />
             <div className={styles.imageOverlayBadge}>
               <Maximize2 size={14} aria-hidden="true" />
-              <span>Clique para ampliar com zoom</span>
+              <span>{text.map.overlay}</span>
             </div>
           </div>
           <span className={styles.imageCaption}>
-            Demarcações circulares mostram as concentrações de cada polo habitacional ao redor dos campi da FT e da FCA.
+            {text.map.caption}
           </span>
         </div>
 
         <div className={styles.selectorCol}>
           <div className={styles.selectorCard}>
-            <span className={styles.selectorLabel}>Selecione uma região demarcada no mapa:</span>
-            <div className={styles.pillsList} role="tablist" aria-label="Selecione a região no mapa para inspecionar">
+            <span className={styles.selectorLabel}>{text.selector.label}</span>
+            <div className={styles.pillsList} role="tablist" aria-label={text.selector.ariaLabel}>
               {REGIONS.map((region) => {
                 const isSelected = region.id === selectedRegionId;
                 return (
@@ -191,7 +140,7 @@ export function MapMoradia() {
               <h3 className={styles.detailTitle}>{activeRegion.name}</h3>
             </div>
             <div className={styles.priceTag}>
-              <span className={styles.priceLabel}>Faixa Estimada</span>
+              <span className={styles.priceLabel}>{text.detail.priceLabel}</span>
               <span className={styles.priceValue}>{activeRegion.priceRange}</span>
             </div>
           </div>
@@ -204,7 +153,7 @@ export function MapMoradia() {
                 <Building size={16} aria-hidden="true" />
               </div>
               <div className={styles.metricContent}>
-                <strong className={styles.metricTitle}>Distância para a FT:</strong>
+                <strong className={styles.metricTitle}>{text.detail.ftDistance}</strong>
                 <span className={styles.metricText}>{activeRegion.ftDistance}</span>
               </div>
             </div>
@@ -214,7 +163,7 @@ export function MapMoradia() {
                 <Compass size={16} aria-hidden="true" />
               </div>
               <div className={styles.metricContent}>
-                <strong className={styles.metricTitle}>Distância para a FCA:</strong>
+                <strong className={styles.metricTitle}>{text.detail.fcaDistance}</strong>
                 <span className={styles.metricText}>{activeRegion.fcaDistance}</span>
               </div>
             </div>
@@ -224,7 +173,7 @@ export function MapMoradia() {
                 <Utensils size={16} aria-hidden="true" />
               </div>
               <div className={styles.metricContent}>
-                <strong className={styles.metricTitle}>Acesso ao Bandejão:</strong>
+                <strong className={styles.metricTitle}>{text.detail.bandecoAccess}</strong>
                 <span className={styles.metricText}>{activeRegion.bandecoAccess}</span>
               </div>
             </div>
@@ -234,7 +183,7 @@ export function MapMoradia() {
                 <Bus size={16} aria-hidden="true" />
               </div>
               <div className={styles.metricContent}>
-                <strong className={styles.metricTitle}>Transporte e Circular:</strong>
+                <strong className={styles.metricTitle}>{text.detail.transportInfo}</strong>
                 <span className={styles.metricText}>{activeRegion.transportInfo}</span>
               </div>
             </div>
@@ -244,7 +193,7 @@ export function MapMoradia() {
                 <Info size={16} aria-hidden="true" />
               </div>
               <div className={styles.metricContent}>
-                <strong className={styles.metricTitle}>Perfil de Morador:</strong>
+                <strong className={styles.metricTitle}>{text.detail.typicalProfile}</strong>
                 <span className={styles.metricText}>{activeRegion.typicalProfile}</span>
               </div>
             </div>
@@ -259,19 +208,19 @@ export function MapMoradia() {
           onClick={() => setIsModalOpen(false)}
           role="dialog"
           aria-modal="true"
-          aria-label="Visualização em tela cheia do mapa territorial de moradia"
+          aria-label={text.modal.ariaLabel}
         >
           <div className={styles.modalContainer} onClick={(e) => e.stopPropagation()}>
             <div className={styles.modalHeader}>
               <div className={styles.modalTitleGroup}>
                 <Compass size={20} aria-hidden="true" />
-                <h3 className={styles.modalTitle}>Mapa de Moradia e Bairros Universitários em Limeira</h3>
+                <h3 className={styles.modalTitle}>{text.modal.title}</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
                 className={styles.closeModalBtn}
-                aria-label="Fechar visualização em tela cheia"
+                aria-label={text.modal.closeAriaLabel}
               >
                 <X size={20} />
               </button>
@@ -279,8 +228,8 @@ export function MapMoradia() {
 
             <div className={styles.modalImageWrapper}>
               <Image
-                src="/images/mapa-região-unicamp.png"
-                alt="Mapa ampliado com detalhes de kitnets, prédios, pensionatos e Morar Mais em Limeira"
+                src={text.map.src}
+                alt={text.modal.alt}
                 width={1400}
                 height={1000}
                 className={styles.modalMapImg}
@@ -288,13 +237,13 @@ export function MapMoradia() {
             </div>
 
             <div className={styles.modalFooter}>
-              <span>Demarcações circulares em vermelho mostram as concentrações de cada modelo habitacional ao redor da FT e da FCA.</span>
+              <span>{text.modal.footer}</span>
               <button
                 type="button"
                 onClick={() => setIsModalOpen(false)}
                 className={styles.closeFooterBtn}
               >
-                Fechar Visualização
+                {text.modal.close}
               </button>
             </div>
           </div>

@@ -1,0 +1,17 @@
+{
+  "tracks": {
+    "especialista": "Trilha Especialista Tecnico",
+    "gestao": "Trilha Gestao e Lideranca"
+  },
+  "role": {
+    "focus": "Foco: {foco}",
+    "challenges": "Desafios: {desafios}"
+  },
+  "selfAssessmentTitle": "Autoavaliacao para Reflexao de Carreira",
+  "videosTitle": "Vídeos Recomendados sobre Carreira, IA e Mercado",
+  "survey": {
+    "source": "Fonte: {fonte}",
+    "action": "Abrir pesquisa"
+  },
+  "videoAction": "Assistir no YouTube"
+}

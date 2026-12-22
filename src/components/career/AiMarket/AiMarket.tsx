@@ -3,6 +3,8 @@ import { postPandemicAndAiMarketData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Heading } from '@/components/blocks/Heading/Heading';
 import { Flow } from '@/components/blocks/Flow/Flow';
+import text from '@/content/ui/aiMarket.json';
+import { fillTemplate } from '@/content/template';
 
 // Mercado pos pandemia e a inteligencia artificial na programacao,
 // lido de src/data/careerExpanded.
@@ -21,30 +23,30 @@ export function AiMarket() {
                 {period.contexto}
               </p>
               <p style={{ fontSize: '0.8125rem', color: 'var(--color-brand)', fontWeight: 600 }}>
-                Perfil Buscado: {period.perfilBuscado}
+                {fillTemplate(text.profileSought, { perfil: period.perfilBuscado })}
               </p>
             </div>
           ))}
         </Flow>
 
         <Flow id="ia-verdade-programacao">
-          <Heading title="Mitos ou Realidade da Inteligência Artificial na Engenharia" />
+          <Heading title={text.mythsTitle} />
           {data.mitosIA.map((item, idx) => (
             <div key={idx}>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--palette-red-600)', textTransform: 'uppercase' }}>
-                Mito Propagado
+                {text.myth}
               </span>
               <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-text)', margin: '0.25rem 0 0.5rem 0' }}>
                 {item.mito}
               </p>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-accent)', textTransform: 'uppercase' }}>
-                Realidade na Industria
+                {text.reality}
               </span>
               <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', margin: '0.25rem 0 0.5rem 0', lineHeight: 1.5 }}>
                 {item.realidade}
               </p>
               <p style={{ fontSize: '0.8125rem', color: 'inherit', fontStyle: 'italic', margin: 0 }}>
-                Impacto para o Aluno da FT: {item.impactoNaFT}
+                {fillTemplate(text.impact, { impacto: item.impactoNaFT })}
               </p>
             </div>
           ))}

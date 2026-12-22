@@ -1,0 +1,15 @@
+{
+  "stages": {
+    "title": "Trilha das Fases do Processo Seletivo",
+    "intro": "Percorra as etapas em ordem cronologica. Selecione um passo para ver os detalhes de cada fase.",
+    "listAriaLabel": "Fases do processo seletivo em ordem cronologica",
+    "stageAriaLabel": "Fase {ordem} de {total}: {titulo}"
+  },
+  "veterans": {
+    "title": "Rede de Veteranos por Empresa",
+    "intro": "Egressos da FT que atuam nestas empresas. Conecte-se pelo LinkedIn para trocar experiencias.",
+    "meta": "{curso} - {cargo}",
+    "linkLabel": "Perfil no LinkedIn",
+    "linkAriaLabel": "Abrir o perfil de LinkedIn de {nome} da empresa {empresa} em nova janela"
+  }
+}

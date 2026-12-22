@@ -1,0 +1,15 @@
+{
+  "filtersAriaLabel": "Filtrar parceiros por segmento",
+  "all": "Todos os Parceiros",
+  "countOne": "{total} parceiro",
+  "countMany": "{total} parceiros",
+  "verified": "Estabelecimento verificado",
+  "contact": {
+    "label": "Consultar na fonte oficial",
+    "title": "Consultar condicoes e precos de {nome} na fonte oficial",
+    "ariaLabel": "Consultar condicoes e precos de {nome} na fonte oficial em nova janela",
+    "whatsapp": "WhatsApp comercial",
+    "instagram": "Perfil oficial",
+    "website": "Website oficial"
+  }
+}

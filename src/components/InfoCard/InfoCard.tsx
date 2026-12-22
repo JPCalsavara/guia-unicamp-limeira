@@ -3,6 +3,7 @@
 import React, { useId, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import styles from './InfoCard.module.scss';
+import text from '@/content/ui/infoCard.json';
 
 type HeadingLevel = 'h2' | 'h3' | 'h4' | 'h5';
 
@@ -21,7 +22,7 @@ export function InfoCard({
   headingLevel = 'h3',
   icon,
   detail,
-  detailLabel = 'Ver mais detalhes',
+  detailLabel = text.detailLabel,
 }: InfoCardProps) {
   const [isOpen, setIsOpen] = useState(false);
   const detailId = useId();

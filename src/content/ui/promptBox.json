@@ -1,0 +1,18 @@
+{
+  "title": "Prompt para Geração de Calendário iCalendar e Tabela",
+  "subtitle": "Suba o PDF do plano de aula no Google Gemini ou AI Studio para extrair o arquivo de compromissos",
+  "copyAriaLabel": "Copiar prompt completo",
+  "copy": "Copiar Prompt",
+  "copied": "Prompt Copiado",
+  "studio": {
+    "href": "https://aistudio.google.com",
+    "label": "Google AI Studio",
+    "ariaLabel": "Acessar Google AI Studio em nova janela"
+  },
+  "stepsTitle": "Como Importar no Google Agenda em Três Passos",
+  "steps": [
+    "Acesse o Google Gemini ou o AI Studio, anexe o PDF do plano de ensino do Moodle e execute o prompt acima.",
+    "Copie o bloco de código que começa com BEGIN:VCALENDAR e salve em um arquivo de texto com o nome aula.ics no seu computador.",
+    "No Google Agenda, vá em Configurações, selecione Importar e Exportar e envie o arquivo aula.ics para adicionar todas as provas de uma vez."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "filtersAriaLabel": "Filtrar entidades por categoria",
+  "all": "Todas as Entidades",
+  "countOne": "{total} organização",
+  "countMany": "{total} organizações",
+  "pitch": {
+    "label": "Assistir pitch",
+    "ariaLabel": "Assistir pitch institucional de {nome}",
+    "modalTitle": "Pitch institucional de {nome}",
+    "closeAriaLabel": "Fechar janela de video institucional"
+  },
+  "recruitment": {
+    "label": "Processo seletivo",
+    "title": "Processo seletivo de {nome}",
+    "ariaLabel": "Acessar processo seletivo de {nome} em nova janela"
+  },
+  "instagram": {
+    "label": "Instagram",
+    "title": "Acessar Instagram de {nome}",
+    "ariaLabel": "Acessar Instagram de {nome} em nova janela"
+  },
+  "linkedin": {
+    "label": "LinkedIn",
+    "title": "Acessar LinkedIn de {nome}",
+    "ariaLabel": "Acessar LinkedIn de {nome} em nova janela"
+  },
+  "website": {
+    "label": "Website",
+    "title": "Acessar site de {nome}",
+    "ariaLabel": "Acessar site de {nome} em nova janela"
+  }
+}

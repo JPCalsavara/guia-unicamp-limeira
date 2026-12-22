@@ -1,0 +1,22 @@
+{
+  "featured": {
+    "badge": "Maratona em Destaque",
+    "action": "Página Oficial do Evento",
+    "actionAriaLabel": "Acessar página do Hackathon Itaú Batalha de Agentes em nova janela"
+  },
+  "academy": {
+    "title": "Apple Developer Academy em Campinas",
+    "subtitle": "Parceria {parceria} e {instituicao} • {duracao}",
+    "tag": "Residência Tecnológica Internacional",
+    "website": {
+      "label": "Site Oficial",
+      "ariaLabel": "Acessar site oficial da Apple Developer Academy Campinas em nova janela"
+    },
+    "instagram": {
+      "label": "Instagram",
+      "ariaLabel": "Acessar Instagram da Apple Developer Academy Campinas em nova janela"
+    },
+    "benefitsTitle": "Benefícios e Suporte ao Aluno",
+    "skillsTitle": "Competências Desenvolvidas"
+  }
+}

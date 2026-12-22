@@ -72,7 +72,13 @@ describe('Dados Acadêmicos e Integralização', () => {
   it('deve conter links dinamicos para o Caderno de Horarios da DAC no CurriculumGrids', async () => {
     const fs = await import('fs');
     const path = await import('path');
-    const gridComponent = fs.readFileSync(path.resolve(process.cwd(), 'src/components/CurriculumGrids/CurriculumGrids.tsx'), 'utf8');
+    // O componente monta a URL a partir do modelo guardado no conteudo
+    const gridComponent = [
+      'src/components/CurriculumGrids/CurriculumGrids.tsx',
+      'src/content/ui/curriculumGrids.json',
+    ]
+      .map((file) => fs.readFileSync(path.resolve(process.cwd(), file), 'utf8'))
+      .join('\n');
 
     expect(gridComponent).toContain('caderno-de-horarios');
     expect(gridComponent).toContain('getFullYear');

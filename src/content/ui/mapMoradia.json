@@ -1,0 +1,37 @@
+{
+  "badge": "Geografia Universitária",
+  "title": "Mapa Territorial de Moradia e Habitação em Limeira",
+  "subtitle": "Localização visual dos principais polos de kitnets, pensionatos, prédios e condomínios em relação aos campi da FT e da FCA",
+  "fullscreen": {
+    "ariaLabel": "Abrir mapa em tela cheia com zoom",
+    "title": "Visualizar mapa em alta resolução",
+    "label": "Ver em Tela Cheia"
+  },
+  "map": {
+    "src": "/images/mapa-região-unicamp.png",
+    "ariaLabel": "Clique para ampliar o mapa territorial de moradia",
+    "alt": "Mapa territorial de Limeira destacando as áreas de kitnets, prédios, pensionatos e condomínio Morar Mais em relação à FT e FCA",
+    "overlay": "Clique para ampliar com zoom",
+    "caption": "Demarcações circulares mostram as concentrações de cada polo habitacional ao redor dos campi da FT e da FCA."
+  },
+  "selector": {
+    "label": "Selecione uma região demarcada no mapa:",
+    "ariaLabel": "Selecione a região no mapa para inspecionar"
+  },
+  "detail": {
+    "priceLabel": "Faixa Estimada",
+    "ftDistance": "Distância para a FT:",
+    "fcaDistance": "Distância para a FCA:",
+    "bandecoAccess": "Acesso ao Bandejão:",
+    "transportInfo": "Transporte e Circular:",
+    "typicalProfile": "Perfil de Morador:"
+  },
+  "modal": {
+    "ariaLabel": "Visualização em tela cheia do mapa territorial de moradia",
+    "title": "Mapa de Moradia e Bairros Universitários em Limeira",
+    "closeAriaLabel": "Fechar visualização em tela cheia",
+    "alt": "Mapa ampliado com detalhes de kitnets, prédios, pensionatos e Morar Mais em Limeira",
+    "footer": "Demarcações circulares em vermelho mostram as concentrações de cada modelo habitacional ao redor da FT e da FCA.",
+    "close": "Fechar Visualização"
+  }
+}

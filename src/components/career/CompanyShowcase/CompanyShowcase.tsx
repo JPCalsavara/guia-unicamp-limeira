@@ -2,6 +2,8 @@ import React from 'react';
 import { ExternalLink } from 'lucide-react';
 import { companiesShowcaseData } from '@/data/careerExpanded';
 import styles from './CompanyShowcase.module.scss';
+import text from '@/content/ui/companyShowcase.json';
+import { fillTemplate } from '@/content/template';
 
 // Vitrine de empresas de tecnologia lida de src/data/careerExpanded.
 export function CompanyShowcase() {
@@ -17,14 +19,14 @@ export function CompanyShowcase() {
 
           <div className={styles.companyDetailBlock}>
             <strong style={{ display: 'block', color: 'var(--color-text)', marginBottom: '0.25rem' }}>
-              Programas e Oportunidades:
+              {text.programs}
             </strong>
             <span>{company.programs}</span>
           </div>
 
           <div className={styles.companyDetailBlock}>
             <strong style={{ display: 'block', color: 'var(--color-text)', marginBottom: '0.25rem' }}>
-              Perfil Desejado:
+              {text.hiringProfile}
             </strong>
             <span>{company.hiringProfile}</span>
           </div>
@@ -34,9 +36,9 @@ export function CompanyShowcase() {
             target="_blank"
             rel="noopener noreferrer"
             className={styles.companyLink}
-            aria-label={`Acessar portal oficial de carreiras de ${company.name} em nova janela`}
+            aria-label={fillTemplate(text.linkAriaLabel, { nome: company.name })}
           >
-            <span>Carreiras {company.name}</span>
+            <span>{fillTemplate(text.link, { nome: company.name })}</span>
             <ExternalLink size={12} aria-hidden="true" />
           </a>
         </div>
