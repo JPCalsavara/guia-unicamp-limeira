@@ -7,6 +7,8 @@ import { Panel } from '@/components/blocks/Panel/Panel';
 import { Paragraph } from '@/components/blocks/Paragraph/Paragraph';
 import { Flow } from '@/components/blocks/Flow/Flow';
 import styles from './HackathonPrograms.module.scss';
+import text from '@/content/ui/hackathonPrograms.json';
+import { fillTemplate } from '@/content/template';
 
 // Guia de hackathons, maratona em destaque e Apple Developer Academy,
 // lidos de src/data/careerExpanded.
@@ -37,15 +39,15 @@ export function HackathonPrograms() {
         <Card
           item={{
             tone: 'accent',
-            badge: { label: 'Maratona em Destaque', tone: 'accent' },
+            badge: { label: text.featured.badge, tone: 'accent' },
             title: featured.title,
             text: featured.description,
             actions: [
               {
-                label: 'Página Oficial do Evento',
+                label: text.featured.action,
                 href: featured.url,
                 external: true,
-                ariaLabel: 'Acessar página do Hackathon Itaú Batalha de Agentes em nova janela',
+                ariaLabel: text.featured.actionAriaLabel,
               },
             ],
           }}
@@ -54,23 +56,23 @@ export function HackathonPrograms() {
 
       <Panel
         id="apple-developer-academy"
-        title="Apple Developer Academy em Campinas"
-        subtitle={`Parceria ${academy.partnership} e ${academy.institution} • ${academy.duration}`}
-        tags={[{ label: 'Residência Tecnológica Internacional', tone: 'accent' }]}
+        title={text.academy.title}
+        subtitle={fillTemplate(text.academy.subtitle, { parceria: academy.partnership, instituicao: academy.institution, duracao: academy.duration })}
+        tags={[{ label: text.academy.tag, tone: 'accent' }]}
         actions={[
           {
-            label: 'Site Oficial',
+            label: text.academy.website.label,
             href: academy.websiteUrl,
             external: true,
             icon: 'globe',
-            ariaLabel: 'Acessar site oficial da Apple Developer Academy Campinas em nova janela',
+            ariaLabel: text.academy.website.ariaLabel,
           },
           {
-            label: 'Instagram',
+            label: text.academy.instagram.label,
             href: academy.instagramUrl,
             external: true,
             icon: 'instagram',
-            ariaLabel: 'Acessar Instagram da Apple Developer Academy Campinas em nova janela',
+            ariaLabel: text.academy.instagram.ariaLabel,
           },
         ]}
       >
@@ -80,8 +82,8 @@ export function HackathonPrograms() {
             columns={2}
             headingLevel="h4"
             items={[
-              { title: 'Benefícios e Suporte ao Aluno', points: academy.benefits },
-              { title: 'Competências Desenvolvidas', points: academy.skills },
+              { title: text.academy.benefitsTitle, points: academy.benefits },
+              { title: text.academy.skillsTitle, points: academy.skills },
             ]}
           />
         </Flow>

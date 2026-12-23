@@ -60,7 +60,7 @@ export async function POST(req: Request) {
         id: `mural_resposta_${Date.now()}`,
         tipo,
         conteudo,
-        authorRole: body.authorRole ? sanitizeText(body.authorRole) : 'Gestao da FT',
+        authorRole: body.authorRole ? sanitizeText(body.authorRole) : text.mural.defaultAuthorRole,
         isOfficial: true,
         timestamp: agora
       };

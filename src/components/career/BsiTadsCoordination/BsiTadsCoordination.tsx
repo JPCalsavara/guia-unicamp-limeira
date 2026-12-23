@@ -2,6 +2,7 @@ import React from 'react';
 import { bsiVsTadsCoordinatorData } from '@/data/careerExpanded';
 import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
 import { Table } from '@/components/blocks/Table/Table';
+import text from '@/content/ui/bsiTadsCoordination.json';
 
 // Comparativo entre BSI e TADS com orientacao da coordenacao,
 // lido de src/data/careerExpanded.
@@ -16,10 +17,10 @@ export function BsiTadsCoordination() {
       <Table
         id="comparativo-matrizes-tempo"
         columns={[
-          { label: 'Eixo Avaliado' },
-          { label: 'Bacharelado em Sistemas de Informação' },
-          { label: 'Tecnologia em Análise e Desenvolvimento de Sistemas' },
-          { label: 'Orientacao da Coordenacao', tone: 'accent' },
+          { label: text.columns.axis },
+          { label: text.columns.bsi },
+          { label: text.columns.tads },
+          { label: text.columns.coordination, tone: 'accent' },
         ]}
         rows={bsiVsTadsCoordinatorData.comparativos.map((row) => ({
           header: row.eixo,

@@ -6,6 +6,8 @@ import { Heading } from '@/components/blocks/Heading/Heading';
 import { Callout } from '@/components/blocks/Callout/Callout';
 import { Cards } from '@/components/blocks/Cards/Cards';
 import { Flow } from '@/components/blocks/Flow/Flow';
+import text from '@/content/ui/careerYMatrix.json';
+import { fillTemplate } from '@/content/template';
 
 interface TrackRole {
   cargo: string;
@@ -26,9 +28,9 @@ function TrackColumn({ title, color, roles }: { title: string; color: string; ro
             {role.cargo}
           </h4>
           <p style={{ fontSize: '0.8125rem', color: 'var(--color-text-secondary)', margin: '0 0 0.25rem 0', lineHeight: 1.4 }}>
-            Foco: {role.foco}
+            {fillTemplate(text.role.focus, { foco: role.foco })}
           </p>
-          <p style={{ fontSize: '0.75rem', color: 'inherit', margin: 0 }}>Desafios: {role.desafios}</p>
+          <p style={{ fontSize: '0.75rem', color: 'inherit', margin: 0 }}>{fillTemplate(text.role.challenges, { desafios: role.desafios })}</p>
         </div>
       ))}
     </Flow>
@@ -40,11 +42,11 @@ export function CareerYMatrix() {
   return (
     <SectionCard icon="layers" iconSize={24} title={careerYMatrixData.title} subtitle={careerYMatrixData.description}>
       <Flow gap="xl">
-        <TrackColumn title="Trilha Especialista Tecnico" color="var(--color-brand)" roles={careerYMatrixData.trilhaEspecialista} />
-        <TrackColumn title="Trilha Gestao e Lideranca" color="var(--color-accent)" roles={careerYMatrixData.trilhaGestao} />
+        <TrackColumn title={text.tracks.especialista} color="var(--color-brand)" roles={careerYMatrixData.trilhaEspecialista} />
+        <TrackColumn title={text.tracks.gestao} color="var(--color-accent)" roles={careerYMatrixData.trilhaGestao} />
 
         <Flow id="autoavaliacao-trilha-y">
-          <Heading title="Autoavaliacao para Reflexao de Carreira" />
+          <Heading title={text.selfAssessmentTitle} />
           <Flow gap="md">
             {careerYMatrixData.perguntasAutoavaliacao.map((q, idx) => (
               <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem' }}>
@@ -56,13 +58,13 @@ export function CareerYMatrix() {
         </Flow>
 
         <Flow id="videos-referencia-carreira">
-          <Heading title="Vídeos Recomendados sobre Carreira, IA e Mercado" />
+          <Heading title={text.videosTitle} />
 
           <Callout
             tone="brand"
             title={careerSurveyData.title}
-            subtitle={`Fonte: ${careerSurveyData.source}`}
-            actions={[{ label: 'Abrir pesquisa', href: careerSurveyData.url, external: true }]}
+            subtitle={fillTemplate(text.survey.source, { fonte: careerSurveyData.source })}
+            actions={[{ label: text.survey.action, href: careerSurveyData.url, external: true }]}
           />
 
           <Cards
@@ -72,7 +74,7 @@ export function CareerYMatrix() {
               badge: { label: vid.topic },
               title: vid.title,
               meta: vid.channel,
-              actions: [{ label: 'Assistir no YouTube', href: vid.url, external: true }],
+              actions: [{ label: text.videoAction, href: vid.url, external: true }],
             }))}
           />
         </Flow>

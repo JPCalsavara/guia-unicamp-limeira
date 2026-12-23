@@ -1,0 +1,47 @@
+{
+  "canonical": {
+    "title": "Fontes Canonicas e Calendario Oficial da DAC",
+    "subtitle": "Conforme a ADR 0004, datas operacionais e prazos pontuais sao atualizados dinamicamente pelos orgaos centrais da Unicamp. Consulte os enderecos oficiais abaixo para acessar o calendario integral em tempo real e o regimento vigente.",
+    "cardTitle": "Acessar {titulo}"
+  },
+  "search": {
+    "placeholder": "Pesquisar por marco academico, matricula, trancamento ou exames...",
+    "ariaLabel": "Filtrar marcos academicos por palavra chave"
+  },
+  "filtersAriaLabel": "Filtro por categoria de marcos academicos",
+  "categories": [
+    {
+      "key": "all",
+      "label": "Todos os Marcos"
+    },
+    {
+      "key": "matricula",
+      "label": "Matricula e Turmas"
+    },
+    {
+      "key": "aulas",
+      "label": "Aulas e Recesso"
+    },
+    {
+      "key": "trancamento",
+      "label": "Trancamento"
+    },
+    {
+      "key": "avaliacoes",
+      "label": "Avaliacoes e Notas"
+    },
+    {
+      "key": "conclusao",
+      "label": "Conclusao e Formatura"
+    }
+  ],
+  "resultsCount": "Exibindo {visiveis} de {total} marcos semestrais",
+  "empty": "Nenhum marco academico correspondente aos criterios informados foi localizado.",
+  "card": {
+    "period": "Ciclo Semestral",
+    "typicalPeriod": "Epoca Habitual",
+    "actionGuidance": "Procedimento no e-DAC",
+    "criticalRisk": "Risco Critico",
+    "officialLink": "Regulamento na DAC"
+  }
+}

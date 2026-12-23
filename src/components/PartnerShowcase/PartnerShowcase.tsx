@@ -4,6 +4,9 @@ import React, { useState } from 'react';
 import { localPartnersData, LocalPartner, LocalPartnerCategory } from '@/data/localPartners';
 import { ExternalLink, MapPin, BadgeCheck, Store, ArrowUpRight } from 'lucide-react';
 import styles from './PartnerShowcase.module.scss';
+import content from '@/content/data/localPartners.json';
+import text from '@/content/ui/partnerShowcase.json';
+import { fillTemplate } from '@/content/template';
 
 interface SegmentConfig {
   key: LocalPartnerCategory;
@@ -12,35 +15,16 @@ interface SegmentConfig {
   subtitle: string;
 }
 
-const SEGMENT_CONFIGS: SegmentConfig[] = [
-  {
-    key: 'restaurante',
-    id: 'parceiros-restaurante',
-    label: 'Restaurantes',
-    subtitle: 'Refeicoes e cozinhas no entorno do campus com condicoes para estudantes da FT',
-  },
-  {
-    key: 'imobiliaria',
-    id: 'parceiros-imobiliaria',
-    label: 'Imobiliarias',
-    subtitle: 'Apoio em locacao de kitnets, studios e apartamentos proximos da FT',
-  },
-  {
-    key: 'pensionato',
-    id: 'parceiros-pensionato',
-    label: 'Pensionatos',
-    subtitle: 'Quartos mobiliados e moradia economica para ingressantes em Limeira',
-  },
-];
+const SEGMENT_CONFIGS: SegmentConfig[] = content.segments as SegmentConfig[];
 
 function contactLabel(partner: LocalPartner): string {
   if (partner.officialUrl.includes('wa.me') || partner.officialUrl.includes('api.whatsapp.com')) {
-    return 'WhatsApp comercial';
+    return text.contact.whatsapp;
   }
   if (partner.officialUrl.includes('instagram.com')) {
-    return 'Perfil oficial';
+    return text.contact.instagram;
   }
-  return 'Website oficial';
+  return text.contact.website;
 }
 
 export function PartnerShowcase() {
@@ -52,14 +36,14 @@ export function PartnerShowcase() {
 
   return (
     <div className={styles.wrapper}>
-      <div className={styles.filtersArea} role="group" aria-label="Filtrar parceiros por segmento">
+      <div className={styles.filtersArea} role="group" aria-label={text.filtersAriaLabel}>
         <button
           type="button"
           onClick={() => setSelectedSegment('all')}
           className={`${styles.filterButton} ${selectedSegment === 'all' ? styles.filterActive : ''}`}
           aria-pressed={selectedSegment === 'all'}
         >
-          Todos os Parceiros
+          {text.all}
         </button>
         {SEGMENT_CONFIGS.map((cfg) => (
           <button
@@ -86,7 +70,7 @@ export function PartnerShowcase() {
                 <p className={styles.segmentSubtitle}>{cfg.subtitle}</p>
               </div>
               <span className={styles.segmentCount}>
-                {partners.length} {partners.length === 1 ? 'parceiro' : 'parceiros'}
+                {fillTemplate(partners.length === 1 ? text.countOne : text.countMany, { total: partners.length })}
               </span>
             </div>
 
@@ -100,7 +84,7 @@ export function PartnerShowcase() {
                     {partner.verified ? (
                       <span className={styles.verifiedBadge}>
                         <BadgeCheck size={14} aria-hidden="true" />
-                        <span>Estabelecimento verificado</span>
+                        <span>{text.verified}</span>
                       </span>
                     ) : (
                       <Store size={18} className={styles.partnerIcon} aria-hidden="true" />
@@ -123,10 +107,10 @@ export function PartnerShowcase() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className={styles.contactButton}
-                      title={`Consultar condicoes e precos de ${partner.name} na fonte oficial`}
-                      aria-label={`Consultar condicoes e precos de ${partner.name} na fonte oficial em nova janela`}
+                      title={fillTemplate(text.contact.title, { nome: partner.name })}
+                      aria-label={fillTemplate(text.contact.ariaLabel, { nome: partner.name })}
                     >
-                      <span>Consultar na fonte oficial</span>
+                      <span>{text.contact.label}</span>
                       <ExternalLink size={12} aria-hidden="true" />
                     </a>
                     <span className={styles.contactHint}>

@@ -1,0 +1,19 @@
+{
+  "title": "Checklist Interativo de Integralização Curricular",
+  "subtitle": "Acompanhe os cinco requisitos fundamentais da DAC com progresso salvo no seu navegador",
+  "reset": {
+    "label": "Reiniciar",
+    "title": "Limpar seleções salvas"
+  },
+  "gradeLink": {
+    "href": "https://grade.daconline.unicamp.br/login/",
+    "label": "Conferir na Grade DAC Online"
+  },
+  "progress": {
+    "label": "Status do seu progresso",
+    "count": "{feitos} de {total} requisitos cumpridos, {pct}%",
+    "ariaLabel": "Progresso de integralização curricular"
+  },
+  "listAriaLabel": "Requisitos de integralização curricular",
+  "itemAriaLabel": "{titulo}. {descricao}"
+}

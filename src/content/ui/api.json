@@ -9,7 +9,8 @@
   },
   "mural": {
     "invalidAction": "Tipo de acao invalido. Use nova-questao ou nova-resposta",
-    "internalError": "Falha interna ao processar a solicitacao do mural"
+    "internalError": "Falha interna ao processar a solicitacao do mural",
+    "defaultAuthorRole": "Gestao da FT"
   },
   "pesquisa": {
     "missingFields": "Campos obrigatorios ausentes",

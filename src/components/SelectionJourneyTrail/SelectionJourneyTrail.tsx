@@ -4,6 +4,8 @@ import React, { useState } from 'react';
 import { Linkedin, ExternalLink } from 'lucide-react';
 import { SelectionStage, VeteranProfile, companiesShowcaseData } from '@/data/careerExpanded';
 import styles from './SelectionJourneyTrail.module.scss';
+import text from '@/content/ui/selectionJourneyTrail.json';
+import { fillTemplate } from '@/content/template';
 
 interface SelectionJourneyTrailProps {
   stages: SelectionStage[];
@@ -18,13 +20,13 @@ export function SelectionJourneyTrail({ stages, veterans }: SelectionJourneyTrai
     <div className={styles.trailContainer}>
       <div className={styles.trailBlock} aria-labelledby="trilha-fases-heading">
         <h3 id="trilha-fases-heading" className={styles.sectionLabel}>
-          Trilha das Fases do Processo Seletivo
+          {text.stages.title}
         </h3>
         <p className={styles.sectionIntro}>
-          Percorra as etapas em ordem cronologica. Selecione um passo para ver os detalhes de cada fase.
+          {text.stages.intro}
         </p>
 
-        <ol className={styles.stageList} aria-label="Fases do processo seletivo em ordem cronologica">
+        <ol className={styles.stageList} aria-label={text.stages.listAriaLabel}>
           {orderedStages.map((stage) => {
             const isActive = stage.id === activeStageId;
             return (
@@ -34,7 +36,7 @@ export function SelectionJourneyTrail({ stages, veterans }: SelectionJourneyTrai
                   onClick={() => setActiveStageId(stage.id)}
                   className={`${styles.stageButton} ${isActive ? styles.stageButtonActive : ''}`}
                   aria-expanded={isActive}
-                  aria-label={`Fase ${stage.order} de ${orderedStages.length}: ${stage.title}`}
+                  aria-label={fillTemplate(text.stages.stageAriaLabel, { ordem: stage.order, total: orderedStages.length, titulo: stage.title })}
                 >
                   <span className={styles.stageOrder} aria-hidden="true">{stage.order}</span>
                   <span className={styles.stageTexts}>
@@ -54,10 +56,10 @@ export function SelectionJourneyTrail({ stages, veterans }: SelectionJourneyTrai
 
       <div className={styles.veteransBlock} aria-labelledby="rede-veteranos-heading">
         <h3 id="rede-veteranos-heading" className={styles.sectionLabel}>
-          Rede de Veteranos por Empresa
+          {text.veterans.title}
         </h3>
         <p className={styles.sectionIntro}>
-          Egressos da FT que atuam nestas empresas. Conecte-se pelo LinkedIn para trocar experiencias.
+          {text.veterans.intro}
         </p>
 
         <div className={styles.companiesGrid}>
@@ -77,16 +79,16 @@ export function SelectionJourneyTrail({ stages, veterans }: SelectionJourneyTrai
                   {companyVeterans.map((veteran) => (
                     <li key={veteran.id} className={styles.veteranItem}>
                       <span className={styles.veteranName}>{veteran.displayName}</span>
-                      <span className={styles.veteranMeta}>{veteran.course} - {veteran.role}</span>
+                      <span className={styles.veteranMeta}>{fillTemplate(text.veterans.meta, { curso: veteran.course, cargo: veteran.role })}</span>
                       <a
                         href={veteran.linkedinUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.veteranLink}
-                        aria-label={`Abrir o perfil de LinkedIn de ${veteran.displayName} da empresa ${company.name} em nova janela`}
+                        aria-label={fillTemplate(text.veterans.linkAriaLabel, { nome: veteran.displayName, empresa: company.name })}
                       >
                         <Linkedin size={14} aria-hidden="true" />
-                        <span>Perfil no LinkedIn</span>
+                        <span>{text.veterans.linkLabel}</span>
                         <ExternalLink size={12} aria-hidden="true" />
                       </a>
                     </li>

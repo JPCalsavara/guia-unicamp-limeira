@@ -301,5 +301,43 @@
       "description": "Rede de acolhimento e catálogo de repúblicas masculinas, femininas e mistas no entorno dos campi FT e FCA.",
       "websiteUrl": "https://prefeituralimeira.unicamp.br"
     }
+  ],
+  "categories": [
+    {
+      "key": "empresa_junior",
+      "id": "org-empresa-junior",
+      "label": "Empresa Júnior",
+      "subtitle": "Consultoria empresarial, desenvolvimento de software e soluções para o mercado"
+    },
+    {
+      "key": "ligas",
+      "id": "org-ligas",
+      "label": "Ligas Acadêmicas",
+      "subtitle": "Grupos de estudo aprofundado em cibersegurança, mercado financeiro, startups e carreira"
+    },
+    {
+      "key": "extensao",
+      "id": "org-extensao",
+      "label": "Extensão e Ação Social",
+      "subtitle": "Projetos comunitários, inclusão tecnológica, educação popular e voluntariado"
+    },
+    {
+      "key": "centro_academico",
+      "id": "org-centro-academico",
+      "label": "Centro Acadêmico",
+      "subtitle": "Representação discente, recepção de calouros e interlocução com a coordenação"
+    },
+    {
+      "key": "atletica",
+      "id": "org-atletica",
+      "label": "Atlética e Esportes",
+      "subtitle": "Treinos esportivos, modalidades de quadra e integração universitária"
+    },
+    {
+      "key": "republica",
+      "id": "org-republica",
+      "label": "Repúblicas e Moradia",
+      "subtitle": "Associação de repúblicas, acolhimento de novos moradores e integração estudantil"
+    }
   ]
 }

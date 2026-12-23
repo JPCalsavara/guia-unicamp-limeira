@@ -4,6 +4,8 @@ import React, { useState, useEffect } from 'react';
 import { CheckCircle2, Circle, ExternalLink, Award, RotateCcw } from 'lucide-react';
 import { graduationChecklistData } from '@/data/academic';
 import styles from './ChecklistFormatura.module.scss';
+import text from '@/content/ui/checklistFormatura.json';
+import { fillTemplate } from '@/content/template';
 
 const STORAGE_KEY = 'ft_checklist_graduation';
 
@@ -55,9 +57,9 @@ export function ChecklistFormatura() {
         <div className={styles.titleArea}>
           <Award size={22} className={styles.awardIcon} />
           <div>
-            <h3 className={styles.title}>Checklist Interativo de Integralização Curricular</h3>
+            <h3 className={styles.title}>{text.title}</h3>
             <p className={styles.subtitle}>
-              Acompanhe os cinco requisitos fundamentais da DAC com progresso salvo no seu navegador
+              {text.subtitle}
             </p>
           </div>
         </div>
@@ -67,20 +69,20 @@ export function ChecklistFormatura() {
             <button
               onClick={resetChecklist}
               className={styles.resetButton}
-              title="Limpar seleções salvas"
+              title={text.reset.title}
             >
               <RotateCcw size={14} />
-              <span>Reiniciar</span>
+              <span>{text.reset.label}</span>
             </button>
           )}
 
           <a
-            href="https://grade.daconline.unicamp.br/login/"
+            href={text.gradeLink.href}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.gradeButton}
           >
-            <span>Conferir na Grade DAC Online</span>
+            <span>{text.gradeLink.label}</span>
             <ExternalLink size={14} />
           </a>
         </div>
@@ -88,8 +90,8 @@ export function ChecklistFormatura() {
 
         <div className={styles.progressArea}>
           <div className={styles.progressText}>
-            <span className={styles.progressLabel}>Status do seu progresso</span>
-            <span className={styles.progressCount}>{count} de {total} requisitos cumpridos, {percentage}%</span>
+            <span className={styles.progressLabel}>{text.progress.label}</span>
+            <span className={styles.progressCount}>{fillTemplate(text.progress.count, { feitos: count, total, pct: percentage })}</span>
           </div>
           <div
             className={styles.progressBar}
@@ -97,13 +99,13 @@ export function ChecklistFormatura() {
             aria-valuenow={percentage}
             aria-valuemin={0}
             aria-valuemax={100}
-            aria-label="Progresso de integralização curricular"
+            aria-label={text.progress.ariaLabel}
           >
             <div className={styles.progressFill} style={{ width: `${percentage}%` }} />
           </div>
         </div>
 
-        <div className={styles.list} role="group" aria-label="Requisitos de integralização curricular">
+        <div className={styles.list} role="group" aria-label={text.listAriaLabel}>
           {graduationChecklistData.map((item) => {
             const isDone = completedItems.includes(item.id);
             return (
@@ -114,7 +116,7 @@ export function ChecklistFormatura() {
                 aria-checked={isDone}
                 onClick={() => toggleItem(item.id)}
                 className={`${styles.item} ${isDone ? styles.itemDone : ''}`}
-                aria-label={`${item.title}. ${item.description}`}
+                aria-label={fillTemplate(text.itemAriaLabel, { titulo: item.title, descricao: item.description })}
               >
                 <div className={styles.checkButton} aria-hidden="true">
                   {isDone ? (

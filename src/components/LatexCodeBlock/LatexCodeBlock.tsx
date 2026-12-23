@@ -5,6 +5,7 @@ import { Copy, Check, ExternalLink, FileText, Github } from 'lucide-react';
 import { latexResumeTemplate } from '@/data/prompts';
 import { useClipboardCopy } from '@/hooks/useClipboardCopy';
 import styles from './LatexCodeBlock.module.scss';
+import text from '@/content/ui/latexCodeBlock.json';
 
 export function LatexCodeBlock() {
   const { copied, copy } = useClipboardCopy();
@@ -18,35 +19,35 @@ export function LatexCodeBlock() {
       <div className={styles.header}>
         <div className={styles.titleInfo}>
           <FileText size={18} />
-          <span className={styles.fileName}>curriculo.tex</span>
-          <span className={styles.badge}>Formato devcelio resume template</span>
+          <span className={styles.fileName}>{text.fileName}</span>
+          <span className={styles.badge}>{text.badge}</span>
         </div>
         <div className={styles.actions}>
           <a
-            href="https://github.com/devcelio/resume-template"
+            href={text.github.href}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.githubButton}
           >
             <Github size={14} />
-            <span>Ver no GitHub</span>
+            <span>{text.github.label}</span>
             <ExternalLink size={12} />
           </a>
           <button
             onClick={handleCopy}
             className={`${styles.copyButton} ${copied ? styles.copied : ''}`}
-            aria-label="Copiar código LaTeX completo"
+            aria-label={text.copyAriaLabel}
           >
             {copied ? <Check size={16} /> : <Copy size={16} />}
-            <span>{copied ? 'Copiado para a Área de Transferência' : 'Copiar Código LaTeX'}</span>
+            <span>{copied ? text.copied : text.copy}</span>
           </button>
           <a
-            href="https://www.overleaf.com"
+            href={text.overleaf.href}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.overleafButton}
           >
-            <span>Abrir Overleaf</span>
+            <span>{text.overleaf.label}</span>
             <ExternalLink size={14} />
           </a>
         </div>

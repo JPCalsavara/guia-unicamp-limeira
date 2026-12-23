@@ -66,5 +66,25 @@
       "officialUrl": "https://api.whatsapp.com/send?phone=5519999990004",
       "verified": false
     }
+  ],
+  "segments": [
+    {
+      "key": "restaurante",
+      "id": "parceiros-restaurante",
+      "label": "Restaurantes",
+      "subtitle": "Refeicoes e cozinhas no entorno do campus com condicoes para estudantes da FT"
+    },
+    {
+      "key": "imobiliaria",
+      "id": "parceiros-imobiliaria",
+      "label": "Imobiliarias",
+      "subtitle": "Apoio em locacao de kitnets, studios e apartamentos proximos da FT"
+    },
+    {
+      "key": "pensionato",
+      "id": "parceiros-pensionato",
+      "label": "Pensionatos",
+      "subtitle": "Quartos mobiliados e moradia economica para ingressantes em Limeira"
+    }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "regions": [
+    {
+      "id": "kitnets",
+      "name": "Polo de Kitnets e Studios",
+      "badge": "Lado FCA e Cidade Universitária",
+      "tagColor": "blue",
+      "description": "Área concentrada nos bairros Jardim Cidade Universitária I e II e Chácara Antonieta, próxima à Avenida Cônego Manoel Alves e ao campus da FCA.",
+      "ftDistance": "Cerca de dez a quinze minutos de ônibus circular gratuito ou bicicleta.",
+      "fcaDistance": "Acesso imediato a pé em menos de cinco minutos.",
+      "bandecoAccess": "Excelente proximidade com o Restaurante Universitário da FCA.",
+      "transportInfo": "Ponto do circular gratuito da Unicamp e linhas municipais na porta.",
+      "typicalProfile": "Estudantes que buscam privacidade total para os estudos ou que dividem kitnets duplas.",
+      "priceRange": "R$ 800 a R$ 2.000 mensais conforme a mobília e a conservação."
+    },
+    {
+      "id": "predios",
+      "name": "Corredor de Prédios e Edifícios",
+      "badge": "Rua José Paolillo e Torres Vizinhas",
+      "tagColor": "purple",
+      "description": "Corredor residencial com edifícios como o Bahamas e condomínios fechados de médio e grande porte ligando a região universitária à malha central.",
+      "ftDistance": "Aproximadamente doze minutos via circular gratuito ou cinco minutos de carro.",
+      "fcaDistance": "Caminhada rápida de cerca de três a sete minutos até as salas de aula.",
+      "bandecoAccess": "Permite bandecar a pé no campus da FCA todos os dias úteis.",
+      "transportInfo": "Corredor direto para embarque no transporte circular da universidade.",
+      "typicalProfile": "Grupos de amigos da FT ou FCA que dividem apartamento de dois a três dormitórios.",
+      "priceRange": "R$ 500 a R$ 900 por morador em apartamentos compartilhados."
+    },
+    {
+      "id": "pensionatos",
+      "name": "Bairros Tradicionais e Pensionatos",
+      "badge": "Entorno Imediato da FT e Morro Azul",
+      "tagColor": "green",
+      "description": "Vila Cristovam, Jardim Morro Azul, Vila Anita e imediações da Praça Doutor Milton Silveira e Colégio Técnico COTIL, colados à portaria da FT.",
+      "ftDistance": "Acesso a pé imediato entre dois a oito minutos de caminhada tranquila.",
+      "fcaDistance": "Cerca de quinze minutos utilizando o transporte circular gratuito.",
+      "bandecoAccess": "Acesso a pé ao Restaurante Universitário da FT nos almoços e jantares de dias úteis.",
+      "transportInfo": "Dispensa gastos com transporte diário para frequentar as aulas na FT.",
+      "typicalProfile": "Estudantes que priorizam acordar perto das aulas, economizar em transporte e desfrutar de quartos individuais ou duplos prontos.",
+      "priceRange": "R$ 400 a R$ 750 mensais com água, luz e internet frequentemente inclusas."
+    },
+    {
+      "id": "morarmais",
+      "name": "Complexo Residencial Morar Mais",
+      "badge": "Avenida Fabrício Vampré e Anel Viário",
+      "tagColor": "amber",
+      "description": "Grande condomínio vertical fechado com infraestrutura de lazer, portaria vinte e quatro horas e acesso ágil à rodovia e grandes supermercados.",
+      "ftDistance": "Cerca de oito minutos de carro ou corrida compartilhada, ou quinze minutos de ônibus.",
+      "fcaDistance": "Aproximadamente dez minutos de condução até o campus da FCA.",
+      "bandecoAccess": "Requer planejamento logístico ou transporte para as refeições universitárias.",
+      "transportInfo": "Ideal para quem dispõe de veículo próprio, bicicleta ou divide corridas por aplicativo.",
+      "typicalProfile": "Grupos de veteranos e pós-graduandos que buscam segurança de condomínio fechado e lazer.",
+      "priceRange": "R$ 1.500 a R$ 2.500 de custo total mensal dividido entre os ocupantes."
+    }
+  ]
+}
