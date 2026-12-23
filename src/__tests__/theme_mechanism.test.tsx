@@ -6,6 +6,7 @@ import { render, screen, fireEvent } from '@testing-library/react';
 import {
   THEMES,
   DERIVED_TOKENS,
+  THEME_FONT_VARIABLES,
   THEME_ATTRIBUTE,
   buildThemeCss,
   getThemeIdForCourse,
@@ -26,7 +27,7 @@ describe('Mecanismo de temas, contrato', () => {
 
   it('recusa token fora do contrato', () => {
     expect(() =>
-      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--font-sans': 'Comic Sans' } }, 'teste'),
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--font-mono': 'var(--font-nunito)' } }, 'teste'),
     ).toThrow(/nao faz parte do contrato/);
   });
 
@@ -37,6 +38,27 @@ describe('Mecanismo de temas, contrato', () => {
     expect(() =>
       validateTheme({ id: 'teste', name: 'Teste', tokens: { '--shadow-sm': '0 0 1px red; color: blue' } }, 'teste'),
     ).toThrow(/valor invalido/);
+  });
+
+  it('aceita fonte carregada para temas e recusa fonte nao carregada', () => {
+    const theme = validateTheme(
+      { id: 'teste', name: 'Teste', tokens: { '--font-sans': 'var(--font-nunito), sans-serif' } },
+      'teste',
+    );
+    expect(theme.tokens['--font-sans']).toBe('var(--font-nunito), sans-serif');
+    expect(() =>
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--font-sans': 'var(--font-comic), sans-serif' } }, 'teste'),
+    ).toThrow(/valor invalido/);
+    expect(() =>
+      validateTheme({ id: 'teste', name: 'Teste', tokens: { '--font-sans': "'Comic Sans MS'" } }, 'teste'),
+    ).toThrow(/valor invalido/);
+  });
+
+  it('toda fonte de tema e carregada no layout raiz com a mesma variavel', () => {
+    const layout = fs.readFileSync(path.resolve(process.cwd(), 'src/app/layout.tsx'), 'utf8');
+    THEME_FONT_VARIABLES.forEach((variable) => {
+      expect(layout).toContain(`variable: '${variable}'`);
+    });
   });
 
   it('os aliases derivados espelham os tokens base', () => {
@@ -60,6 +82,8 @@ describe('Mecanismo de temas, registro', () => {
     const css = buildThemeCss(THEMES);
     expect(css).toContain(`[${THEME_ATTRIBUTE}='ambiental'] {`);
     expect(css).toContain('--color-brand: #1b6b43;');
+    expect(css).toContain('--font-sans: var(--font-nunito)');
+    expect(css).toContain('font-family: var(--font-sans);');
     expect(css).not.toMatch(/[<>]/);
   });
 });

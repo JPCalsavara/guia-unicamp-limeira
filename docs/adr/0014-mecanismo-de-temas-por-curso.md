@@ -15,7 +15,7 @@ Queremos que cada curso possa ter identidade visual propria sem tocar em compone
 ## Decisao
 
 1. Contrato fechado de tokens tematicos:
-   `src/modules/theme/contract.ts` lista os tokens que um tema pode trocar, com o tipo de valor aceito em cada um: cor, medida, sombra ou borda. Entram cores semanticas, raios, sombras e tokens de componente. Para abrir um novo ponto de personalizacao, o componente passa a ler um token com valor padrao igual ao visual atual, e o token entra no contrato.
+   `src/modules/theme/contract.ts` lista os tokens que um tema pode trocar, com o tipo de valor aceito em cada um: cor, medida, sombra, borda ou fonte. Entram cores semanticas, a familia tipografica, raios, sombras e tokens de componente. Uma fonte de tema so pode ser uma das listadas em `THEME_FONT_VARIABLES`, carregadas no layout raiz via next/font sem pre-carregamento, para que o navegador so a baixe quando um tema ativo a usa. Para abrir um novo ponto de personalizacao, o componente passa a ler um token com valor padrao igual ao visual atual, e o token entra no contrato.
 
 2. Temas como dados:
    Cada tema e um JSON em `src/content/themes`, registrado em `src/content/themes/index.ts` junto do mapa de curso para tema. Varios cursos podem dividir um tema. Curso sem entrada usa o tema base. O tema e validado no carregamento: token fora do contrato ou valor fora do formato interrompe o build. Os formatos aceitos nao admitem chaves, ponto e virgula nem sinais de tag, entao o CSS gerado nao escapa do seletor do tema.
