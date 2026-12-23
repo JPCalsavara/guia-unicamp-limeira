@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, JetBrains_Mono } from 'next/font/google';
+import { Inter, JetBrains_Mono, Nunito } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import { Navbar } from '@/components/Navbar/Navbar';
 import { Footer } from '@/components/Footer/Footer';
@@ -22,6 +22,15 @@ const jetbrainsMono = JetBrains_Mono({
   variable: '--font-jetbrains-mono',
 });
 
+// Fontes de temas de curso, listadas em THEME_FONT_VARIABLES. Sem
+// pre-carregamento: so sao baixadas quando o tema ativo as usa.
+const nunito = Nunito({
+  subsets: ['latin'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-nunito',
+});
+
 export const metadata: Metadata = {
   title: text.metadata.title,
   description: text.metadata.description,
@@ -36,7 +45,7 @@ export default function RootLayout({
     <html
       lang="pt-BR"
       data-theme="light"
-      className={`${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${nunito.variable}`}
       suppressHydrationWarning
     >
       <head>

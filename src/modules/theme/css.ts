@@ -14,9 +14,11 @@ export function buildThemeCss(themes: readonly ThemeDefinition[]): string {
     .map((theme) => {
       // Aliases do tema base vem primeiro, para o tema poder sobrescreve-los.
       const declarations = { ...DERIVED_TOKENS, ...theme.tokens };
-      const body = Object.entries(declarations)
-        .map(([name, value]) => `  ${name}: ${value};`)
-        .join('\n');
+      const lines = Object.entries(declarations).map(([name, value]) => `  ${name}: ${value};`);
+      // font-family e herdado ja resolvido do html; num escopo parcial precisa
+      // ser declarado de novo para a fonte do tema valer no trecho.
+      if (theme.tokens['--font-sans']) lines.push('  font-family: var(--font-sans);');
+      const body = lines.join('\n');
       return `${themeSelector(theme.id)} {\n${body}\n}`;
     })
     .join('\n\n');

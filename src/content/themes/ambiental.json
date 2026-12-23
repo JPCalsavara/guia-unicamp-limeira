@@ -20,6 +20,8 @@
     "--color-highlight": "#8a4a10",
     "--color-success": "var(--color-brand)",
 
+    "--font-sans": "var(--font-nunito), -apple-system, BlinkMacSystemFont, sans-serif",
+
     "--radius-sm": "0.5rem",
     "--radius-md": "0.75rem",
     "--radius-lg": "1.25rem",

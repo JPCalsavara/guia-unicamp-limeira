@@ -3,7 +3,13 @@
 // aqui. Os componentes nunca conhecem temas nem cursos: eles consomem tokens,
 // e o tema troca o valor desses tokens dentro do seletor do proprio tema.
 
-export type ThemeTokenKind = 'color' | 'length' | 'shadow' | 'border';
+export type ThemeTokenKind = 'color' | 'length' | 'shadow' | 'border' | 'font';
+
+// Fontes que um tema pode usar. Cada uma e carregada no layout raiz via
+// next/font, sem pre-carregamento, com a variavel CSS listada aqui; o navegador
+// so baixa a fonte quando um tema ativo a usa. A familia base, Inter, tambem
+// pode ser referenciada.
+export const THEME_FONT_VARIABLES = ['--font-inter', '--font-nunito'] as const;
 
 // Tokens que um tema pode sobrescrever, com o tipo de valor aceito em cada um.
 // Para expor um novo ponto de personalizacao, o componente passa a ler um token
@@ -31,6 +37,8 @@ export const THEMABLE_TOKENS = {
   '--color-on-accent': 'color',
   '--color-highlight': 'color',
   '--color-success': 'color',
+  // Tipografia
+  '--font-sans': 'font',
   // Forma
   '--radius-sm': 'length',
   '--radius-md': 'length',
@@ -71,6 +79,7 @@ const COLOR = /^#[0-9a-f]{6}$/i;
 const TOKEN_REF = /^var\(--[a-z0-9-]+\)$/;
 const LENGTH = /^(0|\d+(\.\d+)?(px|rem))$/;
 const SHADOW = /^(none|[0-9a-z .,%()#-]+)$/i;
+const FONT = /^var\((--font-[a-z0-9-]+)\)(, ?-?[a-z][a-z -]*)*$/i;
 const BORDER = /^(none|\d+(\.\d+)?(px|rem) (solid|dashed|dotted) (#[0-9a-f]{6}|var\(--[a-z0-9-]+\)))$/i;
 
 const VALUE_RULES: Record<ThemeTokenKind, (value: string) => boolean> = {
@@ -78,6 +87,10 @@ const VALUE_RULES: Record<ThemeTokenKind, (value: string) => boolean> = {
   length: (value) => LENGTH.test(value) || TOKEN_REF.test(value),
   shadow: (value) => SHADOW.test(value),
   border: (value) => BORDER.test(value),
+  font: (value) => {
+    const match = FONT.exec(value);
+    return Boolean(match) && (THEME_FONT_VARIABLES as readonly string[]).includes(match![1]);
+  },
 };
 
 export function isThemableToken(name: string): name is ThemableToken {
