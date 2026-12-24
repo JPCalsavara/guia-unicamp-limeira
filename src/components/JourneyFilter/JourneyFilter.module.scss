@@ -2,6 +2,10 @@
 @use '../../styles/mixins' as *;
 
 .journeyContainer {
+  // As etapas se ajustam a largura do proprio filtro, nao a da janela: o
+  // filtro divide a linha com o sumario lateral e, na biblioteca de
+  // componentes, com o painel de controles.
+  container: journey-filter / inline-size;
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: $radius-xl;
@@ -51,21 +55,18 @@
   max-width: 820px;
 }
 
+// Quatro etapas lado a lado quando cabem, duas por linha em larguras medias e
+// uma por linha em telas estreitas. A quebra nunca deixa uma etapa sozinha
+// numa linha de tres.
 .stageGrid {
-  display: grid;
-  grid-template-columns: 1fr;
+  display: flex;
+  flex-wrap: wrap;
   gap: $spacing-md;
-
-  @include respond-to('sm') {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include respond-to('xl') {
-    grid-template-columns: repeat(4, 1fr);
-  }
 }
 
 .stageCard {
+  flex: 1 1 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -78,6 +79,14 @@
   transition: all $transition-fast;
   position: relative;
   outline: none;
+
+  @container journey-filter (min-width: 30rem) {
+    flex-basis: calc(50% - #{$spacing-md} / 2);
+  }
+
+  @container journey-filter (min-width: 52rem) {
+    flex-basis: 0;
+  }
 
   &:hover {
     border-color: var(--color-brand);
@@ -103,8 +112,10 @@
 
 .cardTop {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: $spacing-xs;
   width: 100%;
   margin-bottom: $spacing-sm;
 }
@@ -119,6 +130,7 @@
   background-color: var(--color-surface);
   color: var(--color-text-secondary);
   border: 1px solid var(--color-border);
+  flex-shrink: 0;
   transition: all $transition-fast;
 
   &.iconWrapActive {

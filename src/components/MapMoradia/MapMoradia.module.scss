@@ -117,7 +117,7 @@
 
   @include respond-to('lg') {
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     gap: $spacing-xl;
     align-items: stretch;
   }
@@ -381,19 +381,19 @@
   }
 }
 
+// Titulo e faixa de preco lado a lado quando cabem; a faixa desce para a
+// linha de baixo quando o cartao fica estreito.
 .detailHeader {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: $spacing-md;
-
-  @include respond-to('sm') {
-    flex-direction: row;
-    align-items: flex-start;
-    justify-content: space-between;
-  }
 }
 
 .detailTitleGroup {
+  flex: 1 1 16rem;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -428,7 +428,10 @@
   border: 1px solid var(--color-border);
   border-radius: $radius-md;
   align-self: flex-start;
-  flex-shrink: 0;
+  // Encolhe ate a largura do cartao; textos longos quebram em vez de vazar
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: min(100%, 22rem);
 
   .priceLabel {
     font-size: var(--font-size-2xs);
@@ -456,16 +459,8 @@
 // Grade de Métricas da Região
 .metricsGrid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
   gap: $spacing-md;
-
-  @include respond-to('md') {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include respond-to('xl') {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }
 
 .metricItem {

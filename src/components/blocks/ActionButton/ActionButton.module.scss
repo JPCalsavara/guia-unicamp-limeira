@@ -7,8 +7,14 @@
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-semibold);
   text-decoration: none;
-  white-space: nowrap;
+  // Rotulos longos quebram linha em telas estreitas em vez de sair do cartao
+  max-width: 100%;
+  overflow-wrap: anywhere;
   transition: background-color $transition-fast, color $transition-fast, transform $transition-fast;
+
+  svg {
+    flex-shrink: 0;
+  }
 }
 
 .primary,
