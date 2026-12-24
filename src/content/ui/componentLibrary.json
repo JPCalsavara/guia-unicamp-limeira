@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "title": "Biblioteca de componentes",
+    "description": "Catálogo interativo dos componentes do Guia de Sobrevivência da FT Unicamp, com exemplos ao vivo e código de uso."
+  },
+  "header": {
+    "badge": "Design System",
+    "title": "Biblioteca de componentes",
+    "description": "Todos os componentes do portal renderizados ao vivo, com controles, código pronto para copiar e a lista de props. Os exemplos usam os mesmos componentes e tokens das páginas."
+  },
+  "nav": {
+    "ariaLabel": "Navegação da biblioteca",
+    "searchLabel": "Buscar componente",
+    "searchPlaceholder": "Buscar por nome ou descrição",
+    "start": "Comece aqui",
+    "overview": "Visão geral",
+    "tokens": "Tokens de design",
+    "icons": "Ícones",
+    "empty": "Nenhum componente encontrado.",
+    "mobileToggle": "Escolher componente",
+    "mobileClose": "Fechar lista"
+  },
+  "toolbar": {
+    "themeLabel": "Tema da pré-visualização",
+    "themeCurrent": "Tema atual do site"
+  },
+  "overview": {
+    "statsComponents": "componentes",
+    "statsCategories": "categorias",
+    "statsBlocks": "tipos de bloco documentados",
+    "statsIcons": "ícones no registro",
+    "howTitle": "Como usar esta biblioteca",
+    "how": [
+      {
+        "title": "Para quem escreve conteúdo",
+        "text": "As páginas são documentos JSON em src/content. Em cada bloco de conteúdo, a aba JSON mostra o trecho exato para colar na seção."
+      },
+      {
+        "title": "Para quem desenvolve",
+        "text": "A aba JSX traz o uso em React com as props escolhidas no playground. A tabela de props lista tipos, padrões e o que é obrigatório."
+      },
+      {
+        "title": "Para manter atualizada",
+        "text": "As entradas ficam em src/modules/componentLibrary/catalog. Um teste falha quando um componente novo de src/components não aparece no catálogo."
+      }
+    ],
+    "categoriesTitle": "Categorias"
+  },
+  "doc": {
+    "whenToUse": "Quando usar",
+    "examples": "Exemplos",
+    "props": "Props",
+    "noProps": "Este componente não recebe props.",
+    "notes": "Observações",
+    "accessibility": "Acessibilidade",
+    "sources": "Arquivo",
+    "blockType": "Tipo de bloco",
+    "usedIn": "Em uso",
+    "columns": {
+      "name": "Nome",
+      "type": "Tipo",
+      "default": "Padrão",
+      "description": "Descrição"
+    },
+    "required": "obrigatória",
+    "previous": "Anterior",
+    "next": "Próximo"
+  },
+  "example": {
+    "controls": "Controles",
+    "reset": "Restaurar",
+    "showCode": "Mostrar código",
+    "hideCode": "Ocultar código",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "copyAriaLabel": "Copiar código {aba}",
+    "codeTabsAriaLabel": "Formato do código",
+    "previewAriaLabel": "Pré-visualização de {titulo}",
+    "errorTitle": "O exemplo não pôde ser renderizado",
+    "errorRetry": "Tentar de novo",
+    "on": "Ligado",
+    "off": "Desligado",
+    "none": "Nenhum"
+  },
+  "tokens": {
+    "title": "Tokens de design",
+    "description": "Valores lidos ao vivo das folhas de estilo do portal, já com o tema escolhido na barra acima. Tokens marcados como temáveis podem ser trocados por um tema de curso em src/content/themes.",
+    "themable": "temável",
+    "copyAriaLabel": "Copiar {token}",
+    "filterLabel": "Filtrar tokens",
+    "filterPlaceholder": "Nome do token, como brand ou space",
+    "groups": {
+      "color": "Cores semânticas",
+      "palette": "Paleta primitiva",
+      "fontSize": "Tamanhos de fonte",
+      "fontWeight": "Pesos de fonte",
+      "font": "Famílias tipográficas",
+      "space": "Espaçamento",
+      "radius": "Raios de borda",
+      "shadow": "Sombras",
+      "motion": "Movimento",
+      "component": "Tokens de componente e ritmo"
+    },
+    "sample": "Guia de Sobrevivência da FT"
+  },
+  "icons": {
+    "title": "Ícones",
+    "description": "Chaves aceitas no campo icon dos documentos de conteúdo, definidas em src/content/icons.ts. Clique em um ícone para copiar a chave.",
+    "filterLabel": "Filtrar ícones",
+    "filterPlaceholder": "Nome do ícone",
+    "copyAriaLabel": "Copiar a chave {chave}",
+    "copied": "Chave copiada",
+    "empty": "Nenhum ícone encontrado."
+  }
+}
