@@ -60,7 +60,7 @@
 
   &.copied {
     background-color: color-mix(in srgb, var(--palette-emerald-500) 12%, transparent);
-    color: var(--palette-emerald-600);
+    color: var(--color-success);
     border-color: color-mix(in srgb, var(--palette-emerald-500) 30%, transparent);
   }
 }

@@ -54,21 +54,48 @@ function renderModule() {
   );
 }
 
-describe('Modulo de preferencias, tema', () => {
-  it('nao expoe mais controle de tema, que e fixo em claro', () => {
-    let captured: Record<string, unknown> = {};
-    function Probe() {
-      captured = usePreferences() as unknown as Record<string, unknown>;
-      return null;
-    }
+describe('Modulo de preferencias, modo de cor', () => {
+  beforeEach(() => {
+    document.cookie = 'ft_prefs=; Path=/; Max-Age=0';
+    document.documentElement.removeAttribute('data-theme');
+  });
+
+  function ColorModeProbe() {
+    const { colorMode, toggleColorMode } = usePreferences();
+    return (
+      <button type="button" onClick={toggleColorMode}>
+        modo-{colorMode}
+      </button>
+    );
+  }
+
+  it('comeca no modo claro, alterna para o escuro e guarda a escolha no cookie, nao no localStorage', () => {
     render(
       <PreferencesProvider>
-        <Probe />
+        <ColorModeProbe />
       </PreferencesProvider>
     );
-    expect(captured).not.toHaveProperty('theme');
-    expect(captured).not.toHaveProperty('toggleTheme');
+    expect(screen.getByText('modo-light')).toBeTruthy();
+
+    fireEvent.click(screen.getByText('modo-light'));
+    expect(screen.getByText('modo-dark')).toBeTruthy();
+    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
+    expect(decodeURIComponent(document.cookie)).toContain('"colorMode":"dark"');
+
+    fireEvent.click(screen.getByText('modo-dark'));
+    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
     expect(STORAGE_KEYS).not.toHaveProperty('THEME');
+  });
+
+  it('restaura o modo escuro salvo no cookie', () => {
+    document.cookie = `ft_prefs=${encodeURIComponent(JSON.stringify({ colorMode: 'dark' }))}; Path=/`;
+    render(
+      <PreferencesProvider>
+        <ColorModeProbe />
+      </PreferencesProvider>
+    );
+    expect(screen.getByText('modo-dark')).toBeTruthy();
+    expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
   });
 });
 

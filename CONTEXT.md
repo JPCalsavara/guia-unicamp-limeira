@@ -26,7 +26,8 @@
 ### Identidade Visual e Interface
 - **Azul FT:** Cor institucional que simboliza tecnologia, computação e inovação. No modo claro, adota tom escuro profundo para contraste nítido contra o fundo branco.
 - **Verde FT:** Cor institucional que representa sustentabilidade e preservação ambiental. No modo claro, adota tom verde floresta profundo.
-- **Modo Claro Institucional:** Tema único da plataforma no momento, com superfícies brancas e cinzas suaves. Temas por curso com variantes clara e escura estão previstos para uma etapa futura.
+- **Modo Claro Institucional:** Modo padrão da plataforma, com superfícies brancas e cinzas suaves. Os temas por curso existem apenas no modo claro.
+- **Modo Escuro:** Modo opcional, escolhido na navegação e guardado no cookie de preferências. É único para todos os cursos e ignora o tema do curso, conforme a ADR 0015.
 - **Hero Section de Primeira Dobra:** Seção inicial da página que preenche integralmente a altura da janela junto com o cabeçalho.
 
 ### Dados e Conformidade

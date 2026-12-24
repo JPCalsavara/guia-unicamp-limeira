@@ -33,7 +33,7 @@
 
   &.filterActive {
     background-color: var(--color-brand);
-    color: var(--palette-white);
+    color: var(--color-on-brand);
     border-color: var(--color-brand);
     font-weight: var(--font-weight-semibold);
   }
@@ -273,7 +273,7 @@
   font-size: var(--font-size-xs);
   background-color: var(--color-brand);
   border: 1px solid var(--color-brand);
-  color: var(--palette-white);
+  color: var(--color-on-brand);
 
   &:hover {
     background-color: var(--color-brand-hover, var(--color-brand));
@@ -292,6 +292,6 @@
   &:hover {
     background-color: var(--color-accent);
     border-color: var(--color-accent);
-    color: var(--palette-white);
+    color: var(--color-on-accent);
   }
 }

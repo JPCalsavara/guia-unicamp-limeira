@@ -242,7 +242,7 @@
   &.upvoteActive {
     background-color: var(--color-accent);
     border-color: var(--color-accent);
-    color: var(--palette-white);
+    color: var(--color-on-accent);
   }
 }
 
@@ -283,7 +283,7 @@
   padding: 0.25rem 0.625rem;
   border-radius: $radius-full;
   background-color: var(--color-brand);
-  color: var(--palette-white);
+  color: var(--color-on-brand);
 }
 
 .officialRole {
@@ -496,9 +496,9 @@
 .errorAlert {
   padding: 0.75rem 1rem;
   border-radius: $radius-md;
-  background-color: color-mix(in srgb, var(--palette-red-600) 10%, transparent);
-  border: 1px solid color-mix(in srgb, var(--palette-red-600) 25%, transparent);
-  color: var(--palette-red-600);
+  background-color: color-mix(in srgb, var(--color-danger) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 25%, transparent);
+  color: var(--color-danger);
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-semibold);
 }
@@ -527,7 +527,7 @@
   padding: 0.875rem 1.5rem;
   border-radius: $radius-md;
   background-color: var(--color-accent);
-  color: var(--palette-white);
+  color: var(--color-on-accent);
   font-weight: var(--font-weight-bold);
   font-size: var(--font-size-base);
   border: none;

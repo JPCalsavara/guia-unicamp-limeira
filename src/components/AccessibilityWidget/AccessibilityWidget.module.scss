@@ -147,7 +147,7 @@
 
   &.active {
     background-color: var(--color-brand);
-    color: var(--palette-white);
+    color: var(--color-on-brand);
     border-color: var(--color-brand);
     font-weight: var(--font-weight-bold);
   }
@@ -192,7 +192,7 @@
 
   &.activeToggle {
     background-color: var(--color-accent);
-    color: var(--palette-white);
+    color: var(--color-on-accent);
     border-color: var(--color-accent);
   }
 }

@@ -229,6 +229,32 @@ button.navItem {
   }
 }
 
+// Alternador de modo claro e escuro. Abaixo de lg ele fica no painel mobile,
+// para nao apertar o cabecalho em telas estreitas.
+.colorModeToggle {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: $radius-md;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text-secondary);
+  display: none;
+  cursor: pointer;
+  transition: all $transition-fast;
+
+  @include respond-to('lg') {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &:hover {
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand);
+    color: var(--color-brand);
+  }
+}
+
 .menuToggle {
   width: 2.5rem;
   height: 2.5rem;
@@ -462,7 +488,7 @@ button.navItem {
   padding: 0.1rem 0.4rem;
   border-radius: $radius-sm;
   background-color: var(--color-accent);
-  color: var(--palette-white);
+  color: var(--color-on-accent);
   flex-shrink: 0;
 }
 
@@ -595,4 +621,18 @@ button.navItem {
     opacity: 1;
     transform: translate(-50%, 0);
   }
+}
+
+.mobileColorModeToggle {
+  width: 100%;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+.mobileColorModeState {
+  margin-left: auto;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
 }

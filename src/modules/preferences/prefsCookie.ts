@@ -1,10 +1,10 @@
 // Cookie unico de preferencias do portal.
-// Guarda curso, ano e acessibilidade num JSON pequeno, legivel tambem no
+// Guarda curso, ano, modo de cor e acessibilidade num JSON pequeno, legivel tambem no
 // servidor para futuras variantes renderizadas por curso. O campus nao entra
 // aqui: ele so agrupa a escolha do curso na interface.
 import { isCourseId, type CourseId } from '@/data/courses';
 import { STORAGE_KEYS } from './storageKeys';
-import type { ColorFilterOption, FontSizeOption } from './types';
+import type { ColorFilterOption, ColorModeOption, FontSizeOption } from './types';
 
 export const PREFS_COOKIE = 'ft_prefs';
 const ONE_YEAR_SECONDS = 60 * 60 * 24 * 365;
@@ -16,8 +16,10 @@ export interface StoredPreferences {
   fontSize?: FontSizeOption;
   colorFilter?: ColorFilterOption;
   vlibras?: boolean;
+  colorMode?: ColorModeOption;
 }
 
+const COLOR_MODES: ColorModeOption[] = ['light', 'dark'];
 const FONT_SIZES: FontSizeOption[] = ['normal', 'large', 'extralarge'];
 const COLOR_FILTERS: ColorFilterOption[] = [
   'none',
@@ -45,6 +47,7 @@ export function sanitizePreferences(raw: unknown): StoredPreferences {
     prefs.colorFilter = value.colorFilter as ColorFilterOption;
   }
   if (typeof value.vlibras === 'boolean') prefs.vlibras = value.vlibras;
+  if (COLOR_MODES.includes(value.colorMode as ColorModeOption)) prefs.colorMode = value.colorMode as ColorModeOption;
   return prefs;
 }
 

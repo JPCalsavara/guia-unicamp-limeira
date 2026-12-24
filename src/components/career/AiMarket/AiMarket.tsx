@@ -33,7 +33,7 @@ export function AiMarket() {
           <Heading title={text.mythsTitle} />
           {data.mitosIA.map((item, idx) => (
             <div key={idx}>
-              <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--palette-red-600)', textTransform: 'uppercase' }}>
+              <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--color-danger)', textTransform: 'uppercase' }}>
                 {text.myth}
               </span>
               <p style={{ fontSize: '0.875rem', fontWeight: 600, color: 'var(--color-text)', margin: '0.25rem 0 0.5rem 0' }}>

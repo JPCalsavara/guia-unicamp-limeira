@@ -4,6 +4,7 @@
 // Este arquivo e o tema base. Temas por curso sao documentos JSON em
 // src/content/themes que trocam tokens listados no contrato de
 // src/modules/theme/contract.ts, aplicados pelo atributo data-course-theme.
+// O modo escuro, unico para todos os cursos, fica em _dark-mode.scss.
 
 :root {
   // Paleta primitiva, referenciada apenas por tokens semanticos ou por
@@ -119,6 +120,11 @@
   --color-warning: var(--palette-amber-700);
   --color-danger: var(--palette-red-700);
   --color-institutional: var(--palette-red-700);
+
+  // Cores de categoria usadas como texto. Nao seguem o tema do curso, apenas
+  // o modo escuro, que as clareia para manter o contraste
+  --color-category-purple: var(--palette-purple-600);
+  --color-category-amber: var(--palette-amber-600);
 
   // Marcas de terceiros
   --color-brand-youtube: var(--palette-red-600);

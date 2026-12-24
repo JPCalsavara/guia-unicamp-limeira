@@ -85,7 +85,7 @@
 .studioLink {
   @include button-base;
   background-color: var(--color-brand);
-  color: var(--palette-white);
+  color: var(--color-on-brand);
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-bold);
   padding: 0.4375rem 0.875rem;

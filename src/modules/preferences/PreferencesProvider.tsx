@@ -11,11 +11,15 @@ import {
 import { JourneyStage } from '@/components/JourneyFilter/JourneyFilter';
 import { STORAGE_KEYS } from './storageKeys';
 import { migrateLegacyPreferences, updatePreferencesCookie, type StoredPreferences } from './prefsCookie';
-import { applyFontSize, applyColorFilter, applyCourseTheme } from './applyAttributes';
+import { applyColorMode, applyFontSize, applyColorFilter, applyCourseTheme } from './applyAttributes';
 import { getThemeIdForCourse } from '@/modules/theme/registry';
-import type { FontSizeOption, ColorFilterOption } from './types';
+import type { FontSizeOption, ColorFilterOption, ColorModeOption } from './types';
 
 interface PreferencesContextValue {
+  // Modo de cor, unico para todos os cursos no escuro
+  colorMode: ColorModeOption;
+  setColorMode: (mode: ColorModeOption) => void;
+  toggleColorMode: () => void;
   // Acessibilidade
   fontSize: FontSizeOption;
   setFontSize: (size: FontSizeOption) => void;
@@ -45,6 +49,9 @@ const defaultProfile: StudentProfile = {
 const VALID_JOURNEY_STAGES: JourneyStage[] = ['all', 'calouro', 'meio', 'formando'];
 
 const PreferencesContext = createContext<PreferencesContextValue>({
+  colorMode: 'light',
+  setColorMode: () => {},
+  toggleColorMode: () => {},
   fontSize: 'normal',
   setFontSize: () => {},
   colorFilter: 'none',
@@ -79,6 +86,7 @@ function profileFromPreferences(prefs: StoredPreferences): StudentProfile | null
 }
 
 export function PreferencesProvider({ children }: { children: React.ReactNode }) {
+  const [colorMode, setColorModeState] = useState<ColorModeOption>('light');
   const [fontSize, setFontSizeState] = useState<FontSizeOption>('normal');
   const [colorFilter, setColorFilterState] = useState<ColorFilterOption>('none');
   const [vlibrasActive, setVlibrasActive] = useState(false);
@@ -91,6 +99,10 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
   useEffect(() => {
     // Preferencias persistidas no cookie, migrando o localStorage antigo uma vez
     const prefs = migrateLegacyPreferences();
+    if (prefs.colorMode) {
+      setColorModeState(prefs.colorMode);
+      applyColorMode(prefs.colorMode);
+    }
     if (prefs.fontSize) {
       setFontSizeState(prefs.fontSize);
       applyFontSize(prefs.fontSize);
@@ -148,6 +160,16 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
     if (!isLoaded) return;
     applyCourseTheme(getThemeIdForCourse(profile.course));
   }, [isLoaded, profile.course]);
+
+  const setColorMode = useCallback((mode: ColorModeOption) => {
+    setColorModeState(mode);
+    updatePreferencesCookie({ colorMode: mode });
+    applyColorMode(mode);
+  }, []);
+
+  const toggleColorMode = useCallback(() => {
+    setColorMode(colorMode === 'dark' ? 'light' : 'dark');
+  }, [colorMode, setColorMode]);
 
   const setFontSize = useCallback((size: FontSizeOption) => {
     setFontSizeState(size);
@@ -216,6 +238,9 @@ export function PreferencesProvider({ children }: { children: React.ReactNode })
   return (
     <PreferencesContext.Provider
       value={{
+        colorMode,
+        setColorMode,
+        toggleColorMode,
         fontSize,
         setFontSize,
         colorFilter,

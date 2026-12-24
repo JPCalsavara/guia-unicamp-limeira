@@ -1,9 +1,11 @@
 // Componente de servidor incluido no head do layout raiz.
 // Entrega o CSS de todos os temas e um script curto que marca o html com o
-// tema do curso salvo antes da primeira pintura, evitando o piscar do tema base.
+// modo de cor e o tema do curso salvos antes da primeira pintura, evitando o
+// piscar do tema base. No modo escuro o tema do curso fica marcado, mas o CSS
+// dos temas nao vale, pois os temas de curso existem so no modo claro.
 import React from 'react';
 import { PREFS_COOKIE } from '@/modules/preferences/prefsCookie';
-import { buildThemeCss, THEME_ATTRIBUTE } from './css';
+import { buildThemeCss, COLOR_MODE_ATTRIBUTE, DARK_MODE_VALUE, THEME_ATTRIBUTE } from './css';
 import { COURSE_THEME_MAP, THEMES } from './registry';
 
 function buildPrePaintScript(): string {
@@ -15,6 +17,7 @@ function buildPrePaintScript(): string {
     `var entry=document.cookie.split('; ').filter(function(part){return part.indexOf('${prefix}')===0})[0];`,
     'if(!entry)return;',
     `var prefs=JSON.parse(decodeURIComponent(entry.slice(${prefix.length})));`,
+    `if(prefs&&prefs.colorMode==='${DARK_MODE_VALUE}')document.documentElement.setAttribute('${COLOR_MODE_ATTRIBUTE}','${DARK_MODE_VALUE}');`,
     'var theme=prefs&&map[prefs.course];',
     `if(theme)document.documentElement.setAttribute('${THEME_ATTRIBUTE}',theme);`,
     '}catch(error){}})();',

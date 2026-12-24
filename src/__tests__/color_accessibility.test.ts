@@ -101,11 +101,11 @@ describe('Testes de Acessibilidade Cromatica WCAG 2.1 a partir dos design tokens
     expect(getContrastRatio(token('--color-danger'), token('--color-surface'))).toBeGreaterThanOrEqual(4.5);
   });
 
-  it('deve garantir que globals.scss consome os tokens e nao possui tema escuro', () => {
+  it('deve garantir que globals.scss consome os tokens e o modo escuro unico, sem a paleta Dracula', () => {
     const globalsContent = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/globals.scss'), 'utf8');
 
     expect(globalsContent).toContain("@use 'tokens';");
-    expect(globalsContent).not.toContain("[data-theme='dark']");
+    expect(globalsContent).toContain("@use 'dark-mode';");
     expect(globalsContent).not.toContain('dracula');
   });
 
@@ -179,5 +179,23 @@ describe.each(THEMES.map((theme) => [theme.id, theme] as const))('Contraste WCAG
       resolveToken(themed, '--color-bg'),
     );
     expect(ratio).toBeGreaterThanOrEqual(7.0);
+  });
+});
+
+// O modo escuro e unico e sobrescreve o tema base. Valem as mesmas exigencias
+// de contraste, mais as cores de categoria usadas como texto.
+const darkSource = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/_dark-mode.scss'), 'utf8');
+const darkTokens = new Map([...tokens, ...readTokens(darkSource)]);
+
+describe('Contraste WCAG do modo escuro', () => {
+  it.each([
+    ...THEME_CONTRAST_PAIRS,
+    ['--color-category-purple', '--color-surface', 4.5],
+    ['--color-category-amber', '--color-surface', 4.5],
+    ['--color-institutional', '--color-surface', 4.5],
+    ['--color-text-muted', '--color-brand-soft', 4.5],
+  ] as Array<[string, string, number]>)('%s sobre %s atinge %s:1', (foreground, background, minimum) => {
+    const ratio = getContrastRatio(resolveToken(darkTokens, foreground), resolveToken(darkTokens, background));
+    expect(ratio).toBeGreaterThanOrEqual(minimum);
   });
 });
