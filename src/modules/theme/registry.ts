@@ -1,7 +1,7 @@
 // Temas validados e resolucao de curso para tema.
 import { isCourseId, type CourseId } from '@/data/courses';
 import { courseThemes, themeDocuments } from '@/content/themes';
-import { validateTheme, type ThemeDefinition } from './contract';
+import { resolveThemeInheritance, validateTheme, type ThemeDefinition } from './contract';
 
 function loadThemes(documents: unknown[]): readonly ThemeDefinition[] {
   const themes = documents.map((doc, index) => validateTheme(doc, `src/content/themes, posicao ${index}`));
@@ -14,7 +14,7 @@ function loadThemes(documents: unknown[]): readonly ThemeDefinition[] {
     if (!isCourseId(course)) throw new Error(`Curso desconhecido no registro de temas: ${course}`);
     if (!ids.has(themeId as string)) throw new Error(`Curso ${course} aponta para tema inexistente: ${themeId}`);
   });
-  return themes;
+  return resolveThemeInheritance(themes);
 }
 
 export const THEMES: readonly ThemeDefinition[] = loadThemes(themeDocuments);

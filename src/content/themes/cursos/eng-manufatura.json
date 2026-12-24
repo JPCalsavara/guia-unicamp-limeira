@@ -1,0 +1,6 @@
+{
+  "id": "eng-manufatura",
+  "name": "Engenharia de Manufatura",
+  "extends": "engenharias",
+  "tokens": {}
+}

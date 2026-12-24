@@ -15,10 +15,12 @@ import {
   ThemeStyles,
   getThemeIdForCourse,
   validateTheme,
+  resolveThemeInheritance,
+  getTheme,
   ThemeScope,
 } from '../modules/theme';
 import { PreferencesProvider, usePreferences } from '../modules/preferences';
-import { COURSE_IDS } from '../data/courses';
+import { COURSE_IDS, COURSES, type CourseId } from '../data/courses';
 
 describe('Mecanismo de temas, contrato', () => {
   it('aceita um tema com tokens do contrato e valores no formato do tipo', () => {
@@ -74,12 +76,44 @@ describe('Mecanismo de temas, contrato', () => {
 });
 
 describe('Mecanismo de temas, registro', () => {
-  it('liga Engenharia Ambiental ao tema ambiental e deixa os demais cursos no tema base', () => {
-    expect(getThemeIdForCourse('eng-ambiental')).toBe('ambiental');
-    COURSE_IDS.filter((id) => id !== 'eng-ambiental').forEach((id) => {
+  it('da a cada engenharia e a cada curso da FCA um tema proprio que estende o tema do grupo', () => {
+    const engenharias = COURSE_IDS.filter((id) => id.startsWith('eng-'));
+    expect(engenharias).toEqual(['eng-ambiental', 'eng-telecomunicacoes', 'eng-transportes', 'eng-manufatura', 'eng-producao']);
+    const fca = COURSES.filter((course) => course.campus === 'fca' && !course.id.startsWith('eng-')).map((course) => course.id);
+    expect(fca).toHaveLength(7);
+    const groups: Array<[string, readonly CourseId[]]> = [['engenharias', engenharias], ['fca', fca]];
+    groups.forEach(([group, ids]) => {
+      const groupTheme = getTheme(group)!;
+      ids.forEach((id) => {
+        expect(getThemeIdForCourse(id)).toBe(id);
+        const theme = getTheme(id)!;
+        expect(theme.extends).toBe(group);
+        expect(theme.tokens).toEqual(groupTheme.tokens);
+      });
+    });
+    COURSE_IDS.filter((id) => !engenharias.includes(id) && !fca.includes(id)).forEach((id) => {
       expect(getThemeIdForCourse(id)).toBeNull();
     });
     expect(getThemeIdForCourse(null)).toBeNull();
+  });
+
+  it('na heranca, os tokens do curso vencem os do grupo e os demais sao herdados', () => {
+    const [, curso] = resolveThemeInheritance([
+      { id: 'grupo', name: 'Grupo', tokens: { '--color-brand': '#111111', '--color-accent': '#222222' } },
+      { id: 'curso', name: 'Curso', extends: 'grupo', tokens: { '--color-brand': '#333333' } },
+    ]);
+    expect(curso.tokens).toEqual({ '--color-brand': '#333333', '--color-accent': '#222222' });
+  });
+
+  it('recusa heranca de tema inexistente ou circular', () => {
+    expect(() => resolveThemeInheritance([{ id: 'a', name: 'A', extends: 'x', tokens: {} }])).toThrow(/inexistente/);
+    expect(() =>
+      resolveThemeInheritance([
+        { id: 'a', name: 'A', extends: 'b', tokens: {} },
+        { id: 'b', name: 'B', extends: 'a', tokens: {} },
+      ]),
+    ).toThrow(/circular/);
+    expect(() => validateTheme({ id: 'a', name: 'A', extends: 'X Y', tokens: {} }, 'teste')).toThrow(/extends/);
   });
 
   it('gera um seletor por tema com os aliases e os tokens do tema', () => {
@@ -89,6 +123,10 @@ describe('Mecanismo de temas, registro', () => {
     expect(css).toContain(`:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}']) [${THEME_ATTRIBUTE}='ambiental'] {`);
     expect(css).toContain('--color-brand: #1b6b43;');
     expect(css).toContain('--font-sans: var(--font-nunito)');
+    expect(css).toContain(`[${THEME_ATTRIBUTE}='engenharias'] {`);
+    expect(css).toContain('--font-sans: var(--font-ibm-plex-sans)');
+    expect(css).toContain(`[${THEME_ATTRIBUTE}='nutricao'] {`);
+    expect(css).toContain('--font-sans: var(--font-source-sans)');
     expect(css).toContain('font-family: var(--font-sans);');
     expect(css).not.toMatch(/[<>]/);
   });
@@ -113,7 +151,7 @@ describe('Mecanismo de temas, modo escuro unico', () => {
     const script = /<script id="course-theme-init">(.*?)<\/script>/.exec(markup)![1];
     new Function(script)();
     expect(document.documentElement.getAttribute(COLOR_MODE_ATTRIBUTE)).toBe(DARK_MODE_VALUE);
-    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('ambiental');
+    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('eng-ambiental');
     document.cookie = 'ft_prefs=; Path=/; Max-Age=0';
     document.documentElement.removeAttribute(COLOR_MODE_ATTRIBUTE);
     document.documentElement.removeAttribute(THEME_ATTRIBUTE);
@@ -151,7 +189,7 @@ describe('Mecanismo de temas, aplicacao pelo curso salvo', () => {
       </PreferencesProvider>,
     );
     fireEvent.click(screen.getByText('set-ambiental'));
-    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('ambiental');
+    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('eng-ambiental');
 
     fireEvent.click(screen.getByText('set-bsi'));
     expect(document.documentElement.hasAttribute(THEME_ATTRIBUTE)).toBe(false);

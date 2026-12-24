@@ -1,0 +1,6 @@
+{
+  "id": "gestao-comercio-internacional",
+  "name": "Gestão de Comércio Internacional",
+  "extends": "fca",
+  "tokens": {}
+}

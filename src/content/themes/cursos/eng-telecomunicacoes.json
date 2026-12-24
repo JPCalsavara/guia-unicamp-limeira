@@ -1,0 +1,6 @@
+{
+  "id": "eng-telecomunicacoes",
+  "name": "Engenharia de Telecomunicações",
+  "extends": "engenharias",
+  "tokens": {}
+}

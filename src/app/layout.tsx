@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, JetBrains_Mono, Nunito } from 'next/font/google';
+import { IBM_Plex_Sans, Inter, JetBrains_Mono, Nunito, Source_Sans_3 } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
 import { Navbar } from '@/components/Navbar/Navbar';
 import { Footer } from '@/components/Footer/Footer';
@@ -31,6 +31,21 @@ const nunito = Nunito({
   variable: '--font-nunito',
 });
 
+const ibmPlexSans = IBM_Plex_Sans({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-ibm-plex-sans',
+});
+
+const sourceSans = Source_Sans_3({
+  subsets: ['latin'],
+  display: 'swap',
+  preload: false,
+  variable: '--font-source-sans',
+});
+
 export const metadata: Metadata = {
   title: text.metadata.title,
   description: text.metadata.description,
@@ -45,7 +60,7 @@ export default function RootLayout({
     <html
       lang="pt-BR"
       data-theme="light"
-      className={`${inter.variable} ${jetbrainsMono.variable} ${nunito.variable}`}
+      className={`${inter.variable} ${jetbrainsMono.variable} ${nunito.variable} ${ibmPlexSans.variable} ${sourceSans.variable}`}
       suppressHydrationWarning
     >
       <head>
