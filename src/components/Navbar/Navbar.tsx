@@ -49,6 +49,18 @@ export function Navbar() {
     };
   }, [mobileMenuOpen]);
 
+  // A partir de xl o menu recolhido some; fecha o painel para liberar a rolagem
+  useEffect(() => {
+    if (!mobileMenuOpen || typeof window.matchMedia !== 'function') return;
+    const desktop = window.matchMedia('(min-width: 1280px)');
+    const close = () => {
+      if (desktop.matches) setMobileMenuOpen(false);
+    };
+    close();
+    desktop.addEventListener('change', close);
+    return () => desktop.removeEventListener('change', close);
+  }, [mobileMenuOpen]);
+
   const handleMouseEnter = (sectionId: string) => {
     if (dropdownTimeoutRef.current) {
       clearTimeout(dropdownTimeoutRef.current);

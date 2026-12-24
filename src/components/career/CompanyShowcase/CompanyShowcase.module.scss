@@ -1,21 +1,16 @@
 @use '../../../styles/variables' as *;
 @use '../../../styles/mixins' as *;
 
+// Colunas pela largura disponivel, nao pela janela: a vitrine fica ao lado do
+// sumario lateral. Cada cartao tem ao menos 17rem e todos mantem a mesma largura.
 .companyShowcaseGrid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
   gap: $spacing-lg;
-
-  @include respond-to('md') {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include respond-to('lg') {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }
 
 .companyCard {
+  min-width: 0;
   background-color: var(--color-surface-raised);
   border: 1px solid var(--color-border);
   border-radius: $radius-lg;

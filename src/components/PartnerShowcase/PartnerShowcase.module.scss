@@ -82,22 +82,17 @@
   border-radius: $radius-sm;
 }
 
+// Colunas pela largura disponivel, nao pela janela: a vitrine fica ao lado do
+// sumario lateral e nunca passa da borda em telas estreitas.
 .grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
   gap: $spacing-lg;
-
-  @include respond-to('md') {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  @include respond-to('xl') {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }
 
 .card {
   @include interactive-card;
+  min-width: 0;
   padding: $spacing-lg;
   display: flex;
   flex-direction: column;
