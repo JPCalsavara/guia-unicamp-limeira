@@ -1,0 +1,6 @@
+{
+  "id": "ciencias-esporte",
+  "name": "Ciências do Esporte",
+  "extends": "fca",
+  "tokens": {}
+}

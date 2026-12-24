@@ -1,0 +1,6 @@
+{
+  "id": "adm-publica",
+  "name": "Administração Pública",
+  "extends": "fca",
+  "tokens": {}
+}

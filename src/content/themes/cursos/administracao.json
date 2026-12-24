@@ -1,0 +1,6 @@
+{
+  "id": "administracao",
+  "name": "Administração",
+  "extends": "fca",
+  "tokens": {}
+}

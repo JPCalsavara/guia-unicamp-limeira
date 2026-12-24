@@ -9,7 +9,7 @@ export type ThemeTokenKind = 'color' | 'length' | 'shadow' | 'border' | 'font';
 // next/font, sem pre-carregamento, com a variavel CSS listada aqui; o navegador
 // so baixa a fonte quando um tema ativo a usa. A familia base, Inter, tambem
 // pode ser referenciada.
-export const THEME_FONT_VARIABLES = ['--font-inter', '--font-nunito'] as const;
+export const THEME_FONT_VARIABLES = ['--font-inter', '--font-nunito', '--font-ibm-plex-sans', '--font-source-sans'] as const;
 
 // Tokens que um tema pode sobrescrever, com o tipo de valor aceito em cada um.
 // Para expor um novo ponto de personalizacao, o componente passa a ler um token
@@ -71,6 +71,8 @@ export const DERIVED_TOKENS: Partial<Record<ThemableToken, string>> = {
 export interface ThemeDefinition {
   id: string;
   name: string;
+  // Tema do qual este herda os tokens. Os tokens proprios vencem os herdados.
+  extends?: string;
   tokens: Partial<Record<ThemableToken, string>>;
 }
 
@@ -110,6 +112,9 @@ export function validateTheme(raw: unknown, source: string): ThemeDefinition {
   if (typeof value.name !== 'string' || !value.name.trim()) {
     throw new Error(`Tema ${value.id} sem nome`);
   }
+  if (value.extends !== undefined && (typeof value.extends !== 'string' || !THEME_ID.test(value.extends))) {
+    throw new Error(`Tema ${value.id}: extends invalido`);
+  }
   if (!value.tokens || typeof value.tokens !== 'object') {
     throw new Error(`Tema ${value.id} sem tokens`);
   }
@@ -124,5 +129,24 @@ export function validateTheme(raw: unknown, source: string): ThemeDefinition {
     }
     tokens[name] = tokenValue.trim();
   });
-  return { id: value.id, name: value.name, tokens };
+  const theme: ThemeDefinition = { id: value.id, name: value.name, tokens };
+  if (typeof value.extends === 'string') theme.extends = value.extends;
+  return theme;
+}
+
+// Resolve a heranca: cada tema recebe os tokens da cadeia de temas que ele
+// estende, com os proprios por cima. Tema base inexistente ou ciclo
+// interrompe o build.
+export function resolveThemeInheritance(themes: readonly ThemeDefinition[]): ThemeDefinition[] {
+  const byId = new Map(themes.map((theme) => [theme.id, theme]));
+  const resolve = (theme: ThemeDefinition, chain: string[]): ThemeDefinition['tokens'] => {
+    if (!theme.extends) return theme.tokens;
+    if (chain.includes(theme.extends)) {
+      throw new Error(`Heranca circular de temas: ${[...chain, theme.extends].join(' > ')}`);
+    }
+    const parent = byId.get(theme.extends);
+    if (!parent) throw new Error(`Tema ${theme.id} estende tema inexistente: ${theme.extends}`);
+    return { ...resolve(parent, [...chain, parent.id]), ...theme.tokens };
+  };
+  return themes.map((theme) => ({ ...theme, tokens: resolve(theme, [theme.id]) }));
 }
