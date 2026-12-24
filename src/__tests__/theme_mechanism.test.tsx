@@ -3,12 +3,16 @@ import fs from 'fs';
 import path from 'path';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import {
   THEMES,
   DERIVED_TOKENS,
   THEME_FONT_VARIABLES,
   THEME_ATTRIBUTE,
+  COLOR_MODE_ATTRIBUTE,
+  DARK_MODE_VALUE,
   buildThemeCss,
+  ThemeStyles,
   getThemeIdForCourse,
   validateTheme,
   ThemeScope,
@@ -81,10 +85,44 @@ describe('Mecanismo de temas, registro', () => {
   it('gera um seletor por tema com os aliases e os tokens do tema', () => {
     const css = buildThemeCss(THEMES);
     expect(css).toContain(`[${THEME_ATTRIBUTE}='ambiental'] {`);
+    expect(css).toContain(`:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}'])[${THEME_ATTRIBUTE}='ambiental'],`);
+    expect(css).toContain(`:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}']) [${THEME_ATTRIBUTE}='ambiental'] {`);
     expect(css).toContain('--color-brand: #1b6b43;');
     expect(css).toContain('--font-sans: var(--font-nunito)');
     expect(css).toContain('font-family: var(--font-sans);');
     expect(css).not.toMatch(/[<>]/);
+  });
+});
+
+describe('Mecanismo de temas, modo escuro unico', () => {
+  it('nenhum seletor de tema de curso vale no modo escuro', () => {
+    const css = buildThemeCss(THEMES);
+    const selectors = css.split('{').slice(0, -1).map((chunk) => chunk.split('}').pop()!.trim());
+    selectors.forEach((group) => {
+      group.split(',').forEach((selector) => {
+        expect(selector.trim().startsWith(`:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}'])`)).toBe(true);
+      });
+    });
+  });
+
+  it('o script anterior a pintura aplica o modo escuro salvo e o tema do curso', () => {
+    document.documentElement.removeAttribute(COLOR_MODE_ATTRIBUTE);
+    document.documentElement.removeAttribute(THEME_ATTRIBUTE);
+    document.cookie = `ft_prefs=${encodeURIComponent(JSON.stringify({ course: 'eng-ambiental', colorMode: 'dark' }))}; Path=/`;
+    const markup = renderToStaticMarkup(<ThemeStyles />);
+    const script = /<script id="course-theme-init">(.*?)<\/script>/.exec(markup)![1];
+    new Function(script)();
+    expect(document.documentElement.getAttribute(COLOR_MODE_ATTRIBUTE)).toBe(DARK_MODE_VALUE);
+    expect(document.documentElement.getAttribute(THEME_ATTRIBUTE)).toBe('ambiental');
+    document.cookie = 'ft_prefs=; Path=/; Max-Age=0';
+    document.documentElement.removeAttribute(COLOR_MODE_ATTRIBUTE);
+    document.documentElement.removeAttribute(THEME_ATTRIBUTE);
+  });
+
+  it('os tokens escuros nao dependem de curso', () => {
+    const dark = fs.readFileSync(path.resolve(process.cwd(), 'src/styles/_dark-mode.scss'), 'utf8');
+    expect(dark).toContain(":root[data-theme='dark'] {");
+    expect(dark).not.toContain(THEME_ATTRIBUTE);
   });
 });
 

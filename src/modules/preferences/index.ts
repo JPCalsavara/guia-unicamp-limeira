@@ -5,4 +5,4 @@ export { PreferencesProvider, usePreferences } from './PreferencesProvider';
 export { useStudentProfile } from './useStudentProfile';
 export { useJourneyStage } from './useJourneyStage';
 export { STORAGE_KEYS } from './storageKeys';
-export type { FontSizeOption, ColorFilterOption } from './types';
+export type { FontSizeOption, ColorFilterOption, ColorModeOption } from './types';

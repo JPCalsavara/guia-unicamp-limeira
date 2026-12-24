@@ -268,7 +268,7 @@
 
       .pillIconWrap {
         background-color: var(--color-brand);
-        color: var(--palette-white);
+        color: var(--color-on-brand);
       }
     }
 
@@ -279,14 +279,14 @@
 
       .pillIconWrap {
         background-color: var(--color-accent);
-        color: var(--palette-white);
+        color: var(--color-on-accent);
       }
     }
 
     &.purple {
       background-color: color-mix(in srgb, var(--palette-purple-500) 14%, transparent);
       border-color: color-mix(in srgb, var(--palette-purple-500) 55%, transparent);
-      color: var(--palette-purple-600);
+      color: var(--color-category-purple);
 
       .pillIconWrap {
         background-color: var(--palette-purple-600);
@@ -297,7 +297,7 @@
     &.amber {
       background-color: color-mix(in srgb, var(--palette-amber-500) 14%, transparent);
       border-color: color-mix(in srgb, var(--palette-amber-500) 55%, transparent);
-      color: var(--palette-amber-600);
+      color: var(--color-category-amber);
 
       .pillIconWrap {
         background-color: var(--palette-amber-600);

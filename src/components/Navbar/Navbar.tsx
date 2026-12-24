@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Home, Compass, ChevronDown, Search, GraduationCap, ArrowRight, Mail } from 'lucide-react';
+import { Menu, X, Home, Compass, ChevronDown, Search, GraduationCap, ArrowRight, Mail, Moon, Sun } from 'lucide-react';
 import { headerNavSections } from '@/data/headerTopics';
 import { resolveIcon } from '@/content/icons';
 import { fillTemplate } from '@/content/template';
@@ -16,7 +16,9 @@ import styles from './Navbar.module.scss';
 
 export function Navbar() {
   const pathname = usePathname();
-  const { profile } = usePreferences();
+  const { profile, colorMode, toggleColorMode } = usePreferences();
+  const isDark = colorMode === 'dark';
+  const colorModeLabel = isDark ? text.colorMode.toLight : text.colorMode.toDark;
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchModalOpen, setSearchModalOpen] = useState(false);
   const [profileModalOpen, setProfileModalOpen] = useState(false);
@@ -225,6 +227,18 @@ export function Navbar() {
             <span className={styles.searchShortcutBadge}>{text.search.shortcut}</span>
           </button>
 
+          {/* Alternador de modo claro e escuro */}
+          <button
+            type="button"
+            onClick={toggleColorMode}
+            className={styles.colorModeToggle}
+            aria-label={colorModeLabel}
+            aria-pressed={isDark}
+            title={colorModeLabel}
+          >
+            {isDark ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+          </button>
+
           {/* Botão Menu Mobile */}
           <button
             type="button"
@@ -329,6 +343,18 @@ export function Navbar() {
             <Mail size={18} aria-hidden="true" />
             <span>{text.contacts.label}</span>
           </Link>
+
+          {/* Alternador de modo claro e escuro no painel mobile */}
+          <button
+            type="button"
+            onClick={toggleColorMode}
+            className={`${styles.mobileNavItem} ${styles.mobileColorModeToggle}`}
+            aria-pressed={isDark}
+          >
+            {isDark ? <Sun size={18} aria-hidden="true" /> : <Moon size={18} aria-hidden="true" />}
+            <span>{text.colorMode.mobileLabel}</span>
+            <span className={styles.mobileColorModeState}>{isDark ? text.colorMode.on : text.colorMode.off}</span>
+          </button>
 
         </nav>
       )}

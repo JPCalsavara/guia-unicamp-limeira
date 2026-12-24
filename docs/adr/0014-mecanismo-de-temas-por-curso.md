@@ -42,4 +42,4 @@ A mesma pagina, com o mesmo conteudo, muda de identidade so pelo tema, o que tor
 Negativas:
 O script anterior a pintura e um trecho de JavaScript em linha; uma politica de seguranca de conteudo futura precisara de nonce ou hash para ele.
 Dentro de um `ThemeScope`, o fundo da pagina e a navegacao seguem o tema do html, pois ficam fora do trecho.
-Variantes escuras por tema ficam para o futuro; o contrato ja comporta um segundo seletor por modo.
+Variantes escuras por tema nao serao feitas: a ADR 0015 define um modo escuro unico, e os temas de curso valem so no modo claro.
