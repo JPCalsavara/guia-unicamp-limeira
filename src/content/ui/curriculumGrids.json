@@ -45,6 +45,40 @@
     "prerequisites": "Pré-requisitos",
     "noPrerequisites": "Sem pré-requisito",
     "vector": "Vetor semanal",
+    "vectorHelpAriaLabel": "Ver significado das siglas do vetor semanal",
+    "vectorLegendTitle": "Significado do vetor semanal DAC",
+    "vectorLegendIntro": "Horas semanais por tipo de atividade durante quinze semanas letivas.",
+    "vectorHours": "{horas}h por semana",
+    "vectorLegend": {
+      "T": {
+        "label": "Teoria",
+        "description": "Aulas expositivas teóricas em sala de aula"
+      },
+      "P": {
+        "label": "Prática",
+        "description": "Exercícios e atividades práticas supervisionadas"
+      },
+      "L": {
+        "label": "Laboratório",
+        "description": "Aulas práticas em laboratório técnico ou de informática"
+      },
+      "O": {
+        "label": "Orientação",
+        "description": "Projetos e atividades orientadas fora da sala de aula"
+      },
+      "D": {
+        "label": "Distância",
+        "description": "Atividades realizadas a distância em ambiente virtual"
+      },
+      "OE": {
+        "label": "Orientação de Extensão",
+        "description": "Orientação docente em ações de extensão com a comunidade externa"
+      },
+      "PE": {
+        "label": "Prática de Extensão",
+        "description": "Prática direta em ações de extensão voltadas à sociedade"
+      }
+    },
     "axis": "Eixo de formação",
     "offering": "Oferecimento",
     "extensionCredits": "Extensão na disciplina",

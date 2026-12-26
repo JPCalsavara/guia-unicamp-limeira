@@ -206,10 +206,28 @@ export function formatEntryYears(years: readonly number[]): string {
   return `Turmas ${years.join(', ')}`;
 }
 
+export type VectorKey = keyof SubjectVector;
+
+export interface VectorEntry {
+  key: VectorKey;
+  hours: number;
+}
+
+export function getSubjectVectorEntries(vector: SubjectVector): VectorEntry[] {
+  const entries: VectorEntry[] = [
+    { key: 'T', hours: vector.T },
+    { key: 'P', hours: vector.P },
+    { key: 'L', hours: vector.L },
+    { key: 'O', hours: vector.O },
+  ];
+  if (vector.D > 0) entries.push({ key: 'D', hours: vector.D });
+  if (vector.OE > 0) entries.push({ key: 'OE', hours: vector.OE });
+  if (vector.PE > 0) entries.push({ key: 'PE', hours: vector.PE });
+  return entries;
+}
+
 export function formatSubjectVector(vector: SubjectVector): string {
-  const parts = [`T ${vector.T}`, `P ${vector.P}`, `L ${vector.L}`, `O ${vector.O}`];
-  if (vector.D > 0) parts.push(`D ${vector.D}`);
-  if (vector.OE > 0) parts.push(`OE ${vector.OE}`);
-  if (vector.PE > 0) parts.push(`PE ${vector.PE}`);
-  return parts.join(' · ');
+  return getSubjectVectorEntries(vector)
+    .map((entry) => `${entry.key} ${entry.hours}`)
+    .join(' · ');
 }

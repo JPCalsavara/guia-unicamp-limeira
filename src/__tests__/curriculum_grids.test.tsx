@@ -100,6 +100,13 @@ describe('Componente CurriculumGrids', () => {
 
     const catalogLink = screen.getByRole('link', { name: /Ementa no Catálogo DAC/i });
     expect(catalogLink.getAttribute('href')).toContain('catalogo2026');
+
+    const vectorTrigger = screen.getByRole('button', { name: /Ver significado das siglas do vetor semanal/i });
+    fireEvent.mouseEnter(vectorTrigger.parentElement!);
+    expect(screen.getByRole('tooltip')).toBeDefined();
+    expect(screen.getByText('Significado do vetor semanal DAC')).toBeDefined();
+    expect(screen.getByText('Prática de Extensão')).toBeDefined();
+    expect(screen.getByText('Orientação de Extensão')).toBeDefined();
   });
 
   it('permite alternar enfases no curso de IA e Ciencia de Dados', () => {

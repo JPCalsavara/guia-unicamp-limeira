@@ -356,7 +356,6 @@
   background-color: var(--color-surface-raised);
   border: 1px solid var(--color-border);
   border-radius: $radius-md;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -370,6 +369,7 @@
   padding: $spacing-md $spacing-lg;
   background-color: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
+  border-radius: $radius-md $radius-md 0 0;
 }
 
 .semesterTitle {
@@ -404,7 +404,6 @@
   border: 1px solid var(--color-border);
   border-radius: $radius-sm;
   transition: border-color 0.15s ease;
-  overflow: hidden;
 
   &:hover,
   &.subjectExpanded {
@@ -570,6 +569,146 @@
 .monoValue {
   font-family: $font-mono;
   font-weight: var(--font-weight-semibold);
+}
+
+// Popup interativo do vetor semanal
+.vectorWrap {
+  position: relative;
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.vectorTrigger {
+  @include button-base;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.4rem;
+  margin-left: -0.4rem;
+  border-radius: $radius-sm;
+  background: transparent;
+  border: 1px dashed transparent;
+  color: var(--color-text);
+  text-align: left;
+
+  &:hover,
+  &:focus-visible,
+  &[aria-expanded='true'] {
+    background-color: var(--color-brand-soft);
+    border-color: var(--color-brand-border);
+    color: var(--color-brand);
+  }
+}
+
+.vectorHelpIcon {
+  flex-shrink: 0;
+  color: var(--color-brand);
+  opacity: 0.85;
+}
+
+.vectorPopover {
+  position: absolute;
+  bottom: calc(100% + 0.5rem);
+  left: 0;
+  z-index: 40;
+  width: min(320px, calc(100vw - 3rem));
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-brand-border);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+
+  @include respond-to('sm') {
+    left: auto;
+    right: 0;
+  }
+}
+
+.vectorPopoverTitle {
+  margin: 0;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-text);
+}
+
+.vectorPopoverIntro {
+  margin: 0;
+  font-size: var(--font-size-2xs);
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+
+.vectorLegendList {
+  list-style: none;
+  margin: 0.15rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.vectorLegendItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.3rem 0.4rem;
+  border-radius: $radius-sm;
+  background-color: var(--color-surface-raised);
+  opacity: 0.72;
+
+  &.vectorLegendActive {
+    opacity: 1;
+    border: 1px solid var(--color-brand-border);
+    background-color: var(--color-brand-soft);
+  }
+}
+
+.vectorLegendCode {
+  font-family: $font-mono;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-brand);
+  min-width: 1.7rem;
+  text-align: center;
+  padding: 0.1rem 0.25rem;
+  border-radius: 3px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.vectorLegendBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.vectorLegendHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: $spacing-xs;
+  font-size: var(--font-size-xs);
+  color: var(--color-text);
+}
+
+.vectorLegendHours {
+  font-family: $font-mono;
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-brand);
+  white-space: nowrap;
+}
+
+.vectorLegendDesc {
+  font-size: var(--font-size-2xs);
+  color: var(--color-text-secondary);
+  line-height: 1.35;
 }
 
 .detailActions {

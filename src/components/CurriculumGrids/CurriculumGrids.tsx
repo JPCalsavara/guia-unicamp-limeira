@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useMemo } from 'react';
-import { BookOpen, ChevronDown, ExternalLink, Info, Layers, Calendar } from 'lucide-react';
+import { BookOpen, ChevronDown, ExternalLink, HelpCircle, Info, Layers, Calendar } from 'lucide-react';
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
 import { getCourse, type CourseId } from '@/data/courses';
 import {
@@ -10,10 +10,12 @@ import {
   formatSubjectVector,
   getCourseCurriculum,
   getLatestCurriculumVersion,
+  getSubjectVectorEntries,
   hasCourseCurriculum,
   inferDefaultVersionId,
   type CurriculumCourseId,
   type CurriculumSubject,
+  type SubjectVector,
 } from '@/data/curricula';
 import { fillTemplate } from '@/content/template';
 import text from '@/content/ui/curriculumGrids.json';
@@ -49,6 +51,75 @@ function getTagClass(type: CurriculumSubject['tipo']): string | null {
     default:
       return null;
   }
+}
+
+function VectorWithPopover({ vector, tooltipId }: { vector: SubjectVector; tooltipId: string }) {
+  const [open, setOpen] = useState(false);
+  const [pinned, setPinned] = useState(false);
+  const entries = getSubjectVectorEntries(vector);
+  const isVisible = open || pinned;
+
+  return (
+    <div
+      className={styles.vectorWrap}
+      onMouseEnter={() => setOpen(true)}
+      onMouseLeave={() => setOpen(false)}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+          setOpen(false);
+          setPinned(false);
+        }
+      }}
+    >
+      <button
+        type="button"
+        className={styles.vectorTrigger}
+        aria-label={text.details.vectorHelpAriaLabel}
+        aria-expanded={isVisible}
+        aria-describedby={isVisible ? tooltipId : undefined}
+        onFocus={() => setOpen(true)}
+        onClick={() => setPinned((prev) => !prev)}
+        onKeyDown={(e) => {
+          if (e.key === 'Escape') {
+            setOpen(false);
+            setPinned(false);
+          }
+        }}
+      >
+        <span className={styles.monoValue}>{formatSubjectVector(vector)}</span>
+        <HelpCircle size={13} aria-hidden="true" className={styles.vectorHelpIcon} />
+      </button>
+
+      {isVisible && (
+        <div id={tooltipId} role="tooltip" className={styles.vectorPopover}>
+          <p className={styles.vectorPopoverTitle}>{text.details.vectorLegendTitle}</p>
+          <p className={styles.vectorPopoverIntro}>{text.details.vectorLegendIntro}</p>
+          <ul className={styles.vectorLegendList}>
+            {entries.map((entry) => {
+              const meta = text.details.vectorLegend[entry.key];
+              return (
+                <li
+                  key={entry.key}
+                  className={`${styles.vectorLegendItem} ${entry.hours > 0 ? styles.vectorLegendActive : ''}`}
+                >
+                  <span className={styles.vectorLegendCode}>{entry.key}</span>
+                  <div className={styles.vectorLegendBody}>
+                    <span className={styles.vectorLegendHeading}>
+                      <strong>{meta.label}</strong>
+                      <span className={styles.vectorLegendHours}>
+                        {fillTemplate(text.details.vectorHours, { horas: entry.hours })}
+                      </span>
+                    </span>
+                    <span className={styles.vectorLegendDesc}>{meta.description}</span>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
 }
 
 export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
@@ -428,7 +499,9 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
                           </div>
                           <div>
                             <dt>{text.details.vector}</dt>
-                            <dd className={styles.monoValue}>{formatSubjectVector(sub.vetor)}</dd>
+                            <dd>
+                              <VectorWithPopover vector={sub.vetor} tooltipId={`vector-tip-${rowKey}`} />
+                            </dd>
                           </div>
                           <div>
                             <dt>{text.details.axis}</dt>
