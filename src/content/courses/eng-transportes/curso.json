@@ -1,0 +1,191 @@
+{
+  "slug": "eng-transportes",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Formar profissionais por competências no período noturno para responder aos desafios brasileiros de infraestrutura viária, logística multimodal, segurança viária e mobilidade urbana sustentável."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno noturno oferecido na Faculdade de Tecnologia, código DAC 111",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Engenheiro de Transportes habilitado conforme resoluções do CONFEA para atuar em projeto, construção e manutenção de infraestruturas viárias, planejamento e operação de transportes rodoviário, ferroviário, hidroviário, portuário, aeroviário, dutoviário e não motorizado, mobilidade urbana, logística e geomática aplicada."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "12 semestres sugeridos",
+              "text": "Prazo máximo oficial de 18 semestres na DAC, com limite de 30 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "252 créditos, 3780 horas",
+              "text": "27 créditos ou 405 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "6 frentes estruturantes",
+              "text": "Núcleo Básico de Engenharia; Trilha de Infraestrutura Viária; Trilha de Planejamento de Transportes; Trilha de Operação de Transportes; Trilha de Gerenciamento de Transportes; Integração, Estágio, TCC e Extensão."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "4 versões mapeadas",
+              "text": "Turmas cobertas de 2020 a 2026, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "eng-transportes"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FT e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Laboratório de Solos e Pavimentação e Laboratório de Topografia da Divisão de Transportes da FT"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Laboratórios compartilhados de Física Espaço Explora, Hidráulica, Química e cinco laboratórios de informática da FT"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Biblioteca Unificada FT e COTIL integrada ao SBU, salas de aula equipadas, auditórios e infraestrutura do Campus I de Limeira"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/etr",
+              "title": "Página Oficial de Eng. Transportes na FT",
+              "description": "Portal da coordenação de Engenharia de Transportes com normativas internas, projetos pedagógicos e comunicados oficiais.",
+              "meta": "ft.unicamp.br/pt-br/graduacao/cursos/etr"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/111g/index.html",
+              "title": "Catálogo DAC 2026 de Eng. Transportes",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2026"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -111,7 +111,7 @@ const academicSpecs: DomainSpec[] = [
     category: 'academico',
     source: 'src/components/CurriculumGrids/CurriculumGrids.tsx',
     summary: 'Grades curriculares de BSI e TADS semestre a semestre, em abas. Abre no curso do perfil salvo e liga cada disciplina ao caderno de horários da DAC.',
-    data: 'bsiCurriculumData e tadsCurriculumData em src/data/academic.ts',
+    data: 'CURRICULA_BY_COURSE em src/data/curricula.ts',
     Component: CurriculumGrids,
   },
   {

@@ -25,6 +25,7 @@ import fca from './fca.json';
 import engAmbiental from './cursos/eng-ambiental.json';
 import engTelecomunicacoes from './cursos/eng-telecomunicacoes.json';
 import engTransportes from './cursos/eng-transportes.json';
+import saneamentoAmbiental from './cursos/saneamento-ambiental.json';
 import engManufatura from './cursos/eng-manufatura.json';
 import engProducao from './cursos/eng-producao.json';
 import administracao from './cursos/administracao.json';
@@ -45,6 +46,7 @@ export const themeDocuments: unknown[] = [
   engAmbiental,
   engTelecomunicacoes,
   engTransportes,
+  saneamentoAmbiental,
   engManufatura,
   engProducao,
   administracao,
@@ -60,6 +62,7 @@ export const courseThemes: Partial<Record<CourseId, string>> = {
   'eng-ambiental': 'eng-ambiental',
   'eng-telecomunicacoes': 'eng-telecomunicacoes',
   'eng-transportes': 'eng-transportes',
+  'saneamento-ambiental': 'saneamento-ambiental',
   'eng-manufatura': 'eng-manufatura',
   'eng-producao': 'eng-producao',
   'administracao': 'administracao',

@@ -1,0 +1,191 @@
+{
+  "slug": "bsi",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Integrar formação científica, tecnológica e gerencial em período integral, preparando egressos para solucionar problemas organizacionais complexos por meio de software, bancos de dados, inteligência artificial, governança de TI e inovação."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno integral oferecido na Faculdade de Tecnologia, código DAC 94",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Profissional com sólida formação em Ciência da Computação, Matemática e Administração, capacitado para analisar requisitos, projetar, desenvolver, gerenciar e garantir a segurança de sistemas de informação e da infraestrutura de tecnologia da informação em organizações públicas e privadas, com visão sistêmica, ética e empreendedora."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "8 semestres sugeridos",
+              "text": "Prazo máximo oficial de 12 semestres na DAC, com limite de 30 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "200 créditos, 3000 horas",
+              "text": "20 créditos ou 300 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "6 frentes estruturantes",
+              "text": "Algoritmos, Programação e Desenvolvimento; Engenharia de Software, Dados e Sistemas de Informação; Matemática e Fundamentos Quantitativos; Infraestrutura e Segurança de Sistemas; Gestão, Economia e Organizações; Formação Complementar, Estágio, TCC e Extensão."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "2 versões mapeadas",
+              "text": "Turmas cobertas de 2021 a 2026, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "bsi"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FT e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Laboratórios de ensino de informática da FT, salas LP01, LP02, LP03, LP09 e LP10, além de sala de metodologias ativas"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Laboratórios de pesquisa da área de computação da FT: GEICon, GOMNI, IMAGELab, LAPET, LaSCADo, LIAG, LIE, LCoN-FT, LMC, SEIS e HighPIDS"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Biblioteca Unificada FT e COTIL integrada ao Sistema de Bibliotecas da Unicamp, salas de aula com multimídia, auditórios, restaurante universitário e ambulatório no Campus I de Limeira"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/bsi",
+              "title": "Página Oficial de BSI na FT",
+              "description": "Portal da coordenação de Bacharelado em Sistemas de Informação com normativas internas, projetos pedagógicos e comunicados oficiais.",
+              "meta": "ft.unicamp.br/pt-br/graduacao/cursos/bsi"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/94g/index.html",
+              "title": "Catálogo DAC 2026 de BSI",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2026"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

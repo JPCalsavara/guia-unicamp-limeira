@@ -23,10 +23,10 @@ vi.mock('@vercel/analytics', () => ({
 }));
 
 describe('Catalogo de cursos', () => {
-  it('tem os 14 cursos, cinco da FT e nove da FCA, com ids unicos', () => {
-    expect(COURSES).toHaveLength(14);
-    expect(new Set(COURSES.map((course) => course.id)).size).toBe(14);
-    expect(getCoursesByCampus('ft')).toHaveLength(5);
+  it('tem os 16 cursos, sete da FT e nove da FCA, com ids unicos', () => {
+    expect(COURSES).toHaveLength(16);
+    expect(new Set(COURSES.map((course) => course.id)).size).toBe(16);
+    expect(getCoursesByCampus('ft')).toHaveLength(7);
     expect(getCoursesByCampus('fca')).toHaveLength(9);
     expect(CAMPUSES.map((campus) => campus.id)).toEqual(['ft', 'fca']);
   });
@@ -47,6 +47,10 @@ describe('Catalogo de cursos', () => {
     expect(getCourseYears('eng-producao')).toBe(5);
     expect(computeJourneyStageFromYear(4, 'eng-producao')).toBe('meio');
     expect(computeJourneyStageFromYear(5, 'eng-producao')).toBe('formando');
+    expect(getCourseYears('eng-ambiental')).toBe(6);
+    expect(getCourseYears('eng-transportes')).toBe(6);
+    expect(getCourseYears('saneamento-ambiental')).toBe(3);
+    expect(getCourseYears('ia-ciencia-dados')).toBe(4);
   });
 });
 

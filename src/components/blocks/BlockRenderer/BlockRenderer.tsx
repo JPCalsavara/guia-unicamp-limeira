@@ -45,7 +45,6 @@ const domainComponents = {
   LatexCodeBlock,
   AcademicCalendar,
   ChecklistFormatura,
-  CurriculumGrids,
   MapMoradia,
   OrganizationDirectory,
   PartnerShowcase,
@@ -106,6 +105,9 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
     case 'component': {
       if (block.name === 'BsiTadsModule') {
         return <BsiTadsModule variant={block.variant} />;
+      }
+      if (block.name === 'CurriculumGrids') {
+        return <CurriculumGrids courseId={block.courseId} />;
       }
       const Component = domainComponents[block.name];
       return <Component />;

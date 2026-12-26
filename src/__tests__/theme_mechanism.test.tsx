@@ -76,12 +76,17 @@ describe('Mecanismo de temas, contrato', () => {
 });
 
 describe('Mecanismo de temas, registro', () => {
-  it('da a cada engenharia e a cada curso da FCA um tema proprio que estende o tema do grupo', () => {
+  it('da a cada engenharia, saneamento e curso da FCA um tema proprio que estende o tema do grupo', () => {
     const engenharias = COURSE_IDS.filter((id) => id.startsWith('eng-'));
     expect(engenharias).toEqual(['eng-ambiental', 'eng-telecomunicacoes', 'eng-transportes', 'eng-manufatura', 'eng-producao']);
     const fca = COURSES.filter((course) => course.campus === 'fca' && !course.id.startsWith('eng-')).map((course) => course.id);
     expect(fca).toHaveLength(7);
-    const groups: Array<[string, readonly CourseId[]]> = [['engenharias', engenharias], ['fca', fca]];
+    const ambientalCourses: readonly CourseId[] = ['saneamento-ambiental'];
+    const groups: Array<[string, readonly CourseId[]]> = [
+      ['engenharias', engenharias],
+      ['fca', fca],
+      ['ambiental', ambientalCourses],
+    ];
     groups.forEach(([group, ids]) => {
       const groupTheme = getTheme(group)!;
       ids.forEach((id) => {
@@ -91,7 +96,8 @@ describe('Mecanismo de temas, registro', () => {
         expect(theme.tokens).toEqual(groupTheme.tokens);
       });
     });
-    COURSE_IDS.filter((id) => !engenharias.includes(id) && !fca.includes(id)).forEach((id) => {
+    const themed = new Set<CourseId>([...engenharias, ...fca, ...ambientalCourses]);
+    COURSE_IDS.filter((id) => !themed.has(id)).forEach((id) => {
       expect(getThemeIdForCourse(id)).toBeNull();
     });
     expect(getThemeIdForCourse(null)).toBeNull();
