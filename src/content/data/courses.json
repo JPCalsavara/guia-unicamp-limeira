@@ -31,7 +31,7 @@
       "campus": "ft",
       "shortName": "Eng. Ambiental",
       "name": "Engenharia Ambiental",
-      "durationSemesters": 10
+      "durationSemesters": 12
     },
     {
       "id": "eng-telecomunicacoes",
@@ -45,7 +45,21 @@
       "campus": "ft",
       "shortName": "Eng. Transportes",
       "name": "Engenharia de Transportes",
-      "durationSemesters": 10
+      "durationSemesters": 12
+    },
+    {
+      "id": "saneamento-ambiental",
+      "campus": "ft",
+      "shortName": "TSA",
+      "name": "Tecnologia em Saneamento Ambiental",
+      "durationSemesters": 6
+    },
+    {
+      "id": "ia-ciencia-dados",
+      "campus": "ft",
+      "shortName": "IACD",
+      "name": "Inteligência Artificial e Ciência de Dados",
+      "durationSemesters": 8
     },
     {
       "id": "administracao",

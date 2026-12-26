@@ -2,6 +2,7 @@
 // Todo texto exibido pelas paginas migradas vem de documentos que seguem
 // estes tipos. Os componentes recebem conteudo por props e nao declaram texto.
 import type { IconKey } from './icons';
+import type { CourseId } from '@/data/courses';
 
 export interface PageHeaderContent {
   badge: { icon: IconKey; label: string };
@@ -249,7 +250,6 @@ export type DomainComponentBlock =
         | 'OrganizationDirectory'
         | 'PartnerShowcase'
         | 'MapMoradia'
-        | 'CurriculumGrids'
         | 'AcademicCalendar'
         | 'ChecklistFormatura'
         | 'LatexCodeBlock'
@@ -263,6 +263,7 @@ export type DomainComponentBlock =
         | 'CareerYMatrix'
         | 'SelectionTrail';
     }
+  | { type: 'component'; name: 'CurriculumGrids'; courseId?: CourseId }
   | { type: 'component'; name: 'BsiTadsModule'; variant: 'academico' | 'ingressantes' };
 
 export type ContentBlock =

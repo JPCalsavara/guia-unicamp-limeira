@@ -69,9 +69,27 @@ describe('Rotas /cursos/[slug]', () => {
     expect(source.title).toBe('{curso}');
   });
 
+  it('renderiza a pagina propria da FT com grade fixa e mantem o fallback para cursos da FCA', () => {
+    const ftPage = getCoursePage('eng-ambiental');
+    expect(hasOwnCoursePage('eng-ambiental')).toBe(true);
+    expect(hasOwnCoursePage('nutricao')).toBe(false);
+    const { container } = render(
+      <PreferencesProvider>
+        <CoursePageView content={ftPage} />
+      </PreferencesProvider>
+    );
+    expect(screen.getByRole('heading', { level: 1, name: ftPage.header.title })).toBeDefined();
+    expect(container.querySelector('section#grade-curricular')).not.toBeNull();
+    expect(screen.queryByRole('tablist')).toBeNull();
+  });
+
   it('renderiza o cabecalho e todas as secoes da pagina do curso', () => {
     const page = getCoursePage('eng-producao');
-    const { container } = render(<CoursePageView content={page} />);
+    const { container } = render(
+      <PreferencesProvider>
+        <CoursePageView content={page} />
+      </PreferencesProvider>
+    );
     expect(screen.getByRole('heading', { level: 1, name: page.header.title })).toBeDefined();
     page.sections.forEach((section) => {
       expect(container.querySelector(`section#${section.id}`)).not.toBeNull();

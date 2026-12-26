@@ -22,6 +22,8 @@ export const COURSE_IDS = [
   'eng-ambiental',
   'eng-telecomunicacoes',
   'eng-transportes',
+  'saneamento-ambiental',
+  'ia-ciencia-dados',
   'administracao',
   'adm-publica',
   'ciencias-esporte',

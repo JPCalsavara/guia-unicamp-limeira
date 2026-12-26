@@ -1,44 +1,70 @@
 {
-  "badge": "Matriz Curricular Semestre a Semestre",
-  "title": "Grades Curriculares Oficiais: BSI e TADS 2026",
-  "subtitle": "Consulte a distribuição exata de créditos, códigos de disciplinas obrigatórias, práticas em laboratório e requisitos de extensão para cada período letivo. Clique em qualquer matéria para abrir sua turma e ementa no Caderno de Horários da DAC.",
+  "badge": "Matriz Curricular por Curso e Catálogo",
+  "title": "Grades Curriculares Oficiais da FT Unicamp",
+  "fixedCourseTitle": "Grade Curricular Oficial de {curso}",
+  "subtitle": "Consulte a distribuição de créditos, códigos, vetores, pré-requisitos e carga de extensão conforme o catálogo do seu ano de ingresso. Clique em qualquer disciplina para ver o resumo da ementa e acessar o Caderno de Horários ou o Catálogo oficial da DAC.",
   "tabsAriaLabel": "Selecione o curso para visualizar a grade curricular",
-  "tabs": {
-    "bsi": "Grade Completa BSI, 204 Créditos em 8 Semestres",
-    "tads": "Grade Atualizada TADS 2026, Noturno em 6 Semestres"
+  "versionSelectorLabel": "Catálogo por ano de ingresso",
+  "versionSelectorAriaLabel": "Selecione o catálogo conforme o ano de ingresso",
+  "versionSingleLabel": "Catálogo vigente",
+  "versionTabMeta": "{semestres} sem · {creditos} cr",
+  "enfaseSelectorLabel": "Trilha ou ênfase de aprofundamento",
+  "enfaseSelectorAriaLabel": "Selecione o núcleo comum ou uma ênfase do curso",
+  "enfaseCommonLabel": "Núcleo Comum, {creditos} cr",
+  "fcaNoticeTitle": "Grade específica de {curso} em preparação",
+  "fcaNoticeDescription": "O curso salvo no seu perfil pertence à FCA e sua matriz ainda está em coleta. Enquanto isso, consulte diretamente o catálogo oficial da DAC ou explore abaixo as grades já mapeadas dos sete cursos da FT.",
+  "fcaNoticeLinkLabel": "Abrir Catálogos Oficiais da DAC",
+  "fcaNoticeHref": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+  "summary": {
+    "shift": "Turno",
+    "duration": "Integralização",
+    "durationValue": "{sugerida} semestres, máximo {maxima}",
+    "workload": "Carga total",
+    "workloadValue": "{creditos} créditos, {horas}h",
+    "extension": "Extensão",
+    "extensionValue": "{creditos} cr, {horas}h",
+    "extensionNone": "Regra anterior à extensão obrigatória",
+    "semesterLimit": "Limite semestral",
+    "semesterLimitValue": "Até {limite} créditos",
+    "dacLinkLabel": "Catálogo DAC {ano}"
   },
+  "diffLabel": "Mudanças frente à versão anterior:",
   "semesterCredits": "{creditos} créditos",
   "subjectCredits": "{creditos} cr",
-  "subjectTitle": "Consultar horários e ementa de {codigo} no Caderno DAC",
+  "expandAriaLabel": "Expandir detalhes da disciplina {codigo}",
+  "collapseAriaLabel": "Recolher detalhes da disciplina {codigo}",
   "types": {
+    "obrigatoria": "Obrigatória",
     "eletiva": "Eletiva",
     "extensao": "Extensão",
-    "pratica": "Prática"
+    "pratica": "Prática",
+    "tcc": "TCC",
+    "estagio": "Estágio"
+  },
+  "details": {
+    "prerequisites": "Pré-requisitos",
+    "noPrerequisites": "Sem pré-requisito",
+    "vector": "Vetor semanal",
+    "axis": "Eixo de formação",
+    "offering": "Oferecimento",
+    "extensionCredits": "Extensão na disciplina",
+    "extensionCreditsValue": "{creditos} créditos",
+    "syllabus": "Resumo da ementa",
+    "scheduleLink": "Caderno de Horários DAC",
+    "catalogLink": "Ementa no Catálogo DAC"
   },
   "catalog": {
     "general": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G",
     "subject": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G/FT/{codigo}"
   },
-  "callouts": {
-    "bsi": {
-      "title": "Regras de Disciplinas Eletivas do Bacharelado em Sistemas de Informação",
-      "description": "Além do núcleo comum obrigatório, os estudantes de BSI devem integralizar vinte créditos eletivos distribuídos nas seguintes categorias reconhecidas pela comissão de graduação:",
-      "items": [
-        "Iniciação Científica I e II: SI901 e SI902",
-        "Iniciação Tecnológica I e II: SI903 e SI904",
-        "Programa de Apoio Didático Monitoria I e II: SI905 e SI906",
-        "Atividades Complementares: SI909",
-        "Qualquer disciplina com código EI voltada a empreendedorismo e inovação"
-      ]
-    },
-    "tads": {
-      "title": "Particularidades do Projeto Pedagógico 2026 de TADS",
-      "description": "O curso de Tecnologia em Análise e Desenvolvimento de Sistemas é ministrado integralmente no turno noturno e totaliza seis semestres letivos, com forte ênfase na curricularização da extensão universitária:",
-      "items": [
-        "Atividades práticas em algoritmos e laboratório de ferramentas de programação no primeiro ano",
-        "Créditos de extensão obrigatórios incorporados em disciplinas como Interação Humano Computador, Gestão de Projetos e Projeto Integrador",
-        "Total de dezesseis créditos dedicados a atividades complementares de extensão e práticas orientadas no último semestre letivo"
-      ]
-    }
-  }
+  "rulesTitle": "Regras de Integralização de {sigla}, {turmas}",
+  "rulesSubtitle": "Síntese das exigências oficiais de estágio, TCC, extensão, eletivas e atividades complementares para este curso.",
+  "rulesLabels": {
+    "estagio": "Estágio supervisionado",
+    "tcc": "Trabalho de Conclusão de Curso",
+    "extensao": "Curricularização da extensão",
+    "eletivas": "Disciplinas eletivas",
+    "atividadesComplementares": "Atividades complementares"
+  },
+  "electiveBlocksTitle": "Blocos de eletivas no catálogo {ano}"
 }

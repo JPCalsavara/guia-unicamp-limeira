@@ -1,0 +1,191 @@
+{
+  "slug": "tads",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Oferecer formação superior tecnológica noturna com forte foco prático em desenvolvimento de software, projetos integradores com a comunidade externa e rápida inserção profissional, reduzida de sete para seis semestres a partir do catálogo 2026."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Tecnólogo em turno noturno oferecido na Faculdade de Tecnologia, código DAC 36",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tecnólogo capacitado para analisar, projetar, documentar, implementar, testar, implantar e manter sistemas computacionais, operar bancos de dados e infraestrutura de redes, aplicar engenharia de software, matemática, estatística e aprendizado de máquina, atuando com ética e visão empreendedora em empresas, consultorias, órgãos públicos e pesquisa."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "6 semestres sugeridos",
+              "text": "Prazo máximo oficial de 10 semestres na DAC, com limite de 32 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "134 créditos, 2010 horas",
+              "text": "15 créditos ou 225 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "6 frentes estruturantes",
+              "text": "Implementação de Sistemas de Software, 48 créditos no PPC 2026; Análise e Projeto de Sistemas de Software, 28 créditos no PPC 2026; Diversos e Atividades Complementares, 22 créditos no PPC 2026; Infraestrutura para Sistemas de Software, 16 créditos no PPC 2026; Matemática, 12 créditos no PPC 2026; Empreendedorismo, Inovação e Desenvolvimento Pessoal, 8 créditos no PPC 2026."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "3 versões mapeadas",
+              "text": "Turmas cobertas de 2022 a 2026, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "tads"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FT e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Cinco laboratórios de ensino de informática na FT, LP01, LP02, LP03, LP09 e LP10"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Laboratórios de pesquisa e extensão vinculados à computação: LIAG, LaSCADo, IMAGELab, SEIS, HighPIDS, LMC e GEICon"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Biblioteca Unificada FT e COTIL com acesso ao Sistema de Bibliotecas da Unicamp e biblioteca complementar da FCA, além de salas multimídia, anfiteatros, restaurante universitário e ambulatório"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/tads",
+              "title": "Página Oficial de TADS na FT",
+              "description": "Portal da coordenação de Tecnologia em Análise e Desenvolvimento de Sistemas com normativas internas, projetos pedagógicos e comunicados oficiais.",
+              "meta": "ft.unicamp.br/pt-br/graduacao/cursos/tads"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/index.html",
+              "title": "Catálogo DAC 2026 de TADS",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2026"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

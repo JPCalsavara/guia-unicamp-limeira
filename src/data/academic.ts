@@ -1,4 +1,10 @@
 import content from '@/content/data/academic.json';
+import {
+  getCourseCurriculum,
+  getLatestCurriculumVersion,
+  type CurriculumSubjectType,
+  type CurriculumVersion,
+} from '@/data/curricula';
 
 export interface CourseComparison {
   criterion: string;
@@ -29,7 +35,7 @@ export interface CourseSubject {
   code: string;
   name: string;
   credits: number;
-  type: 'obrigatoria' | 'eletiva' | 'extensao' | 'pratica';
+  type: CurriculumSubjectType;
   note?: string;
   catalogUrl?: string;
 }
@@ -41,11 +47,30 @@ export interface SemesterCurriculum {
   subjects: CourseSubject[];
 }
 
-// Matriz Curricular Completa de BSI: 204 créditos distribuídos em 8 semestres
-export const bsiCurriculumData: SemesterCurriculum[] = content.bsiCurriculumData as SemesterCurriculum[];
+function mapVersionToSemesters(version: CurriculumVersion): SemesterCurriculum[] {
+  return version.semestres.map((sem) => ({
+    semesterNumber: sem.numero,
+    semesterLabel: sem.rotulo,
+    totalCredits: sem.totalCreditos,
+    subjects: sem.disciplinas.map((disc) => ({
+      code: disc.codigo,
+      name: disc.nome,
+      credits: disc.creditos,
+      type: disc.tipo,
+      note: disc.resumoEmenta,
+      catalogUrl: disc.urlDac,
+    })),
+  }));
+}
 
-// Matriz Curricular Atualizada de TADS Projeto Pedagógico 2026: 6 semestres no turno noturno
-export const tadsCurriculumData: SemesterCurriculum[] = content.tadsCurriculumData as SemesterCurriculum[];
+// Derivadas da fonte unica em src/content/data/curricula/
+export const bsiCurriculumData: SemesterCurriculum[] = mapVersionToSemesters(
+  getLatestCurriculumVersion(getCourseCurriculum('bsi'))
+);
+
+export const tadsCurriculumData: SemesterCurriculum[] = mapVersionToSemesters(
+  getLatestCurriculumVersion(getCourseCurriculum('tads'))
+);
 
 // Procedimentos Oficiais de Estágio na FT Unicamp
 export interface InternshipStep {

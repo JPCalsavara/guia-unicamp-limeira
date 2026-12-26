@@ -1,0 +1,205 @@
+{
+  "slug": "eng-ambiental",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Formar bacharéis em Engenharia Ambiental no período noturno em doze semestres, conciliando rigor básico de engenharia com atuação prática em laboratório, campo e projetos comunitários de extensão."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno noturno oferecido na Faculdade de Tecnologia, código DAC 89",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Engenheiro com sólida base científica e visão interdisciplinar, ética e socioambiental, apto a analisar sistemas e processos ambientais, diagnosticar e mitigar impactos, gerenciar saneamento ambiental, recursos hídricos, resíduos sólidos, poluição atmosférica e políticas públicas alinhadas aos Objetivos de Desenvolvimento Sustentável."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "12 semestres sugeridos",
+              "text": "Prazo máximo oficial de 18 semestres na DAC, com limite de 26 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "242 créditos, 3630 horas",
+              "text": "25 créditos ou 375 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "4 frentes estruturantes",
+              "text": "Básicas: matemática, física, química, biologia e metodologia científica; Diagnóstico, Avaliação e Mitigação Ambiental; Saneamento Ambiental; Gestão Ambiental e Integração."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "3 versões mapeadas",
+              "text": "Turmas cobertas de 2020 a 2026, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "eng-ambiental"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FT e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Laboratório Físico-Químico, Laboratório de Microbiologia, Laboratório de Hidráulica e Laboratório de Física Espaço Explora"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Laboratório de Solos e Pavimentação e Laboratório de Topografia compartilhados com a área de Transportes"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Estação de Monitoramento da Qualidade do Ar e Estação Compacta de Tratamento de Esgotos no Campus I"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 4",
+              "text": "Laboratórios de pesquisa ambiental: LADESSAM, LAEG, LQACNA, LAECOS, LEMA, LAMOAM, Geologia, GOTAS, LACAN e LAPPA"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 5",
+              "text": "Cinco laboratórios de informática, sala de metodologias ativas, biblioteca SBU, auditórios e estrutura completa do Campus I"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/ea",
+              "title": "Página Oficial de Eng. Ambiental na FT",
+              "description": "Portal da coordenação de Engenharia Ambiental com normativas internas, projetos pedagógicos e comunicados oficiais.",
+              "meta": "ft.unicamp.br/pt-br/graduacao/cursos/ea"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/index.html",
+              "title": "Catálogo DAC 2026 de Eng. Ambiental",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2026"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
