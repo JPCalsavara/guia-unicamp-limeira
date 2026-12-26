@@ -1,0 +1,79 @@
+{
+  "badge": "Simulador de Atividades Complementares",
+  "title": "Calculadora de Horas Complementares e Extensão",
+  "fixedCourseTitle": "Calculadora de Horas Complementares de {curso}",
+  "subtitle": "Lance seus certificados por categoria oficial do regulamento do seu curso para conferir se as horas batem após aplicar tetos por categoria, limites por semestre e multiplicadores. A simulação fica salva apenas no seu navegador.",
+  "courseTabsAriaLabel": "Selecione o curso para simular horas complementares",
+  "regimeLabel": "Disciplina e regulamento aplicável",
+  "regimeAriaLabel": "Selecione a disciplina de atividades complementares",
+  "regimeMeta": "{horas}h · {creditos} cr",
+  "regimeKinds": {
+    "geral": "Geral",
+    "extensao": "Extensão"
+  },
+  "progress": {
+    "ariaLabel": "Progresso de horas complementares válidas",
+    "completeTitle": "Meta atingida nesta simulação",
+    "completeDetail": "Você atingiu {validas}h válidas para a meta de {meta}h em {codigo}. Confira a documentação e o prazo oficial da coordenação.",
+    "diversityMissingTitle": "Horas atingidas, mas faltam categorias distintas",
+    "diversityMissingDetail": "O regulamento de {codigo} exige atividades em pelo menos {minimo} categorias diferentes. Você possui {atual} no momento.",
+    "pendingTitle": "Faltam {faltam}h válidas para completar {codigo}",
+    "pendingDetail": "Meta oficial de {meta}h, equivalentes a {creditos} créditos, aplicando os tetos de cada categoria.",
+    "metricValid": "Horas válidas",
+    "metricRemaining": "Faltam",
+    "metricRaw": "Informadas brutas",
+    "metricDiscarded": "Acima do teto",
+    "excessNote": "Excedente de {excesso}h além da meta oficial."
+  },
+  "form": {
+    "title": "Adicionar certificado ou atividade",
+    "categoryLabel": "Categoria oficial do regulamento",
+    "titleLabel": "Descrição da atividade ou certificado",
+    "titlePlaceholder": "Ex: Curso de Python com prova final, Monitoria PAD ou Semana de Tecnologia",
+    "hoursLabel": "Horas do comprovante",
+    "semesterLabel": "Semestre realizado",
+    "semesterPlaceholder": "Ex: 2026-1",
+    "useSuggestedBtn": "Usar referência de {horas}h",
+    "addBtn": "Adicionar à simulação",
+    "clearBtn": "Limpar lista",
+    "multiplierHint": "Regra especial: esta categoria vale {mult}x as horas informadas.",
+    "evaluationHint": "Atenção: cursos online nesta categoria exigem comprovação de método de avaliação no certificado.",
+    "externalHint": "Atenção: exige comprovação de impacto ou participação de público externo à universidade.",
+    "validationError": "Informe uma descrição e uma quantidade de horas maior que zero."
+  },
+  "entries": {
+    "title": "Certificados lançados na simulação",
+    "emptyTitle": "Nenhum certificado lançado ainda",
+    "emptyText": "Escolha uma categoria acima e adicione seus certificados para ver imediatamente o cálculo de tetos por categoria e por semestre.",
+    "validHoursLabel": "{horas}h válidas",
+    "rawHoursLabel": "{horas}h informadas",
+    "bonusTag": "Pontuação {mult}x",
+    "capSemesterTag": "Limitado pelo teto semestral, -{descartadas}h",
+    "capTotalTag": "Limitado pelo teto da categoria, -{descartadas}h",
+    "capBothTag": "Limitado por teto semestral e total, -{descartadas}h",
+    "removeAriaLabel": "Remover atividade {titulo}"
+  },
+  "breakdown": {
+    "title": "Resumo por categoria utilizada",
+    "capTotal": "Teto total: {horas}h",
+    "capSemester": "Teto por semestre: {horas}h",
+    "noCap": "Sem teto fixo na categoria",
+    "capReached": "Teto atingido"
+  },
+  "checklist": {
+    "title": "Checklist rápido antes de enviar os comprovantes",
+    "items": [
+      "O certificado foi emitido para atividade realizada após o seu ingresso na Unicamp",
+      "Consta identificação da instituição emissora, data, assinatura e carga horária explícita",
+      "Para cursos online em SI920 ou SI918, há comprovação de nota ou avaliação de aproveitamento",
+      "A mesma atividade não foi computada em outra disciplina do seu histórico"
+    ],
+    "disclaimer": "Simulação educativa para apoio ao planejamento discente. A validação definitiva, contagem de créditos e atribuição de conceito competem exclusivamente à coordenação do curso e ao sistema DAC."
+  },
+  "fallbackNotice": {
+    "title": "Normativa específica de {curso} ainda não mapeada na calculadora",
+    "description": "Consulte a página oficial do curso na FT ou na FCA para verificar a tabela vigente de atividades complementares, ou explore abaixo as calculadoras já disponíveis para os demais cursos da FT.",
+    "linkLabel": "Abrir Portal de Graduação da FT",
+    "linkHref": "https://www.ft.unicamp.br/pt-br/graduacao"
+  }
+}

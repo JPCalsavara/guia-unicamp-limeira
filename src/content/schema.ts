@@ -264,6 +264,7 @@ export type DomainComponentBlock =
         | 'SelectionTrail';
     }
   | { type: 'component'; name: 'CurriculumGrids'; courseId?: CourseId }
+  | { type: 'component'; name: 'ComplementaryHoursCalculator'; courseId?: CourseId }
   | { type: 'component'; name: 'BsiTadsModule'; variant: 'academico' | 'ingressantes' };
 
 export type ContentBlock =
