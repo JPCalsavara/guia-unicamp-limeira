@@ -7,6 +7,7 @@ import { CareerProjects } from '@/components/career/CareerProjects/CareerProject
 import { CareerYMatrix } from '@/components/career/CareerYMatrix/CareerYMatrix';
 import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
 import { CompanyShowcase } from '@/components/career/CompanyShowcase/CompanyShowcase';
+import { ComplementaryHoursCalculator } from '@/components/ComplementaryHoursCalculator/ComplementaryHoursCalculator';
 import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
 import { HackathonPrograms } from '@/components/career/HackathonPrograms/HackathonPrograms';
 import { LatexCodeBlock } from '@/components/LatexCodeBlock/LatexCodeBlock';
@@ -108,6 +109,9 @@ export function BlockRenderer({ block }: { block: ContentBlock }) {
       }
       if (block.name === 'CurriculumGrids') {
         return <CurriculumGrids courseId={block.courseId} />;
+      }
+      if (block.name === 'ComplementaryHoursCalculator') {
+        return <ComplementaryHoursCalculator courseId={block.courseId} />;
       }
       const Component = domainComponents[block.name];
       return <Component />;

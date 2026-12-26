@@ -936,6 +936,17 @@
         },
         {
           "type": "heading",
+          "id": "calculadora-horas",
+          "icon": "award",
+          "title": "Calculadora de Horas Complementares e Extensão",
+          "subtitle": "Simule seus certificados conforme as tabelas normativas oficiais dos cursos da FT, com tetos por categoria e por semestre"
+        },
+        {
+          "type": "component",
+          "name": "ComplementaryHoursCalculator"
+        },
+        {
+          "type": "heading",
           "id": "horas-regulamentos",
           "icon": "file-text",
           "title": "Regulamentos Oficiais de Sistemas de Informação em PDF"
@@ -947,8 +958,8 @@
               "badge": {
                 "label": "PDF Oficial"
               },
-              "title": "Regulamento SI918, Catálogo 2018",
-              "text": "Tabela de pontuação e critérios de convalidação de horas complementares para estudantes ingressantes no catálogo 2018.",
+              "title": "Regulamento SI918, Catálogos até 2022",
+              "text": "Tabela de pontuação e critérios de convalidação de 240 horas complementares para estudantes de BSI e TADS vinculados a catálogos até 2022.",
               "actions": [
                 {
                   "label": "Visualizar Documento",
@@ -961,8 +972,8 @@
               "badge": {
                 "label": "PDF Oficial"
               },
-              "title": "Regulamento SI919, Catálogo 2019",
-              "text": "Normativa detalhada com os limites de horas por categoria e documentação exigida para os alunos do catálogo 2019.",
+              "title": "Regulamento SI919, Extensão a partir de 2023",
+              "text": "Normativa das 60 horas de Atividades Complementares de Extensão para catálogos de 2023 em diante, com multiplicador em dobro para ações ministradas à comunidade externa.",
               "actions": [
                 {
                   "label": "Visualizar Documento",
@@ -975,8 +986,8 @@
               "badge": {
                 "label": "PDF Oficial"
               },
-              "title": "Regulamento SI920, Catálogo 2020 em Diante",
-              "text": "Diretrizes completas incorporando a curricularização da extensão universitária e o quadro de horas complementares atualizado.",
+              "title": "Regulamento SI920, Atividades Gerais a partir de 2023",
+              "text": "Diretrizes das 180 horas de Atividades Complementares Gerais para catálogos de 2023 em diante, incluindo teto semestral para cursos online com avaliação.",
               "actions": [
                 {
                   "label": "Visualizar Documento",

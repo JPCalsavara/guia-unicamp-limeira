@@ -69,6 +69,18 @@
       ]
     },
     {
+      "id": "horas-complementares",
+      "frame": "none",
+      "title": "Calculadora de Horas Complementares",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "ComplementaryHoursCalculator",
+          "courseId": "eng-transportes"
+        }
+      ]
+    },
+    {
       "id": "infraestrutura-e-fontes",
       "frame": "card",
       "icon": "flask-conical",

@@ -1,0 +1,1583 @@
+{
+  "courses": [
+    {
+      "courseId": "bsi",
+      "courseName": "Bacharelado em Sistemas de Informação",
+      "courseShortName": "BSI",
+      "regimes": [
+        {
+          "id": "bsi-si920",
+          "code": "SI920",
+          "name": "Atividades Complementares Gerais",
+          "catalogNote": "Catálogos 2023 em diante",
+          "kind": "geral",
+          "targetHours": 180,
+          "targetCredits": 12,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Entrega do relatório digital e comprovantes até 14 dias antes do início da semana de estudos do semestre de matrícula.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
+          "officialPdfLabel": "Regulamento oficial SI920 em PDF",
+          "categories": [
+            {
+              "id": "ic-it",
+              "label": "Iniciação Científica ou Tecnológica",
+              "ruleSummary": "Até 180h para um ano de projeto, proporcional para períodos menores.",
+              "maxTotalHours": 180,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 90,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "monitoria-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "Até 120h no curso, sendo 90h por semestre, sem ter cursado disciplina de monitoria.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 90,
+              "multiplier": 1,
+              "suggestedHours": 90,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "intercambio-deri",
+              "label": "Intercâmbio Acadêmico DERI",
+              "ruleSummary": "Até 120h para um ano de intercâmbio homologado pela DERI, proporcional para períodos menores.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "estagio-nao-obrigatorio",
+              "label": "Estágio não obrigatório",
+              "ruleSummary": "Até 120h no total para atividades não computadas em disciplina de estágio.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "cursos-extracurriculares",
+              "label": "Cursos extracurriculares, línguas ou capacitação",
+              "ruleSummary": "Até 120h no curso, limitados a 40h por semestre; cursos online exigem comprovação de avaliação.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 40,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": true,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "disciplinas-extra",
+              "label": "Disciplinas extracurriculares de graduação",
+              "ruleSummary": "Até 120h em disciplinas cursadas na Unicamp ou outra IES não computadas em SI919.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "bolsa-treinamento",
+              "label": "Projeto com bolsa de treinamento técnico",
+              "ruleSummary": "Até 120h em projetos financiados por agência de fomento.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "eventos-ouvinte",
+              "label": "Ouvinte em congressos, seminários e oficinas",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "apresentacao-trabalho",
+              "label": "Apresentação de trabalho, pôster ou minicurso",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período ou apresentação.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 4,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "visitas-tecnicas",
+              "label": "Visitas técnicas ou culturais monitoradas",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período, acompanhadas por docente ou funcionário.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 4,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "organizacoes-estudantis",
+              "label": "Organizações estudantis e comissão discente",
+              "ruleSummary": "Até 60h no curso, considerando 30h por semestre com atuação ativa comprovada.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": 30,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "empresa-junior-interna",
+              "label": "Projetos técnicos de Empresa Júnior interna",
+              "ruleSummary": "Até 60h em projetos técnicos voltados à comunidade interna.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "premiacoes-certificacoes",
+              "label": "Premiações acadêmicas e certificações técnicas",
+              "ruleSummary": "Até 60h no curso, sendo 15h por premiação ou certificação.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "excedente-extensao",
+              "label": "Atividades de extensão excedentes de SI919",
+              "ruleSummary": "Até 60h para horas de extensão não aproveitadas na disciplina SI919.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "representacao-colegiados",
+              "label": "Representação discente em órgãos colegiados",
+              "ruleSummary": "Até 40h no curso, sendo 2h por reunião comprovada em ata.",
+              "maxTotalHours": 40,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 2,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        },
+        {
+          "id": "bsi-si919",
+          "code": "SI919",
+          "name": "Atividades Complementares de Extensão",
+          "catalogNote": "Catálogos 2023 em diante",
+          "kind": "extensao",
+          "targetHours": 60,
+          "targetCredits": 4,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Entrega do relatório digital e comprovantes até 14 dias antes da semana de estudos; exige impacto direto na comunidade externa.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
+          "officialPdfLabel": "Regulamento oficial SI919 em PDF",
+          "categories": [
+            {
+              "id": "ext-proec",
+              "label": "Programas e projetos de extensão ProEC ou FT",
+              "ruleSummary": "Vale o total de horas atestadas pela ProEC ou pela coordenação do curso.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-outra-ies",
+              "label": "Projetos de extensão em outra universidade ou ONG",
+              "ruleSummary": "Vale o total de horas comprovadas da atividade com comunidade externa.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-ministrar",
+              "label": "Ministrar cursos ou palestras à comunidade externa",
+              "ruleSummary": "Pontuação dobrada: vale duas vezes o total de horas da atividade ministrada.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 2,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-empresa-junior",
+              "label": "Projetos de Empresa Júnior para público externo",
+              "ruleSummary": "Vale o total de horas do projeto técnico voltado a empresas externas.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-voluntario-curso",
+              "label": "Atividades voluntárias de divulgação e semanas de tecnologia",
+              "ruleSummary": "Total de horas definido pela coordenação, como UPA e visitas para escolas.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-torneios",
+              "label": "Produção de torneios técnico-científicos abertos",
+              "ruleSummary": "Vale o total de horas em organização de maratonas de programação ou competições.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 12,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-organizador-eventos",
+              "label": "Organização ou voluntariado em congressos e oficinas",
+              "ruleSummary": "Vale o total de horas, considerando até 4h por período.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-disciplina-extra",
+              "label": "Disciplina extracurricular da Unicamp com vetor de extensão",
+              "ruleSummary": "15h por crédito de extensão no vetor da disciplina extracurricular.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-outras",
+              "label": "Outras ações voltadas ao bem-estar comunitário",
+              "ruleSummary": "Vale o total de horas comprovadas, sujeito à análise da coordenação.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            }
+          ]
+        },
+        {
+          "id": "bsi-si918",
+          "code": "SI918",
+          "name": "Atividades Complementares, Catálogos até 2022",
+          "catalogNote": "Catálogos até 2022",
+          "kind": "geral",
+          "targetHours": 240,
+          "targetCredits": 16,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Protocolo da planilha digital e comprovantes até o último dia letivo do semestre de matrícula em SI918.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
+          "officialPdfLabel": "Regulamento oficial SI918 em PDF",
+          "categories": [
+            {
+              "id": "si918-ic",
+              "label": "Iniciação Científica ou Tecnológica",
+              "ruleSummary": "Até 240h para um ano de projeto, proporcional para períodos menores.",
+              "maxTotalHours": 240,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 120,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "Até 120h no curso, sendo 60h por monitoria.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 60,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-estagio",
+              "label": "Estágio não obrigatório",
+              "ruleSummary": "Até 120h no curso.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-cursos",
+              "label": "Cursos extracurriculares ou de extensão",
+              "ruleSummary": "Até 120h no curso, limitados a 40h por semestre; cursos online exigem avaliação.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 40,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": true,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-proec",
+              "label": "Projetos comunitários e extensão ProEC",
+              "ruleSummary": "Até 120h no curso.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-disc-extra",
+              "label": "Disciplinas extracurriculares de graduação",
+              "ruleSummary": "Até 120h na Unicamp ou outra IES.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-eventos",
+              "label": "Ouvinte, organizador ou apresentação em eventos",
+              "ruleSummary": "Até 60h por modalidade, considerando até 4h por período.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-ej-entidades",
+              "label": "Empresa Júnior, entidades ou premiações",
+              "ruleSummary": "Até 60h em Empresa Júnior, 60h em voluntariado estudantil a 15h por semestre ou 15h por premiação.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "tads",
+      "courseName": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+      "courseShortName": "TADS",
+      "regimes": [
+        {
+          "id": "tads-si920",
+          "code": "SI920",
+          "name": "Atividades Complementares Gerais",
+          "catalogNote": "Catálogos 2023 a 2026",
+          "kind": "geral",
+          "targetHours": 180,
+          "targetCredits": 12,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Entrega do relatório digital e comprovantes até 14 dias antes da semana de estudos. No PPC 2026 o estágio não obrigatório pode ser aproveitado até 120h.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI920_0.pdf",
+          "officialPdfLabel": "Regulamento oficial SI920 em PDF",
+          "categories": [
+            {
+              "id": "ic-it",
+              "label": "Iniciação Científica ou Tecnológica",
+              "ruleSummary": "Até 180h para um ano de projeto, proporcional para períodos menores.",
+              "maxTotalHours": 180,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 90,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "monitoria-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "Até 120h no curso, sendo 90h por semestre, sem ter cursado disciplina de monitoria.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 90,
+              "multiplier": 1,
+              "suggestedHours": 90,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "estagio-nao-obrigatorio",
+              "label": "Estágio não obrigatório",
+              "ruleSummary": "Até 120h no total para atividades não computadas em disciplina de estágio.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "cursos-extracurriculares",
+              "label": "Cursos extracurriculares, línguas ou capacitação",
+              "ruleSummary": "Até 120h no curso, limitados a 40h por semestre; cursos online exigem comprovação de avaliação.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 40,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": true,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "disciplinas-extra",
+              "label": "Disciplinas extracurriculares de graduação",
+              "ruleSummary": "Até 120h em disciplinas cursadas na Unicamp ou outra IES não computadas em SI919.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "intercambio-deri",
+              "label": "Intercâmbio Acadêmico DERI",
+              "ruleSummary": "Até 120h para um ano de intercâmbio homologado pela DERI.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "bolsa-treinamento",
+              "label": "Projeto com bolsa de treinamento técnico",
+              "ruleSummary": "Até 120h em projetos financiados por agência de fomento.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "eventos-ouvinte",
+              "label": "Ouvinte em congressos, seminários e oficinas",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "apresentacao-trabalho",
+              "label": "Apresentação de trabalho, pôster ou minicurso",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período ou apresentação.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 4,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "visitas-tecnicas",
+              "label": "Visitas técnicas ou culturais monitoradas",
+              "ruleSummary": "Até 60h no curso, considerando até 4h por período.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 4,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "organizacoes-estudantis",
+              "label": "Organizações estudantis e comissão discente",
+              "ruleSummary": "Até 60h no curso, considerando 30h por semestre com atuação ativa.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": 30,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "empresa-junior-interna",
+              "label": "Projetos técnicos de Empresa Júnior interna",
+              "ruleSummary": "Até 60h em projetos voltados à comunidade interna.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "premiacoes-certificacoes",
+              "label": "Premiações acadêmicas e certificações técnicas",
+              "ruleSummary": "Até 60h no curso, sendo 15h por premiação ou certificação.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "excedente-extensao",
+              "label": "Atividades de extensão excedentes de SI919",
+              "ruleSummary": "Até 60h para horas de extensão não aproveitadas em SI919.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "representacao-colegiados",
+              "label": "Representação discente em órgãos colegiados",
+              "ruleSummary": "Até 40h no curso, sendo 2h por reunião comprovada em ata.",
+              "maxTotalHours": 40,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 2,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        },
+        {
+          "id": "tads-si919",
+          "code": "SI919",
+          "name": "Atividades Complementares de Extensão",
+          "catalogNote": "Catálogos 2023 a 2026",
+          "kind": "extensao",
+          "targetHours": 60,
+          "targetCredits": 4,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Entrega do relatório digital e comprovantes até 14 dias antes da semana de estudos; exige público externo à universidade.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI919.pdf",
+          "officialPdfLabel": "Regulamento oficial SI919 em PDF",
+          "categories": [
+            {
+              "id": "ext-proec",
+              "label": "Programas e projetos de extensão ProEC ou FT",
+              "ruleSummary": "Vale o total de horas atestadas pela ProEC ou pela coordenação do curso.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-ministrar",
+              "label": "Ministrar cursos ou palestras à comunidade externa",
+              "ruleSummary": "Pontuação dobrada: vale duas vezes o total de horas da atividade ministrada.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 2,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-empresa-junior",
+              "label": "Projetos de Empresa Júnior para público externo",
+              "ruleSummary": "Vale o total de horas do projeto técnico voltado a empresas externas.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-outra-ies",
+              "label": "Projetos de extensão em outra universidade ou ONG",
+              "ruleSummary": "Vale o total de horas comprovadas junto à comunidade externa.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-voluntario-curso",
+              "label": "Atividades voluntárias de divulgação e semanas de tecnologia",
+              "ruleSummary": "Total de horas definido pela coordenação, como UPA e demonstrações em escolas.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-torneios",
+              "label": "Produção de torneios técnico-científicos abertos",
+              "ruleSummary": "Vale o total de horas em organização de maratonas de programação ou competições.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 12,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-organizador-eventos",
+              "label": "Organização ou voluntariado em congressos e oficinas",
+              "ruleSummary": "Vale o total de horas, considerando até 4h por período.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-disciplina-extra",
+              "label": "Disciplina extracurricular da Unicamp com vetor de extensão",
+              "ruleSummary": "15h por crédito de extensão no vetor da disciplina extracurricular.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ext-outras",
+              "label": "Outras ações voltadas ao bem-estar comunitário",
+              "ruleSummary": "Vale o total de horas comprovadas, sujeito à análise da coordenação.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            }
+          ]
+        },
+        {
+          "id": "tads-si918",
+          "code": "SI918",
+          "name": "Atividades Complementares, Catálogo 2022",
+          "catalogNote": "Catálogos até 2022",
+          "kind": "geral",
+          "targetHours": 240,
+          "targetCredits": 16,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Protocolo da planilha digital e comprovantes até o último dia letivo do semestre de matrícula em SI918.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/RegulamentoSI918_1.pdf",
+          "officialPdfLabel": "Regulamento oficial SI918 em PDF",
+          "categories": [
+            {
+              "id": "si918-ic",
+              "label": "Iniciação Científica ou Tecnológica",
+              "ruleSummary": "Até 240h para um ano de projeto, proporcional para períodos menores.",
+              "maxTotalHours": 240,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 120,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "Até 120h no curso, sendo 60h por monitoria.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 60,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-estagio",
+              "label": "Estágio não obrigatório",
+              "ruleSummary": "Até 120h no curso.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-cursos",
+              "label": "Cursos extracurriculares ou de extensão",
+              "ruleSummary": "Até 120h no curso, limitados a 40h por semestre; cursos online exigem avaliação.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": 40,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": true,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-proec",
+              "label": "Projetos comunitários e extensão ProEC",
+              "ruleSummary": "Até 120h no curso.",
+              "maxTotalHours": 120,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "si918-eventos",
+              "label": "Ouvinte, organizador ou apresentação em eventos",
+              "ruleSummary": "Até 60h por modalidade, considerando até 4h por período.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 8,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "eng-ambiental",
+      "courseName": "Engenharia Ambiental",
+      "courseShortName": "Eng. Ambiental",
+      "regimes": [
+        {
+          "id": "ea-eb930",
+          "code": "EB930",
+          "name": "Atividades Complementares",
+          "catalogNote": "Catálogos 2023 em diante, Parecer CG.AMB 23 de 2025",
+          "kind": "geral",
+          "targetHours": 60,
+          "targetCredits": 4,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Disciplina obrigatória com pré-requisito CP mínimo de 0,70; entrega de comprovantes ao docente responsável conforme calendário do semestre.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/Parecer_23_25_Proposta_de_alteracao_das_tabelas_de_atividades_complementares.pdf",
+          "officialPdfLabel": "Parecer CG.AMB 23 de 2025 em PDF",
+          "categories": [
+            {
+              "id": "ea-eventos",
+              "label": "Eventos científicos presenciais ou virtuais",
+              "ruleSummary": "Palestras, seminários, congressos e workshops: até 15h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 15,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-cursos-presenciais",
+              "label": "Minicursos e treinamentos presenciais",
+              "ruleSummary": "Até 10h por semestre para curta duração, 15h para média e até 30h para cursos acima de 20h.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 30,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-cursos-virtuais",
+              "label": "Cursos virtuais",
+              "ruleSummary": "Até 15h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 15,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-ic",
+              "label": "Iniciação Científica com bolsa ou voluntária",
+              "ruleSummary": "20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-extensao",
+              "label": "Participação em atividades de extensão",
+              "ruleSummary": "20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-estagio-nao-obr",
+              "label": "Estágio não obrigatório",
+              "ruleSummary": "Até 20h por semestre, limitado ao total de 40h no curso.",
+              "maxTotalHours": 40,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-publicacao",
+              "label": "Publicação de artigo, livro ou capítulo",
+              "ruleSummary": "20h por publicação como autor ou coautor.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-organizar-evento",
+              "label": "Organização de eventos relacionados ao curso",
+              "ruleSummary": "Até 15h por semestre por evento.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 15,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-apresentacao",
+              "label": "Apresentação de trabalho técnico-científico",
+              "ruleSummary": "10h por apresentação, limitado a 10h por semestre fora de obrigação de bolsa.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-visitas-mentoria-outros",
+              "label": "Visitas técnicas, mentoria, premiação, colegiados ou Tecnologia em Foco",
+              "ruleSummary": "Até 10h por semestre por categoria: visitas, ministrar palestra, mentoria, premiação, representação ou disciplina em outra IES.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "ea-defesas",
+              "label": "Assistir defesas de TCC, mestrado ou doutorado",
+              "ruleSummary": "1h por defesa, até 5h por semestre na área do curso.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 5,
+              "multiplier": 1,
+              "suggestedHours": 1,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        },
+        {
+          "id": "ea-eb928",
+          "code": "EB928",
+          "name": "Atividades Complementares de Extensão",
+          "catalogNote": "Catálogos 2023 em diante, Parecer CG.AMB 23 de 2025",
+          "kind": "extensao",
+          "targetHours": 30,
+          "targetCredits": 2,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Disciplina obrigatória com pré-requisito CP mínimo de 0,70; atividades devem envolver público externo à universidade.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/Parecer_23_25_Proposta_de_alteracao_das_tabelas_de_atividades_complementares.pdf",
+          "officialPdfLabel": "Parecer CG.AMB 23 de 2025 em PDF",
+          "categories": [
+            {
+              "id": "ea-ext-am-ex",
+              "label": "Disciplinas AM ou EX voltadas à extensão",
+              "ruleSummary": "Até 30h por semestre mediante aprovação no histórico.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 30,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-projetos",
+              "label": "Participação em atividades e projetos de extensão",
+              "ruleSummary": "20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-monitor-visita",
+              "label": "Monitor de extensão em visitação e apresentação da FT",
+              "ruleSummary": "Até 20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-organizar",
+              "label": "Organizar eventos com público externo",
+              "ruleSummary": "Até 15h por semestre por evento.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 15,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-entidades",
+              "label": "Organizações estudantis: Empresa Júnior, CA, Sinergia ou Atlética",
+              "ruleSummary": "10h por semestre, limitado ao total de 20h no curso.",
+              "maxTotalHours": 20,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-ministrar",
+              "label": "Ministrar minicursos ou palestras ao público externo",
+              "ruleSummary": "Até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-apresentacao",
+              "label": "Apresentar trabalho técnico-científico fora de obrigação de bolsa",
+              "ruleSummary": "10h por apresentação e até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "ea-ext-cultural",
+              "label": "Cursos livres ou atividades culturais e desportivas com público externo",
+              "ruleSummary": "Até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "saneamento-ambiental",
+      "courseName": "Tecnologia em Saneamento Ambiental",
+      "courseShortName": "TSA",
+      "regimes": [
+        {
+          "id": "tsa-st907",
+          "code": "ST907",
+          "name": "Atividades Complementares de Extensão",
+          "catalogNote": "Catálogos 2023 a 2026, Normativa 2023 e Parecer CG.AMB 23 de 2025",
+          "kind": "extensao",
+          "targetHours": 30,
+          "targetCredits": 2,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Disciplina obrigatória com pré-requisito CP mínimo de 0,60; exige comprovação de atividades voltadas ao público externo.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/Normativa_Atividades_Complementares_2023_0.pdf",
+          "officialPdfLabel": "Normativa de Atividades Complementares TSA em PDF",
+          "categories": [
+            {
+              "id": "tsa-am-ex",
+              "label": "Disciplinas AM ou EX voltadas à extensão",
+              "ruleSummary": "Até 30h por semestre mediante aprovação no histórico.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 30,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-projetos",
+              "label": "Participação em atividades e projetos de extensão",
+              "ruleSummary": "20h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-monitor-visita",
+              "label": "Monitor de extensão, UPA ou visitação da FT",
+              "ruleSummary": "Até 20h por semestre conforme atualização CG.AMB 23 de 2025.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 20,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-organizar",
+              "label": "Organizar eventos com público externo",
+              "ruleSummary": "Até 15h por semestre por evento.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 15,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-entidades",
+              "label": "Organizações estudantis: Empresa Júnior, CA, Sinergia ou Atlética",
+              "ruleSummary": "10h por semestre, limitado ao total de 20h no curso.",
+              "maxTotalHours": 20,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-ministrar",
+              "label": "Ministrar minicursos ou palestras ao público externo",
+              "ruleSummary": "Até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-apresentacao",
+              "label": "Apresentar trabalho técnico-científico fora de obrigação de bolsa",
+              "ruleSummary": "10h por apresentação e até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "tsa-cultural",
+              "label": "Cursos livres ou atividades culturais e desportivas com público externo",
+              "ruleSummary": "Até 10h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 10,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "eng-transportes",
+      "courseName": "Engenharia de Transportes",
+      "courseShortName": "Eng. Transportes",
+      "regimes": [
+        {
+          "id": "etr-eb970",
+          "code": "EB970",
+          "name": "Atividades Complementares",
+          "catalogNote": "PPC 2023 em diante, Quadro 5",
+          "kind": "geral",
+          "targetHours": 60,
+          "targetCredits": 4,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Exige pré-requisito AA465 de 65 por cento do curso concluído; matricule-se quando já tiver a maior parte dos comprovantes.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/PPCEngTransp.pdf",
+          "officialPdfLabel": "PPC Engenharia de Transportes com Quadro 5 em PDF",
+          "categories": [
+            {
+              "id": "etr-ic",
+              "label": "Iniciação Científica com ou sem bolsa",
+              "ruleSummary": "30h por projeto, até 90h no máximo.",
+              "maxTotalHours": 90,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "30h por semestre, até 90h no máximo.",
+              "maxTotalHours": 90,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-eventos",
+              "label": "Minicursos, palestras, visitas técnicas e congressos",
+              "ruleSummary": "10h por evento, até 60h no máximo.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-ministrar",
+              "label": "Ministrar minicursos, cursos ou palestras",
+              "ruleSummary": "15h por evento, até 45h no máximo.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-tecfoco",
+              "label": "Eventos da Tecnologia em Foco",
+              "ruleSummary": "7,5h por evento, até 45h no máximo.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 7.5,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-estagio",
+              "label": "Estágio curricular não obrigatório",
+              "ruleSummary": "15h por registro, até 30h no máximo.",
+              "maxTotalHours": 30,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-cursos-livres",
+              "label": "Cursos livres ou atividades culturais e desportivas internas",
+              "ruleSummary": "10h por atividade, até 30h no máximo.",
+              "maxTotalHours": 30,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "etr-premiacao",
+              "label": "Premiação de trabalho acadêmico",
+              "ruleSummary": "15h por premiação, até 30h no máximo.",
+              "maxTotalHours": 30,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        },
+        {
+          "id": "etr-eb994",
+          "code": "EB994",
+          "name": "Atividades Complementares de Extensão",
+          "catalogNote": "PPC 2023 em diante, Quadro 6",
+          "kind": "extensao",
+          "targetHours": 30,
+          "targetCredits": 2,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Exige pré-requisito AA460 de 60 por cento do curso concluído; atividades devem envolver comunidade externa à universidade.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/PPCEngTransp.pdf",
+          "officialPdfLabel": "PPC Engenharia de Transportes com Quadro 6 em PDF",
+          "categories": [
+            {
+              "id": "etr-ext-am-ex",
+              "label": "Aprovação em disciplinas AM ou EX de extensão",
+              "ruleSummary": "30h por disciplina de 2 créditos ou 60h para 4 créditos, até 180h.",
+              "maxTotalHours": 180,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-apresentacao",
+              "label": "Apresentação de trabalho científico com público externo",
+              "ruleSummary": "15h por evento, até 90h no máximo.",
+              "maxTotalHours": 90,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-ic",
+              "label": "Iniciação Científica com intervenção na sociedade",
+              "ruleSummary": "30h por projeto, até 90h no máximo.",
+              "maxTotalHours": 90,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-projetos",
+              "label": "Projetos de extensão universitária",
+              "ruleSummary": "15h por projeto, até 45h no máximo.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-organizar",
+              "label": "Organização de eventos científicos abertos ao público externo",
+              "ruleSummary": "15h por evento, até 45h no máximo.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-publicacao",
+              "label": "Publicação em periódico, livro ou capítulo",
+              "ruleSummary": "15h por publicação como autor ou coautor, até 45h.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-ministrar",
+              "label": "Ministrar cursos ou palestras para público externo",
+              "ruleSummary": "15h por evento, até 45h no máximo.",
+              "maxTotalHours": 45,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-entidades",
+              "label": "Representação em DCE, Centro Acadêmico ou Empresa Júnior",
+              "ruleSummary": "10h por mandato comprovado, até 30h no máximo.",
+              "maxTotalHours": 30,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            },
+            {
+              "id": "etr-ext-cultural",
+              "label": "Representar a FT em ações culturais ou desportivas externas",
+              "ruleSummary": "10h por evento, até 30h no máximo.",
+              "maxTotalHours": 30,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "eng-telecomunicacoes",
+      "courseName": "Engenharia de Telecomunicações",
+      "courseShortName": "Eng. Telecom",
+      "regimes": [
+        {
+          "id": "et-tt935",
+          "code": "TT935",
+          "name": "Atividades Complementares, PPC 2023",
+          "catalogNote": "Catálogos 2023 em diante",
+          "kind": "geral",
+          "targetHours": 60,
+          "targetCredits": 4,
+          "minDistinctCategories": 1,
+          "deadlineNote": "Cumprimento de 60h em uma ou mais atividades complementares do PPC 2023; casos omissos analisados pela coordenação.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/ProjetoPedagogicoTelecom2023v2.pdf",
+          "officialPdfLabel": "PPC Engenharia de Telecomunicações 2023 em PDF",
+          "categories": [
+            {
+              "id": "et-eventos",
+              "label": "Minicursos, cursos, palestras, visitas técnicas e congressos",
+              "ruleSummary": "Certificado emitido pelo coordenador ou organizador do evento.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "et-ministrar",
+              "label": "Ministrar minicursos, cursos ou palestras na área",
+              "ruleSummary": "Certificado emitido pelo organizador do evento.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 15,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "et-culturais",
+              "label": "Cursos livres ou representação cultural, artística e desportiva",
+              "ruleSummary": "Atividades sem público externo computadas em TT935 mediante certificado.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "et-premiacao",
+              "label": "Premiação de trabalho acadêmico",
+              "ruleSummary": "Menção honrosa ou melhor trabalho apresentado em evento, com certificado.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "et-tecfoco-ej-atletica",
+              "label": "Eventos da Tecnologia em Foco, Empresa Júnior ou Atlética",
+              "ruleSummary": "Certificado emitido pela organização do evento ou entidade.",
+              "maxTotalHours": 60,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 10,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        },
+        {
+          "id": "et-tt915",
+          "code": "TT915",
+          "name": "Atividades Complementares, Catálogos até 2022",
+          "catalogNote": "Catálogos até 2022, mínimo de 3 categorias distintas",
+          "kind": "geral",
+          "targetHours": 120,
+          "targetCredits": 8,
+          "minDistinctCategories": 3,
+          "deadlineNote": "Exige 120h distribuídas em no mínimo 3 itens diferentes da Tabela 1, com certificados em papel timbrado, assinatura e carga horária.",
+          "officialPdfUrl": "https://www.ft.unicamp.br/sites/default/files/graduacao/AtividadesComplementaresTelecom_0.pdf",
+          "officialPdfLabel": "Regulamento TT915 em PDF",
+          "categories": [
+            {
+              "id": "tt915-eventos",
+              "label": "Minicursos, cursos, palestras, visitas técnicas e congressos",
+              "ruleSummary": "Até 80h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 80,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-ministrar",
+              "label": "Ministrar minicursos, cursos ou palestras",
+              "ruleSummary": "Até 100h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-ic",
+              "label": "Projeto de Iniciação Científica na Unicamp",
+              "ruleSummary": "Até 100h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-pad",
+              "label": "Monitoria PAD da Unicamp",
+              "ruleSummary": "Até 100h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 60,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-apresentacao",
+              "label": "Apresentação de trabalho em simpósio ou congresso",
+              "ruleSummary": "Até 100h por apresentação, excluindo Congresso Interno de IC.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 40,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-publicacao",
+              "label": "Publicação em periódico Qualis, livro ou capítulo",
+              "ruleSummary": "100h por publicação como autor ou coautor.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 100,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-premiacao",
+              "label": "Premiação de trabalho acadêmico",
+              "ruleSummary": "20h por premiação.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": null,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-culturais",
+              "label": "Cursos livres ou atividades culturais e desportivas",
+              "ruleSummary": "Até 100h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 20,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-extensao",
+              "label": "Projetos e atividades de extensão comunitária",
+              "ruleSummary": "Até 100h por semestre.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 30,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            },
+            {
+              "id": "tt915-ej",
+              "label": "Projetos da Empresa Júnior",
+              "ruleSummary": "Até 100h por projeto.",
+              "maxTotalHours": null,
+              "maxPerSemesterHours": 100,
+              "multiplier": 1,
+              "suggestedHours": 40,
+              "requiresEvaluation": false,
+              "requiresExternalAudience": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

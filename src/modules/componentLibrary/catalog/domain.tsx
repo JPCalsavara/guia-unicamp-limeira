@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { AcademicCalendar } from '@/components/AcademicCalendar/AcademicCalendar';
 import { BsiTadsModule } from '@/components/BsiTadsModule/BsiTadsModule';
 import { ChecklistFormatura } from '@/components/ChecklistFormatura/ChecklistFormatura';
+import { ComplementaryHoursCalculator } from '@/components/ComplementaryHoursCalculator/ComplementaryHoursCalculator';
 import { CurriculumGrids } from '@/components/CurriculumGrids/CurriculumGrids';
 import { LatexCodeBlock } from '@/components/LatexCodeBlock/LatexCodeBlock';
 import { MapMoradia } from '@/components/MapMoradia/MapMoradia';
@@ -104,6 +105,16 @@ const academicSpecs: DomainSpec[] = [
     data: 'graduationChecklistData em src/data/academic.ts',
     Component: ChecklistFormatura,
     notes: ['O progresso fica no localStorage com a chave ft_checklist_graduation.'],
+  },
+  {
+    id: 'complementary-hours-calculator',
+    name: 'ComplementaryHoursCalculator',
+    category: 'academico',
+    source: 'src/components/ComplementaryHoursCalculator/ComplementaryHoursCalculator.tsx',
+    summary: 'Calculadora interativa de horas complementares e extensão baseada nas tabelas normativas oficiais dos cursos da FT, com tetos por categoria, limites semestrais e persistência local.',
+    data: 'src/data/complementaryHours.ts, src/content/data/complementaryHours.json e src/content/ui/complementaryHoursCalculator.json',
+    Component: ComplementaryHoursCalculator,
+    notes: ['Os lançamentos ficam salvos no localStorage com a chave ft_complementary_hours_v1.'],
   },
   {
     id: 'curriculum-grids',
