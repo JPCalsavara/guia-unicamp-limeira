@@ -6,6 +6,13 @@ import engTelecomRaw from '@/content/data/curricula/eng-telecomunicacoes.json';
 import engTransportesRaw from '@/content/data/curricula/eng-transportes.json';
 import saneamentoRaw from '@/content/data/curricula/saneamento-ambiental.json';
 import iaRaw from '@/content/data/curricula/ia-ciencia-dados.json';
+import administracaoRaw from '@/content/data/curricula/administracao.json';
+import admPublicaRaw from '@/content/data/curricula/adm-publica.json';
+import cienciasEsporteRaw from '@/content/data/curricula/ciencias-esporte.json';
+import engManufaturaRaw from '@/content/data/curricula/eng-manufatura.json';
+import engProducaoRaw from '@/content/data/curricula/eng-producao.json';
+import nutricaoRaw from '@/content/data/curricula/nutricao.json';
+import relacoesInternacionaisRaw from '@/content/data/curricula/relacoes-internacionais.json';
 
 export type CurriculumSubjectType =
   | 'obrigatoria'
@@ -113,7 +120,9 @@ export interface CourseCurriculumGeneralInfo {
 }
 
 export interface CourseCurriculumLinks {
-  siteCursoFt: string;
+  siteCursoFt?: string;
+  siteCursoFca?: string;
+  ppcOficialPdf?: string;
   portalComplementar?: string;
   catalogosDac: string;
   catalogoMaisRecente: string;
@@ -147,6 +156,13 @@ export const CURRICULUM_COURSE_IDS = [
   'eng-transportes',
   'saneamento-ambiental',
   'ia-ciencia-dados',
+  'administracao',
+  'adm-publica',
+  'ciencias-esporte',
+  'eng-manufatura',
+  'eng-producao',
+  'nutricao',
+  'relacoes-internacionais',
 ] as const;
 
 export type CurriculumCourseId = (typeof CURRICULUM_COURSE_IDS)[number];
@@ -159,6 +175,13 @@ export const CURRICULA_BY_COURSE: Readonly<Record<CurriculumCourseId, CourseCurr
   'eng-transportes': engTransportesRaw as unknown as CourseCurriculum,
   'saneamento-ambiental': saneamentoRaw as unknown as CourseCurriculum,
   'ia-ciencia-dados': iaRaw as unknown as CourseCurriculum,
+  administracao: administracaoRaw as unknown as CourseCurriculum,
+  'adm-publica': admPublicaRaw as unknown as CourseCurriculum,
+  'ciencias-esporte': cienciasEsporteRaw as unknown as CourseCurriculum,
+  'eng-manufatura': engManufaturaRaw as unknown as CourseCurriculum,
+  'eng-producao': engProducaoRaw as unknown as CourseCurriculum,
+  nutricao: nutricaoRaw as unknown as CourseCurriculum,
+  'relacoes-internacionais': relacoesInternacionaisRaw as unknown as CourseCurriculum,
 };
 
 export const CURRICULA_LIST: readonly CourseCurriculum[] = CURRICULUM_COURSE_IDS.map(

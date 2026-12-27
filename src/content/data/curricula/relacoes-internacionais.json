@@ -1,0 +1,1223 @@
+{
+  "id": "relacoes-internacionais",
+  "codigoDac": "114",
+  "slugDac": "114g",
+  "nome": "Bacharelado em Relações Internacionais",
+  "sigla": "Relações Internacionais",
+  "modalidade": "Bacharelado",
+  "unidade": "FCA",
+  "unidadesCompartilhadas": [
+    "FCA"
+  ],
+  "turno": "Integral",
+  "janelaAnosIngresso": [
+    2027
+  ],
+  "linksOficiais": {
+    "siteCursoFca": "https://www2.fca.unicamp.br/graduacao/cursos/relacoes-internacionais/",
+    "ppcOficialPdf": "https://drive.google.com/file/d/1O9QuiIrKjI5o2YsT6VkmeRxgyM3HEsZ3/view?usp=drive_link",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/114g/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/114g/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/114g/curriculo.html"
+  },
+  "documentosPpcLocais": [],
+  "informacoesGerais": {
+    "perfilEgresso": "Bacharel em Relações Internacionais com formação interdisciplinar e generalista, visão sistêmica e rigor metodológico para analisar cenários políticos, econômicos, jurídicos e sociais do sistema internacional, negociar interesses, mediar conflitos e atuar em órgãos públicos, diplomacia, empresas multinacionais, comércio exterior e organizações internacionais.",
+    "objetivos": "Formar internacionalistas em período integral na FCA, respondendo à demanda estratégica do eixo industrial Limeira, Piracicaba e Campinas e articulando ciência política, economia política internacional, direito internacional, história, geopolítica, diplomacia, governança global e impactos das tecnologias digitais.",
+    "estagio": "Não há disciplina obrigatória de estágio na matriz sugerida do Catálogo 2027; o estágio não obrigatório é incentivado junto a empresas multinacionais, órgãos públicos, câmaras de comércio e organizações internacionais, em articulação com o Laboratório de Pesquisas em Relações Internacionais a partir do quinto semestre.",
+    "tcc": "Obrigatório em duas etapas no último ano do curso: RI704 Trabalho de Conclusão de Curso I com 8 créditos no sétimo semestre e RI824 Trabalho de Conclusão de Curso II com 8 créditos no oitavo semestre, totalizando 16 créditos ou 240 horas de pesquisa orientada.",
+    "extensao": "Totaliza 390 horas ou 26 créditos obrigatórios de extensão universitária já na matriz inaugural de 2027, incluindo projetos de extensão, simulações de organismos multilaterais e parcerias com atores governamentais, empresariais e da sociedade civil.",
+    "eletivas": "Exige 16 créditos eletivos divididos em dois blocos de 8 créditos de humanidades do Núcleo Geral Comum NC, além da flexibilidade de disciplinas optativas ofertadas pela FCA e pela Unicamp.",
+    "atividadesComplementares": "Formalizadas na disciplina obrigatória RI805 Atividades Complementares com 2 créditos no oitavo semestre, complementadas por simulações diplomáticas, intercâmbios via DERI, iniciação científica e participação no Laboratório de Pesquisas em Relações Internacionais.",
+    "eixosFormacao": [
+      "Núcleo Geral Comum e Humanidades da FCA",
+      "Teoria, Política Externa, História e Segurança Internacional",
+      "Economia Política e Negócios Internacionais",
+      "Direito Internacional e Instituições",
+      "Metodologia e Laboratório de Pesquisa em RI",
+      "Estágio, TCC e Integração Profissional"
+    ],
+    "infraestruturaLaboratorios": [
+      "Laboratório de Pesquisas em Relações Internacionais da FCA com atuação a partir do quinto semestre integrando ensino, pesquisa e extensão",
+      "Sinergia acadêmica com os cursos de Administração, Administração Pública e Inteligência Artificial e Ciência de Dados no Campus II de Limeira",
+      "Biblioteca Prof. Daniel Hogan da FCA integrada ao Sistema de Bibliotecas da Unicamp SBU, com acervo multidisciplinar e áreas de estudo individual e em grupo",
+      "Sete laboratórios de ensino, dois laboratórios de informática didática, salas de aula com recursos multimídia, auditórios e espaços de convivência no Campus II de Limeira",
+      "Restaurante Universitário, atendimento de apoio ao discente e acesso compartilhado aos serviços de permanência estudantil da Unicamp em Limeira"
+    ],
+    "observacoesPortal": [
+      "CURSO AUSENTE EM courses.json: o Bacharelado em Relações Internacionais 114g estreia oficialmente no Catálogo DAC 2027 com 8 semestres, período integral e 218 créditos, mas ainda não existe em src/content/data/courses.json nem em COURSE_IDS.",
+      "Recomenda-se cadastrar relacoes-internacionais junto à próxima etapa de integração dos cursos da FCA no portal, substituindo os três cursos extintos de Gestão."
+    ]
+  },
+  "catalogoPorAno": {
+    "2027": "cat-2027"
+  },
+  "versoes": [
+    {
+      "id": "cat-2027",
+      "titulo": "Catálogo 2027, implantação inaugural do Bacharelado em Relações Internacionais na FCA",
+      "anoReferenciaDac": 2027,
+      "anosIngresso": [
+        2027
+      ],
+      "ppcReferencia": "PPC Inaugural de Relações Internacionais FCA no Catálogo DAC 2027",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/114g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/114g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 218,
+        "cargaHorariaTotalHoras": 3270,
+        "cargaHorariaExtensaoHoras": 390,
+        "creditosExtensao": 26,
+        "creditosExtensaoObrigatoriasGrade": 26,
+        "limiteCreditosSemestre": 36,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 218 créditos, correspondentes a 3270 horas de atividades supervisionadas e 390 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "RI101",
+              "nome": "Introdução às Relações Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Disciplina introdutória que apresenta os conceitos fundamentais, atores principais e dinâmicas centrais do sistema internacional contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri101"
+            },
+            {
+              "codigo": "RI102",
+              "nome": "Teoria Sociológica",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Esta disciplina apresenta os fundamentos teóricos da sociologia clássica e contemporânea, explorando as principais correntes de pensamento que influenciam a análise das sociedades.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri102"
+            },
+            {
+              "codigo": "RI103",
+              "nome": "História das Relações Internacionais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Estuda a evolução do sistema internacional desde a Paz de Vestfália, 1648, até o final da Primeira Guerra Mundial, analisando as transformações políticas, econômicas e sociais que moldaram as relações entre Estados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri103"
+            },
+            {
+              "codigo": "RI104",
+              "nome": "Introdução à Economia",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia Política e Negócios Internacionais",
+              "resumoEmenta": "Apresenta os princípios fundamentais da teoria econômica, abordando tanto microeconomia quanto macroeconomia com foco nas implicações para as relações internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri104"
+            },
+            {
+              "codigo": "RI105",
+              "nome": "Técnicas de Pesquisa em Relações Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Desenvolve competências metodológicas essenciais para a pesquisa acadêmica e profissional em relações internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri105"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Dados e informação no mundo contemporâneo. A informação estatística e o dilúvio de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "RI106",
+              "nome": "Inglês I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Introdução à língua inglesa com foco no desenvolvimento das habilidades de leitura e compreensão de textos acadêmicos e documentos oficiais na área de Relações Internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri106"
+            },
+            {
+              "codigo": "RI202",
+              "nome": "Teoria das Relações Internacionais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Apresenta de forma sistemática as principais teorias que explicam o comportamento dos atores e a dinâmica do sistema internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri202"
+            },
+            {
+              "codigo": "RI204",
+              "nome": "Macroeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia Política e Negócios Internacionais",
+              "resumoEmenta": "Dimensão histórica e social da economia. Origens e fundamentos da moderna economia capitalista.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri204"
+            },
+            {
+              "codigo": "RI205",
+              "nome": "Ciência Política",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Introduz os conceitos fundamentais da ciência política moderna, explorando teorias sobre poder, autoridade, legitimidade e governança em diferentes níveis de análise.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri205"
+            },
+            {
+              "codigo": "RI223",
+              "nome": "História das Relações Internacionais II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Examina a evolução do sistema internacional desde o fim da Primeira Guerra Mundial até o período pós-Guerra Fria, analisando as transformações estruturais que moldaram a ordem mundial contemporânea.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri223"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc301"
+            },
+            {
+              "codigo": "RI206",
+              "nome": "Inglês II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "RI106"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Desenvolvimento das habilidades de produção escrita e comunicação oral em inglês, com foco em contextos acadêmicos e profissionais das Relações Internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri206"
+            },
+            {
+              "codigo": "RI301",
+              "nome": "Geopolitica, Defesa e Conflitos Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Estuda a geopolítica clássica e contemporânea, destacando a relação entre espaço, poder e estratégias de defesa.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri301"
+            },
+            {
+              "codigo": "RI302",
+              "nome": "Formação Política e Econômica Brasileira",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Analisa a formação histórica do Estado e da economia brasileira, articulando os processos de construção nacional com as transformações das estruturas políticas, sociais e produtivas do país.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri302"
+            },
+            {
+              "codigo": "RI303",
+              "nome": "Direito nas Relações Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Direito Internacional e Instituições",
+              "resumoEmenta": "Introduz os princípios e fontes do Direito Internacional Público e Privado, abordando tratados, costumes, organizações e jurisdições internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri303"
+            },
+            {
+              "codigo": "RI322",
+              "nome": "Teoria das Relações Internacionais II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Aprofunda as principais correntes teóricas contemporâneas das Relações Internacionais, com ênfase em debates pós-Guerra Fria e em abordagens críticas como construtivismo, teoria crítica, pós-colonialismo e feminismo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri322"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "RI306",
+              "nome": "Inglês III",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "RI206"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Aprofundamento das competências de redação acadêmica e comunicação profissional em inglês, com ênfase na produção de textos analíticos, relatórios e documentos diplomáticos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri306"
+            },
+            {
+              "codigo": "RI401",
+              "nome": "Instituições, Regimes e Organizações Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Examina a arquitetura institucional da governança global contemporânea, analisando o papel e o funcionamento das principais organizações internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri401"
+            },
+            {
+              "codigo": "RI402",
+              "nome": "Análise de Dados e Estatística Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Desenvolve competências avançadas em métodos quantitativos especificamente aplicados à pesquisa em relações internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri402"
+            },
+            {
+              "codigo": "RI404",
+              "nome": "Segurança Internacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Analisa as dimensões tradicionais e contemporâneas da segurança internacional, explorando ameaças, atores e instrumentos de política de segurança no sistema internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri404"
+            },
+            {
+              "codigo": "RI405",
+              "nome": "Direito Internacional Público",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Direito Internacional e Instituições",
+              "resumoEmenta": "Introduz os fundamentos do sistema jurídico internacional, explorando princípios, fontes e sujeitos do direito internacional público.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri405"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "RI406",
+              "nome": "Inglês IV",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "RI306"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Consolidação da proficiência em língua inglesa para atuação acadêmica e profissional em contextos internacionais de alta complexidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri406"
+            },
+            {
+              "codigo": "RI501",
+              "nome": "Análise de Política Externa",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Estuda os fundamentos teóricos e metodológicos para a análise da política externa de Estados e blocos regionais, considerando fatores domésticos, institucionais e sistêmicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri501"
+            },
+            {
+              "codigo": "RI502",
+              "nome": "Laboratório de Pesquisa em Relações Internacionais I",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 6,
+                "PE": 0
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Introduz o estudante às práticas de investigação científica em Relações Internacionais, abordando técnicas de coleta e análise de dados .",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri502"
+            },
+            {
+              "codigo": "RI503",
+              "nome": "Economia Internacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia Política e Negócios Internacionais",
+              "resumoEmenta": "Apresenta os principais conceitos, teorias e modelos que explicam o comércio e as finanças internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri503"
+            },
+            {
+              "codigo": "RI506",
+              "nome": "Construção de Cenários e Tomada de Decisão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Explora métodos prospectivos e ferramentas de análise estratégica para antecipar tendências e formular cenários em política e economia internacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri506"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "RI601",
+              "nome": "Política Externa Brasileira I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Examina a formação e evolução da política externa brasileira desde a independência até a redemocratização, analisando continuidades e mudanças nos padrões de inserção internacional do país.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri601"
+            },
+            {
+              "codigo": "RI603",
+              "nome": "Comércio Exterior",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia Política e Negócios Internacionais",
+              "resumoEmenta": "Examina instrumentos de política comercial como tarifas, quotas, barreiras não-tarifárias e acordos comerciais regionais e multilaterais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri603"
+            },
+            {
+              "codigo": "RI604",
+              "nome": "Negociação e Solução de Controvérsias Internacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Desenvolve competências teóricas e práticas em processos de negociação internacional e mecanismos de resolução pacífica de conflitos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri604"
+            },
+            {
+              "codigo": "RI605",
+              "nome": "Economia Política Internacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia Política e Negócios Internacionais",
+              "resumoEmenta": "Examina as interações complexas entre política e economia no sistema internacional, analisando como fatores econômicos influenciam relações políticas e vice-versa.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri605"
+            },
+            {
+              "codigo": "RI622",
+              "nome": "Laboratório de Pesquisa em Relações Internacionais II",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 6,
+                "PE": 0
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Introduz o estudante às práticas de investigação científica em Relações Internacionais, abordando técnicas de coleta e análise de dados .",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri622"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 32,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "RI702",
+              "nome": "Direitos Humanos e Estudos para a Paz",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Direito Internacional e Instituições",
+              "resumoEmenta": "Tem como propósito introduzir os fundamentos históricos, teóricos e práticos das áreas de direitos humanos e estudos para a paz, destacando sua relevância para a compreensão e a transformação das sociedades contemporâneas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri702"
+            },
+            {
+              "codigo": "RI703",
+              "nome": "Tópicos Especiais em Relações Internacionais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Explora temas emergentes e fronteiras de conhecimento nas relações internacionais contemporâneas, adaptando-se a desenvolvimentos recentes na teoria e prática internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri703"
+            },
+            {
+              "codigo": "RI704",
+              "nome": "Trabalho de Conclusão de Curso I",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 8,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina dedicada à pesquisa, escrita e desenvolvimento do trabalho monográfico de conclusão de curso, sob orientação docente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri704"
+            },
+            {
+              "codigo": "RI721",
+              "nome": "Política Externa Brasileira II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Analisa a política externa brasileira contemporânea, desde a redemocratização até os desafios atuais, examinando continuidades e inovações na inserção internacional do país.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri721"
+            },
+            {
+              "codigo": "RI732",
+              "nome": "Laboratório de Pesquisa em Relações Internacionais III",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 6,
+                "PE": 0
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Orienta o desenvolvimento de projetos de pesquisa aplicada com foco em problemas contemporâneos das relações internacionais, enfatizando a conexão entre teoria e prática.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri732"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 34,
+          "disciplinas": [
+            {
+              "codigo": "RI801",
+              "nome": "Governança e Justiça Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Analisa a governança global das questões ambientais, explorando instituições, regimes e processos de tomada de decisão sobre problemas ambientais transnacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri801"
+            },
+            {
+              "codigo": "RI802",
+              "nome": "Diplomacia na Era Digital",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Explora as transformações na prática diplomática provocadas pelas tecnologias digitais, analisando como governos, organizações internacionais e atores não-estatais utilizam ferramentas digitais para promover interesses.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri802"
+            },
+            {
+              "codigo": "RI803",
+              "nome": "Políticas Públicas Internacionais Comparadas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Teoria, Política Externa, História e Segurança Internacional",
+              "resumoEmenta": "Examina processos de formulação, implementação e avaliação de políticas públicas em perspectiva comparada internacional, analisando como diferentes países abordam desafios similares.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri803"
+            },
+            {
+              "codigo": "RI805",
+              "nome": "Atividades Complementares",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "As Atividades Complementares são componentes curriculares obrigatórios que possibilitam o reconhecimento, por avaliação, de habilidades, conhecimentos e competências adquiridas pelo estudante dentro e fora do ambiente acadêmico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri805"
+            },
+            {
+              "codigo": "RI823",
+              "nome": "Tópicos Especiais em Relações Internacionais II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Interdisciplinar em Relações Internacionais",
+              "resumoEmenta": "Explora temas emergentes e fronteiras de conhecimento nas relações internacionais contemporâneas, adaptando-se a desenvolvimentos recentes na teoria e prática internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri823"
+            },
+            {
+              "codigo": "RI824",
+              "nome": "Trabalho de Conclusão de Curso II",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 8,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "RI704"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina dedicada à pesquisa, escrita e desenvolvimento do trabalho monográfico de conclusão de curso, sob orientação docente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri824"
+            },
+            {
+              "codigo": "RI842",
+              "nome": "Laboratório de Pesquisa em Relações Internacionais IV",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 6,
+                "PE": 0
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Metodologia e Laboratório de Pesquisa em RI",
+              "resumoEmenta": "Consolida competências de pesquisa através do desenvolvimento de projetos finais de alta qualidade, integrando conhecimentos teóricos e metodológicos adquiridos ao longo do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/ri.html#disc-ri842"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

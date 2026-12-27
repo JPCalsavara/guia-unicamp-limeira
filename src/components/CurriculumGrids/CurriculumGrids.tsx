@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { BookOpen, ChevronDown, ExternalLink, HelpCircle, Info, Layers, Calendar } from 'lucide-react';
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
-import { getCourse, type CourseId } from '@/data/courses';
+import { getCourse, type CampusId, type CourseId } from '@/data/courses';
 import {
   CURRICULA_LIST,
   formatEntryYears,
@@ -25,7 +25,7 @@ export interface CurriculumGridsProps {
   courseId?: CourseId;
 }
 
-function getSubjectScheduleUrl(code: string, semesterNumber: number): string {
+function getSubjectScheduleUrl(code: string, semesterNumber: number, unit: string): string {
   const currentYear = new Date().getFullYear();
   const semesterPeriod = semesterNumber % 2 === 1 ? 1 : 2;
 
@@ -33,7 +33,12 @@ function getSubjectScheduleUrl(code: string, semesterNumber: number): string {
     return fillTemplate(text.catalog.general, { ano: currentYear, periodo: semesterPeriod });
   }
 
-  return fillTemplate(text.catalog.subject, { ano: currentYear, periodo: semesterPeriod, codigo: code });
+  return fillTemplate(text.catalog.subject, {
+    ano: currentYear,
+    periodo: semesterPeriod,
+    unidade: unit,
+    codigo: code,
+  });
 }
 
 function getTagClass(type: CurriculumSubject['tipo']): string | null {
@@ -129,6 +134,9 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
   const initialCourse: CurriculumCourseId = lockedCourse
     ?? (hasCourseCurriculum(profile.course) ? profile.course : 'bsi');
 
+  const [selectedCampus, setSelectedCampus] = useState<CampusId>(() =>
+    getCourse(initialCourse).campus
+  );
   const [selectedCourse, setSelectedCourse] = useState<CurriculumCourseId>(initialCourse);
   const [selectedVersionId, setSelectedVersionId] = useState<string>(() => {
     const curriculum = getCourseCurriculum(initialCourse);
@@ -144,12 +152,19 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
   useEffect(() => {
     if (lockedCourse) {
       setSelectedCourse(lockedCourse);
+      setSelectedCampus(getCourse(lockedCourse).campus);
       return;
     }
     if (hasCourseCurriculum(profile.course)) {
       setSelectedCourse(profile.course);
+      setSelectedCampus(getCourse(profile.course).campus);
     }
   }, [lockedCourse, profile.course]);
+
+  const visibleCurricula = useMemo(
+    () => CURRICULA_LIST.filter((item) => getCourse(item.id).campus === selectedCampus),
+    [selectedCampus]
+  );
 
   const curriculum = getCourseCurriculum(selectedCourse);
 
@@ -186,6 +201,18 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
     : activeVersion.enfases
       ? activeTotalCredits * 15
       : activeVersion.integralizacao.cargaHorariaTotalHoras;
+
+  const handleSelectCampus = (nextCampus: CampusId) => {
+    setSelectedCampus(nextCampus);
+    const campusCourses = CURRICULA_LIST.filter((item) => getCourse(item.id).campus === nextCampus);
+    if (campusCourses.length > 0 && !campusCourses.some((item) => item.id === selectedCourse)) {
+      const profileMatch =
+        hasCourseCurriculum(profile.course) && getCourse(profile.course).campus === nextCampus
+          ? profile.course
+          : campusCourses[0].id;
+      setSelectedCourse(profileMatch);
+    }
+  };
 
   const handleSelectCourse = (nextCourse: CurriculumCourseId) => {
     setSelectedCourse(nextCourse);
@@ -245,25 +272,47 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
         </div>
       )}
 
-      {/* Seletor de Curso, oculto quando a grade esta fixada em uma pagina /cursos/<slug> */}
+      {/* Seletor de Unidade e Curso, oculto quando a grade esta fixada em uma pagina /cursos/<slug> */}
       {!lockedCourse && (
-        <div className={styles.tabButtons} role="tablist" aria-label={text.tabsAriaLabel}>
-          {CURRICULA_LIST.map((item) => {
-            const isActive = selectedCourse === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                role="tab"
-                aria-selected={isActive}
-                className={`${styles.tabBtn} ${isActive ? styles.activeTab : ''}`}
-                onClick={() => handleSelectCourse(item.id)}
-              >
-                <span className={styles.tabShort}>{item.sigla}</span>
-                <span className={styles.tabMeta}>{item.turno}</span>
-              </button>
-            );
-          })}
+        <div className={styles.courseSelectors}>
+          <div
+            className={styles.campusTabs}
+            role="group"
+            aria-label={text.campusSelectorAriaLabel}
+          >
+            {(['ft', 'fca'] as const).map((campus) => {
+              const isSelected = selectedCampus === campus;
+              return (
+                <button
+                  key={campus}
+                  type="button"
+                  aria-pressed={isSelected}
+                  className={`${styles.campusTab} ${isSelected ? styles.campusTabActive : ''}`}
+                  onClick={() => handleSelectCampus(campus)}
+                >
+                  {text.campusLabels[campus]}
+                </button>
+              );
+            })}
+          </div>
+          <div className={styles.tabButtons} role="tablist" aria-label={text.tabsAriaLabel}>
+            {visibleCurricula.map((item) => {
+              const isActive = selectedCourse === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  className={`${styles.tabBtn} ${isActive ? styles.activeTab : ''}`}
+                  onClick={() => handleSelectCourse(item.id)}
+                >
+                  <span className={styles.tabShort}>{item.sigla}</span>
+                  <span className={styles.tabMeta}>{item.turno}</span>
+                </button>
+              );
+            })}
+          </div>
         </div>
       )}
 
@@ -440,7 +489,7 @@ export function CurriculumGrids({ courseId }: CurriculumGridsProps) {
                 const panelId = `disc-panel-${rowKey}`;
                 const isExpanded = Boolean(expandedKeys[rowKey]);
                 const tagClass = getTagClass(sub.tipo);
-                const scheduleUrl = getSubjectScheduleUrl(sub.codigo, semester.numero);
+                const scheduleUrl = getSubjectScheduleUrl(sub.codigo, semester.numero, curriculum.unidade);
 
                 return (
                   <li

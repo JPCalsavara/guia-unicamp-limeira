@@ -31,10 +31,8 @@ import engProducao from './cursos/eng-producao.json';
 import administracao from './cursos/administracao.json';
 import admPublica from './cursos/adm-publica.json';
 import cienciasEsporte from './cursos/ciencias-esporte.json';
-import gestaoAgronegocio from './cursos/gestao-agronegocio.json';
-import gestaoComercioInternacional from './cursos/gestao-comercio-internacional.json';
-import gestaoPoliticasPublicas from './cursos/gestao-politicas-publicas.json';
 import nutricao from './cursos/nutricao.json';
+import relacoesInternacionais from './cursos/relacoes-internacionais.json';
 
 export const themeDocuments: unknown[] = [
   // Temas de grupo. O tema ambiental nao esta ligado a curso, mas segue
@@ -52,10 +50,8 @@ export const themeDocuments: unknown[] = [
   administracao,
   admPublica,
   cienciasEsporte,
-  gestaoAgronegocio,
-  gestaoComercioInternacional,
-  gestaoPoliticasPublicas,
   nutricao,
+  relacoesInternacionais,
 ];
 
 export const courseThemes: Partial<Record<CourseId, string>> = {
@@ -68,8 +64,6 @@ export const courseThemes: Partial<Record<CourseId, string>> = {
   'administracao': 'administracao',
   'adm-publica': 'adm-publica',
   'ciencias-esporte': 'ciencias-esporte',
-  'gestao-agronegocio': 'gestao-agronegocio',
-  'gestao-comercio-internacional': 'gestao-comercio-internacional',
-  'gestao-politicas-publicas': 'gestao-politicas-publicas',
   'nutricao': 'nutricao',
+  'relacoes-internacionais': 'relacoes-internacionais',
 };

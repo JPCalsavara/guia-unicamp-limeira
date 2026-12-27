@@ -30,11 +30,11 @@ vi.mock('@vercel/analytics', () => ({
 }));
 
 describe('Catalogo de cursos', () => {
-  it('tem os 16 cursos, sete da FT e nove da FCA, com ids unicos', () => {
-    expect(COURSES).toHaveLength(16);
-    expect(new Set(COURSES.map((course) => course.id)).size).toBe(16);
+  it('tem os 14 cursos oficiais, sete da FT e sete da FCA, com ids unicos', () => {
+    expect(COURSES).toHaveLength(14);
+    expect(new Set(COURSES.map((course) => course.id)).size).toBe(14);
     expect(getCoursesByCampus('ft')).toHaveLength(7);
-    expect(getCoursesByCampus('fca')).toHaveLength(9);
+    expect(getCoursesByCampus('fca')).toHaveLength(7);
     expect(CAMPUSES.map((campus) => campus.id)).toEqual(['ft', 'fca']);
   });
 
@@ -61,6 +61,23 @@ describe('Catalogo de cursos', () => {
     expect(getCourseYears('eng-transportes')).toBe(6);
     expect(getCourseYears('saneamento-ambiental')).toBe(3);
     expect(getCourseYears('ia-ciencia-dados')).toBe(4);
+    expect(getCourseYears('nutricao')).toBe(5);
+    expect(getCourseYears('relacoes-internacionais')).toBe(4);
+  });
+
+  it('migra silenciosamente cookies antigos dos cursos extintos de Gestao da FCA', () => {
+    expect(parsePreferencesCookie(JSON.stringify({ course: 'gestao-agronegocio', year: 3 }))).toEqual({
+      course: 'administracao',
+      year: 3,
+    });
+    expect(parsePreferencesCookie(JSON.stringify({ course: 'gestao-comercio-internacional', year: 2 }))).toEqual({
+      course: 'administracao',
+      year: 2,
+    });
+    expect(parsePreferencesCookie(JSON.stringify({ course: 'gestao-politicas-publicas', year: 4 }))).toEqual({
+      course: 'adm-publica',
+      year: 4,
+    });
   });
 });
 
@@ -198,7 +215,7 @@ describe('Telemetria com curso', () => {
   });
 
   it('acrescenta o curso do cookie aos eventos do Vercel Analytics', () => {
-    writePreferencesCookie({ course: 'gestao-agronegocio' });
+    writePreferencesCookie({ course: 'administracao' });
     trackEvent({
       topicId: 'topico',
       topicTitle: 'Topico',
@@ -207,11 +224,11 @@ describe('Telemetria com curso', () => {
       scrollDepthPct: 50,
       interacted: false,
     });
-    expect(track).toHaveBeenCalledWith('topic_view', expect.objectContaining({ course: 'gestao-agronegocio' }));
+    expect(track).toHaveBeenCalledWith('topic_view', expect.objectContaining({ course: 'administracao' }));
   });
 
   it('mantem o curso explicito do evento quando informado', () => {
-    writePreferencesCookie({ course: 'gestao-agronegocio' });
+    writePreferencesCookie({ course: 'administracao' });
     trackEvent({
       topicId: 'topico',
       topicTitle: 'Topico',

@@ -1,0 +1,205 @@
+{
+  "slug": "ciencias-esporte",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Formar profissionais e pesquisadores autônomos e críticos em período integral, estruturados em Etapa Comum e Etapa Específica conforme a Resolução CNE CES 6 de 2018, unindo fundamentação científica laboratorial e intervenção prática no campo esportivo."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno integral oferecido na Faculdade de Ciências Aplicadas, código DAC 100",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bacharel em Ciências do Esporte com formação interdisciplinar em saúde, biodinâmica, pedagogia do esporte e gestão esportiva, apto a planejar, prescrever, orientar e pesquisar programas de treinamento esportivo, alto rendimento, atividade física para grupos especiais, lazer e gestão de organizações esportivas."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "8 semestres sugeridos",
+              "text": "Prazo máximo oficial de 12 semestres na DAC, com limite de 37 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "240 créditos, 3600 horas",
+              "text": "26 créditos ou 390 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "6 frentes estruturantes",
+              "text": "Núcleo Geral Comum e Humanidades da FCA; Núcleo Comum da Saúde e Biológicas; Biodinâmica e Treinamento Esportivo; Pedagogia e Modalidades Esportivas; Gestão, Humanidades e Psicologia do Esporte; Estágio, TCC e Integração Profissional."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "5 versões mapeadas",
+              "text": "Turmas cobertas de 2021 a 2027, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "ciencias-esporte"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FCA e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Laboratórios especializados da FCA em Biomecânica e Instrumentação Aplicada ao Esporte, Fisiologia Aplicada ao Esporte, Biologia Molecular do Exercício e Avaliação Física"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Complexo esportivo e espaços de práticas corporais e treinamento no Campus II de Limeira para aulas práticas e projetos de extensão"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Biblioteca Prof. Daniel Hogan da FCA integrada ao Sistema de Bibliotecas da Unicamp SBU, com acervo multidisciplinar e áreas de estudo individual e em grupo"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 4",
+              "text": "Sete laboratórios de ensino, dois laboratórios de informática didática, salas de aula com recursos multimídia, auditórios e espaços de convivência no Campus II de Limeira"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 5",
+              "text": "Restaurante Universitário, atendimento de apoio ao discente e acesso compartilhado aos serviços de permanência estudantil da Unicamp em Limeira"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www2.fca.unicamp.br/graduacao/cursos/ciencias-do-esporte/",
+              "title": "Página Oficial de Ciências do Esporte na FCA",
+              "description": "Portal da coordenação de Bacharelado em Ciências do Esporte com projeto pedagógico, normativas internas e comunicados oficiais da FCA.",
+              "meta": "www2.fca.unicamp.br/graduacao/cursos/ciencias-do-esporte"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/100g/index.html",
+              "title": "Catálogo DAC 2027 de Ciências do Esporte",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2027"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

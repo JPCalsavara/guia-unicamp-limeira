@@ -80,7 +80,7 @@ describe('Mecanismo de temas, registro', () => {
     const engenharias = COURSE_IDS.filter((id) => id.startsWith('eng-'));
     expect(engenharias).toEqual(['eng-ambiental', 'eng-telecomunicacoes', 'eng-transportes', 'eng-manufatura', 'eng-producao']);
     const fca = COURSES.filter((course) => course.campus === 'fca' && !course.id.startsWith('eng-')).map((course) => course.id);
-    expect(fca).toHaveLength(7);
+    expect(fca).toHaveLength(5);
     const ambientalCourses: readonly CourseId[] = ['saneamento-ambiental'];
     const groups: Array<[string, readonly CourseId[]]> = [
       ['engenharias', engenharias],

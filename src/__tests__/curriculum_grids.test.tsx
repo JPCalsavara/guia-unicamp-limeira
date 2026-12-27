@@ -16,9 +16,9 @@ function renderWithPrefs(ui: React.ReactElement) {
   return render(<PreferencesProvider>{ui}</PreferencesProvider>);
 }
 
-describe('Dados estruturados das grades curriculares da FT', () => {
-  it('cobre todos os sete cursos da FT com soma exata de creditos por semestre', () => {
-    expect(CURRICULUM_COURSE_IDS).toHaveLength(7);
+describe('Dados estruturados das grades curriculares da FT e da FCA', () => {
+  it('cobre todos os catorze cursos da FT e da FCA com soma exata de creditos por semestre', () => {
+    expect(CURRICULUM_COURSE_IDS).toHaveLength(14);
     CURRICULA_LIST.forEach((curriculum) => {
       expect(curriculum.versoes.length).toBeGreaterThanOrEqual(1);
       curriculum.janelaAnosIngresso.forEach((year) => {
@@ -119,7 +119,7 @@ describe('Componente CurriculumGrids', () => {
     expect(screen.getByText(/218 créditos/i)).toBeDefined();
   });
 
-  it('pre seleciona catalogo do ano do perfil e exibe aviso quando o perfil e de curso da FCA', () => {
+  it('pre seleciona catalogo do ano do perfil para FT e FCA e usa unidade FCA no Caderno de Horarios', () => {
     writePreferencesCookie({ course: 'tads', year: 3 });
     const { unmount } = renderWithPrefs(<CurriculumGrids />);
     const oldTadsBtn = screen.getByRole('button', { name: /Turmas 2023 a 2025/i });
@@ -128,7 +128,14 @@ describe('Componente CurriculumGrids', () => {
 
     writePreferencesCookie({ course: 'nutricao', year: 1 });
     renderWithPrefs(<CurriculumGrids />);
-    expect(screen.getByRole('status')).toBeDefined();
-    expect(screen.getByText(/Grade específica de Nutrição em preparação/i)).toBeDefined();
+    const fcaCampusBtn = screen.getByRole('button', { name: /FCA · Faculdade de Ciências Aplicadas/i });
+    expect(fcaCampusBtn.getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByText('10º Semestre')).toBeDefined();
+
+    fireEvent.click(screen.getByRole('tab', { name: /^Administração/i }));
+    const trigger = screen.getByRole('button', { name: /Expandir detalhes da disciplina GL828/i });
+    fireEvent.click(trigger);
+    const scheduleLink = screen.getByRole('link', { name: /Caderno de Horários DAC/i });
+    expect(scheduleLink.getAttribute('href')).toContain('/S/G/FCA/GL828');
   });
 });

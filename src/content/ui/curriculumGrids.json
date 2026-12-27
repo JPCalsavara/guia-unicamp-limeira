@@ -1,8 +1,14 @@
 {
   "badge": "Matriz Curricular por Curso e Catálogo",
-  "title": "Grades Curriculares Oficiais da FT Unicamp",
+  "title": "Grades Curriculares Oficiais da FT e da FCA",
   "fixedCourseTitle": "Grade Curricular Oficial de {curso}",
   "subtitle": "Consulte a distribuição de créditos, códigos, vetores, pré-requisitos e carga de extensão conforme o catálogo do seu ano de ingresso. Clique em qualquer disciplina para ver o resumo da ementa e acessar o Caderno de Horários ou o Catálogo oficial da DAC.",
+  "campusSelectorLabel": "Unidade em Limeira",
+  "campusSelectorAriaLabel": "Filtrar grades curriculares por unidade FT ou FCA",
+  "campusLabels": {
+    "ft": "FT · Faculdade de Tecnologia",
+    "fca": "FCA · Faculdade de Ciências Aplicadas"
+  },
   "tabsAriaLabel": "Selecione o curso para visualizar a grade curricular",
   "versionSelectorLabel": "Catálogo por ano de ingresso",
   "versionSelectorAriaLabel": "Selecione o catálogo conforme o ano de ingresso",
@@ -89,7 +95,7 @@
   },
   "catalog": {
     "general": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G",
-    "subject": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G/FT/{codigo}"
+    "subject": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G/{unidade}/{codigo}"
   },
   "rulesTitle": "Regras de Integralização de {sigla}, {turmas}",
   "rulesSubtitle": "Síntese das exigências oficiais de estágio, TCC, extensão, eletivas e atividades complementares para este curso.",

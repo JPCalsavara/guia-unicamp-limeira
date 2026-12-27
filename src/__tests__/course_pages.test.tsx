@@ -43,21 +43,25 @@ describe('Rotas /cursos/[slug]', () => {
     }
   });
 
-  it('usa o documento proprio do curso quando registrado e mantem o base para os demais', () => {
-    const base = getCoursePage('bsi');
-    coursePages.nutricao = {
-      slug: 'nutricao',
-      header: { badge: { icon: 'graduation-cap', label: '{unidade}' }, title: 'Guia de {sigla}', description: 'Texto revisado' },
-      sections: [{ id: 'estagios', frame: 'card', title: 'Estágios de {curso}', blocks: [] }],
-    };
+  it('usa o documento proprio do curso quando registrado e volta para o base na ausencia dele', () => {
+    const original = coursePages.nutricao;
+    delete coursePages.nutricao;
     try {
+      const fallback = getCoursePage('nutricao');
+      expect(hasOwnCoursePage('nutricao')).toBe(false);
+      expect(fallback.header.title).toBe(getCourse('nutricao').name);
+
+      coursePages.nutricao = {
+        slug: 'nutricao',
+        header: { badge: { icon: 'graduation-cap', label: '{unidade}' }, title: 'Guia de {sigla}', description: 'Texto revisado' },
+        sections: [{ id: 'estagios', frame: 'card', title: 'Estágios de {curso}', blocks: [] }],
+      };
       const page = getCoursePage('nutricao');
       expect(page.header.title).toBe(`Guia de ${getCourse('nutricao').shortName}`);
       expect(page.sections[0].title).toBe(`Estágios de ${getCourse('nutricao').name}`);
       expect(hasOwnCoursePage('nutricao')).toBe(true);
-      expect(getCoursePage('bsi')).toEqual(base);
     } finally {
-      delete coursePages.nutricao;
+      coursePages.nutricao = original;
     }
   });
 
@@ -69,11 +73,15 @@ describe('Rotas /cursos/[slug]', () => {
     expect(source.title).toBe('{curso}');
   });
 
-  it('renderiza a pagina propria da FT com grade fixa e mantem o fallback para cursos da FCA', () => {
+  it('renderiza paginas proprias com grade fixa para cursos da FT e da FCA', () => {
     const ftPage = getCoursePage('eng-ambiental');
+    const fcaPage = getCoursePage('nutricao');
+    const riPage = getCoursePage('relacoes-internacionais');
     expect(hasOwnCoursePage('eng-ambiental')).toBe(true);
-    expect(hasOwnCoursePage('nutricao')).toBe(false);
-    const { container } = render(
+    expect(hasOwnCoursePage('nutricao')).toBe(true);
+    expect(hasOwnCoursePage('relacoes-internacionais')).toBe(true);
+
+    const { container, unmount } = render(
       <PreferencesProvider>
         <CoursePageView content={ftPage} />
       </PreferencesProvider>
@@ -81,6 +89,17 @@ describe('Rotas /cursos/[slug]', () => {
     expect(screen.getByRole('heading', { level: 1, name: ftPage.header.title })).toBeDefined();
     expect(container.querySelector('section#grade-curricular')).not.toBeNull();
     expect(screen.queryByRole('tablist')).toBeNull();
+    unmount();
+
+    const { container: fcaContainer } = render(
+      <PreferencesProvider>
+        <CoursePageView content={fcaPage} />
+      </PreferencesProvider>
+    );
+    expect(screen.getByRole('heading', { level: 1, name: fcaPage.header.title })).toBeDefined();
+    expect(fcaContainer.querySelector('section#grade-curricular')).not.toBeNull();
+    expect(screen.queryByRole('tablist')).toBeNull();
+    expect(riPage.header.title).toBe('Relações Internacionais');
   });
 
   it('renderiza o cabecalho e todas as secoes da pagina do curso', () => {

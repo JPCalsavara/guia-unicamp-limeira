@@ -1,0 +1,205 @@
+{
+  "slug": "eng-manufatura",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Formar engenheiros em período integral com domínio completo do ciclo de projeto e fabricação industrial, articulando o Núcleo Geral Comum da FCA, o Núcleo Comum de Engenharia compartilhado com Engenharia de Produção e o núcleo específico de Manufatura."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno integral oferecido na Faculdade de Ciências Aplicadas, código DAC 101",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Engenheiro de Manufatura com sólida formação físico-matemática, tecnológica e gerencial, capacitado para projetar produtos, processos de fabricação, automação industrial, sistemas mecânicos, materiais avançados e fábricas inteligentes, integrando inovação tecnológica, sustentabilidade e gestão da manufatura."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "10 semestres sugeridos",
+              "text": "Prazo máximo oficial de 16 semestres na DAC, com limite de 32 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "256 créditos, 3840 horas",
+              "text": "26 créditos ou 390 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "6 frentes estruturantes",
+              "text": "Núcleo Geral Comum e Humanidades da FCA; Núcleo Básico de Engenharia; Núcleo Comum de Engenharia e Projetos; Núcleo Específico de Engenharia de Manufatura; Gestão Industrial, Logística e Operações; Estágio, TCC e Integração Profissional."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "4 versões mapeadas",
+              "text": "Turmas cobertas de 2020 a 2027, permitindo conferir as regras exatas do seu ano de ingresso logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "eng-manufatura"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FCA e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Laboratórios de ensino e pesquisa de Engenharias da FCA em processos de fabricação, usinagem, materiais, metrologia, automação, manufatura avançada, mecânica e simulação computacional"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Espaços de prototipagem e apoio a equipes de engenharia e entidades estudantis da FCA como Equipe BAJA, INTEGRA e Engenheiros Sem Fronteiras"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Biblioteca Prof. Daniel Hogan da FCA integrada ao Sistema de Bibliotecas da Unicamp SBU, com acervo multidisciplinar e áreas de estudo individual e em grupo"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 4",
+              "text": "Sete laboratórios de ensino, dois laboratórios de informática didática, salas de aula com recursos multimídia, auditórios e espaços de convivência no Campus II de Limeira"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 5",
+              "text": "Restaurante Universitário, atendimento de apoio ao discente e acesso compartilhado aos serviços de permanência estudantil da Unicamp em Limeira"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www2.fca.unicamp.br/graduacao/cursos/engenharia-de-manufatura/",
+              "title": "Página Oficial de Eng. Manufatura na FCA",
+              "description": "Portal da coordenação de Engenharia de Manufatura com projeto pedagógico, normativas internas e comunicados oficiais da FCA.",
+              "meta": "www2.fca.unicamp.br/graduacao/cursos/engenharia-de-manufatura"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/101g/index.html",
+              "title": "Catálogo DAC 2027 de Eng. Manufatura",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2027"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

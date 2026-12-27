@@ -21,6 +21,13 @@ import engTelecomunicacoesPage from './eng-telecomunicacoes/curso.json';
 import engTransportesPage from './eng-transportes/curso.json';
 import saneamentoAmbientalPage from './saneamento-ambiental/curso.json';
 import iaCienciaDadosPage from './ia-ciencia-dados/curso.json';
+import administracaoPage from './administracao/curso.json';
+import admPublicaPage from './adm-publica/curso.json';
+import cienciasEsportePage from './ciencias-esporte/curso.json';
+import engManufaturaPage from './eng-manufatura/curso.json';
+import engProducaoPage from './eng-producao/curso.json';
+import nutricaoPage from './nutricao/curso.json';
+import relacoesInternacionaisPage from './relacoes-internacionais/curso.json';
 
 export const coursePages: Partial<Record<CourseId, GuidePageContent>> = {
   bsi: bsiPage as GuidePageContent,
@@ -30,6 +37,13 @@ export const coursePages: Partial<Record<CourseId, GuidePageContent>> = {
   'eng-transportes': engTransportesPage as GuidePageContent,
   'saneamento-ambiental': saneamentoAmbientalPage as GuidePageContent,
   'ia-ciencia-dados': iaCienciaDadosPage as GuidePageContent,
+  administracao: administracaoPage as GuidePageContent,
+  'adm-publica': admPublicaPage as GuidePageContent,
+  'ciencias-esporte': cienciasEsportePage as GuidePageContent,
+  'eng-manufatura': engManufaturaPage as GuidePageContent,
+  'eng-producao': engProducaoPage as GuidePageContent,
+  nutricao: nutricaoPage as GuidePageContent,
+  'relacoes-internacionais': relacoesInternacionaisPage as GuidePageContent,
 };
 
 export const courseOverrides: Partial<Record<CourseId, Partial<Record<GuidePageSlug, GuidePageOverride>>>> = {};
