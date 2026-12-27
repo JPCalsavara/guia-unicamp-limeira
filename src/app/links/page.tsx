@@ -4,10 +4,11 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { linksData, linkCategories, ResourceLink, LinkCategory } from '@/data/links';
+import { CAMPUSES, COURSES } from '@/data/courses';
 import { PROJECT_SUPPORT_EMAIL } from '@/data/contacts';
 import { fillTemplate } from '@/content/template';
 import text from '@/content/ui/linksPage.json';
-import { Link2, Search, ExternalLink, MessageSquare, HelpCircle } from 'lucide-react';
+import { Link2, Search, ExternalLink, ArrowRight, MessageSquare, HelpCircle } from 'lucide-react';
 import { DocSidebar } from '@/components/DocSidebar/DocSidebar';
 import { getPageTopics } from '@/data/contentCatalog';
 import styles from './links.module.scss';
@@ -16,6 +17,38 @@ const linksTopics = getPageTopics('links');
 
 const categoryMeta = new Map(linkCategories.map((category) => [category.id, category]));
 const categoryOrder: LinkCategory[] = linkCategories.map((category) => category.id);
+const campusById = new Map(CAMPUSES.map((campus) => [campus.id, campus]));
+
+interface InternalCourseLink {
+  id: string;
+  title: string;
+  description: string;
+  href: string;
+  badge: string;
+}
+
+const internalCourseLinks: InternalCourseLink[] = [
+  {
+    id: 'cursos-indice-geral',
+    title: text.coursesSection.indexCardTitle,
+    description: text.coursesSection.indexCardDescription,
+    href: '/cursos',
+    badge: text.coursesSection.indexCardBadge,
+  },
+  ...COURSES.map((course) => {
+    const campus = campusById.get(course.campus);
+    return {
+      id: `curso-${course.id}`,
+      title: course.name,
+      description: fillTemplate(text.coursesSection.courseDescription, {
+        unidade: campus?.name ?? course.campus.toUpperCase(),
+        semestres: course.durationSemesters,
+      }),
+      href: `/cursos/${course.id}`,
+      badge: campus?.shortName ?? course.campus.toUpperCase(),
+    };
+  }),
+];
 
 export default function LinksPage() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -23,12 +56,27 @@ export default function LinksPage() {
 
   const categories = [
     { key: 'all', label: text.filters.all },
+    { key: 'cursos', label: text.coursesSection.filterLabel },
     ...linkCategories.map((category) => ({ key: category.id, label: category.filterLabel })),
   ];
 
+  const showCoursesSection = selectedCategory === 'all' || selectedCategory === 'cursos';
   const activeCategories: LinkCategory[] = selectedCategory === 'all'
     ? categoryOrder
-    : [selectedCategory as LinkCategory];
+    : selectedCategory === 'cursos'
+      ? []
+      : [selectedCategory as LinkCategory];
+
+  const filterCourseItem = (item: InternalCourseLink) => {
+    const term = searchTerm.toLowerCase();
+    return (
+      item.title.toLowerCase().includes(term) ||
+      item.description.toLowerCase().includes(term) ||
+      item.badge.toLowerCase().includes(term)
+    );
+  };
+
+  const filteredCourseLinks = showCoursesSection ? internalCourseLinks.filter(filterCourseItem) : [];
 
   const filterItem = (item: ResourceLink) => {
     const term = searchTerm.toLowerCase();
@@ -39,10 +87,12 @@ export default function LinksPage() {
     );
   };
 
-  const totalMatches = linksData.filter((item) => {
-    const matchesCategory = selectedCategory === 'all' || item.category === selectedCategory;
-    return matchesCategory && filterItem(item);
-  }).length;
+  const totalMatches =
+    filteredCourseLinks.length +
+    linksData.filter((item) => {
+      const matchesCategory = selectedCategory === 'all' || item.category === selectedCategory;
+      return matchesCategory && filterItem(item);
+    }).length;
 
   return (
     <div className={styles.container}>
@@ -137,6 +187,40 @@ export default function LinksPage() {
               {fillTemplate(text.filters.status, { total: totalMatches })}
             </div>
           </section>
+
+          {/* Seção Interna de Páginas dos Cursos FT e FCA */}
+          {filteredCourseLinks.length > 0 && (
+            <section id="categoria-cursos" className={styles.categorySection}>
+              <div className={styles.categoryHeader}>
+                <h2 className={styles.categoryTitle}>{text.coursesSection.title}</h2>
+                <p className={styles.categorySubtitle}>{text.coursesSection.subtitle}</p>
+              </div>
+
+              <div
+                className={styles.linksGrid}
+                aria-label={fillTemplate(text.categoryAriaLabel, { categoria: text.coursesSection.title })}
+              >
+                {filteredCourseLinks.map((courseLink) => (
+                  <Link
+                    key={courseLink.id}
+                    href={courseLink.href}
+                    className={`${styles.linkCard} ${styles.card_matricula}`}
+                  >
+                    <div className={styles.cardHeader}>
+                      <span className={`${styles.badge} ${styles.badge_matricula}`}>
+                        {courseLink.badge}
+                      </span>
+                      <ArrowRight size={16} className={styles.extIcon} aria-hidden="true" />
+                    </div>
+
+                    <h3 className={styles.cardTitle}>{courseLink.title}</h3>
+                    <p className={styles.cardDesc}>{courseLink.description}</p>
+                    <span className={styles.urlDomain}>{courseLink.href}</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Seções por Categoria */}
           {activeCategories.map((catKey) => {
