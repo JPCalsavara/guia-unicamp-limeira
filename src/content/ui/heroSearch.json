@@ -1,0 +1,55 @@
+{
+  "ariaLabel": "Busca instantânea e assistente de IA do Guia Unicamp Limeira",
+  "inputPlaceholder": "Pergunte sobre FT, FCA, DAC, grades, estágio, RU ou circular...",
+  "inputAriaLabel": "Digite uma dúvida ou busque um tópico no Guia Unicamp Limeira",
+  "clearAriaLabel": "Limpar busca",
+  "askAiLabel": "Perguntar com IA",
+  "askingAiLabel": "Consultando...",
+  "askAiTitle": "Gerar resposta com Google Gemini usando o catálogo oficial do guia",
+  "keyButtonTitle": "Configurar chave gratuita do Google Gemini",
+  "keyConfiguredLabel": "IA ativa",
+  "keyConfigureLabel": "Chave IA",
+  "chipsAriaLabel": "Sugestões rápidas de busca e perguntas",
+  "courseChipTemplate": "Grade curricular de {sigla}",
+  "defaultCourseChip": "Grades da FT e da FCA",
+  "stageChips": {
+    "calouro": [
+      "Restaurante Universitário",
+      "Circular e fretado Linha 84",
+      "Matrícula e DAC"
+    ],
+    "meio": [
+      "Estágio e coeficiente CP",
+      "Horas complementares",
+      "Iniciação Científica PIBIC"
+    ],
+    "formando": [
+      "Colação de grau e formatura",
+      "Horas complementares",
+      "Estágio em regime CLT"
+    ]
+  },
+  "localResultsTitle": "Encontrado agora no guia",
+  "localResultsCountOne": "{total} resultado",
+  "localResultsCountMany": "{total} resultados",
+  "emptyTitle": "Nenhum tópico direto encontrado para este termo.",
+  "emptyHint": "Tente outro termo ou clique em Perguntar com IA para obter uma resposta completa com fontes do guia.",
+  "aiAnswerTitle": "Resposta do Assistente do Guia",
+  "aiRecommendedTitle": "Fontes recomendadas no guia",
+  "aiErrorTitle": "Aviso da consulta com IA",
+  "aiGenericError": "Não foi possível consultar o Gemini agora. Tente novamente ou explore os resultados locais.",
+  "closePanelAriaLabel": "Fechar resultados",
+  "fallbackSummary": "Consultar orientações oficiais sobre {titulo} no Guia Unicamp Limeira.",
+  "keyConfig": {
+    "title": "Conectar chave gratuita do Google Gemini",
+    "description": "A busca local já funciona sem chave. Para respostas em linguagem natural com IA, salve sua chave gratuita do Google AI Studio apenas no navegador local:",
+    "linkLabel": "aistudio.google.com",
+    "linkHref": "https://aistudio.google.com",
+    "placeholder": "Cole sua chave Gemini aqui...",
+    "inputAriaLabel": "Chave de API do Google Gemini",
+    "saveLabel": "Salvar chave",
+    "savedLabel": "Salva",
+    "removeAriaLabel": "Remover chave salva",
+    "closeAriaLabel": "Fechar configuração de chave"
+  }
+}
