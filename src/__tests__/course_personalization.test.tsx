@@ -2,7 +2,14 @@ import React from 'react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { track } from '@vercel/analytics';
-import { CAMPUSES, COURSES, getCoursesByCampus, getCourseYears, isCourseId } from '../data/courses';
+import {
+  CAMPUSES,
+  COURSES,
+  getCoursesByCampus,
+  getCourseMaxProfileYears,
+  getCourseYears,
+  isCourseId,
+} from '../data/courses';
 import { computeJourneyStageFromYear } from '../types/studentProfile';
 import {
   PREFS_COOKIE,
@@ -44,6 +51,9 @@ describe('Catalogo de cursos', () => {
     expect(computeJourneyStageFromYear(4, 'bsi')).toBe('formando');
     expect(computeJourneyStageFromYear(2, 'tads')).toBe('meio');
     expect(computeJourneyStageFromYear(3, 'tads')).toBe('formando');
+    expect(computeJourneyStageFromYear(4, 'tads')).toBe('formando');
+    expect(getCourseYears('tads')).toBe(3);
+    expect(getCourseMaxProfileYears('tads')).toBe(4);
     expect(getCourseYears('eng-producao')).toBe(5);
     expect(computeJourneyStageFromYear(4, 'eng-producao')).toBe('meio');
     expect(computeJourneyStageFromYear(5, 'eng-producao')).toBe('formando');
@@ -159,6 +169,25 @@ describe('Seletor de campus e curso', () => {
     expect(stored.course).toBe('eng-producao');
     expect(stored.year).toBe(5);
     expect(JSON.stringify(stored)).not.toContain('fca');
+  });
+
+  it('oferece o 4o Ano em TADS para turmas de catalogos anteriores a 2026 e persiste no cookie', () => {
+    render(
+      <PreferencesProvider>
+        <StudentProfileModal isOpen onClose={() => {}} />
+      </PreferencesProvider>
+    );
+
+    fireEvent.click(screen.getByRole('radio', { name: /TADS/ }));
+    expect(screen.getByText('4º Ano')).toBeDefined();
+    expect(screen.getByText(/turmas 2024 e 2025/i)).toBeDefined();
+
+    fireEvent.click(screen.getByText('4º Ano'));
+    fireEvent.click(screen.getByText('Salvar Preferência'));
+
+    const stored = readPreferencesCookie();
+    expect(stored.course).toBe('tads');
+    expect(stored.year).toBe(4);
   });
 });
 

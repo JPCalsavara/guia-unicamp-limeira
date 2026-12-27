@@ -1,4 +1,4 @@
-import { COURSES, getCourseYears, type CourseId } from '@/data/courses';
+import { COURSES, getCourseMaxProfileYears, getCourseYears, type CourseId } from '@/data/courses';
 
 export type { CourseId } from '@/data/courses';
 
@@ -16,7 +16,7 @@ export interface StudentProfile {
 }
 
 export const COURSE_MAX_YEARS = Object.fromEntries(
-  COURSES.map((course) => [course.id, getCourseYears(course.id)])
+  COURSES.map((course) => [course.id, getCourseMaxProfileYears(course.id)])
 ) as Record<CourseId, number>;
 
 // Primeiro ano e calouro, ultimo ano do curso e formando, o restante e meio.

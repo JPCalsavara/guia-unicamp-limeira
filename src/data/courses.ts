@@ -43,6 +43,9 @@ export interface CourseDefinition {
   shortName: string;
   name: string;
   durationSemesters: number;
+  // Permite oferecer anos extras no seletor de perfil para catalogos anteriores
+  // com matriz mais longa que o catalogo vigente, como TADS ate 2025 com 7 semestres.
+  maxProfileYears?: number;
 }
 
 export const CAMPUSES: readonly CampusDefinition[] = content.CAMPUSES as CampusDefinition[];
@@ -59,6 +62,12 @@ function validateCourses(raw: unknown): readonly CourseDefinition[] {
     if (!campusIds.has(course.campus)) throw new Error(`Campus desconhecido no curso ${course.id}`);
     if (!Number.isInteger(course.durationSemesters) || course.durationSemesters <= 0) {
       throw new Error(`Duracao invalida no curso ${course.id}`);
+    }
+    if (
+      course.maxProfileYears !== undefined &&
+      (!Number.isInteger(course.maxProfileYears) || course.maxProfileYears < Math.ceil(course.durationSemesters / 2))
+    ) {
+      throw new Error(`Maximo de anos de perfil invalido no curso ${course.id}`);
     }
   });
   return list;
@@ -82,4 +91,9 @@ export function getCoursesByCampus(campus: CampusId): CourseDefinition[] {
 
 export function getCourseYears(id: CourseId): number {
   return Math.ceil(getCourse(id).durationSemesters / 2);
+}
+
+export function getCourseMaxProfileYears(id: CourseId): number {
+  const course = getCourse(id);
+  return course.maxProfileYears ?? Math.ceil(course.durationSemesters / 2);
 }

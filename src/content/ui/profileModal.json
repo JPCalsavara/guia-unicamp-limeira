@@ -10,6 +10,7 @@
     "label": "Ano da Graduação",
     "ariaLabel": "Selecione seu ano letivo",
     "option": "{ano}º Ano",
+    "legacyNote": "Inclui o {ano}º Ano para estudantes de catálogos anteriores a 2026 com matriz estendida, como turmas 2024 e 2025.",
     "stageTags": { "calouro": "Calouro", "meio": "Cursando", "formando": "Formando" }
   },
   "stages": {
