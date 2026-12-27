@@ -7,6 +7,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, ChevronDown, ExternalLink } from 'lucide-react';
 import { useStudentProfile } from '@/contexts/StudentProfileContext';
 import { AudienceAxisBar } from '@/components/AudienceAxisBar/AudienceAxisBar';
+import { HeroAiSearch } from '@/components/HeroAiSearch/HeroAiSearch';
 import { getHomePage } from '@/content';
 import { resolveIcon } from '@/content/icons';
 import type { HomePageContent, JourneyStageKey } from '@/content/schema';
@@ -110,6 +111,8 @@ export default function HomePage() {
           <h1 className={styles.heroTitle}>{hero.title}</h1>
 
           <p className={styles.heroDescription}>{hero.description}</p>
+
+          <HeroAiSearch />
 
           <div className={styles.heroActions}>
             {hero.actions.map((action) => (
