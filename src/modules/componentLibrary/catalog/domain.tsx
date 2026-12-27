@@ -91,10 +91,13 @@ const academicSpecs: DomainSpec[] = [
     name: 'AcademicCalendar',
     category: 'academico',
     source: 'src/components/AcademicCalendar/AcademicCalendar.tsx',
-    summary: 'Marcos do calendário acadêmico com busca e filtro por categoria, sempre encaminhando para o calendário oficial da DAC.',
-    data: 'src/data/academicCalendar.ts e src/content/ui/academicCalendar.json',
+    summary: 'Calendário acadêmico interativo no padrão SaaS sincronizado oficialmente da DAC para 2026 e 2027, com sub-sidebar de contagem regressiva, visões Semestre, Mês e Ano, filtro FT e FCA e exportação .ics nas datas exatas.',
+    data: 'src/data/academicCalendar.ts, src/content/data/dacCalendarEvents.json, src/content/ui/academicCalendar.json, src/modules/calendar/dacParser.ts e src/modules/calendar/icsGenerator.ts',
     Component: AcademicCalendar,
-    notes: ['Pela ADR 0004, datas pontuais não ficam no código: o componente aponta para as fontes canônicas.'],
+    notes: [
+      'Conforme o adendo da ADR 0004, os dias oficiais são gerados pelo script auditável scripts/sync-dac-calendar.ts a partir das páginas públicas da DAC, exibindo selo de sincronização e link oficial.',
+      'O gerador puro RFC 5545 em src/modules/calendar/icsGenerator.ts é compartilhado com o planejador de horários.',
+    ],
   },
   {
     id: 'checklist-formatura',
