@@ -98,31 +98,17 @@
       "durationSemesters": 10
     },
     {
-      "id": "gestao-agronegocio",
-      "campus": "fca",
-      "shortName": "Agronegócio",
-      "name": "Gestão do Agronegócio",
-      "durationSemesters": 8
-    },
-    {
-      "id": "gestao-comercio-internacional",
-      "campus": "fca",
-      "shortName": "Comércio Internacional",
-      "name": "Gestão de Comércio Internacional",
-      "durationSemesters": 8
-    },
-    {
-      "id": "gestao-politicas-publicas",
-      "campus": "fca",
-      "shortName": "Políticas Públicas",
-      "name": "Gestão de Políticas Públicas",
-      "durationSemesters": 8
-    },
-    {
       "id": "nutricao",
       "campus": "fca",
       "shortName": "Nutrição",
       "name": "Nutrição",
+      "durationSemesters": 10
+    },
+    {
+      "id": "relacoes-internacionais",
+      "campus": "fca",
+      "shortName": "Relações Internacionais",
+      "name": "Relações Internacionais",
       "durationSemesters": 8
     }
   ]

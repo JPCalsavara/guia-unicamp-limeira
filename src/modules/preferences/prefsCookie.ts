@@ -34,12 +34,27 @@ function isPositiveInteger(value: unknown): value is number {
   return typeof value === 'number' && Number.isInteger(value) && value > 0;
 }
 
+// Mapeamento retrocompativel para cursos de Gestao da FCA extintos em 2014
+// e substituidos oficialmente por Administracao 109g e Administracao Publica 110g.
+const LEGACY_COURSE_ALIASES: Readonly<Record<string, CourseId>> = {
+  'gestao-agronegocio': 'administracao',
+  'gestao-comercio-internacional': 'administracao',
+  'gestao-politicas-publicas': 'adm-publica',
+};
+
+function resolveCourseId(raw: unknown): CourseId | undefined {
+  if (typeof raw !== 'string') return undefined;
+  if (isCourseId(raw)) return raw;
+  return LEGACY_COURSE_ALIASES[raw];
+}
+
 // Descarta campos invalidos, para que um cookie adulterado nunca quebre a pagina.
 export function sanitizePreferences(raw: unknown): StoredPreferences {
   if (!raw || typeof raw !== 'object') return {};
   const value = raw as Record<string, unknown>;
   const prefs: StoredPreferences = {};
-  if (isCourseId(value.course)) prefs.course = value.course;
+  const resolvedCourse = resolveCourseId(value.course);
+  if (resolvedCourse) prefs.course = resolvedCourse;
   if (isPositiveInteger(value.year)) prefs.year = value.year;
   if (isPositiveInteger(value.semester)) prefs.semester = value.semester;
   if (FONT_SIZES.includes(value.fontSize as FontSizeOption)) prefs.fontSize = value.fontSize as FontSizeOption;

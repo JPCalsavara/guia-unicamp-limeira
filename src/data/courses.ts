@@ -29,10 +29,8 @@ export const COURSE_IDS = [
   'ciencias-esporte',
   'eng-manufatura',
   'eng-producao',
-  'gestao-agronegocio',
-  'gestao-comercio-internacional',
-  'gestao-politicas-publicas',
   'nutricao',
+  'relacoes-internacionais',
 ] as const;
 
 export type CourseId = (typeof COURSE_IDS)[number];
