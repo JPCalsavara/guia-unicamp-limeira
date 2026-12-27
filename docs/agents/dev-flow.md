@@ -58,10 +58,10 @@ Procedimento de Integracao na Branch Dev:
 - O corpo do Pull Request deve conter a clausula Closes #ID para vincular o fechamento da issue.
 - E proibido direcionar o Pull Request de uma branch de trabalho diretamente para a branch main. A esteira automatizada bloqueia e rejeita qualquer tentativa desse tipo.
 - A esteira de CI do GitHub Actions executa os testes e o AI Gatekeeper.
-- Apos aprovacao, realiza-se o Squash and Merge na branch dev, removendo a branch de trabalho temporaria.
+- Apos aprovacao, realiza-se o Squash and Merge na branch dev, comprimindo a branch de trabalho em um unico commit simplificado e removendo a branch temporaria.
 
 Procedimento de Promocao para a Branch Main:
 - Apos a integracao e estabilizacao na branch dev, abre-se um Pull Request formal com origem em dev e destino em main.
 - O Pull Request de promocao passa pela esteira de CI e recebe o parecer final do AI Gatekeeper.
-- Apos a aprovacao, realiza-se a mesclagem na branch main, disparando o workflow automatizado de release que gera a tag de versao oficial e publica o release no GitHub.
+- Apos a aprovacao, realiza-se a mesclagem na branch main via Merge Commit, sem Squash and Merge, preservando os commits simplificados de dev e disparando o workflow automatizado de release que gera a tag de versao oficial e publica o release no GitHub.
 - Sincronizacao local e remota das branches dev e main para manter paridade.
