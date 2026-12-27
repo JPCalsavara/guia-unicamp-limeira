@@ -1,8 +1,25 @@
 {
+  "quizCampusStep": {
+    "id": "campus",
+    "title": "Em qual faculdade voce estuda",
+    "question": "Selecione sua unidade em Limeira para ver apenas os cursos correspondentes.",
+    "options": [
+      {
+        "value": "ft",
+        "label": "FT, Faculdade de Tecnologia",
+        "description": "Cursos de computacao, engenharias ambiental, telecomunicacoes e transportes, saneamento e IA no Campus 1."
+      },
+      {
+        "value": "fca",
+        "label": "FCA, Faculdade de Ciencias Aplicadas",
+        "description": "Cursos de administracao, gestao, engenharias de manufatura e producao, nutricao e ciencias do esporte no Campus 2."
+      }
+    ]
+  },
   "quizCourseStep": {
     "id": "curso",
     "title": "Qual e o seu curso",
-    "question": "Escolha a graduacao que voce faz em Limeira, na FT ou na FCA.",
+    "question": "Escolha a graduacao que voce faz na unidade selecionada.",
     "options": [
       {
         "value": "bsi",
@@ -25,8 +42,8 @@
   },
   "quizMomentStep": {
     "id": "momento",
-    "title": "Em que momento academico voce esta",
-    "question": "Isso ajuda a ajustar as prioridades da sua fase atual.",
+    "title": "Em que ano e momento do curso voce esta",
+    "question": "Escolha seu ano atual para definir automaticamente se esta no inicio, meio ou fim da graduacao.",
     "options": [
       {
         "value": "calouro",

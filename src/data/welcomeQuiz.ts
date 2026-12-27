@@ -4,16 +4,23 @@ import {
   StudentPriority,
   StudentAvailability,
 } from '@/types/studentProfile';
-import { CAMPUSES, COURSES, getCourseYears } from '@/data/courses';
+import { CAMPUSES, COURSES, getCourseYears, type CampusId } from '@/data/courses';
 import { fillTemplate } from '@/content/template';
 import content from '@/content/data/welcomeQuiz.json';
 
-export type QuizStepId = 'curso' | 'momento' | 'interesse' | 'carga';
+export type QuizStepId = 'campus' | 'curso' | 'momento' | 'interesse' | 'carga';
 
 export interface QuizOption<T extends string | number> {
   value: T;
   label: string;
   description: string;
+}
+
+export interface QuizCampusStep {
+  id: 'campus';
+  title: string;
+  question: string;
+  options: QuizOption<CampusId>[];
 }
 
 export interface QuizCourseStep {
@@ -45,10 +52,13 @@ export interface QuizAvailabilityStep {
 }
 
 export type QuizStep =
+  | QuizCampusStep
   | QuizCourseStep
   | QuizMomentStep
   | QuizPriorityStep
   | QuizAvailabilityStep;
+
+export const quizCampusStep: QuizCampusStep = content.quizCampusStep as QuizCampusStep;
 
 export const quizCourseStep: QuizCourseStep = {
   ...(content.quizCourseStep as QuizCourseStep),
@@ -72,6 +82,7 @@ export const quizPriorityStep: QuizPriorityStep = content.quizPriorityStep as Qu
 export const quizAvailabilityStep: QuizAvailabilityStep = content.quizAvailabilityStep as QuizAvailabilityStep;
 
 export const welcomeQuizSteps: QuizStep[] = [
+  quizCampusStep,
   quizCourseStep,
   quizMomentStep,
   quizPriorityStep,
