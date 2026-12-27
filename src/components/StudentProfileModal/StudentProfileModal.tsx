@@ -11,7 +11,7 @@ import {
   COURSE_MAX_YEARS,
   computeJourneyStageFromYear,
 } from '@/types/studentProfile';
-import { CAMPUSES, getCourse, getCoursesByCampus, type CampusId } from '@/data/courses';
+import { CAMPUSES, getCourse, getCoursesByCampus, getCourseYears, type CampusId } from '@/data/courses';
 import { OPEN_WELCOME_QUIZ_EVENT } from '@/components/WelcomeQuizModal/WelcomeQuizModal';
 import { resolveIcon, type IconKey } from '@/content/icons';
 import { fillTemplate } from '@/content/template';
@@ -55,6 +55,7 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
   if (!isOpen) return null;
 
   const maxYears = COURSE_MAX_YEARS[selectedCourse];
+  const regularYears = getCourseYears(selectedCourse);
   const validYear = Math.min(selectedYear, maxYears);
 
   // O campus so filtra a lista; ao trocar, o primeiro curso do campus fica selecionado
@@ -135,125 +136,136 @@ export function StudentProfileModal({ isOpen, onClose }: StudentProfileModalProp
           </button>
         </div>
 
-        {/* Escolha do Campus, usada apenas para filtrar os cursos */}
-        <div className={styles.section}>
-          <label className={styles.sectionLabel}>{text.campus.label}</label>
-          <div className={styles.campusTabs} role="radiogroup" aria-label={text.campus.ariaLabel}>
-            {CAMPUSES.map((campus) => {
-              const isSelected = selectedCampus === campus.id;
-              return (
-                <button
-                  key={campus.id}
-                  type="button"
-                  role="radio"
-                  aria-checked={isSelected}
-                  className={`${styles.campusTab} ${isSelected ? styles.active : ''}`}
-                  onClick={() => handleSelectCampus(campus.id)}
-                >
-                  <span className={styles.campusShort}>{campus.shortName}</span>
-                  <span className={styles.campusFull}>{campus.name}</span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
+        <div className={styles.modalColumns}>
+          <div className={styles.modalCol}>
+            {/* Escolha do Campus, usada apenas para filtrar os cursos */}
+            <div className={styles.section}>
+              <label className={styles.sectionLabel}>{text.campus.label}</label>
+              <div className={styles.campusTabs} role="radiogroup" aria-label={text.campus.ariaLabel}>
+                {CAMPUSES.map((campus) => {
+                  const isSelected = selectedCampus === campus.id;
+                  return (
+                    <button
+                      key={campus.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={isSelected}
+                      className={`${styles.campusTab} ${isSelected ? styles.active : ''}`}
+                      onClick={() => handleSelectCampus(campus.id)}
+                    >
+                      <span className={styles.campusShort}>{campus.shortName}</span>
+                      <span className={styles.campusFull}>{campus.name}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
-        {/* Escolha do Curso */}
-        <div className={styles.section}>
-          <label className={styles.sectionLabel}>{text.course.label}</label>
-          <div className={styles.courseGrid} role="radiogroup" aria-label={text.course.ariaLabel}>
-            {getCoursesByCampus(selectedCampus).map(({ id: courseId }) => {
-              const isSelected = selectedCourse === courseId;
-              return (
-                <button
-                  key={courseId}
-                  type="button"
-                  role="radio"
-                  aria-checked={isSelected}
-                  className={`${styles.courseCard} ${isSelected ? styles.active : ''}`}
-                  onClick={() => handleSelectCourse(courseId)}
-                >
-                  <span className={styles.courseShort}>{COURSE_SHORT_NAMES[courseId]}</span>
-                  {COURSE_NAMES[courseId] !== COURSE_SHORT_NAMES[courseId] && (
-                    <span className={styles.courseFull}>{COURSE_NAMES[courseId]}</span>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </div>
+            {/* Escolha do Curso */}
+            <div className={styles.section}>
+              <label className={styles.sectionLabel}>{text.course.label}</label>
+              <div className={styles.courseGrid} role="radiogroup" aria-label={text.course.ariaLabel}>
+                {getCoursesByCampus(selectedCampus).map(({ id: courseId }) => {
+                  const isSelected = selectedCourse === courseId;
+                  return (
+                    <button
+                      key={courseId}
+                      type="button"
+                      role="radio"
+                      aria-checked={isSelected}
+                      className={`${styles.courseCard} ${isSelected ? styles.active : ''}`}
+                      onClick={() => handleSelectCourse(courseId)}
+                    >
+                      <span className={styles.courseShort}>{COURSE_SHORT_NAMES[courseId]}</span>
+                      {COURSE_NAMES[courseId] !== COURSE_SHORT_NAMES[courseId] && (
+                        <span className={styles.courseFull}>{COURSE_NAMES[courseId]}</span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
-        <Link href={`/cursos/${selectedCourse}`} onClick={onClose} className={styles.coursePageLink}>
-          <span>{fillTemplate(text.coursePageLink, { sigla: COURSE_SHORT_NAMES[selectedCourse] })}</span>
-          <ArrowRight size={14} aria-hidden="true" />
-        </Link>
-
-        {/* Escolha do Ano */}
-        <div className={styles.section}>
-          <label className={styles.sectionLabel}>{text.year.label}</label>
-          <div
-            className={styles.yearGrid}
-            role="group"
-            aria-label={text.year.ariaLabel}
-            style={{ '--year-columns': Math.max(4, maxYears) } as React.CSSProperties}
-          >
-            {Array.from({ length: maxYears }, (_, i) => i + 1).map((year) => {
-              const isSelected = validYear === year;
-              const yearStage = computeJourneyStageFromYear(year, selectedCourse);
-              const stageTag = text.year.stageTags[yearStage ?? 'meio'];
-              return (
-                <button
-                  key={year}
-                  type="button"
-                  className={`${styles.yearBtn} ${isSelected ? styles.active : ''}`}
-                  onClick={() => setSelectedYear(year)}
-                  aria-pressed={isSelected}
-                >
-                  <span className={styles.yearTitle}>{fillTemplate(text.year.option, { ano: year })}</span>
-                  <span className={styles.yearSubtitle}>{stageTag}</span>
-                </button>
-              );
-            })}
+            <Link href={`/cursos/${selectedCourse}`} onClick={onClose} className={styles.coursePageLink}>
+              <span>{fillTemplate(text.coursePageLink, { sigla: COURSE_SHORT_NAMES[selectedCourse] })}</span>
+              <ArrowRight size={14} aria-hidden="true" />
+            </Link>
           </div>
-        </div>
 
-        {/* Card Informativo do Estágio */}
-        <div className={styles.stageCard}>
-          <div className={styles.stageIconWrap}>
-            <StageIcon size={20} aria-hidden="true" />
-          </div>
-          <div className={styles.stageInfo}>
-            <span className={styles.stageTitle}>{stageMeta.title}</span>
-            <span className={styles.stageDesc}>{stageMeta.description}</span>
-          </div>
-        </div>
+          <div className={styles.modalCol}>
+            {/* Escolha do Ano */}
+            <div className={styles.section}>
+              <label className={styles.sectionLabel}>{text.year.label}</label>
+              <div
+                className={styles.yearGrid}
+                role="group"
+                aria-label={text.year.ariaLabel}
+                style={{ '--year-columns': Math.max(4, maxYears) } as React.CSSProperties}
+              >
+                {Array.from({ length: maxYears }, (_, i) => i + 1).map((year) => {
+                  const isSelected = validYear === year;
+                  const yearStage = computeJourneyStageFromYear(year, selectedCourse);
+                  const stageTag = text.year.stageTags[yearStage ?? 'meio'];
+                  return (
+                    <button
+                      key={year}
+                      type="button"
+                      className={`${styles.yearBtn} ${isSelected ? styles.active : ''}`}
+                      onClick={() => setSelectedYear(year)}
+                      aria-pressed={isSelected}
+                    >
+                      <span className={styles.yearTitle}>{fillTemplate(text.year.option, { ano: year })}</span>
+                      <span className={styles.yearSubtitle}>{stageTag}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              {maxYears > regularYears && (
+                <p className={styles.yearLegacyNote}>
+                  {fillTemplate(text.year.legacyNote, { ano: maxYears })}
+                </p>
+              )}
+            </div>
 
-        {/* Refazer o Diagnostico de Perfil */}
-        <button
-          type="button"
-          onClick={handleRetakeQuiz}
-          className={styles.retakeQuizBtn}
-        >
-          <RotateCcw size={15} aria-hidden="true" />
-          <span>{text.retakeQuiz}</span>
-        </button>
+            {/* Card Informativo do Estágio */}
+            <div className={styles.stageCard}>
+              <div className={styles.stageIconWrap}>
+                <StageIcon size={20} aria-hidden="true" />
+              </div>
+              <div className={styles.stageInfo}>
+                <span className={styles.stageTitle}>{stageMeta.title}</span>
+                <span className={styles.stageDesc}>{stageMeta.description}</span>
+              </div>
+            </div>
 
-        {/* Banner do Formulário de Pesquisa Discente */}
-        <div className={styles.surveyBanner}>
-          <div className={styles.surveyBannerText}>
-            <span className={styles.surveyBannerTitle}>{text.survey.title}</span>
-            <span className={styles.surveyBannerDesc}>
-              {text.survey.description}
-            </span>
+            {/* Refazer o Diagnostico de Perfil */}
+            <button
+              type="button"
+              onClick={handleRetakeQuiz}
+              className={styles.retakeQuizBtn}
+            >
+              <RotateCcw size={15} aria-hidden="true" />
+              <span>{text.retakeQuiz}</span>
+            </button>
+
+            {/* Banner do Formulário de Pesquisa Discente */}
+            <div className={styles.surveyBanner}>
+              <div className={styles.surveyBannerText}>
+                <span className={styles.surveyBannerTitle}>{text.survey.title}</span>
+                <span className={styles.surveyBannerDesc}>
+                  {text.survey.description}
+                </span>
+              </div>
+              <Link
+                href={text.survey.href}
+                onClick={onClose}
+                className={styles.surveyBannerBtn}
+              >
+                <FileText size={14} aria-hidden="true" />
+                <span>{text.survey.button}</span>
+              </Link>
+            </div>
           </div>
-          <Link
-            href={text.survey.href}
-            onClick={onClose}
-            className={styles.surveyBannerBtn}
-          >
-            <FileText size={14} aria-hidden="true" />
-            <span>{text.survey.button}</span>
-          </Link>
         </div>
 
         {/* Ações */}

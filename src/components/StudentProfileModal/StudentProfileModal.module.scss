@@ -16,6 +16,10 @@
   -webkit-overflow-scrolling: touch;
   animation: fadeIn 0.2s ease-out;
 
+  @media (min-width: $breakpoint-md) {
+    padding: 2rem;
+  }
+
   @media (max-width: $breakpoint-sm) {
     padding: 0.75rem 0.5rem;
     align-items: flex-start;
@@ -38,10 +42,47 @@
   padding: 1.75rem;
   animation: modalScaleIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 
+  @media (min-width: $breakpoint-md) {
+    max-width: 860px;
+    padding: 2rem 2.25rem;
+  }
+
+  @media (min-width: $breakpoint-lg) {
+    max-width: 1120px;
+  }
+
   @media (max-width: $breakpoint-sm) {
     padding: 1.25rem 1rem;
     max-height: calc(100vh - 1.5rem);
     margin: 1rem auto;
+  }
+}
+
+.modalColumns {
+  display: flex;
+  flex-direction: column;
+
+  @media (min-width: $breakpoint-lg) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
+.modalCol {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  @media (min-width: $breakpoint-lg) {
+    > .section:last-child {
+      margin-bottom: 0;
+    }
+
+    > .coursePageLink {
+      margin-bottom: 0;
+    }
   }
 }
 
@@ -289,6 +330,13 @@
   letter-spacing: 0.04em;
   opacity: 0.9;
   color: inherit;
+}
+
+.yearLegacyNote {
+  margin: 0.5rem 0 0;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  line-height: 1.45;
 }
 
 .stageCard {

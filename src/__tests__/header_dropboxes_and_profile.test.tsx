@@ -71,7 +71,7 @@ describe('Calculos e Tipagem de Perfil do Estudante', () => {
     expect(COURSE_MAX_SEMESTERS.bsi).toBe(8);
     expect(COURSE_MAX_SEMESTERS.tads).toBe(6);
     expect(COURSE_MAX_YEARS.bsi).toBe(4);
-    expect(COURSE_MAX_YEARS.tads).toBe(3);
+    expect(COURSE_MAX_YEARS.tads).toBe(4);
   });
 });
 
@@ -146,9 +146,10 @@ describe('Componente StudentProfileModal', () => {
     expect(screen.getByText('BSI')).toBeDefined();
     expect(screen.getByText('TADS')).toBeDefined();
 
-    // Clica em TADS para ajustar anos
+    // Clica em TADS para ajustar anos, incluindo 4o Ano de catalogos anteriores a 2026
     fireEvent.click(screen.getByText('TADS'));
     expect(screen.getByText('3º Ano')).toBeDefined();
+    expect(screen.getByText('4º Ano')).toBeDefined();
 
     // Clica em Salvar
     fireEvent.click(screen.getByText('Salvar Preferência'));

@@ -24,7 +24,8 @@
       "campus": "ft",
       "shortName": "TADS",
       "name": "Analise e Desenvolvimento de Sistemas",
-      "durationSemesters": 6
+      "durationSemesters": 6,
+      "maxProfileYears": 4
     },
     {
       "id": "eng-ambiental",
