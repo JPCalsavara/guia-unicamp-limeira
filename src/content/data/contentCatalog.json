@@ -1580,6 +1580,32 @@
       "basePath": "/links",
       "topics": [
         {
+          "id": "categoria-cursos",
+          "title": "Cursos da FT e da FCA",
+          "subtopics": [
+            {
+              "id": "categoria-cursos",
+              "title": "Páginas e Grades dos 14 Cursos de Limeira",
+              "summary": "Acesso direto às páginas dedicadas e grades curriculares oficiais dos sete cursos da FT e sete cursos da FCA.",
+              "keywords": [
+                "cursos",
+                "grade",
+                "bsi",
+                "tads",
+                "engenharia",
+                "saneamento",
+                "ia",
+                "administracao",
+                "nutricao",
+                "esporte",
+                "relacoes internacionais",
+                "fca",
+                "ft"
+              ]
+            }
+          ]
+        },
+        {
           "id": "categoria-alimentacao",
           "title": "Alimentação e RU",
           "subtopics": [
@@ -2404,8 +2430,19 @@
       "label": "Links Uteis",
       "icon": "link",
       "href": "/links",
-      "description": "Central consolidada de acessos rapidos a portais oficiais da Unicamp, DAC e servicos estudantis.",
+      "description": "Central consolidada de acessos rapidos a portais oficiais da Unicamp, DAC, cursos da FT e FCA e servicos estudantis.",
       "topics": [
+        {
+          "id": "cursos-unicamp-limeira",
+          "title": "Guias e Grades dos Cursos FT e FCA",
+          "href": "/links#categoria-cursos",
+          "tag": "Cursos",
+          "recommendedStages": [
+            "calouro",
+            "meio",
+            "formando"
+          ]
+        },
         {
           "id": "categoria-duvidas-links",
           "title": "Central de Duvidas por Area Tematica",

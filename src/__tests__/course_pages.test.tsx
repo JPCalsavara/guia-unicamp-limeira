@@ -1,11 +1,13 @@
 import React from 'react';
 import { describe, it, expect, vi } from 'vitest';
-import { render, screen } from '@testing-library/react';
+import { render, screen, fireEvent } from '@testing-library/react';
 import { fillCourseTokens, getCoursePage, getCoursesIndex, hasOwnCoursePage } from '../content';
 import { coursePages } from '../content/courses';
 import { COURSES, getCourse } from '../data/courses';
 import { CoursePageView } from '../components/layout/CoursePageView/CoursePageView';
 import { CoursesIndex } from '../components/layout/CoursesIndex/CoursesIndex';
+import LinksPage from '../app/links/page';
+import { getHeaderNavSections } from '../data/contentCatalog';
 import { PreferencesProvider } from '../modules/preferences';
 import { writePreferencesCookie } from '../modules/preferences/prefsCookie';
 import { generateStaticParams } from '../app/cursos/[slug]/page';
@@ -131,5 +133,25 @@ describe('Indice /cursos', () => {
     });
     const current = container.querySelector('a[aria-current="true"]');
     expect(current?.getAttribute('href')).toBe('/cursos/nutricao');
+  });
+
+  it('expoe o acesso aos cursos dentro de Links Uteis no menu e na pagina /links', () => {
+    const linksNav = getHeaderNavSections().find((section) => section.id === 'links');
+    expect(linksNav?.topics.some((topic) => topic.href === '/links#categoria-cursos')).toBe(true);
+
+    const { container } = render(
+      <PreferencesProvider>
+        <LinksPage />
+      </PreferencesProvider>
+    );
+
+    const cursosFilter = screen.getByRole('button', { name: 'Cursos FT e FCA' });
+    fireEvent.click(cursosFilter);
+    expect(cursosFilter.getAttribute('aria-pressed')).toBe('true');
+
+    expect(container.querySelector('a[href="/cursos"]')).not.toBeNull();
+    COURSES.forEach((course) => {
+      expect(container.querySelector(`a[href="/cursos/${course.id}"]`)).not.toBeNull();
+    });
   });
 });

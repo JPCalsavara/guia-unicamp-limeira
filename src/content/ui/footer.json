@@ -13,6 +13,7 @@
       "ariaLabel": "Links rápidos do guia",
       "links": [
         { "label": "Início e Apresentação", "href": "/" },
+        { "label": "Cursos da FT e da FCA", "href": "/cursos" },
         { "label": "Regras Acadêmicas e BSI vs TADS", "href": "/academico" },
         { "label": "Estágios e Modelo de Currículo", "href": "/carreira" },
         { "label": "Estudos com Gemini e NotebookLM", "href": "/estudos-ia" },

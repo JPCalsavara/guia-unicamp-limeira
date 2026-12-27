@@ -25,5 +25,14 @@
   },
   "categoryAriaLabel": "Catálogo de links da categoria {categoria}",
   "externalAriaLabel": "{titulo} em nova janela",
+  "coursesSection": {
+    "filterLabel": "Cursos FT e FCA",
+    "title": "Cursos da Unicamp Limeira, FT e FCA",
+    "subtitle": "Acesso direto às páginas dedicadas dos catorze cursos oficiais com grade curricular por ano de ingresso, perfil do egresso e fontes canônicas.",
+    "indexCardTitle": "Índice Geral de Cursos da FT e da FCA",
+    "indexCardDescription": "Visualize todos os sete cursos da FT e os sete cursos da FCA organizados por campus em uma única página.",
+    "indexCardBadge": "Índice",
+    "courseDescription": "Página oficial do curso na {unidade} com duração de {semestres} semestres, grade por turma e links da DAC."
+  },
   "empty": "Nenhum recurso encontrado para o termo pesquisado."
 }
