@@ -6,6 +6,13 @@
   "resultDescription": "Veja por onde comecar e o que evitar neste semestre.",
   "closeAriaLabel": "Fechar diagnostico de perfil",
   "stepCounter": "Passo {atual} de {total}",
+  "yearOption": "{ano}º Ano",
+  "stageLabels": {
+    "calouro": "Início · Calouro",
+    "meio": "Meio · Cursando",
+    "formando": "Fim · Formando"
+  },
+  "legacyYearHint": "Inclui turmas de catálogos anteriores a 2026, como 2024 e 2025.",
   "sectionsTitle": "Secoes para consultar primeiro",
   "pitfallsTitle": "Armadilhas para evitar",
   "balanceTitle": "Equilibrio e saude mental",
