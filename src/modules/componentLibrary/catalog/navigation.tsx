@@ -6,6 +6,7 @@ import { JourneyFilter, type JourneyStage } from '@/components/JourneyFilter/Jou
 import { JourneyStageHeader } from '@/components/JourneyStageHeader/JourneyStageHeader';
 import { MobileTopicPills } from '@/components/MobileTopicPills/MobileTopicPills';
 import { SearchModal } from '@/components/SearchModal/SearchModal';
+import { HeroAiSearch } from '@/components/HeroAiSearch/HeroAiSearch';
 import { SecondarySectionsToggle } from '@/components/SecondarySectionsToggle/SecondarySectionsToggle';
 import { toJsx } from '../serialize';
 import type { ComponentDoc } from '../types';
@@ -144,6 +145,27 @@ const searchModal: ComponentDoc = {
   notes: ['Ao adicionar tópicos ou rotas, rode npm run vectorize para atualizar o índice.'],
 };
 
+const heroAiSearch: ComponentDoc = {
+  id: 'hero-ai-search',
+  name: 'HeroAiSearch',
+  category: 'navegacao',
+  sources: ['src/components/HeroAiSearch/HeroAiSearch.tsx'],
+  summary:
+    'Barra centralizada de busca instantânea e perguntas com IA no hero da página inicial, com chips rápidos adaptados ao curso e à fase do estudante.',
+  whenToUse: ['Na primeira dobra da página inicial para busca imediata ou consulta assistida por Gemini.'],
+  usedIn: ['/'],
+  props: [],
+  examples: [
+    {
+      title: 'Ao vivo',
+      wide: true,
+      render: () => <HeroAiSearch />,
+      jsx: () => '<HeroAiSearch />',
+    },
+  ],
+  notes: ['Reaproveita createSearchEngine de src/services/searchEngine/ sem duplicar adaptadores.'],
+};
+
 const journeyFilter: ComponentDoc = {
   id: 'journey-filter',
   name: 'JourneyFilter',
@@ -247,6 +269,7 @@ export const navigationDocs: ComponentDoc[] = [
   docSidebar,
   mobileTopicPills,
   searchModal,
+  heroAiSearch,
   journeyFilter,
   journeyStageHeader,
   secondaryToggle,
