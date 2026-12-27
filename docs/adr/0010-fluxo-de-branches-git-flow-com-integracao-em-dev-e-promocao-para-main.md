@@ -25,14 +25,14 @@ Fica estabelecido o fluxo de trabalho git-flow com duas branches permanentes e p
 2. Origem das Branches de Trabalho:
    Todas as branches de funcionalidade, correcao ou refatoracao devem ser criadas a partir da branch dev, utilizando a nomenclatura padronizada tipo/ID-da-issue-titulo conforme a ADR 0003.
 
-3. Destino Obrigatorio das Requisicoes de Mudanca:
-   Todo Pull Request decorrente de uma branch de trabalho deve ter como destino obrigatorio a branch dev. E terminantemente proibido abrir requisicoes de branches de funcionalidade diretamente para a branch main.
+3. Destino Obrigatorio e Estrategia das Requisicoes de Mudanca em Dev:
+   Todo Pull Request decorrente de uma branch de trabalho deve ter como destino obrigatorio a branch dev e ser integrado exclusivamente via Squash and Merge, produzindo um unico commit simplificado por issue para facilitar a leitura do fluxo. E terminantemente proibido abrir requisicoes de branches de funcionalidade diretamente para a branch main.
 
 4. Bloqueio Automatizado no Pipeline de Integracao:
    A esteira do GitHub Actions valida a branch de destino de cada requisicao. Se o destino for a branch main, a branch de origem deve ser obrigatoriamente a branch dev. Qualquer requisicao de branch de trabalho direcionada a main tera sua esteira reprovada com erro explicativo, impedindo a realizacao da mesclagem.
 
-5. Promocao Controlada para Producao:
-   A promocao de alteracoes da branch dev para a branch main ocorre exclusivamente por meio de um Pull Request formal com origem em dev e destino em main. Essa requisicao e submetida a suite de testes e a revisao do AI Gatekeeper antes de ser mesclada via Squash and Merge, momento em que a automacao de versao publica o novo release oficial.
+5. Promocao Controlada para Producao sem Squash and Merge:
+   A promocao de alteracoes da branch dev para a branch main ocorre exclusivamente por meio de um Pull Request formal com origem em dev e destino em main. Essa requisicao e submetida a suite de testes e a revisao do AI Gatekeeper antes de ser mesclada obrigatoriamente via Merge Commit, sem Squash and Merge na main. Essa estrategia preserva no historico da main cada commit simplificado integrado em dev, mantem a ancestralidade comum entre as duas branches permanentes e dispara o pipeline de release oficial.
 
 6. Conformidade com a ADR 0001:
    Toda a documentacao, titulos de requisicoes, notas de comissoes e arquivos de configuracao devem cumprir a ausencia total de parenteses, travessoes e emojis.
