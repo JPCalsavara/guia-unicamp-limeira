@@ -1,0 +1,4247 @@
+{
+  "id": "ia-ciencia-dados",
+  "codigoDac": "113",
+  "slugDac": "113g",
+  "nome": "Bacharelado em Inteligência Artificial e Ciência de Dados",
+  "sigla": "IACD",
+  "modalidade": "Bacharelado",
+  "unidade": "FT",
+  "unidadesCompartilhadas": [
+    "FT",
+    "FCA"
+  ],
+  "turno": "Integral",
+  "janelaAnosIngresso": [
+    2027
+  ],
+  "linksOficiais": {
+    "siteCursoFt": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/ia",
+    "portalComplementar": "https://iacd.ft.unicamp.br",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/curriculo.html"
+  },
+  "documentosPpcLocais": [],
+  "informacoesGerais": {
+    "perfilEgresso": "Bacharel com formação interdisciplinar em computação, matemática, estatística, aprendizado de máquina, engenharia de dados e inteligência artificial responsável, capacitado a modelar problemas complexos e liderar soluções orientadas por dados em saúde, setor público, cidades inteligentes, finanças, indústria, agronegócio e pesquisa.",
+    "objetivos": "Oferecer graduação presencial em período integral de oito semestres, com 40 vagas regulares e gestão compartilhada entre a FT e a FCA no campus de Limeira, integrando núcleo comum de IA e ciência de dados, projetos integradores contínuos e três ênfases opcionais de aprofundamento a partir do sétimo semestre.",
+    "estagio": "Conforme o currículo pleno DAC 2027, o curso estrutura a prática profissional por meio de projetos integradores ao longo da formação e atividades supervisionadas e eletivas; detalhes regulamentares específicos de estágio devem ser acompanhados no portal oficial iacd.ft.unicamp.br e na página da FT.",
+    "tcc": "Prevê desenvolvimento de projeto integrador e trabalho de conclusão integrando modelagem computacional, análise de dados e responsabilidade ética, conforme as disciplinas de conclusão constantes no Catálogo DAC 2027.",
+    "extensao": "O Catálogo DAC 2027 registra 540 horas de atividades de extensão universitária, correspondentes a 36 créditos, superando o piso regulamentar de 10 por cento em todas as modalidades, tanto na formação geral de 198 créditos quanto nas três ênfases de 218 a 220 créditos.",
+    "eletivas": "O Catálogo DAC 2027 prevê 16 créditos em disciplinas eletivas no bloco I, permitindo aprofundamento técnico ou interdisciplinar em disciplinas oferecidas pela Unicamp, além da opção de cursar uma das três ênfases oficiais: CI Cidades Inteligentes e Sustentáveis, GD Administração Pública e Governo Digital ou SE Saúde e Esporte de Alto Rendimento.",
+    "atividadesComplementares": "Integradas à carga curricular supervisionada e extensionista do Catálogo DAC 2027, com detalhamento operacional a ser publicado pelas comissões de graduação da FT e da FCA.",
+    "eixosFormacao": [
+      "Núcleo Comum em Computação, Engenharia de Dados e Inteligência Artificial",
+      "Núcleo Comum em Matemática e Estatística",
+      "Competências Transversais e IA Responsável",
+      "Projetos Integradores ao longo da graduação",
+      "Ênfase CI em Cidades Inteligentes e Sustentáveis, 218 créditos totais",
+      "Ênfase GD em Administração Pública e Governo Digital, 220 créditos totais",
+      "Ênfase SE em Saúde e Esporte de Alto Rendimento, 218 créditos totais"
+    ],
+    "infraestruturaLaboratorios": [
+      "Infraestrutura compartilhada entre a Faculdade de Tecnologia FT e a Faculdade de Ciências Aplicadas FCA no campus de Limeira",
+      "Laboratórios de ensino de informática e laboratórios de pesquisa em IA, ciência de dados, computação visual e alto desempenho da FT e da FCA",
+      "Bibliotecas integradas ao SBU na FT e na FCA, auditórios, salas de metodologias ativas e serviços estudantis de Limeira"
+    ],
+    "observacoesPortal": [
+      "O curso consta em docs/projeto_pedagogico/site_curso.json sob a chave ia, mas ainda não está cadastrado em src/content/data/courses.json nem possui PDF de PPC em docs/projeto_pedagogico.",
+      "O primeiro catálogo oficial publicado na DAC é o de 2027 sob o código 113g, com ingresso previsto para 2027 em oferta compartilhada FT e FCA."
+    ]
+  },
+  "catalogoPorAno": {
+    "2027": "cat-2027"
+  },
+  "versoes": [
+    {
+      "id": "cat-2027",
+      "titulo": "Catálogo 2027, primeiro catálogo oficial com núcleo comum e três ênfases",
+      "anoReferenciaDac": 2027,
+      "anosIngresso": [
+        2027
+      ],
+      "ppcReferencia": "Catálogo DAC 2027 e portal oficial IACD FT e FCA, sem arquivo PDF local na pasta de PPCs",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 218,
+        "cargaHorariaTotalHoras": 3270,
+        "cargaHorariaExtensaoHoras": 540,
+        "creditosExtensao": 36,
+        "creditosExtensaoObrigatoriasGrade": 36,
+        "limiteCreditosSemestre": 32,
+        "textoOficialDac": "CI - Ênfase em Cidades Inteligentes e Sustentáveis Para graduar-se neste curso, o aluno deverá obter o total de 218 créditos, correspondentes a 3270 horas de atividades supervisionadas e 540 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres. GD - Ênfase em Administração Pública e Governo Digital Para graduar-se neste curso, o aluno deverá obter o total de 220 créditos, correspondentes a 3300 horas de atividades supervisionadas e 540 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres. SE - Ênfase em Saúde e Esporte de Alto Rendimento Para graduar-se neste curso, o aluno deverá obter o total de 218 créditos, correspondentes a 3270 horas de atividades supervisionadas e 540 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 16 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 16,
+          "quantidadeOpcoes": 17,
+          "opcoes": [
+            "CD197 Tópicos em Inteligência Artificial e Ciência de Dados",
+            "CD198 Tópicos Avançados de IA",
+            "CD199 Comunicação e Redação Técnica",
+            "CD405 Análise de séries temporais",
+            "CD502 Visualização de informação",
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC103 Natureza e Tecnologia na Sociedade Contemporânea",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura",
+            "NC301 Filosofia e Ciências Humanas"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "CD101",
+              "nome": "Algoritmos e Programação de Computadores",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos de algoritmos e programação em linguagem de alto nível.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd101"
+            },
+            {
+              "codigo": "CD102",
+              "nome": "Fundamentos Matemáticos da Computação",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Lógica proposicional e de predicados. Teoria dos conjuntos, relações e funções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd102"
+            },
+            {
+              "codigo": "CD103",
+              "nome": "Introdução à Inteligência Artificial e à Ciência de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Introdução, conceitos fundamentais e evolução histórica da Inteligência Artificial e da Ciência de Dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd103"
+            },
+            {
+              "codigo": "CD104",
+              "nome": "Matemática para Inteligência Artificial e Ciência de Dados",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Funções de uma variável real. Limites: definição, propriedades e cálculo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd104"
+            },
+            {
+              "codigo": "CD105",
+              "nome": "Introdução à Estatística e à Probabilidade",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estatística",
+              "resumoEmenta": "Estatística descritiva e análise exploratória de dados: medidas de tendência central e de dispersão; princípios de visualização de dados; construção e interpretação de gráficos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd105"
+            },
+            {
+              "codigo": "CD106",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Sistemas de coordenadas e transformações geométricas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd106"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 30,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "CD201",
+              "nome": "Estruturas de Dados",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD101"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Estruturas de dados lineares e não lineares: tabelas, listas, árvores e grafos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd201"
+            },
+            {
+              "codigo": "CD202",
+              "nome": "Introdução aos Sistemas de Computação Digital",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Organização e funcionamento básico de computadores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd202"
+            },
+            {
+              "codigo": "CD203",
+              "nome": "Inteligência Artificial Simbólica",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD101+CD103"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos históricos e conceituais de IA. Agentes inteligentes e ambientes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd203"
+            },
+            {
+              "codigo": "CD205",
+              "nome": "Modelos Probabilísticos para Ciência de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD104+CD105"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Revisão de variáveis aleatórias contínuas. Variáveis aleatórias conjuntas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd205"
+            },
+            {
+              "codigo": "CD206",
+              "nome": "Projeto Integrador I",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 6
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Desenvolvimento de projeto prático integrando conhecimentos do semestre.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd206"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 32,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "CD301",
+              "nome": "Banco de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD101"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Modelagem conceitual e lógica de dados. Modelo relacional, álgebra relacional e linguagens de consulta.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd301"
+            },
+            {
+              "codigo": "CD302",
+              "nome": "Laboratório de Computação Científica",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 3,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD101"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Ambientes e práticas de programação científica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd302"
+            },
+            {
+              "codigo": "CD303",
+              "nome": "Aprendizado de Máquina I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD106+CD205"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos de aprendizado de máquina, com ênfase em aprendizado supervisionado.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd303"
+            },
+            {
+              "codigo": "CD304",
+              "nome": "Fundamentos de Otimização para IA",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD104"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Aritmética de ponto flutuante, erros e condicionamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd304"
+            },
+            {
+              "codigo": "CD305",
+              "nome": "Inferência para Ciência de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD205"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estatística",
+              "resumoEmenta": "Amostragem e distribuições amostrais. Estimação pontual e intervalar por métodos dos momentos, máxima verossimilhança e mínimos quadrados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd305"
+            },
+            {
+              "codigo": "CD306",
+              "nome": "Projeto Integrador II",
+              "creditos": 8,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 6
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Projeto de complexidade intermediária aplicando técnicas de análise de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd306"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "CD401",
+              "nome": "Engenharia de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD301"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Processamento e transformação de dados. Conceitos e ferramentas para grandes volumes de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd401"
+            },
+            {
+              "codigo": "CD402",
+              "nome": "Processamento de Sinais e Imagens",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD304"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Aquisição, amostragem e quantização de sinais e imagens.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd402"
+            },
+            {
+              "codigo": "CD403",
+              "nome": "Aprendizado de Máquina II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Engenharia e seleção de atributos, ensembles.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd403"
+            },
+            {
+              "codigo": "CD404",
+              "nome": "Pesquisa Operacional e Apoio à Decisão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD304"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Modelagem de problemas de pesquisa operacional: definição de variáveis, restrições e funções-objetivo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd404"
+            },
+            {
+              "codigo": "CD406",
+              "nome": "Projeto Integrador III",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 8
+              },
+              "creditosExtensao": 8,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Projeto avançado integrando aprendizado supervisionado, otimização e decisão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd406"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "CD501",
+              "nome": "Aprendizado por Reforço",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD303"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Introdução ao aprendizado por reforço. Processos decisórios de Markov.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd501"
+            },
+            {
+              "codigo": "CD503",
+              "nome": "Aprendizado de Máquina III",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD403"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Introdução ao aprendizado profundo. Treinamento de modelos profundos, regularização e boas práticas de implementação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd503"
+            },
+            {
+              "codigo": "CD504",
+              "nome": "Inteligência Computacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD304"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Meta-heurísticas bioinspiradas e algoritmos evolutivos aplicados à otimização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd504"
+            },
+            {
+              "codigo": "CD505",
+              "nome": "Inteligência Artificial Responsável",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD403"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos de inteligência artificial ética e responsável: transparência, justiça, segurança e impacto social.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd505"
+            },
+            {
+              "codigo": "CD506",
+              "nome": "Projeto Integrador IV",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 8
+              },
+              "creditosExtensao": 8,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Concepção e validação de soluções digitais orientadas a dados e IA para problemas reais da comunidade: diagnóstico de maturidade digital, re,desenho de processos e jornadas, MVP com APIs, automação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd506"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "CD601",
+              "nome": "Inteligência Artificial Generativa",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos de inteligência artificial generativa.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd601"
+            },
+            {
+              "codigo": "CD602",
+              "nome": "Processamento de Linguagem Natural",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Fundamentos de processamento de linguagem natural.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd602"
+            },
+            {
+              "codigo": "CD603",
+              "nome": "Visão Computacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD402+CD503"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Conceitos básicos de processamento digital de imagens, filtragem, realce e melhoria da qualidade visual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd603"
+            },
+            {
+              "codigo": "CD604",
+              "nome": "Processamento de Dados Massivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD201+CD303+CD401"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Computação distribuída aplicada a grandes volumes de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd604"
+            },
+            {
+              "codigo": "CD605",
+              "nome": "Sistemas de Recomendação",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CD303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Computação, Dados e Inteligência Artificial",
+              "resumoEmenta": "Introdução aos sistemas de recomendação: métodos baseados em similaridade entre usuários, em conteúdo e abordagens híbridas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd605"
+            },
+            {
+              "codigo": "CD606",
+              "nome": "Projeto Integrador V",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 8
+              },
+              "creditosExtensao": 8,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Projeto capstone integrando técnicas avançadas vistas no curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd606"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 8,
+          "disciplinas": [
+            {
+              "codigo": "CD801",
+              "nome": "Estágio Supervisionado I",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 8,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd801"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 16,
+          "disciplinas": [
+            {
+              "codigo": "CD802",
+              "nome": "Estágio Supervisionado II",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 8,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA470",
+                "CD801"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd802"
+            },
+            {
+              "codigo": "CD990",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 6,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Projetos Integradores, Extensão e Conclusão",
+              "resumoEmenta": "Elaboração de trabalho acadêmico, tecnológico ou aplicado, desenvolvido sob orientação docente e, quando pertinente, com colaboração de profissionais externos à Universidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd990"
+            }
+          ]
+        }
+      ],
+      "enfases": [
+        {
+          "id": "CI",
+          "nome": "CI - Ênfase em Cidades Inteligentes e Sustentáveis",
+          "creditosTotais": 218,
+          "semestres": [
+            {
+              "numero": 1,
+              "rotulo": "1º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD101",
+                  "nome": "Algoritmos e Programação de Computadores",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de algoritmos e programação em linguagem de alto nível.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd101"
+                },
+                {
+                  "codigo": "CD102",
+                  "nome": "Fundamentos Matemáticos da Computação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Lógica proposicional e de predicados. Teoria dos conjuntos, relações e funções.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd102"
+                },
+                {
+                  "codigo": "CD103",
+                  "nome": "Introdução à Inteligência Artificial e à Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução, conceitos fundamentais e evolução histórica da Inteligência Artificial e da Ciência de Dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd103"
+                },
+                {
+                  "codigo": "CD104",
+                  "nome": "Matemática para Inteligência Artificial e Ciência de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Funções de uma variável real. Limites: definição, propriedades e cálculo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd104"
+                },
+                {
+                  "codigo": "CD105",
+                  "nome": "Introdução à Estatística e à Probabilidade",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Estatística descritiva e análise exploratória de dados: medidas de tendência central e de dispersão; princípios de visualização de dados; construção e interpretação de gráficos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd105"
+                },
+                {
+                  "codigo": "CD106",
+                  "nome": "Geometria Analítica e Álgebra Linear",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Sistemas de coordenadas e transformações geométricas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd106"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "rotulo": "2º Semestre",
+              "totalCreditos": 30,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-01",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD201",
+                  "nome": "Estruturas de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Estruturas de dados lineares e não lineares: tabelas, listas, árvores e grafos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd201"
+                },
+                {
+                  "codigo": "CD202",
+                  "nome": "Introdução aos Sistemas de Computação Digital",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Organização e funcionamento básico de computadores.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd202"
+                },
+                {
+                  "codigo": "CD203",
+                  "nome": "Inteligência Artificial Simbólica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101+CD103"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos históricos e conceituais de IA. Agentes inteligentes e ambientes.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd203"
+                },
+                {
+                  "codigo": "CD205",
+                  "nome": "Modelos Probabilísticos para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104+CD105"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Revisão de variáveis aleatórias contínuas. Variáveis aleatórias conjuntas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd205"
+                },
+                {
+                  "codigo": "CD206",
+                  "nome": "Projeto Integrador I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Desenvolvimento de projeto prático integrando conhecimentos do semestre.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd206"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "rotulo": "3º Semestre",
+              "totalCreditos": 32,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-02",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD301",
+                  "nome": "Banco de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem conceitual e lógica de dados. Modelo relacional, álgebra relacional e linguagens de consulta.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd301"
+                },
+                {
+                  "codigo": "CD302",
+                  "nome": "Laboratório de Computação Científica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 1,
+                    "P": 0,
+                    "L": 3,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Ambientes e práticas de programação científica.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd302"
+                },
+                {
+                  "codigo": "CD303",
+                  "nome": "Aprendizado de Máquina I",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD106+CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de aprendizado de máquina, com ênfase em aprendizado supervisionado.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd303"
+                },
+                {
+                  "codigo": "CD304",
+                  "nome": "Fundamentos de Otimização para IA",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Aritmética de ponto flutuante, erros e condicionamento.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd304"
+                },
+                {
+                  "codigo": "CD305",
+                  "nome": "Inferência para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Amostragem e distribuições amostrais. Estimação pontual e intervalar por métodos dos momentos, máxima verossimilhança e mínimos quadrados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd305"
+                },
+                {
+                  "codigo": "CD306",
+                  "nome": "Projeto Integrador II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto de complexidade intermediária aplicando técnicas de análise de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd306"
+                }
+              ]
+            },
+            {
+              "numero": 4,
+              "rotulo": "4º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-03",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD401",
+                  "nome": "Engenharia de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD301"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Processamento e transformação de dados. Conceitos e ferramentas para grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd401"
+                },
+                {
+                  "codigo": "CD402",
+                  "nome": "Processamento de Sinais e Imagens",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Aquisição, amostragem e quantização de sinais e imagens.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd402"
+                },
+                {
+                  "codigo": "CD403",
+                  "nome": "Aprendizado de Máquina II",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Engenharia e seleção de atributos, ensembles.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd403"
+                },
+                {
+                  "codigo": "CD404",
+                  "nome": "Pesquisa Operacional e Apoio à Decisão",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem de problemas de pesquisa operacional: definição de variáveis, restrições e funções-objetivo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd404"
+                },
+                {
+                  "codigo": "CD406",
+                  "nome": "Projeto Integrador III",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto avançado integrando aprendizado supervisionado, otimização e decisão.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd406"
+                }
+              ]
+            },
+            {
+              "numero": 5,
+              "rotulo": "5º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-04",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD501",
+                  "nome": "Aprendizado por Reforço",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado por reforço. Processos decisórios de Markov.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd501"
+                },
+                {
+                  "codigo": "CD503",
+                  "nome": "Aprendizado de Máquina III",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado profundo. Treinamento de modelos profundos, regularização e boas práticas de implementação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd503"
+                },
+                {
+                  "codigo": "CD504",
+                  "nome": "Inteligência Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Meta-heurísticas bioinspiradas e algoritmos evolutivos aplicados à otimização.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd504"
+                },
+                {
+                  "codigo": "CD505",
+                  "nome": "Inteligência Artificial Responsável",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial ética e responsável: transparência, justiça, segurança e impacto social.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd505"
+                },
+                {
+                  "codigo": "CD506",
+                  "nome": "Projeto Integrador IV",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Concepção e validação de soluções digitais orientadas a dados e IA para problemas reais da comunidade: diagnóstico de maturidade digital, re,desenho de processos e jornadas, MVP com APIs, automação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd506"
+                }
+              ]
+            },
+            {
+              "numero": 6,
+              "rotulo": "6º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD601",
+                  "nome": "Inteligência Artificial Generativa",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial generativa.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd601"
+                },
+                {
+                  "codigo": "CD602",
+                  "nome": "Processamento de Linguagem Natural",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de processamento de linguagem natural.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd602"
+                },
+                {
+                  "codigo": "CD603",
+                  "nome": "Visão Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD402+CD503"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Conceitos básicos de processamento digital de imagens, filtragem, realce e melhoria da qualidade visual.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd603"
+                },
+                {
+                  "codigo": "CD604",
+                  "nome": "Processamento de Dados Massivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD201+CD303+CD401"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Computação distribuída aplicada a grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd604"
+                },
+                {
+                  "codigo": "CD605",
+                  "nome": "Sistemas de Recomendação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução aos sistemas de recomendação: métodos baseados em similaridade entre usuários, em conteúdo e abordagens híbridas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd605"
+                },
+                {
+                  "codigo": "CD606",
+                  "nome": "Projeto Integrador V",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto capstone integrando técnicas avançadas vistas no curso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd606"
+                }
+              ]
+            },
+            {
+              "numero": 7,
+              "rotulo": "7º Semestre",
+              "totalCreditos": 20,
+              "disciplinas": [
+                {
+                  "codigo": "CD801",
+                  "nome": "Estágio Supervisionado I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA450"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd801"
+                },
+                {
+                  "codigo": "CD901",
+                  "nome": "Sistemas IoT para Sensoriamento Urbano e Ambiental",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD202+CD401"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Cidades Inteligentes e Sustentáveis",
+                  "resumoEmenta": "Fundamentos de Internet das Coisas aplicada ao ambiente urbano.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd901"
+                },
+                {
+                  "codigo": "CD902",
+                  "nome": "Visão Computacional para Monitoramento Urbano",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD603"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Cidades Inteligentes e Sustentáveis",
+                  "resumoEmenta": "Fundamentos de visão computacional aplicada a ambientes urbanos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd902"
+                },
+                {
+                  "codigo": "CD903",
+                  "nome": "Mobilidade Inteligente e Logística Urbana",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403+CD404"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Cidades Inteligentes e Sustentáveis",
+                  "resumoEmenta": "Sistemas inteligentes de transporte. Modelagem e análise de dados de mobilidade urbana.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd903"
+                }
+              ]
+            },
+            {
+              "numero": 8,
+              "rotulo": "8º Semestre",
+              "totalCreditos": 24,
+              "disciplinas": [
+                {
+                  "codigo": "CD802",
+                  "nome": "Estágio Supervisionado II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA470",
+                    "CD801"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd802"
+                },
+                {
+                  "codigo": "CD904",
+                  "nome": "Inteligência Artificial para Eficiência Energética e Sustentabilidade",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403+CD404"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Competências Transversais e Aplicações",
+                  "resumoEmenta": "Inteligência artificial aplicada à eficiência energética e à sustentabilidade.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd904"
+                },
+                {
+                  "codigo": "CD905",
+                  "nome": "Mudanças Climáticas: Dados, Modelos e Ferramentas Computacionais",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD402+CD403"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de ciência do clima e mudanças climáticas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd905"
+                },
+                {
+                  "codigo": "CD990",
+                  "nome": "Trabalho de Conclusão de Curso",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 2,
+                    "L": 0,
+                    "O": 6,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "tcc",
+                  "preRequisitos": [
+                    "AA470"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Elaboração de trabalho acadêmico, tecnológico ou aplicado, desenvolvido sob orientação docente e, quando pertinente, com colaboração de profissionais externos à Universidade.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd990"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "GD",
+          "nome": "GD - Ênfase em Administração Pública e Governo Digital",
+          "creditosTotais": 220,
+          "semestres": [
+            {
+              "numero": 1,
+              "rotulo": "1º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD101",
+                  "nome": "Algoritmos e Programação de Computadores",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de algoritmos e programação em linguagem de alto nível.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd101"
+                },
+                {
+                  "codigo": "CD102",
+                  "nome": "Fundamentos Matemáticos da Computação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Lógica proposicional e de predicados. Teoria dos conjuntos, relações e funções.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd102"
+                },
+                {
+                  "codigo": "CD103",
+                  "nome": "Introdução à Inteligência Artificial e à Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução, conceitos fundamentais e evolução histórica da Inteligência Artificial e da Ciência de Dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd103"
+                },
+                {
+                  "codigo": "CD104",
+                  "nome": "Matemática para Inteligência Artificial e Ciência de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Funções de uma variável real. Limites: definição, propriedades e cálculo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd104"
+                },
+                {
+                  "codigo": "CD105",
+                  "nome": "Introdução à Estatística e à Probabilidade",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Estatística descritiva e análise exploratória de dados: medidas de tendência central e de dispersão; princípios de visualização de dados; construção e interpretação de gráficos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd105"
+                },
+                {
+                  "codigo": "CD106",
+                  "nome": "Geometria Analítica e Álgebra Linear",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Sistemas de coordenadas e transformações geométricas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd106"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "rotulo": "2º Semestre",
+              "totalCreditos": 30,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-01",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD201",
+                  "nome": "Estruturas de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Estruturas de dados lineares e não lineares: tabelas, listas, árvores e grafos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd201"
+                },
+                {
+                  "codigo": "CD202",
+                  "nome": "Introdução aos Sistemas de Computação Digital",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Organização e funcionamento básico de computadores.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd202"
+                },
+                {
+                  "codigo": "CD203",
+                  "nome": "Inteligência Artificial Simbólica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101+CD103"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos históricos e conceituais de IA. Agentes inteligentes e ambientes.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd203"
+                },
+                {
+                  "codigo": "CD205",
+                  "nome": "Modelos Probabilísticos para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104+CD105"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Revisão de variáveis aleatórias contínuas. Variáveis aleatórias conjuntas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd205"
+                },
+                {
+                  "codigo": "CD206",
+                  "nome": "Projeto Integrador I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Desenvolvimento de projeto prático integrando conhecimentos do semestre.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd206"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "rotulo": "3º Semestre",
+              "totalCreditos": 32,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-02",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD301",
+                  "nome": "Banco de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem conceitual e lógica de dados. Modelo relacional, álgebra relacional e linguagens de consulta.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd301"
+                },
+                {
+                  "codigo": "CD302",
+                  "nome": "Laboratório de Computação Científica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 1,
+                    "P": 0,
+                    "L": 3,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Ambientes e práticas de programação científica.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd302"
+                },
+                {
+                  "codigo": "CD303",
+                  "nome": "Aprendizado de Máquina I",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD106+CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de aprendizado de máquina, com ênfase em aprendizado supervisionado.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd303"
+                },
+                {
+                  "codigo": "CD304",
+                  "nome": "Fundamentos de Otimização para IA",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Aritmética de ponto flutuante, erros e condicionamento.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd304"
+                },
+                {
+                  "codigo": "CD305",
+                  "nome": "Inferência para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Amostragem e distribuições amostrais. Estimação pontual e intervalar por métodos dos momentos, máxima verossimilhança e mínimos quadrados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd305"
+                },
+                {
+                  "codigo": "CD306",
+                  "nome": "Projeto Integrador II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto de complexidade intermediária aplicando técnicas de análise de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd306"
+                }
+              ]
+            },
+            {
+              "numero": 4,
+              "rotulo": "4º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-03",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD401",
+                  "nome": "Engenharia de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD301"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Processamento e transformação de dados. Conceitos e ferramentas para grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd401"
+                },
+                {
+                  "codigo": "CD402",
+                  "nome": "Processamento de Sinais e Imagens",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Aquisição, amostragem e quantização de sinais e imagens.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd402"
+                },
+                {
+                  "codigo": "CD403",
+                  "nome": "Aprendizado de Máquina II",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Engenharia e seleção de atributos, ensembles.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd403"
+                },
+                {
+                  "codigo": "CD404",
+                  "nome": "Pesquisa Operacional e Apoio à Decisão",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem de problemas de pesquisa operacional: definição de variáveis, restrições e funções-objetivo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd404"
+                },
+                {
+                  "codigo": "CD406",
+                  "nome": "Projeto Integrador III",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto avançado integrando aprendizado supervisionado, otimização e decisão.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd406"
+                }
+              ]
+            },
+            {
+              "numero": 5,
+              "rotulo": "5º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-04",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD501",
+                  "nome": "Aprendizado por Reforço",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado por reforço. Processos decisórios de Markov.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd501"
+                },
+                {
+                  "codigo": "CD503",
+                  "nome": "Aprendizado de Máquina III",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado profundo. Treinamento de modelos profundos, regularização e boas práticas de implementação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd503"
+                },
+                {
+                  "codigo": "CD504",
+                  "nome": "Inteligência Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Meta-heurísticas bioinspiradas e algoritmos evolutivos aplicados à otimização.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd504"
+                },
+                {
+                  "codigo": "CD505",
+                  "nome": "Inteligência Artificial Responsável",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial ética e responsável: transparência, justiça, segurança e impacto social.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd505"
+                },
+                {
+                  "codigo": "CD506",
+                  "nome": "Projeto Integrador IV",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Concepção e validação de soluções digitais orientadas a dados e IA para problemas reais da comunidade: diagnóstico de maturidade digital, re,desenho de processos e jornadas, MVP com APIs, automação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd506"
+                }
+              ]
+            },
+            {
+              "numero": 6,
+              "rotulo": "6º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD601",
+                  "nome": "Inteligência Artificial Generativa",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial generativa.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd601"
+                },
+                {
+                  "codigo": "CD602",
+                  "nome": "Processamento de Linguagem Natural",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de processamento de linguagem natural.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd602"
+                },
+                {
+                  "codigo": "CD603",
+                  "nome": "Visão Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD402+CD503"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Conceitos básicos de processamento digital de imagens, filtragem, realce e melhoria da qualidade visual.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd603"
+                },
+                {
+                  "codigo": "CD604",
+                  "nome": "Processamento de Dados Massivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD201+CD303+CD401"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Computação distribuída aplicada a grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd604"
+                },
+                {
+                  "codigo": "CD605",
+                  "nome": "Sistemas de Recomendação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução aos sistemas de recomendação: métodos baseados em similaridade entre usuários, em conteúdo e abordagens híbridas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd605"
+                },
+                {
+                  "codigo": "CD606",
+                  "nome": "Projeto Integrador V",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto capstone integrando técnicas avançadas vistas no curso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd606"
+                }
+              ]
+            },
+            {
+              "numero": 7,
+              "rotulo": "7º Semestre",
+              "totalCreditos": 20,
+              "disciplinas": [
+                {
+                  "codigo": "CD801",
+                  "nome": "Estágio Supervisionado I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA450"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd801"
+                },
+                {
+                  "codigo": "CD920",
+                  "nome": "Dados Públicos e Transparência",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fontes e ecossistema de dados públicos: portais de transparência, dados abertos governamentais, registros administrativos e sistemas de informação do setor público.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd920"
+                },
+                {
+                  "codigo": "CD921",
+                  "nome": "Análise de Evidências e Cenários em Políticas Públicas",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Competências Transversais e Aplicações",
+                  "resumoEmenta": "Abordagens de políticas públicas baseadas em evidências, PPBE, e o uso de análises orientadas por dados na gestão pública.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd921"
+                },
+                {
+                  "codigo": "CD923",
+                  "nome": "Laboratório de Ciência de Dados para Políticas Públicas",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Competências Transversais e Aplicações",
+                  "resumoEmenta": "Identificação e análise de problemas públicos utilizando abordagens orientadas por dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd923"
+                }
+              ]
+            },
+            {
+              "numero": 8,
+              "rotulo": "8º Semestre",
+              "totalCreditos": 26,
+              "disciplinas": [
+                {
+                  "codigo": "CD802",
+                  "nome": "Estágio Supervisionado II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA470",
+                    "CD801"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd802"
+                },
+                {
+                  "codigo": "CD922",
+                  "nome": "Governo Digital",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Estudo das transformações digitais no setor público e seus impactos na gestão e na formulação de políticas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd922"
+                },
+                {
+                  "codigo": "CD990",
+                  "nome": "Trabalho de Conclusão de Curso",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 2,
+                    "L": 0,
+                    "O": 6,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "tcc",
+                  "preRequisitos": [
+                    "AA470"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Elaboração de trabalho acadêmico, tecnológico ou aplicado, desenvolvido sob orientação docente e, quando pertinente, com colaboração de profissionais externos à Universidade.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd990"
+                },
+                {
+                  "codigo": "PG820",
+                  "nome": "Formulação e Implementação de Políticas Públicas",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 2,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Competências Transversais e Aplicações",
+                  "resumoEmenta": "Conceitos de políticas públicas. Abordagens teóricas do estudo das políticas públicas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/pg.html#disc-pg820"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "SE",
+          "nome": "SE - Ênfase em Saúde e Esporte de Alto Rendimento",
+          "creditosTotais": 218,
+          "semestres": [
+            {
+              "numero": 1,
+              "rotulo": "1º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD101",
+                  "nome": "Algoritmos e Programação de Computadores",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de algoritmos e programação em linguagem de alto nível.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd101"
+                },
+                {
+                  "codigo": "CD102",
+                  "nome": "Fundamentos Matemáticos da Computação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Lógica proposicional e de predicados. Teoria dos conjuntos, relações e funções.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd102"
+                },
+                {
+                  "codigo": "CD103",
+                  "nome": "Introdução à Inteligência Artificial e à Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução, conceitos fundamentais e evolução histórica da Inteligência Artificial e da Ciência de Dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd103"
+                },
+                {
+                  "codigo": "CD104",
+                  "nome": "Matemática para Inteligência Artificial e Ciência de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Funções de uma variável real. Limites: definição, propriedades e cálculo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd104"
+                },
+                {
+                  "codigo": "CD105",
+                  "nome": "Introdução à Estatística e à Probabilidade",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Estatística descritiva e análise exploratória de dados: medidas de tendência central e de dispersão; princípios de visualização de dados; construção e interpretação de gráficos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd105"
+                },
+                {
+                  "codigo": "CD106",
+                  "nome": "Geometria Analítica e Álgebra Linear",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 2,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Sistemas de coordenadas e transformações geométricas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd106"
+                }
+              ]
+            },
+            {
+              "numero": 2,
+              "rotulo": "2º Semestre",
+              "totalCreditos": 30,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-01",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD201",
+                  "nome": "Estruturas de Dados",
+                  "creditos": 6,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Estruturas de dados lineares e não lineares: tabelas, listas, árvores e grafos.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd201"
+                },
+                {
+                  "codigo": "CD202",
+                  "nome": "Introdução aos Sistemas de Computação Digital",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Organização e funcionamento básico de computadores.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd202"
+                },
+                {
+                  "codigo": "CD203",
+                  "nome": "Inteligência Artificial Simbólica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 4,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101+CD103"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos históricos e conceituais de IA. Agentes inteligentes e ambientes.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd203"
+                },
+                {
+                  "codigo": "CD205",
+                  "nome": "Modelos Probabilísticos para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104+CD105"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Revisão de variáveis aleatórias contínuas. Variáveis aleatórias conjuntas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd205"
+                },
+                {
+                  "codigo": "CD206",
+                  "nome": "Projeto Integrador I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Desenvolvimento de projeto prático integrando conhecimentos do semestre.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd206"
+                }
+              ]
+            },
+            {
+              "numero": 3,
+              "rotulo": "3º Semestre",
+              "totalCreditos": 32,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-02",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD301",
+                  "nome": "Banco de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem conceitual e lógica de dados. Modelo relacional, álgebra relacional e linguagens de consulta.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd301"
+                },
+                {
+                  "codigo": "CD302",
+                  "nome": "Laboratório de Computação Científica",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 1,
+                    "P": 0,
+                    "L": 3,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD101"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Ambientes e práticas de programação científica.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd302"
+                },
+                {
+                  "codigo": "CD303",
+                  "nome": "Aprendizado de Máquina I",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD106+CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de aprendizado de máquina, com ênfase em aprendizado supervisionado.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd303"
+                },
+                {
+                  "codigo": "CD304",
+                  "nome": "Fundamentos de Otimização para IA",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 1,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD104"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Matemática",
+                  "resumoEmenta": "Aritmética de ponto flutuante, erros e condicionamento.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd304"
+                },
+                {
+                  "codigo": "CD305",
+                  "nome": "Inferência para Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 1,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD205"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Estatística",
+                  "resumoEmenta": "Amostragem e distribuições amostrais. Estimação pontual e intervalar por métodos dos momentos, máxima verossimilhança e mínimos quadrados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd305"
+                },
+                {
+                  "codigo": "CD306",
+                  "nome": "Projeto Integrador II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 6
+                  },
+                  "creditosExtensao": 6,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto de complexidade intermediária aplicando técnicas de análise de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd306"
+                }
+              ]
+            },
+            {
+              "numero": 4,
+              "rotulo": "4º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-03",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD401",
+                  "nome": "Engenharia de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD301"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Processamento e transformação de dados. Conceitos e ferramentas para grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd401"
+                },
+                {
+                  "codigo": "CD402",
+                  "nome": "Processamento de Sinais e Imagens",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Aquisição, amostragem e quantização de sinais e imagens.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd402"
+                },
+                {
+                  "codigo": "CD403",
+                  "nome": "Aprendizado de Máquina II",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Engenharia e seleção de atributos, ensembles.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd403"
+                },
+                {
+                  "codigo": "CD404",
+                  "nome": "Pesquisa Operacional e Apoio à Decisão",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Modelagem de problemas de pesquisa operacional: definição de variáveis, restrições e funções-objetivo.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd404"
+                },
+                {
+                  "codigo": "CD406",
+                  "nome": "Projeto Integrador III",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto avançado integrando aprendizado supervisionado, otimização e decisão.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd406"
+                }
+              ]
+            },
+            {
+              "numero": 5,
+              "rotulo": "5º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "ELET-04",
+                  "nome": "4 créditos eletivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "eletiva",
+                  "preRequisitos": [],
+                  "oferecimento": "Conforme oferta semestral da Unicamp",
+                  "eixo": "Flexibilidade Curricular e Eletivas",
+                  "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+                },
+                {
+                  "codigo": "CD501",
+                  "nome": "Aprendizado por Reforço",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado por reforço. Processos decisórios de Markov.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd501"
+                },
+                {
+                  "codigo": "CD503",
+                  "nome": "Aprendizado de Máquina III",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução ao aprendizado profundo. Treinamento de modelos profundos, regularização e boas práticas de implementação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd503"
+                },
+                {
+                  "codigo": "CD504",
+                  "nome": "Inteligência Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD304"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Meta-heurísticas bioinspiradas e algoritmos evolutivos aplicados à otimização.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd504"
+                },
+                {
+                  "codigo": "CD505",
+                  "nome": "Inteligência Artificial Responsável",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD403"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial ética e responsável: transparência, justiça, segurança e impacto social.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd505"
+                },
+                {
+                  "codigo": "CD506",
+                  "nome": "Projeto Integrador IV",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Concepção e validação de soluções digitais orientadas a dados e IA para problemas reais da comunidade: diagnóstico de maturidade digital, re,desenho de processos e jornadas, MVP com APIs, automação.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd506"
+                }
+              ]
+            },
+            {
+              "numero": 6,
+              "rotulo": "6º Semestre",
+              "totalCreditos": 28,
+              "disciplinas": [
+                {
+                  "codigo": "CD601",
+                  "nome": "Inteligência Artificial Generativa",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de inteligência artificial generativa.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd601"
+                },
+                {
+                  "codigo": "CD602",
+                  "nome": "Processamento de Linguagem Natural",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Fundamentos de processamento de linguagem natural.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd602"
+                },
+                {
+                  "codigo": "CD603",
+                  "nome": "Visão Computacional",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD402+CD503"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Conceitos básicos de processamento digital de imagens, filtragem, realce e melhoria da qualidade visual.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd603"
+                },
+                {
+                  "codigo": "CD604",
+                  "nome": "Processamento de Dados Massivos",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 2,
+                    "P": 0,
+                    "L": 2,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD201+CD303+CD401"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Computação distribuída aplicada a grandes volumes de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd604"
+                },
+                {
+                  "codigo": "CD605",
+                  "nome": "Sistemas de Recomendação",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Computação, Dados e Inteligência Artificial",
+                  "resumoEmenta": "Introdução aos sistemas de recomendação: métodos baseados em similaridade entre usuários, em conteúdo e abordagens híbridas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd605"
+                },
+                {
+                  "codigo": "CD606",
+                  "nome": "Projeto Integrador V",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 8
+                  },
+                  "creditosExtensao": 8,
+                  "tipo": "extensao",
+                  "preRequisitos": [],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Projeto capstone integrando técnicas avançadas vistas no curso.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd606"
+                }
+              ]
+            },
+            {
+              "numero": 7,
+              "rotulo": "7º Semestre",
+              "totalCreditos": 20,
+              "disciplinas": [
+                {
+                  "codigo": "CD801",
+                  "nome": "Estágio Supervisionado I",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA450"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd801"
+                },
+                {
+                  "codigo": "CD910",
+                  "nome": "Saúde Digital e Ciência de Dados",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Saúde e Esporte de Alto Rendimento",
+                  "resumoEmenta": "Ecossistema de dados em saúde e sua utilização em projetos de ciência de dados.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd910"
+                },
+                {
+                  "codigo": "CD911",
+                  "nome": "Saúde, Fisiologia do Exercício e Esporte de Alto Rendimento",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Saúde e Esporte de Alto Rendimento",
+                  "resumoEmenta": "Fundamentos de saúde e determinantes biopsicossociais.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd911"
+                },
+                {
+                  "codigo": "CD912",
+                  "nome": "Sensores e Monitoramento Fisiológico",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303+CD402"
+                  ],
+                  "oferecimento": "1º Período - períodos ímpares",
+                  "eixo": "Ênfase em Saúde e Esporte de Alto Rendimento",
+                  "resumoEmenta": "Tecnologias vestíveis e sensores aplicados ao monitoramento contínuo de sinais vitais.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd912"
+                }
+              ]
+            },
+            {
+              "numero": 8,
+              "rotulo": "8º Semestre",
+              "totalCreditos": 24,
+              "disciplinas": [
+                {
+                  "codigo": "CD802",
+                  "nome": "Estágio Supervisionado II",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 0,
+                    "L": 0,
+                    "O": 8,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "estagio",
+                  "preRequisitos": [
+                    "AA470",
+                    "CD801"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Estudo e vivência de situações reais relacionadas à inteligência artificial, ciência de dados e desenvolvimento de soluções computacionais, com acompanhamento de projetos, análise de dados, modelagem, implementação e avaliação de sistemas.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd802"
+                },
+                {
+                  "codigo": "CD913",
+                  "nome": "Visão Computacional em Saúde e Esportes",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303+CD402"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Ênfase em Saúde e Esporte de Alto Rendimento",
+                  "resumoEmenta": "Fundamentos de visão computacional aplicada à saúde e ao esporte.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd913"
+                },
+                {
+                  "codigo": "CD914",
+                  "nome": "Análise de Desempenho e Predição em Saúde e Esporte",
+                  "creditos": 4,
+                  "vetor": {
+                    "T": 3,
+                    "P": 0,
+                    "L": 1,
+                    "O": 0,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "obrigatoria",
+                  "preRequisitos": [
+                    "CD303"
+                  ],
+                  "oferecimento": "2º Período - períodos pares",
+                  "eixo": "Ênfase em Saúde e Esporte de Alto Rendimento",
+                  "resumoEmenta": "Modelagem e análise de desempenho de atletas, equipes e indivíduos em contextos de saúde.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd914"
+                },
+                {
+                  "codigo": "CD990",
+                  "nome": "Trabalho de Conclusão de Curso",
+                  "creditos": 8,
+                  "vetor": {
+                    "T": 0,
+                    "P": 2,
+                    "L": 0,
+                    "O": 6,
+                    "D": 0,
+                    "OE": 0,
+                    "PE": 0
+                  },
+                  "creditosExtensao": 0,
+                  "tipo": "tcc",
+                  "preRequisitos": [
+                    "AA470"
+                  ],
+                  "oferecimento": "Todos os períodos",
+                  "eixo": "Projetos Integradores, Extensão e Conclusão",
+                  "resumoEmenta": "Elaboração de trabalho acadêmico, tecnológico ou aplicado, desenvolvido sob orientação docente e, quando pertinente, com colaboração de profissionais externos à Universidade.",
+                  "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/cd.html#disc-cd990"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

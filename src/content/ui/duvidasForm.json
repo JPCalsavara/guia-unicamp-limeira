@@ -1,0 +1,60 @@
+{
+  "title": "Não Encontrou Sua Resposta? Mande Sua Dúvida",
+  "subtitle": "Preencha os campos abaixo para registrar sua pergunta. O time de mantenedores analisa as dúvidas, responde diretamente ao seu e-mail e incorpora as respostas mais frequentes neste portal para ajudar toda a comunidade da FT.",
+  "defaultCategory": "Geral",
+  "errors": {
+    "required": "Por favor preencha seu e-mail de contato e detalhe sua dúvida com clareza.",
+    "tooShort": "A descrição da sua dúvida deve conter ao menos dez caracteres.",
+    "processing": "Falha ao processar envio",
+    "connection": "Falha na conexao. Tente novamente.",
+    "dispatch": "Nao foi possivel despachar sua duvida automaticamente: {erro}. Voce pode utilizar os canais diretos abaixo."
+  },
+  "mailto": {
+    "subject": "Duvida Guia FT: [{categoria}] de {nome}",
+    "subjectDefaultName": "Estudante",
+    "body": "Ola mantenedores do Guia FT,\n\nNome: {nome}\nEmail para resposta: {email}\nCategoria: {categoria}\n\nMinha duvida:\n{pergunta}\n\nEnviado a partir do Portal de Duvidas do Guia FT.",
+    "bodyDefaultName": "Estudante da Unicamp"
+  },
+  "whatsapp": {
+    "message": "Ola, equipe do Guia FT. Gostaria de tirar uma duvida sobre {categoria}:\n\n\"{pergunta}\"\n\nNome: {nome}\nEmail: {email}",
+    "defaultName": "Estudante"
+  },
+  "success": {
+    "title": "Dúvida Enviada com Sucesso",
+    "description": "Sua pergunta foi despachada diretamente para a caixa de e-mail institucional {destino} sob o protocolo {protocolo}. Nossa equipe responderá ao endereço {email} informado por você.",
+    "protocolPrefix": "FT-",
+    "emailAction": "Disparar por E-mail Institucional",
+    "whatsappAction": "Enviar via WhatsApp",
+    "reset": "Enviar outra pergunta"
+  },
+  "fields": {
+    "name": { "label": "Seu Nome ou Apelido", "placeholder": "Exemplo: Maria Silva" },
+    "email": { "label": "Seu E-mail para Resposta", "placeholder": "Exemplo: seu.email@dac.unicamp.br" },
+    "category": { "label": "Categoria do Assunto" },
+    "question": {
+      "label": "Descreva Sua Dúvida em Detalhes",
+      "placeholder": "Explique sua dúvida, o semestre em que você se encontra ou a situação específica..."
+    },
+    "optional": "Opcional",
+    "required": "Obrigatório"
+  },
+  "categories": [
+    { "value": "Matrícula e DAC", "label": "Matrícula e Sistemas DAC" },
+    { "value": "Acadêmico e Disciplinas", "label": "Acadêmico, BSI e TADS" },
+    { "value": "Campus e Bandejão", "label": "Campus, RU e Circulares" },
+    { "value": "Estágio e Carreira", "label": "Estágio, Emprego e Formatura" },
+    { "value": "Moradia e Repúblicas", "label": "Moradia Estudantil e Limeira" },
+    { "value": "Outro Assunto", "label": "Outro Assunto Geral" }
+  ],
+  "privacy": "Seus dados de contato são utilizados exclusivamente para responder a esta solicitação. Nenhuma informação pessoal é compartilhada com terceiros.",
+  "submit": "Enviar Dúvida para a Equipe",
+  "submitting": "Enviando Dúvida...",
+  "direct": {
+    "title": "Canais Diretos de Atendimento",
+    "description": "Se você prefere contato imediato em tempo real, utilize um dos canais oficiais dos mantenedores e coordenadorias da Faculdade de Tecnologia:",
+    "chatTitle": "Google Chat Institucional",
+    "chatInfo": "Mensagem direta para {email}",
+    "secretaryTitle": "Secretaria de Graduação da FT",
+    "secretaryInfo": "Atendimento presencial no Bloco PA e e-mail oficial de graduação"
+  }
+}

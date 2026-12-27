@@ -1,0 +1,97 @@
+{
+  "slug": "curso",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "O que é específico de {curso} em Limeira, reunido pela equipe do guia e revisado por quem faz o curso."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "pagina-em-preparacao",
+      "frame": "card",
+      "icon": "users-round",
+      "title": "Página em preparação",
+      "subtitle": "O conteúdo próprio de {sigla} ainda está em revisão",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Regras do curso, grade, entidades e dicas de veteranos de {curso} entram aqui depois de revisadas. Enquanto isso, os guias gerais abaixo valem para todos os cursos de Limeira."
+        }
+      ]
+    },
+    {
+      "id": "guias-gerais",
+      "frame": "card",
+      "icon": "book-open",
+      "title": "Comece pelos guias gerais",
+      "subtitle": "Conteúdo comum a todos os cursos da FT e da FCA",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de passar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes, calendário, monitoria, iniciação científica e extensão.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Quando procurar estágio, como se preparar e onde encontrar vagas.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, serviços e rotina nos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -231,6 +231,7 @@ describe('Conformidade com ADR 0001: Ausência de Travessão, Parênteses e Emoj
       'docs/adr/0009-adocao-eslint-padronizacao-codigo.md',
       'docs/adr/0010-fluxo-de-branches-git-flow-com-integracao-em-dev-e-promocao-para-main.md',
       'docs/adr/0011-arquitetura-modular-desacoplada-e-orientada-a-dominios.md',
+      'docs/adr/0013-personalizacao-por-curso-com-cookie-e-conteudo-base.md',
       'docs/agents/dev-flow.md',
       'docs/agents/issue-tracker.md',
       'CONTEXT.md'
@@ -365,9 +366,9 @@ describe('Conformidade com ADR 0001: Ausência de Travessão, Parênteses e Emoj
 
 describe('Conformidade com ADR 0004: Desacoplamento de Informações Voláteis', () => {
   it('não deve conter horários exatos de refeições ou transporte hardcoded nas páginas de campus e links', () => {
-    const campusFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/campus/page.tsx'), 'utf8');
+    const campusFile = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/campus.json'), 'utf8');
     const linksFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/links/page.tsx'), 'utf8');
-    const calourosFile = fs.readFileSync(path.resolve(process.cwd(), 'src/app/calouros/page.tsx'), 'utf8');
+    const calourosFile = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/calouros.json'), 'utf8');
 
     // Nao deve conter frases com horarios rigidos transcritos no texto
     expect(campusFile).not.toMatch(/onze às catorze/i);
@@ -457,10 +458,13 @@ describe('Conformidade com ADR 0003: Acessibilidade Digital e Recursos Ativos', 
   });
 
   it('o AccessibilityWidget deve prover suporte a daltonismo, escala de fonte e auxilio auditivo', () => {
-    const widgetContent = fs.readFileSync(
-      path.resolve(process.cwd(), 'src/components/AccessibilityWidget/AccessibilityWidget.tsx'),
-      'utf8'
-    );
+    // As opcoes de fonte e de cor ficam no texto de interface do widget.
+    const widgetContent = [
+      'src/components/AccessibilityWidget/AccessibilityWidget.tsx',
+      'src/content/ui/accessibility.json',
+    ]
+      .map((file) => fs.readFileSync(path.resolve(process.cwd(), file), 'utf8'))
+      .join('\n');
     expect(widgetContent).toContain('protanopia');
     expect(widgetContent).toContain('deuteranopia');
     expect(widgetContent).toContain('tritanopia');

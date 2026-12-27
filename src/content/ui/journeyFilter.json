@@ -1,0 +1,40 @@
+{
+  "ariaLabel": "Seletor de momento na graduação",
+  "tag": "Trilha por Momento Acadêmico",
+  "title": "Qual é a sua fase atual na Faculdade de Tecnologia?",
+  "subtitle": {
+    "academico": "Selecione sua etapa para destacar os procedimentos acadêmicos, monitorias e oportunidades mais relevantes para o seu semestre.",
+    "carreira": "Selecione sua etapa para direcionar seu currículo, estágios, certificações na nuvem e preparação profissional."
+  },
+  "optionsAriaLabel": "Opções de momento da graduação",
+  "stages": [
+    {
+      "key": "all",
+      "label": "Visão Geral",
+      "badge": "Todos os Semestres",
+      "description": "Acesse o conteúdo integral sem filtros de momento",
+      "icon": "compass"
+    },
+    {
+      "key": "calouro",
+      "label": "Calouro",
+      "badge": "1º e 2º Semestres",
+      "description": "Matrícula, adaptação, cálculo e monitorias de apoio",
+      "icon": "graduation-cap"
+    },
+    {
+      "key": "meio",
+      "label": "Meio de Curso",
+      "badge": "3º ao 6º Semestre",
+      "description": "Iniciação científica, intercâmbio e certificações",
+      "icon": "trending-up"
+    },
+    {
+      "key": "formando",
+      "label": "Formando",
+      "badge": "7º e 8º Semestres",
+      "description": "Estágio obrigatório, horas complementares e TCC",
+      "icon": "award"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
+import text from '@/content/ui/api.json';
 
 export interface DuvidaSubmissionPayload {
   nome?: string;
@@ -20,19 +21,19 @@ export async function POST(req: Request) {
 
     const emailLimpo = (body.email || '').trim();
     const perguntaLimpa = (body.pergunta || '').trim();
-    const categoriaLimpa = (body.categoria || 'Geral').trim();
-    const nomeLimpo = (body.nome || 'Estudante').trim();
+    const categoriaLimpa = (body.categoria || text.duvidas.defaultCategory).trim();
+    const nomeLimpo = (body.nome || text.duvidas.defaultName).trim();
 
     if (!emailLimpo || !perguntaLimpa) {
       return NextResponse.json(
-        { error: 'Email e pergunta sao campos obrigatorios' },
+        { error: text.duvidas.missingFields },
         { status: 400 }
       );
     }
 
     if (perguntaLimpa.length < 10) {
       return NextResponse.json(
-        { error: 'A pergunta deve conter ao menos dez caracteres' },
+        { error: text.duvidas.tooShort },
         { status: 400 }
       );
     }
@@ -108,14 +109,14 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       success: true,
-      message: 'Duvida recebida e registrada com sucesso',
+      message: text.duvidas.received,
       emailEnviado,
       destinatario: DESTINATION_EMAIL,
       protocolo: registroDuvida.id
     });
   } catch (err) {
     return NextResponse.json(
-      { error: 'Falha interna ao processar envio da duvida' },
+      { error: text.duvidas.internalError },
       { status: 500 }
     );
   }

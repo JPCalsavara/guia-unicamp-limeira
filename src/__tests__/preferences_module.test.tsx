@@ -1,13 +1,12 @@
 import React from 'react';
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+import { readPreferencesCookie } from '../modules/preferences/prefsCookie';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { PreferencesProvider, usePreferences } from '../modules/preferences';
 import { STORAGE_KEYS } from '../modules/preferences/storageKeys';
 
 function PreferencesConsumer() {
   const {
-    theme,
-    toggleTheme,
     fontSize,
     setFontSize,
     colorFilter,
@@ -25,7 +24,6 @@ function PreferencesConsumer() {
 
   return (
     <div>
-      <span data-testid="theme">{theme}</span>
       <span data-testid="font">{fontSize}</span>
       <span data-testid="filter">{colorFilter}</span>
       <span data-testid="vlibras">{String(vlibrasActive)}</span>
@@ -34,7 +32,6 @@ function PreferencesConsumer() {
       <span data-testid="journey">{journeyStage}</span>
       <span data-testid="journey-init">{String(isJourneyInitialized)}</span>
 
-      <button type="button" onClick={toggleTheme}>toggle-theme</button>
       <button type="button" onClick={() => setFontSize('large')}>set-font-large</button>
       <button type="button" onClick={() => setColorFilter('protanopia')}>set-filter-prot</button>
       <button type="button" onClick={() => setColorFilter('none')}>set-filter-none</button>
@@ -57,37 +54,47 @@ function renderModule() {
   );
 }
 
-describe('Modulo de preferencias, tema', () => {
+describe('Modulo de preferencias, modo de cor', () => {
   beforeEach(() => {
-    localStorage.clear();
+    document.cookie = 'ft_prefs=; Path=/; Max-Age=0';
     document.documentElement.removeAttribute('data-theme');
-    document.documentElement.removeAttribute('data-font-size');
-    document.documentElement.removeAttribute('data-color-filter');
   });
 
-  it('aplica o tema light na montagem quando nao ha valor salvo', () => {
-    renderModule();
-    expect(document.documentElement.getAttribute('data-theme')).toBe('light');
-    expect(screen.getByTestId('theme').textContent).toBe('light');
-  });
+  function ColorModeProbe() {
+    const { colorMode, toggleColorMode } = usePreferences();
+    return (
+      <button type="button" onClick={toggleColorMode}>
+        modo-{colorMode}
+      </button>
+    );
+  }
 
-  it('alterna o tema, persiste em ft_theme e seta data-theme', () => {
-    renderModule();
-    fireEvent.click(screen.getByText('toggle-theme'));
-    expect(screen.getByTestId('theme').textContent).toBe('dark');
-    expect(localStorage.getItem(STORAGE_KEYS.THEME)).toBe('dark');
+  it('comeca no modo claro, alterna para o escuro e guarda a escolha no cookie, nao no localStorage', () => {
+    render(
+      <PreferencesProvider>
+        <ColorModeProbe />
+      </PreferencesProvider>
+    );
+    expect(screen.getByText('modo-light')).toBeTruthy();
+
+    fireEvent.click(screen.getByText('modo-light'));
+    expect(screen.getByText('modo-dark')).toBeTruthy();
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
+    expect(decodeURIComponent(document.cookie)).toContain('"colorMode":"dark"');
 
-    fireEvent.click(screen.getByText('toggle-theme'));
-    expect(screen.getByTestId('theme').textContent).toBe('light');
-    expect(localStorage.getItem(STORAGE_KEYS.THEME)).toBe('light');
+    fireEvent.click(screen.getByText('modo-dark'));
     expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+    expect(STORAGE_KEYS).not.toHaveProperty('THEME');
   });
 
-  it('le o tema salvo na montagem', () => {
-    localStorage.setItem(STORAGE_KEYS.THEME, 'dark');
-    renderModule();
-    expect(screen.getByTestId('theme').textContent).toBe('dark');
+  it('restaura o modo escuro salvo no cookie', () => {
+    document.cookie = `ft_prefs=${encodeURIComponent(JSON.stringify({ colorMode: 'dark' }))}; Path=/`;
+    render(
+      <PreferencesProvider>
+        <ColorModeProbe />
+      </PreferencesProvider>
+    );
+    expect(screen.getByText('modo-dark')).toBeTruthy();
     expect(document.documentElement.getAttribute('data-theme')).toBe('dark');
   });
 });
@@ -103,7 +110,7 @@ describe('Modulo de preferencias, acessibilidade', () => {
     renderModule();
     fireEvent.click(screen.getByText('set-font-large'));
     expect(screen.getByTestId('font').textContent).toBe('large');
-    expect(localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FONT)).toBe('large');
+    expect(readPreferencesCookie().fontSize).toBe('large');
     expect(document.documentElement.getAttribute('data-font-size')).toBe('large');
   });
 
@@ -111,18 +118,18 @@ describe('Modulo de preferencias, acessibilidade', () => {
     renderModule();
     fireEvent.click(screen.getByText('set-filter-prot'));
     expect(document.documentElement.getAttribute('data-color-filter')).toBe('protanopia');
-    expect(localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FILTER)).toBe('protanopia');
+    expect(readPreferencesCookie().colorFilter).toBe('protanopia');
 
     fireEvent.click(screen.getByText('set-filter-none'));
     expect(document.documentElement.getAttribute('data-color-filter')).toBeNull();
-    expect(localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_FILTER)).toBe('none');
+    expect(readPreferencesCookie().colorFilter).toBe('none');
   });
 
-  it('toggleVlibras alterna e persiste ft_accessibility_vlibras', () => {
+  it('toggleVlibras alterna e persiste no cookie de preferencias', () => {
     renderModule();
     fireEvent.click(screen.getByText('toggle-vlibras'));
     expect(screen.getByTestId('vlibras').textContent).toBe('true');
-    expect(localStorage.getItem(STORAGE_KEYS.ACCESSIBILITY_VLIBRAS)).toBe('true');
+    expect(readPreferencesCookie().vlibras).toBe(true);
   });
 
   it('resetAccessibility volta tudo ao padrao', () => {
@@ -145,23 +152,22 @@ describe('Modulo de preferencias, perfil', () => {
     localStorage.clear();
   });
 
-  it('setProfile persiste JSON e deriva a fase', () => {
+  it('setProfile persiste curso e ano no cookie e deriva a fase', () => {
     renderModule();
     fireEvent.click(screen.getByText('set-bsi-1'));
     expect(screen.getByTestId('course').textContent).toBe('bsi');
     expect(screen.getByTestId('stage').textContent).toBe('calouro');
-    const stored = JSON.parse(localStorage.getItem(STORAGE_KEYS.STUDENT_PROFILE) || '{}');
+    const stored = readPreferencesCookie();
     expect(stored.course).toBe('bsi');
     expect(stored.year).toBe(1);
-    expect(stored.stage).toBe('calouro');
   });
 
-  it('clearProfile remove a chave e zera o perfil', () => {
+  it('clearProfile remove o curso do cookie e zera o perfil', () => {
     renderModule();
     fireEvent.click(screen.getByText('set-bsi-1'));
     fireEvent.click(screen.getByText('clear-profile'));
     expect(screen.getByTestId('course').textContent).toBe('nenhum');
-    expect(localStorage.getItem(STORAGE_KEYS.STUDENT_PROFILE)).toBeNull();
+    expect(readPreferencesCookie().course).toBeUndefined();
   });
 });
 

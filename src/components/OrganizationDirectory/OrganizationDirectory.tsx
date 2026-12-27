@@ -5,6 +5,9 @@ import { organizationsData, Organization } from '@/data/organizations';
 import { ExternalLink, Instagram, Globe, Users, Linkedin, PlayCircle, CalendarClock, ClipboardList } from 'lucide-react';
 import styles from './OrganizationDirectory.module.scss';
 import { VideoModal } from './VideoModal';
+import content from '@/content/data/organizations.json';
+import text from '@/content/ui/organizationDirectory.json';
+import { fillTemplate } from '@/content/template';
 
 interface CategoryConfig {
   key: Organization['category'];
@@ -13,44 +16,7 @@ interface CategoryConfig {
   subtitle: string;
 }
 
-const CATEGORY_CONFIGS: CategoryConfig[] = [
-  {
-    key: 'empresa_junior',
-    id: 'org-empresa-junior',
-    label: 'Empresa Júnior',
-    subtitle: 'Consultoria empresarial, desenvolvimento de software e soluções para o mercado',
-  },
-  {
-    key: 'ligas',
-    id: 'org-ligas',
-    label: 'Ligas Acadêmicas',
-    subtitle: 'Grupos de estudo aprofundado em cibersegurança, mercado financeiro, startups e carreira',
-  },
-  {
-    key: 'extensao',
-    id: 'org-extensao',
-    label: 'Extensão e Ação Social',
-    subtitle: 'Projetos comunitários, inclusão tecnológica, educação popular e voluntariado',
-  },
-  {
-    key: 'centro_academico',
-    id: 'org-centro-academico',
-    label: 'Centro Acadêmico',
-    subtitle: 'Representação discente, recepção de calouros e interlocução com a coordenação',
-  },
-  {
-    key: 'atletica',
-    id: 'org-atletica',
-    label: 'Atlética e Esportes',
-    subtitle: 'Treinos esportivos, modalidades de quadra e integração universitária',
-  },
-  {
-    key: 'republica',
-    id: 'org-republica',
-    label: 'Repúblicas e Moradia',
-    subtitle: 'Associação de repúblicas, acolhimento de novos moradores e integração estudantil',
-  },
-];
+const CATEGORY_CONFIGS: CategoryConfig[] = content.categories as CategoryConfig[];
 
 export function OrganizationDirectory() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -63,14 +29,14 @@ export function OrganizationDirectory() {
   return (
     <div className={styles.wrapper}>
       {/* Botões de Filtro */}
-      <div className={styles.filtersArea} role="group" aria-label="Filtrar entidades por categoria">
+      <div className={styles.filtersArea} role="group" aria-label={text.filtersAriaLabel}>
         <button
           type="button"
           onClick={() => setSelectedCategory('all')}
           className={`${styles.filterButton} ${selectedCategory === 'all' ? styles.filterActive : ''}`}
           aria-pressed={selectedCategory === 'all'}
         >
-          Todas as Entidades
+          {text.all}
         </button>
         {CATEGORY_CONFIGS.map((cfg) => (
           <button
@@ -98,7 +64,7 @@ export function OrganizationDirectory() {
                 <p className={styles.categorySubtitle}>{cfg.subtitle}</p>
               </div>
               <span className={styles.categoryCount}>
-                {orgs.length} {orgs.length === 1 ? 'organização' : 'organizações'}
+                {fillTemplate(orgs.length === 1 ? text.countOne : text.countMany, { total: orgs.length })}
               </span>
             </div>
 
@@ -128,10 +94,10 @@ export function OrganizationDirectory() {
                         type="button"
                         onClick={() => setActiveVideoOrg(org)}
                         className={styles.pitchButton}
-                        aria-label={`Assistir pitch institucional de ${org.name}`}
+                        aria-label={fillTemplate(text.pitch.ariaLabel, { nome: org.name })}
                       >
                         <PlayCircle size={14} aria-hidden="true" />
-                        <span>Assistir pitch</span>
+                        <span>{text.pitch.label}</span>
                       </button>
                     )}
                     {org.recruitmentUrl && (
@@ -140,11 +106,11 @@ export function OrganizationDirectory() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.recruitmentButton}
-                        title={`Processo seletivo de ${org.name}`}
-                        aria-label={`Acessar processo seletivo de ${org.name} em nova janela`}
+                        title={fillTemplate(text.recruitment.title, { nome: org.name })}
+                        aria-label={fillTemplate(text.recruitment.ariaLabel, { nome: org.name })}
                       >
                         <ClipboardList size={14} aria-hidden="true" />
-                        <span>Processo seletivo</span>
+                        <span>{text.recruitment.label}</span>
                         <ExternalLink size={12} aria-hidden="true" />
                       </a>
                     )}
@@ -154,11 +120,11 @@ export function OrganizationDirectory() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.linkButton}
-                        title={`Acessar Instagram de ${org.name}`}
-                        aria-label={`Acessar Instagram de ${org.name} em nova janela`}
+                        title={fillTemplate(text.instagram.title, { nome: org.name })}
+                        aria-label={fillTemplate(text.instagram.ariaLabel, { nome: org.name })}
                       >
                         <Instagram size={14} aria-hidden="true" />
-                        <span>Instagram</span>
+                        <span>{text.instagram.label}</span>
                         <ExternalLink size={12} aria-hidden="true" />
                       </a>
                     )}
@@ -168,11 +134,11 @@ export function OrganizationDirectory() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.linkButtonLinkedin}
-                        title={`Acessar LinkedIn de ${org.name}`}
-                        aria-label={`Acessar LinkedIn de ${org.name} em nova janela`}
+                        title={fillTemplate(text.linkedin.title, { nome: org.name })}
+                        aria-label={fillTemplate(text.linkedin.ariaLabel, { nome: org.name })}
                       >
                         <Linkedin size={14} aria-hidden="true" />
-                        <span>LinkedIn</span>
+                        <span>{text.linkedin.label}</span>
                         <ExternalLink size={12} aria-hidden="true" />
                       </a>
                     )}
@@ -182,11 +148,11 @@ export function OrganizationDirectory() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className={styles.linkButtonWebsite}
-                        title={`Acessar site de ${org.name}`}
-                        aria-label={`Acessar site de ${org.name} em nova janela`}
+                        title={fillTemplate(text.website.title, { nome: org.name })}
+                        aria-label={fillTemplate(text.website.ariaLabel, { nome: org.name })}
                       >
                         <Globe size={14} aria-hidden="true" />
-                        <span>Website</span>
+                        <span>{text.website.label}</span>
                         <ExternalLink size={12} aria-hidden="true" />
                       </a>
                     )}
@@ -203,7 +169,7 @@ export function OrganizationDirectory() {
           isOpen={activeVideoOrg !== null}
           onClose={() => setActiveVideoOrg(null)}
           youtubeId={activeVideoOrg.youtubeId}
-          title={`Pitch institucional de ${activeVideoOrg.name}`}
+          title={fillTemplate(text.pitch.modalTitle, { nome: activeVideoOrg.name })}
         />
       )}
     </div>

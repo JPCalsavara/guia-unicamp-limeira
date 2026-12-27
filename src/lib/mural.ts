@@ -1,5 +1,6 @@
 import type { MuralComment, MuralQuestion } from '../data/mural';
 import { muralCategories } from '../data/mural';
+import text from '@/content/ui/mural.json';
 
 export const MIN_TITULO_LENGTH = 5;
 export const MIN_DESCRICAO_LENGTH = 10;
@@ -37,15 +38,15 @@ export function validateQuestionInput(input: QuestionInput): string[] {
   const descricao = (input.descricao || '').trim();
 
   if (!titulo) {
-    errors.push('O titulo e obrigatorio');
+    errors.push(text.validation.titleRequired);
   } else if (titulo.length < MIN_TITULO_LENGTH) {
-    errors.push('O titulo deve conter ao menos cinco caracteres');
+    errors.push(text.validation.titleTooShort);
   }
 
   if (!descricao) {
-    errors.push('A descricao e obrigatoria');
+    errors.push(text.validation.descriptionRequired);
   } else if (descricao.length < MIN_DESCRICAO_LENGTH) {
-    errors.push('A descricao deve conter ao menos dez caracteres');
+    errors.push(text.validation.descriptionTooShort);
   }
 
   return errors;
@@ -56,9 +57,9 @@ export function validateAnswerInput(input: AnswerInput): string[] {
   const conteudo = (input.conteudo || '').trim();
 
   if (!conteudo) {
-    errors.push('O conteudo da resposta e obrigatorio');
+    errors.push(text.validation.answerRequired);
   } else if (conteudo.length < MIN_RESPOSTA_LENGTH) {
-    errors.push('A resposta deve conter ao menos dez caracteres');
+    errors.push(text.validation.answerTooShort);
   }
 
   return errors;

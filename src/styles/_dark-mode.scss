@@ -1,0 +1,52 @@
+// Modo escuro do portal, unico para todos os cursos.
+// Sobrescreve apenas os tokens semanticos de _tokens.scss que mudam no escuro.
+// Os temas de curso valem so no modo claro: o CSS gerado por
+// src/modules/theme/css.ts exclui o html marcado com data-theme dark, entao
+// aqui nao ha nada por curso. O teste de acessibilidade cromatica le este
+// arquivo e confere o contraste WCAG destes valores.
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  // Superficies e texto
+  --color-bg: #0d1117;
+  --color-surface: #161b22;
+  --color-surface-raised: #1f2630;
+  --color-surface-glass: rgba(22, 27, 34, 0.94);
+  --color-border: #30363d;
+  --color-text: #e6edf3;
+  --color-text-secondary: #c9d1d9;
+  --color-text-muted: #9aa5b1;
+  --color-overlay-subtle: rgba(255, 255, 255, 0.04);
+  --color-overlay-hover: rgba(255, 255, 255, 0.08);
+
+  // Marca e destaque claros sobre fundo escuro, com texto escuro por cima
+  --color-brand: #6cb6ff;
+  --color-brand-hover: #9ccbff;
+  --color-brand-soft: #132c48;
+  --color-brand-border: rgba(108, 182, 255, 0.35);
+  --color-on-brand: #0d1117;
+
+  --color-accent: #3fcf8e;
+  --color-accent-hover: #6ee7b7;
+  --color-accent-soft: #0f2e20;
+  --color-accent-border: rgba(63, 207, 142, 0.35);
+  --color-on-accent: #0d1117;
+
+  --color-highlight: #c4a5ff;
+
+  // Estados
+  --color-warning: #f0b429;
+  --color-danger: #ff7b72;
+  --color-institutional: #ff7b72;
+
+  // Cores de categoria usadas como texto
+  --color-category-purple: #c4a5ff;
+  --color-category-amber: #f0b429;
+
+  // Sombras mais densas, pois sombra clara some sobre fundo escuro
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.45), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.55), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+}

@@ -4,6 +4,7 @@ import {
   validateQuestionInput,
   validateAnswerInput
 } from '../../../lib/mural';
+import text from '@/content/ui/api.json';
 
 interface MuralRequestPayload {
   tipo?: string;
@@ -59,7 +60,7 @@ export async function POST(req: Request) {
         id: `mural_resposta_${Date.now()}`,
         tipo,
         conteudo,
-        authorRole: body.authorRole ? sanitizeText(body.authorRole) : 'Gestao da FT',
+        authorRole: body.authorRole ? sanitizeText(body.authorRole) : text.mural.defaultAuthorRole,
         isOfficial: true,
         timestamp: agora
       };
@@ -68,12 +69,12 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json(
-      { error: 'Tipo de acao invalido. Use nova-questao ou nova-resposta' },
+      { error: text.mural.invalidAction },
       { status: 400 }
     );
   } catch {
     return NextResponse.json(
-      { error: 'Falha interna ao processar a solicitacao do mural' },
+      { error: text.mural.internalError },
       { status: 500 }
     );
   }

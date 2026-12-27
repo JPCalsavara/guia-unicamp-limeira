@@ -1,0 +1,51 @@
+{
+  "filters": {
+    "ariaLabel": "Filtros e busca do mural de duvidas",
+    "placeholder": "Buscar no mural por assunto ou palavra-chave",
+    "inputAriaLabel": "Buscar no mural de duvidas",
+    "sortLabel": "Ordenar por"
+  },
+  "empty": {
+    "title": "Nenhuma duvida encontrada no mural",
+    "description": "Ajuste os filtros ou publique uma nova duvida para a comunidade da FT abaixo."
+  },
+  "thread": {
+    "none": "Ver discussao da comunidade",
+    "one": "Ver 1 comentario da comunidade",
+    "many": "Ver {total} comentarios da comunidade",
+    "empty": "Ainda nao ha comentarios da comunidade para esta duvida."
+  },
+  "officialAnswer": {
+    "ariaLabel": "Resposta oficial da gestao do Guia FT",
+    "label": "Resposta oficial da gestao"
+  },
+  "upvote": {
+    "add": "Apoiar esta duvida",
+    "remove": "Remover apoio desta duvida",
+    "label": "Apoios"
+  },
+  "form": {
+    "title": "Nao achou sua duvida? Publique no mural",
+    "subtitle": "Compartilhe sua pergunta com a comunidade da FT. A gestao acompanha o mural e responde oficialmente as duvidas mais apoiadas.",
+    "errorsTitle": "Corrija os campos abaixo para publicar sua duvida.",
+    "success": "Duvida validada e pronta para ser enviada ao mural.",
+    "titleLabel": "Titulo da duvida",
+    "titlePlaceholder": "Resuma sua duvida em uma frase",
+    "authorLabel": "Seu nome ou apelido",
+    "authorPlaceholder": "Como quer ser identificado",
+    "categoryLabel": "Categoria",
+    "descriptionLabel": "Descreva sua duvida",
+    "descriptionPlaceholder": "Detalhe o contexto da sua duvida para a comunidade",
+    "required": "Obrigatorio",
+    "optional": "Opcional",
+    "submit": "Publicar no mural"
+  },
+  "validation": {
+    "titleRequired": "O titulo e obrigatorio",
+    "titleTooShort": "O titulo deve conter ao menos cinco caracteres",
+    "descriptionRequired": "A descricao e obrigatoria",
+    "descriptionTooShort": "A descricao deve conter ao menos dez caracteres",
+    "answerRequired": "O conteudo da resposta e obrigatorio",
+    "answerTooShort": "A resposta deve conter ao menos dez caracteres"
+  }
+}

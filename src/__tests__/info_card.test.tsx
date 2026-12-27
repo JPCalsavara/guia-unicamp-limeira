@@ -2,7 +2,6 @@ import React from 'react';
 import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { InfoCard } from '../components/InfoCard/InfoCard';
-import { CardGrid } from '../components/CardGrid/CardGrid';
 
 describe('Componente InfoCard', () => {
   it('deve renderizar titulo e corpo', () => {
@@ -44,21 +43,5 @@ describe('Componente InfoCard', () => {
     );
 
     expect(screen.getByRole('button', { name: 'Ver opcoes de moradia' })).toBeDefined();
-  });
-});
-
-describe('Componente CardGrid', () => {
-  it('deve renderizar todos os filhos', () => {
-    render(
-      <CardGrid>
-        <InfoCard title="Primeiro" body="Corpo um." />
-        <InfoCard title="Segundo" body="Corpo dois." />
-        <InfoCard title="Terceiro" body="Corpo tres." />
-      </CardGrid>
-    );
-
-    expect(screen.getByText('Primeiro')).toBeDefined();
-    expect(screen.getByText('Segundo')).toBeDefined();
-    expect(screen.getByText('Terceiro')).toBeDefined();
   });
 });

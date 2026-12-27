@@ -1,0 +1,80 @@
+{
+  "header": {
+    "badge": "Metricas Publicas e Termometro Discente",
+    "title": "Estatisticas em Producao e Indicadores Discentes",
+    "description": "Acompanhe em tempo real a audiencia do Guia de Sobrevivencia da FT, as secoes mais consultadas pelos alunos e os indicadores consolidados da comunidade academica."
+  },
+  "periods": {
+    "ariaLabel": "Selecione a janela de tempo das estatísticas",
+    "items": [
+      { "key": "24h", "label": "24 Horas" },
+      { "key": "7d", "label": "1 Semana" },
+      { "key": "30d", "label": "1 Mês" },
+      { "key": "6m", "label": "6 Meses" },
+      { "key": "1y", "label": "1 Ano" }
+    ]
+  },
+  "loading": "...",
+  "metrics": {
+    "views": { "label": "Visualizações no Período", "helper": "Páginas e tópicos consultados" },
+    "visitors": { "label": "Visitantes no Período", "helper": "Estudantes e pesquisadores" },
+    "dwell": { "label": "Permanência Média", "helper": "Tempo dedicado por conteúdo", "value": "{valor}s" },
+    "interaction": { "label": "Taxa de Interação", "helper": "Cliques em links e simuladores", "value": "{valor}%" }
+  },
+  "chart": {
+    "ariaLabel": "Gráfico de evolução da audiência",
+    "title": "Evolução da Audiência no Período de {periodo}",
+    "subtitle": "Distribuição de visualizações e visitantes únicos computados em produção",
+    "legendViews": "Visualizações",
+    "legendVisitors": "Visitantes",
+    "barTitle": "{rotulo}: {visualizacoes} visualizações, {visitantes} visitantes"
+  },
+  "devices": {
+    "title": "Acesso por Tipo de Dispositivo",
+    "subtitle": "Proporção de estudantes navegando via celular versus computador",
+    "mobileTitle": "Mobile: {pct}%",
+    "desktopTitle": "Desktop: {pct}%",
+    "mobileLegend": "Smartphones e Tablets:",
+    "desktopLegend": "Computadores de Mesa:",
+    "note": "A alta proporção móvel fundamenta a presença das novas pílulas de navegação rápida exclusivas para telas compactas."
+  },
+  "topTopics": {
+    "title": "Tópicos Mais Consultados na FT",
+    "subtitle": "Assuntos com maior interesse e tempo de leitura no portal",
+    "rank": "#{posicao}",
+    "views": "{acessos} acessos"
+  },
+  "survey": {
+    "title": "Termometro Discente: Indicadores da FT",
+    "subtitle": "Mapeamento de anseios, momentos no curso e desafios observados na comunidade academica da Faculdade de Tecnologia da Unicamp.",
+    "resultsTitle": "Resultados Consolidados da Comunidade Discente",
+    "total": "Total de {total} respostas consolidadas no termometro da FT",
+    "momento": "Momento no Curso",
+    "desafio": "Maior Desafio Universitário",
+    "objetivo": "Objetivo de Carreira"
+  },
+  "fallback": {
+    "totalViews": 85,
+    "visitors": 32,
+    "avgDwellSeconds": 118,
+    "interactionRatePct": 82,
+    "chart": [
+      { "label": "00h a 04h", "views": 6, "visitors": 2 },
+      { "label": "04h a 08h", "views": 8, "visitors": 4 },
+      { "label": "08h a 12h", "views": 26, "visitors": 11 },
+      { "label": "12h a 16h", "views": 22, "visitors": 8 },
+      { "label": "16h a 20h", "views": 15, "visitors": 5 },
+      { "label": "20h a 24h", "views": 8, "visitors": 2 }
+    ],
+    "mobilePct": 54,
+    "desktopPct": 46,
+    "topTopics": [
+      { "title": "BSI versus TADS: Matriz Comparativa", "views": 820, "avgDwellSeconds": 120 },
+      { "title": "Modelo de Currículo em LaTeX ATS", "views": 760, "avgDwellSeconds": 180 },
+      { "title": "Sazonalidade e Feiras de Estágio", "views": 690, "avgDwellSeconds": 110 },
+      { "title": "Estágio versus Trainee e Júnior", "views": 640, "avgDwellSeconds": 140 },
+      { "title": "Cálculo e o Efeito Cascata de Prog 1", "views": 580, "avgDwellSeconds": 150 }
+    ],
+    "totalVotos": 10
+  }
+}

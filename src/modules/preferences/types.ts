@@ -1,5 +1,6 @@
 // Tipos compartilhados do modulo de preferencias.
-export type ThemeOption = 'light' | 'dark';
+// Modo de cor do portal. O escuro e unico e ignora o tema do curso.
+export type ColorModeOption = 'light' | 'dark';
 
 export type FontSizeOption = 'normal' | 'large' | 'extralarge';
 

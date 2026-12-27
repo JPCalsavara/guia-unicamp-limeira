@@ -12,8 +12,8 @@
   align-items: center;
   justify-content: space-between;
   padding: $spacing-sm $spacing-md;
-  background-color: var(--surface-elevated);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
   border-radius: $radius-md;
   margin-bottom: $spacing-lg;
   cursor: pointer;
@@ -25,7 +25,7 @@
   }
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
   }
 }
 
@@ -33,14 +33,14 @@
   display: flex;
   align-items: center;
   gap: $spacing-sm;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
 }
 
 .mobileCurrentTopic {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -58,7 +58,7 @@
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: color-mix(in srgb, var(--palette-black) 50%, transparent);
     z-index: 998;
     backdrop-filter: blur(2px);
   }
@@ -94,18 +94,18 @@
   display: flex;
   align-items: center;
   gap: 0.625rem;
-  background-color: var(--surface-color);
-  border: 1px solid var(--border-color);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: 9999px;
   padding: 0.5rem 0.875rem 0.5rem 0.5rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 4px 20px color-mix(in srgb, var(--palette-black) 18%, transparent);
   cursor: pointer;
   max-width: calc(100vw - 2.5rem);
   backdrop-filter: blur(8px);
   transition: border-color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    border-color: var(--ft-blue);
+    border-color: var(--color-brand);
     transform: scale(1.02);
   }
 }
@@ -117,8 +117,8 @@
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background-color: var(--ft-blue-soft);
-  color: var(--ft-blue);
+  background-color: var(--color-brand-soft);
+  color: var(--color-brand);
   flex-shrink: 0;
 }
 
@@ -133,15 +133,15 @@
   font-size: 0.625rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--text-muted);
-  font-weight: 700;
+  color: var(--color-text-muted);
+  font-weight: var(--font-weight-bold);
   line-height: 1;
 }
 
 .pillTopicTitle {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--text-primary);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -150,7 +150,7 @@
 }
 
 .pillChevron {
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   margin-left: 0.25rem;
   flex-shrink: 0;
 }
@@ -159,7 +159,7 @@
 .sidebarContainer {
   display: flex;
   flex-direction: column;
-  background-color: var(--surface-color);
+  background-color: var(--color-surface);
 
   // Comportamento Mobile Bottom Sheet
   @media (max-width: 1023px) {
@@ -176,8 +176,8 @@
     padding: $spacing-lg;
     transform: translateY(100%);
     transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.25);
-    border-top: 1px solid var(--border-color);
+    box-shadow: 0 -8px 30px color-mix(in srgb, var(--palette-black) 25%, transparent);
+    border-top: 1px solid var(--color-border);
     border-right: none;
     overflow-y: auto;
 
@@ -200,7 +200,7 @@
       width: 4px;
     }
     &::-webkit-scrollbar-thumb {
-      background-color: var(--border-color);
+      background-color: var(--color-border);
       border-radius: 4px;
     }
   }
@@ -213,7 +213,7 @@
   justify-content: space-between;
   padding-bottom: $spacing-sm;
   margin-bottom: $spacing-sm;
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .outlineTitleGroup {
@@ -223,25 +223,25 @@
 }
 
 .headerChevron {
-  color: var(--text-muted);
+  color: var(--color-text-muted);
 }
 
 .headerFileIcon {
-  color: var(--ft-blue);
+  color: var(--color-brand);
 }
 
 .outlineTitle {
-  font-size: 0.8125rem;
-  font-weight: 700;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  color: var(--text-primary);
+  color: var(--color-text);
 }
 
 .closeMobileBtn {
   background: none;
   border: none;
-  color: var(--text-secondary);
+  color: var(--color-text-secondary);
   cursor: pointer;
   padding: $spacing-xs;
   border-radius: $radius-sm;
@@ -251,7 +251,7 @@
   }
 
   &:hover {
-    color: var(--text-primary);
+    color: var(--color-text);
   }
 }
 
@@ -279,13 +279,13 @@
   transition: background-color 0.15s ease;
 
   &:hover {
-    background-color: var(--surface-elevated);
+    background-color: var(--color-surface-raised);
   }
 
   &.highlighted {
     .itemLink {
-      color: var(--ft-blue);
-      font-weight: 600;
+      color: var(--color-brand);
+      font-weight: var(--font-weight-semibold);
     }
   }
 }
@@ -300,13 +300,13 @@
   border: none;
   padding: 0;
   cursor: pointer;
-  color: var(--text-muted);
+  color: var(--color-text-muted);
   border-radius: 2px;
   transition: color 0.15s ease;
 
   &:hover {
-    color: var(--text-primary);
-    background-color: var(--border-color);
+    color: var(--color-text);
+    background-color: var(--color-border);
   }
 }
 
@@ -318,9 +318,9 @@
 
 .itemLink {
   flex: 1;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
   text-decoration: none;
   line-height: 1.35;
   white-space: nowrap;
@@ -329,12 +329,12 @@
   transition: color 0.15s ease;
 
   &:hover {
-    color: var(--ft-blue);
+    color: var(--color-brand);
   }
 
   &.active {
-    color: var(--ft-blue);
-    font-weight: 700;
+    color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
   }
 }
 
@@ -352,7 +352,7 @@
   bottom: 0.4rem;
   left: 0;
   width: 1px;
-  background-color: var(--border-color);
+  background-color: var(--color-border);
 }
 
 .subgroupList {
@@ -371,8 +371,8 @@
 }
 
 .subgroupLink {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
   text-decoration: none;
   padding: 0.2rem 0.4rem;
   border-radius: $radius-sm;
@@ -384,13 +384,13 @@
   transition: all 0.15s ease;
 
   &:hover {
-    color: var(--ft-blue);
-    background-color: var(--surface-elevated);
+    color: var(--color-brand);
+    background-color: var(--color-surface-raised);
   }
 
   &.activeSub {
-    color: var(--ft-blue);
-    font-weight: 700;
-    background-color: var(--ft-blue-soft);
+    color: var(--color-brand);
+    font-weight: var(--font-weight-bold);
+    background-color: var(--color-brand-soft);
   }
 }

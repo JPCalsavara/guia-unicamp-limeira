@@ -1,0 +1,267 @@
+{
+  "slug": "home",
+  "hero": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "Faculdade de Tecnologia da Unicamp, Campus 1 Limeira"
+    },
+    "title": "Guia do Estudante da Faculdade de Tecnologia",
+    "description": "Orientações diretas sobre normas acadêmicas da DAC, conciliação de estágios em tecnologia, ferramentas de produtividade para os estudos e integração à vida universitária na FT.",
+    "actions": [
+      {
+        "label": "Guia do Calouro e Ingressante",
+        "href": "/calouros",
+        "icon": "arrow-right",
+        "variant": "primary"
+      },
+      {
+        "label": "Guia Acadêmico da DAC",
+        "href": "/academico",
+        "icon": "book-open",
+        "variant": "secondary"
+      },
+      {
+        "label": "Como Navegar e Acessibilidade",
+        "href": "#como-usar-o-guia",
+        "icon": "compass",
+        "variant": "tertiary"
+      }
+    ],
+    "scroll": {
+      "label": "Explorar o Guia",
+      "ariaLabel": "Rolar para explorar o portal"
+    }
+  },
+  "campusHighlight": {
+    "image": {
+      "src": "/images/biblioteca.png",
+      "alt": "Instalações da Biblioteca da Faculdade de Tecnologia da Unicamp",
+      "width": 540,
+      "height": 320
+    },
+    "badge": "Campus 1 Limeira",
+    "title": "Tradição, Tecnologia e Sustentabilidade",
+    "text": "A Faculdade de Tecnologia conecta formação acadêmica ao polo tecnológico regional, com laboratórios especializados da TIC, biblioteca setorial com cabines de estudo e integração com empresas de software.",
+    "link": {
+      "label": "Conhecer a infraestrutura de salas e laboratórios",
+      "href": "/campus"
+    }
+  },
+  "guide": {
+    "id": "como-usar-o-guia",
+    "badge": {
+      "icon": "compass",
+      "label": "Navegação Inteligente e Acessibilidade"
+    },
+    "title": "Como Navegar no Guia e Recursos Inclusivos",
+    "subtitle": "Aprenda a explorar os conteúdos de acordo com o momento da sua graduação, utilize a busca semântica instantânea e configure as ferramentas de acessibilidade",
+    "resources": [
+      {
+        "icon": "search",
+        "title": "Busca Semântica pela Lupa",
+        "text": "Pressione o atalho Ctrl K ou toque no ícone de lupa no topo para pesquisar códigos de matérias, nomes de professores, siglas da Unicamp e tópicos regimentais com destaque visual imediato.",
+        "action": {
+          "kind": "search",
+          "label": "Testar busca agora",
+          "ariaLabel": "Abrir barra de busca instantânea"
+        }
+      },
+      {
+        "icon": "eye",
+        "title": "Acessibilidade Inclusiva WCAG AA",
+        "text": "Utilize o botão flutuante no canto inferior direito para ativar contraste especial para daltonismo, aumentar a tipografia em degraus e acionar tradução em Libras com o VLibras. O portal é totalmente navegável via tecla Tab.",
+        "action": {
+          "kind": "status",
+          "label": "Disponível no botão flutuante"
+        }
+      },
+      {
+        "icon": "link",
+        "title": "Central Canônica de Links",
+        "text": "Acesse em um único ponto os sistemas essenciais: Grade DAC Online, SIGA, cardápio do RU, salas da FT, horários do fretado Linha 84, catálogo do CEL e acervo da Biblioteca SBU.",
+        "action": {
+          "kind": "link",
+          "label": "Abrir diretório de links",
+          "href": "/links",
+          "ariaLabel": "Acessar o diretório de links úteis"
+        }
+      }
+    ],
+    "stageFilter": {
+      "title": "Explore os Tópicos pelo Momento do seu Curso",
+      "subtitle": "Selecione o seu momento para filtrar prioridades imediatas e acessar os guias internos com visualização customizada",
+      "tabsAriaLabel": "Filtrar tópicos por momento da graduação",
+      "topicActionLabel": "Acessar tópico",
+      "tracks": {
+        "calouro": {
+          "label": "Bixo: 1º e 2º Semestres",
+          "description": "Foco inicial em ambientação, moradia, sobrevivência no ciclo básico e adaptação universitária",
+          "cta": {
+            "label": "Acessar Trilha do Ingressante",
+            "href": "/calouros"
+          },
+          "topics": [
+            {
+              "tag": "Moradia",
+              "title": "Onde Morar em Limeira",
+              "text": "Bairros lado FT versus lado FCA, principais avenidas e lista de imobiliárias",
+              "href": "/calouros#moradia-calouros"
+            },
+            {
+              "tag": "Ciclo Básico",
+              "title": "Alerta Crítico: Programação 1 Tranca a Grade",
+              "text": "Entenda o efeito cascata da retenção em TI e os plantões semanais de monitoria PAD",
+              "href": "/academico#alerta-prog1-tranca-tudo"
+            },
+            {
+              "tag": "Transporte",
+              "title": "Transporte e Ônibus Circular Gratuito",
+              "text": "Horários do circular entre FT e FCA e reserva do fretado Linha 84 para Campinas",
+              "href": "/calouros#transporte-circular"
+            }
+          ]
+        },
+        "meio": {
+          "label": "Cursando: 3º ao 6º Semestres",
+          "description": "Foco em aceleração curricular, monitoria, bolsas de pesquisa e integralização de extensão",
+          "cta": {
+            "label": "Acessar Guia Acadêmico para Cursando",
+            "href": "/academico?fase=meio"
+          },
+          "topics": [
+            {
+              "tag": "Monitoria",
+              "title": "Monitoria PAD e Mentoria PMU",
+              "text": "Requisitos para monitoria voluntária ou remunerada e modelo de e-mail pronto para docentes",
+              "href": "/academico?fase=meio#monitoria-pad"
+            },
+            {
+              "tag": "Pesquisa",
+              "title": "Iniciação Científica e Linha do Tempo",
+              "text": "Contato antecipado com orientador no meio do segundo semestre e bolsas PIBIC ou FAPESP",
+              "href": "/academico?fase=meio#iniciacao-cientifica"
+            },
+            {
+              "tag": "Extensão",
+              "title": "Horas Complementares e Extensão Obrigatória",
+              "text": "Cumprimento dos 10% de extensão na grade e prazos para envio de certificados",
+              "href": "/academico?fase=meio#horas-extensao"
+            }
+          ]
+        },
+        "formando": {
+          "label": "Formando: 7º e 8º Semestres",
+          "description": "Foco em estágio supervisionado, defesa de TCC, colação de grau oficial e formatura",
+          "cta": {
+            "label": "Acessar Guia de Formatura e Carreira",
+            "href": "/academico?fase=formando"
+          },
+          "topics": [
+            {
+              "tag": "Integralização",
+              "title": "Checklist de Formatura e 5 Requisitos DAC",
+              "text": "Cem por cento de créditos, aprovação em TCC, estágio, extensão e regularidade no Enade",
+              "href": "/academico?fase=formando#checklist-formatura"
+            },
+            {
+              "tag": "Colação",
+              "title": "Cerimônia de Formatura e Colação de Grau",
+              "text": "Solenidade oficial pública e gratuita na FT, becas, colação em gabinete e diploma digital",
+              "href": "/academico?fase=formando#cerimonia-formatura-colacao"
+            },
+            {
+              "tag": "Carreira",
+              "title": "Sazonalidade de Contratações e Trâmite DEAPE",
+              "text": "Regra de concomitância do estágio remunerado, normas para CLT e feiras de recrutamento",
+              "href": "/carreira?fase=formando#sazonalidade-estagio"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "manifesto": {
+    "icon": "compass",
+    "title": "O Propósito Deste Portal",
+    "text": "O ingresso na universidade pública exige navegar por normas burocráticas, planejamento de turnos e busca de estágio. Este portal reúne as informações essenciais em um único ponto, permitindo escolhas estratégicas para sua trajetória acadêmica e profissional."
+  },
+  "pillars": {
+    "title": "Áreas Temáticas do Guia",
+    "subtitle": "Selecione uma das seções abaixo para acessar orientações aprofundadas, tabelas e ferramentas",
+    "linkLabel": "Acessar seção completa",
+    "items": [
+      {
+        "id": "academico",
+        "icon": "book-open",
+        "badge": "Acadêmico",
+        "tone": "blue",
+        "title": "Estrutura Acadêmica e Regras da DAC",
+        "subtitle": "BSI versus TADS, Coeficientes CR e CP, Grade DAC Online e Estratégia de Formatura",
+        "description": "Entenda os limites de integralização, o impacto do CR na disputa por turmas noturnas e os cinco requisitos obrigatórios para colar grau.",
+        "href": "/academico"
+      },
+      {
+        "id": "carreira",
+        "icon": "briefcase",
+        "badge": "Carreira",
+        "tone": "emerald",
+        "title": "Carreira, Estágio e Currículo em LaTeX",
+        "subtitle": "Sazonalidade de Processos Seletivos, Template para Overleaf e Trilhas Tecnológicas",
+        "description": "Prepare seu currículo de página única otimizado para sistemas de triagem, confira o calendário de contratações e acesse benefícios para estudantes.",
+        "href": "/carreira"
+      },
+      {
+        "id": "estudos-ia",
+        "icon": "cpu",
+        "badge": "Metodologia",
+        "tone": "blue",
+        "title": "Inteligência Artificial nos Estudos e Código",
+        "subtitle": "Extração de Planos de Aula, Google Gemini, NotebookLM e Método Feynman",
+        "description": "Utilize prompts estruturados para converter ementas em cronogramas de estudo e domine a transição de assistentes para agentes autônomos.",
+        "href": "/estudos-ia"
+      },
+      {
+        "id": "campus",
+        "icon": "map-pin",
+        "badge": "Vida no Campus",
+        "tone": "emerald",
+        "title": "Campus, Espaços e Convivência em Limeira",
+        "subtitle": "Reserva e Alocação de Salas na FT, Bandejão, Circular e Organizações Estudantis",
+        "description": "Consulte ocupação de salas na intranet, descubra como justificar espaços maiores e conheça as entidades estudantis e serviços de transporte.",
+        "href": "/campus"
+      }
+    ]
+  },
+  "quickAccess": {
+    "icon": "shield-check",
+    "title": "Sistemas de Uso Frequente na Unicamp",
+    "subtitle": "Acesse diretamente os portais oficiais de gestão e acompanhamento",
+    "items": [
+      {
+        "href": "https://grade.daconline.unicamp.br/login/",
+        "title": "Grade DAC Online",
+        "description": "Acompanhamento curricular e integralização"
+      },
+      {
+        "href": "https://sistemas.ft.unicamp.br/salas",
+        "title": "Alocação de Salas FT",
+        "description": "Consulta de ocupação de salas e anfiteatros"
+      },
+      {
+        "href": "https://sistemas.prefeituralimeira.unicamp.br/RU/view/site/cardapio.php",
+        "title": "Cardápio do Bandejão",
+        "description": "Refeições diárias no Campus 1 e Campus 2"
+      },
+      {
+        "href": "https://sistemas.prefeituralimeira.unicamp.br/intercamp/",
+        "title": "Reserva Intercamp Linha 84",
+        "description": "Fretado gratuito entre Limeira e Campinas"
+      }
+    ],
+    "allLinks": {
+      "label": "Ver Todos os Sistemas no Diretório Completo de Links",
+      "href": "/links",
+      "ariaLabel": "Ver todos os links e sistemas no diretório completo"
+    }
+  }
+}

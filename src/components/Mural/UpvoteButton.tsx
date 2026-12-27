@@ -3,6 +3,7 @@
 import React from 'react';
 import { ChevronUp } from 'lucide-react';
 import styles from './mural.module.scss';
+import text from '@/content/ui/mural.json';
 
 interface UpvoteButtonProps {
   count: number;
@@ -16,14 +17,14 @@ export function UpvoteButton({ count, voted, onToggle }: UpvoteButtonProps) {
       type="button"
       onClick={onToggle}
       aria-pressed={voted}
-      aria-label={voted ? 'Remover apoio desta duvida' : 'Apoiar esta duvida'}
+      aria-label={voted ? text.upvote.remove : text.upvote.add}
       className={`${styles.upvote} ${voted ? styles.upvoteActive : ''}`}
     >
       <ChevronUp size={18} aria-hidden="true" />
       <span className={styles.upvoteCount} aria-live="polite">
         {count}
       </span>
-      <span className={styles.upvoteLabel}>Apoios</span>
+      <span className={styles.upvoteLabel}>{text.upvote.label}</span>
     </button>
   );
 }

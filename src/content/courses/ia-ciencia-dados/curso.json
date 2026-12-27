@@ -1,0 +1,197 @@
+{
+  "slug": "ia-ciencia-dados",
+  "header": {
+    "badge": {
+      "icon": "graduation-cap",
+      "label": "{unidade}"
+    },
+    "title": "{curso}",
+    "description": "Oferecer graduação presencial em período integral de oito semestres, com 40 vagas regulares e gestão compartilhada entre a FT e a FCA no campus de Limeira, integrando núcleo comum de IA e ciência de dados, projetos integradores contínuos e três ênfases opcionais de aprofundamento a partir do sétimo semestre."
+  },
+  "sidebarTitle": "{sigla}",
+  "sections": [
+    {
+      "id": "visao-geral",
+      "frame": "card",
+      "icon": "compass",
+      "title": "Visão Geral e Perfil do Egresso",
+      "subtitle": "Bacharelado em turno integral oferecido na FT e FCA, código DAC 113",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bacharel com formação interdisciplinar em computação, matemática, estatística, aprendizado de máquina, engenharia de dados e inteligência artificial responsável, capacitado a modelar problemas complexos e liderar soluções orientadas por dados em saúde, setor público, cidades inteligentes, finanças, indústria, agronegócio e pesquisa."
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Integralização"
+              },
+              "title": "8 semestres sugeridos",
+              "text": "Prazo máximo oficial de 12 semestres na DAC, com limite de 32 créditos por período letivo."
+            },
+            {
+              "badge": {
+                "label": "Carga Horária"
+              },
+              "title": "218 créditos, 3270 horas",
+              "text": "36 créditos ou 540 horas de extensão curricularizada no catálogo vigente."
+            },
+            {
+              "badge": {
+                "label": "Eixos de Formação"
+              },
+              "title": "7 frentes estruturantes",
+              "text": "Núcleo Comum em Computação, Engenharia de Dados e Inteligência Artificial; Núcleo Comum em Matemática e Estatística; Competências Transversais e IA Responsável; Projetos Integradores ao longo da graduação; Ênfase CI em Cidades Inteligentes e Sustentáveis, 218 créditos totais; Ênfase GD em Administração Pública e Governo Digital, 220 créditos totais; Ênfase SE em Saúde e Esporte de Alto Rendimento, 218 créditos totais."
+            },
+            {
+              "badge": {
+                "label": "Catálogos Ativos"
+              },
+              "title": "1 versão mapeada",
+              "text": "Catálogo oficial de ingresso 2027 com núcleo comum e três ênfases de aprofundamento disponíveis para consulta logo abaixo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grade-curricular",
+      "frame": "none",
+      "title": "Grade Curricular Oficial",
+      "blocks": [
+        {
+          "type": "component",
+          "name": "CurriculumGrids",
+          "courseId": "ia-ciencia-dados"
+        }
+      ]
+    },
+    {
+      "id": "infraestrutura-e-fontes",
+      "frame": "card",
+      "icon": "flask-conical",
+      "title": "Laboratórios, Fontes Oficiais e Guias Gerais",
+      "subtitle": "Espaços acadêmicos descritos no Projeto Pedagógico e canais canônicos da FT e da DAC",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 1",
+              "text": "Infraestrutura compartilhada entre a Faculdade de Tecnologia FT e a Faculdade de Ciências Aplicadas FCA no campus de Limeira"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 2",
+              "text": "Laboratórios de ensino de informática e laboratórios de pesquisa em IA, ciência de dados, computação visual e alto desempenho da FT e da FCA"
+            },
+            {
+              "badge": {
+                "label": "Infraestrutura"
+              },
+              "title": "Ambiente Acadêmico 3",
+              "text": "Bibliotecas integradas ao SBU na FT e na FCA, auditórios, salas de metodologias ativas e serviços estudantis de Limeira"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "items": [
+            {
+              "href": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/ia",
+              "title": "Página Oficial de IACD na FT",
+              "description": "Portal da coordenação de Bacharelado em Inteligência Artificial e Ciência de Dados com normativas internas, projetos pedagógicos e comunicados oficiais.",
+              "meta": "ft.unicamp.br/pt-br/graduacao/cursos/ia"
+            },
+            {
+              "href": "https://iacd.ft.unicamp.br",
+              "title": "Portal Oficial de IA e Ciência de Dados Unicamp Limeira",
+              "description": "Informações institucionais sobre a graduação compartilhada entre FT e FCA, trilhas de aprofundamento e formas de ingresso.",
+              "meta": "iacd.ft.unicamp.br"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/113g/index.html",
+              "title": "Catálogo DAC 2027 de IACD",
+              "description": "Documento canônico da Diretoria Acadêmica com integralização, currículo pleno, ementas e pré-requisitos oficiais.",
+              "meta": "dac.unicamp.br/sistemas/catalogos/grad/catalogo2027"
+            },
+            {
+              "href": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+              "title": "Catálogos de Todos os Anos de Ingresso na DAC",
+              "description": "Consulta oficial a catálogos anteriores para estudantes vinculados a versões prévias do Projeto Pedagógico.",
+              "meta": "dac.unicamp.br/portal/graduacao/catalogos-de-cursos"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "items": [
+            {
+              "badge": {
+                "label": "Calouros"
+              },
+              "title": "Primeiros passos",
+              "text": "Matrícula, moradia, bandejão, transporte e bolsas para quem acabou de ingressar.",
+              "actions": [
+                {
+                  "label": "Abrir guia do calouro",
+                  "href": "/calouros",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Acadêmico"
+              },
+              "title": "Vida acadêmica",
+              "text": "Coeficientes CR e CP, calendário letivo, monitoria PAD, iniciação científica e formatura.",
+              "actions": [
+                {
+                  "label": "Abrir guia acadêmico",
+                  "href": "/academico",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Carreira"
+              },
+              "title": "Estágio e mercado",
+              "text": "Planejamento de estágio, preparação técnica e caminhos profissionais em Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia de carreira",
+                  "href": "/carreira",
+                  "external": false
+                }
+              ]
+            },
+            {
+              "badge": {
+                "label": "Campus"
+              },
+              "title": "Vida no campus",
+              "text": "Espaços, bibliotecas, restaurante universitário e serviços dos campi de Limeira.",
+              "actions": [
+                {
+                  "label": "Abrir guia do campus",
+                  "href": "/campus",
+                  "external": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

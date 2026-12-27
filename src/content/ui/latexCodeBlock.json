@@ -1,0 +1,15 @@
+{
+  "fileName": "curriculo.tex",
+  "badge": "Formato devcelio resume template",
+  "github": {
+    "href": "https://github.com/devcelio/resume-template",
+    "label": "Ver no GitHub"
+  },
+  "copyAriaLabel": "Copiar código LaTeX completo",
+  "copy": "Copiar Código LaTeX",
+  "copied": "Copiado para a Área de Transferência",
+  "overleaf": {
+    "href": "https://www.overleaf.com",
+    "label": "Abrir Overleaf"
+  }
+}

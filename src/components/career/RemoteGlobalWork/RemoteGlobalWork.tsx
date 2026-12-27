@@ -1,0 +1,63 @@
+import React from 'react';
+import { CheckCircle2 } from 'lucide-react';
+import { remoteGlobalWorkData } from '@/data/careerExpanded';
+import { SectionCard } from '@/components/layout/ContentSection/ContentSection';
+import { Heading } from '@/components/blocks/Heading/Heading';
+import { ActionButton } from '@/components/blocks/ActionButton/ActionButton';
+import { Flow } from '@/components/blocks/Flow/Flow';
+import text from '@/content/ui/remoteGlobalWork.json';
+
+// Guia de trabalho remoto para o exterior, lido de src/data/careerExpanded.
+export function RemoteGlobalWork() {
+  return (
+    <SectionCard icon="globe" iconSize={24} title={remoteGlobalWorkData.title} subtitle={remoteGlobalWorkData.description}>
+      <Flow gap="xl">
+        <Flow id="requisitos-vagas-gringa">
+          <Heading title={text.requirementsTitle} />
+          {remoteGlobalWorkData.requisitos.map((req, idx) => (
+            <div key={idx}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
+                <CheckCircle2 size={18} color="var(--color-accent)" />
+                <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-text)', margin: 0 }}>
+                  {req.titulo}
+                </h4>
+              </div>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.5, margin: 0 }}>
+                {req.detalhe}
+              </p>
+            </div>
+          ))}
+        </Flow>
+
+        <Flow>
+          <Heading title={text.platformsTitle} />
+          {remoteGlobalWorkData.plataformas.map((plat, idx) => (
+            <div key={idx}>
+              <h4 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--color-text)', marginBottom: '0.35rem' }}>
+                {plat.nome}
+              </h4>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', marginBottom: '0.75rem', lineHeight: 1.5 }}>
+                {plat.modelo}
+              </p>
+              <ActionButton action={{ label: text.platformAction, href: plat.url, external: true }} variant="link" />
+            </div>
+          ))}
+        </Flow>
+
+        <Flow id="tributacao-pj-exterior">
+          <Heading title={text.taxTitle} />
+          {remoteGlobalWorkData.tributacao.map((trib, idx) => (
+            <div key={idx}>
+              <h4 style={{ fontSize: '0.9375rem', fontWeight: 700, color: 'var(--color-brand)', marginBottom: '0.35rem' }}>
+                {trib.conceito}
+              </h4>
+              <p style={{ fontSize: '0.875rem', color: 'var(--color-text-secondary)', lineHeight: 1.5, margin: 0 }}>
+                {trib.explicacao}
+              </p>
+            </div>
+          ))}
+        </Flow>
+      </Flow>
+    </SectionCard>
+  );
+}

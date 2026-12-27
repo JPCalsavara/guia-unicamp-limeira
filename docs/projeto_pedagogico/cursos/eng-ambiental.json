@@ -1,0 +1,4908 @@
+{
+  "id": "eng-ambiental",
+  "codigoDac": "89",
+  "slugDac": "89g",
+  "nome": "Engenharia Ambiental",
+  "sigla": "Eng. Ambiental",
+  "modalidade": "Bacharelado",
+  "unidade": "FT",
+  "unidadesCompartilhadas": [
+    "FT"
+  ],
+  "turno": "Noturno",
+  "janelaAnosIngresso": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "linksOficiais": {
+    "siteCursoFt": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/ea",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/curriculo.html"
+  },
+  "documentosPpcLocais": [
+    "docs/projeto_pedagogico/PPC_EA_23.pdf"
+  ],
+  "informacoesGerais": {
+    "perfilEgresso": "Engenheiro com sólida base científica e visão interdisciplinar, ética e socioambiental, apto a analisar sistemas e processos ambientais, diagnosticar e mitigar impactos, gerenciar saneamento ambiental, recursos hídricos, resíduos sólidos, poluição atmosférica e políticas públicas alinhadas aos Objetivos de Desenvolvimento Sustentável.",
+    "objetivos": "Formar bacharéis em Engenharia Ambiental no período noturno em doze semestres, conciliando rigor básico de engenharia com atuação prática em laboratório, campo e projetos comunitários de extensão.",
+    "estagio": "Obrigatório por meio da disciplina EB920 Estágio Supervisionado, exigindo pré-requisito AA460 correspondente a 60 por cento do curso concluído e carga mínima de 180 horas realizadas de forma contemporânea à matrícula. Estágio não obrigatório permitido sem exigência de CP mínimo conforme normativa do curso e gestão via DEAPE.",
+    "tcc": "Obrigatório em duas etapas: EB905 Introdução ao Trabalho de Conclusão de Curso com 2 créditos e EB910 Trabalho de Conclusão de Curso com 4 créditos, podendo ser desenvolvido individualmente ou em dupla e com possibilidade de foco em extensão universitária.",
+    "extensao": "A partir do catálogo 2023 incorpora 360 horas ou 24 créditos de extensão universitária em disciplinas obrigatórias com vetores OE e PE, destacando EB106, EB308, EB306, EB807, EB505, EB506, EB604, EB806, EB607, EB801, EB904, EB908 Projeto Integrador com 6 créditos e EB928 Atividades Complementares de Extensão com 2 créditos.",
+    "eletivas": "Nos catálogos 2024 a 2026 exige 10 créditos em disciplinas eletivas livres na própria FT ou em qualquer unidade da Unicamp. No catálogo 2023 exigia 10 créditos livres mais bloco específico de 4 créditos de TCC entre EB910 ou EB911.",
+    "atividadesComplementares": "No PPC 2023 em diante exige duas disciplinas obrigatórias: EB930 Atividades Complementares com 4 créditos e EB928 Atividades Complementares de Extensão com 2 créditos, pontuadas segundo normativa própria do NDE de Engenharia Ambiental.",
+    "eixosFormacao": [
+      "Básicas: matemática, física, química, biologia e metodologia científica",
+      "Diagnóstico, Avaliação e Mitigação Ambiental",
+      "Saneamento Ambiental",
+      "Gestão Ambiental e Integração"
+    ],
+    "infraestruturaLaboratorios": [
+      "Laboratório Físico-Químico, Laboratório de Microbiologia, Laboratório de Hidráulica e Laboratório de Física Espaço Explora",
+      "Laboratório de Solos e Pavimentação e Laboratório de Topografia compartilhados com a área de Transportes",
+      "Estação de Monitoramento da Qualidade do Ar e Estação Compacta de Tratamento de Esgotos no Campus I",
+      "Laboratórios de pesquisa ambiental: LADESSAM, LAEG, LQACNA, LAECOS, LEMA, LAMOAM, Geologia, GOTAS, LACAN e LAPPA",
+      "Cinco laboratórios de informática, sala de metodologias ativas, biblioteca SBU, auditórios e estrutura completa do Campus I"
+    ],
+    "observacoesPortal": [
+      "Em src/content/data/courses.json o curso eng-ambiental está cadastrado com durationSemesters igual a 10, mas o curso é noturno e possui duração padrão de 12 semestres e prazo máximo de 18 semestres tanto no PPC quanto nos catálogos DAC de 2020 a 2026."
+    ]
+  },
+  "catalogoPorAno": {
+    "2020": "cat-2020-2022",
+    "2021": "cat-2020-2022",
+    "2022": "cat-2020-2022",
+    "2023": "cat-2023",
+    "2024": "cat-2024-2026",
+    "2025": "cat-2024-2026",
+    "2026": "cat-2024-2026"
+  },
+  "versoes": [
+    {
+      "id": "cat-2020-2022",
+      "titulo": "Catálogos 2020 a 2022, anterior ao novo PPC 2023",
+      "anoReferenciaDac": 2021,
+      "anosIngresso": [
+        2020,
+        2021,
+        2022
+      ],
+      "ppcReferencia": "PPC Engenharia Ambiental 2017, vigente nos catálogos 2020 a 2022",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/89g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/89g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 12,
+        "prazoMinimoSemestres": 12,
+        "prazoMaximoSemestres": 18,
+        "creditosTotais": 242,
+        "cargaHorariaTotalHoras": 3630,
+        "cargaHorariaExtensaoHoras": 0,
+        "creditosExtensao": 0,
+        "creditosExtensaoObrigatoriasGrade": 0,
+        "limiteCreditosSemestre": 26,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 242 créditos, correspondentes a 3630 horas de atividades supervisionadas, que poderão ser integralizadas em 12 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 18 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB101",
+              "nome": "Cálculo I",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções reais de uma variável real. Limite.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb101"
+            },
+            {
+              "codigo": "EB102",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Matrizes, Sistemas Lineares e Determinantes. Espaços Vetoriais de Dimensão Finita.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb102"
+            },
+            {
+              "codigo": "EB105",
+              "nome": "Biologia Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Classificação dos organismos, nomenclatura. Células procarióticas e eucarióticas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb105"
+            },
+            {
+              "codigo": "EB106",
+              "nome": "Introdução à Engenharia Ambiental",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "A crise ambiental. Noções sobre poluição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb106"
+            },
+            {
+              "codigo": "EB205",
+              "nome": "Metodologia Científica e Tecnológica",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Método científico: conceitos e histórico; métodos e técnicas de pesquisa; Pesquisa: conceitos, definições e tipos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb205"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB103",
+              "nome": "Física Geral I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Cinemática do ponto. Leis de Newton.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb103"
+            },
+            {
+              "codigo": "EB104",
+              "nome": "Laboratório de Física I",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Experiências de laboratório sobre: cinemática do ponto, Leis de Newton, estática e dinâmica da partícula, trabalho e energia, conservação da energia, momento linear e sua conservação, colisões.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb104"
+            },
+            {
+              "codigo": "EB201",
+              "nome": "Cálculo II",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101",
+                "ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções de várias variáveis reais. Fórmula de Taylor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb201"
+            },
+            {
+              "codigo": "EB202",
+              "nome": "Química Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Fórmulas e equações químicas. Classificação periódica e propriedades dos elementos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb202"
+            },
+            {
+              "codigo": "EB207",
+              "nome": "Microbiologia Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB105",
+                "ST107"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Diversidade Microbiana. Microbiologia da água: Poluição da água.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb207"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB203",
+              "nome": "Física Geral II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103",
+                "ST109"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Oscilações. Gravitação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb203"
+            },
+            {
+              "codigo": "EB204",
+              "nome": "Laboratório de Física II",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "EB103+EB104"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Experiências de laboratório sobre: oscilações, gravitação, ondas em meios elásticos, ondas sonoras, hidrostática e hidrodinâmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb204"
+            },
+            {
+              "codigo": "EB301",
+              "nome": "Cálculo III",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Séries numéricas e séries de funções. Equações diferenciais ordinárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb301"
+            },
+            {
+              "codigo": "EB304",
+              "nome": "Química Ambiental e Experimental",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Características das águas de abastecimento. Padrões de Potabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb304"
+            },
+            {
+              "codigo": "EB401",
+              "nome": "Comunicação e Expressão",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Desenvolvimento verbal. Organização do pensamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb401"
+            },
+            {
+              "codigo": "EB407",
+              "nome": "Climatologia",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB106"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Elementos e Fatores Climáticos. Tipos de Classificação de Climas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb407"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB303",
+              "nome": "Expressão Gráfica",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções fundamentais para o desenho técnico. Teoria das projeções ortogonais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb303"
+            },
+            {
+              "codigo": "EB305",
+              "nome": "Química Orgânica Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202",
+                "ST108"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Nomenclatura geral dos compostos orgânicos. Ácidos e bases orgânicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb305"
+            },
+            {
+              "codigo": "EB306",
+              "nome": "Ética, Educação e Ambiente",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Educação Ambiental. A relação ser Humano-Natureza e as Relações Sociais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb306"
+            },
+            {
+              "codigo": "EB404",
+              "nome": "Geologia e Pedologia",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções gerais de geologia. Identificação de rochas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb404"
+            },
+            {
+              "codigo": "EB405",
+              "nome": "Mecânica dos Sólidos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103+EB201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estática, conceitos fundamentais. Equilíbrio de um ponto material.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb405"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "EB206",
+              "nome": "Eletrotécnica Aplicada",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Revisão de conceitos básicos. Elementos e leis de circuitos elétricos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb206"
+            },
+            {
+              "codigo": "EB302",
+              "nome": "Algoritmos e Programação e Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb302"
+            },
+            {
+              "codigo": "EB402",
+              "nome": "Fenômenos de Transporte",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB203+EB301"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Estática e cinemática de fluidos. Equações gerais da dinâmica dos fluidos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb402"
+            },
+            {
+              "codigo": "EB502",
+              "nome": "Topografia",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB303",
+                "ST103"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos fundamentais. Fundamentos aerofotogramétricos e fotointerpretação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb502"
+            },
+            {
+              "codigo": "EB504",
+              "nome": "Resistência dos Materiais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201+EB405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Vinculação das estruturas, definições e considerações gerais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb504"
+            },
+            {
+              "codigo": "EB802",
+              "nome": "Administração de Empresas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Evolução do pensamento em administração. Tendências contemporâneas em administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb802"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB403",
+              "nome": "Estatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estatística descritiva. Probabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb403"
+            },
+            {
+              "codigo": "EB406",
+              "nome": "Cálculo Numérico",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Erro de truncamento e arredondamento. Aritmética de ponto flutuante.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb406"
+            },
+            {
+              "codigo": "EB501",
+              "nome": "Hidráulica I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Equação da Energia. Perdas distribuídas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb501"
+            },
+            {
+              "codigo": "EB503",
+              "nome": "Mecânica dos Solos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB404",
+                "EB404+ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Propriedades e índices. Identificação tactil-visual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb503"
+            },
+            {
+              "codigo": "EB506",
+              "nome": "Saúde Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB207",
+                "ST207"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Conceitos de Saúde. Noções de Epidemiologia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb506"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB505",
+              "nome": "Ecologia Geral e Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB105"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "História da ecologia. Ecologia Evolutiva e Comportamental.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb505"
+            },
+            {
+              "codigo": "EB601",
+              "nome": "Hidráulica II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB501"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Canais. Regimes de escoamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb601"
+            },
+            {
+              "codigo": "EB701",
+              "nome": "Hidrologia e Drenagem",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB304+EB404",
+                "EB403+EB502",
+                "*ST211+*ST301"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Ciência hidrologia. Ciclo hidrológico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb701"
+            },
+            {
+              "codigo": "EB704",
+              "nome": "Economia e Finanças",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Introdução à Economia; economia política e marxista.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb704"
+            },
+            {
+              "codigo": "EB705",
+              "nome": "Recursos Energéticos e Meio Ambiente",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA430"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Recursos energéticos e matriz energética do Brasil.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb705"
+            },
+            {
+              "codigo": "EB706",
+              "nome": "Recuperação de Áreas Degradadas",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos de degradação e recuperação; ecologia florestal, restauração de processos ecológicos, procedimentos para recuperação de áreas degradadas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb706"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB602",
+              "nome": "Operações Unitárias",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Operações de separação como adsorção, absorção, troca de íons, processos com membranas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb602"
+            },
+            {
+              "codigo": "EB603",
+              "nome": "Ciência e Tecnologia dos Materiais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Introdução a Ciência dos Materiais. Materiais de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb603"
+            },
+            {
+              "codigo": "EB605",
+              "nome": "Monitoramento Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB106"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Monitoramento da qualidade da água; programas de controle.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb605"
+            },
+            {
+              "codigo": "EB702",
+              "nome": "Sistemas de Abastecimento e Tratamento de Água",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB501+EB601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Abastecimento de Água; Tecnologias de Tratamento de Água; Tratamento de Água em Ciclo Completo; Desinfecção; Filtração Direta Ascendente; Filtração Direta Descendente; Dupla Filtração; Floto-Filtração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb702"
+            },
+            {
+              "codigo": "EB805",
+              "nome": "Hidrologia das Águas Subterrâneas",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB701"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Recursos hídricos. Tipos de aqüífero.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb805"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB604",
+              "nome": "Toxicologia Regulatória",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB304",
+                "ST405"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos básicos de toxicologia, agentes tóxicos, avaliação da toxicidade e da exposição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb604"
+            },
+            {
+              "codigo": "EB804",
+              "nome": "Sistemas de Esgotamento e Tratamento de Águas Residuárias",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB501+EB601"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Esgotamento. Alternativas para tratamento de águas residuárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb804"
+            },
+            {
+              "codigo": "EB907",
+              "nome": "Produção Mais Limpa",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB602",
+                "EB605",
+                "ST310"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Identificação de aspectos e impactos ambientais em processos industriais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb907"
+            },
+            {
+              "codigo": "ST314",
+              "nome": "Segurança, Saúde e Meio Ambiente",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Meio ambiente do trabalho e social: riscos à saúde das pessoas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/st.html#disc-st314"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB606",
+              "nome": "Gerenciamento de Resíduos Sólidos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB304+EB404",
+                "ST405"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Classificação de Resíduos. Política Nacional de Resíduos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb606"
+            },
+            {
+              "codigo": "EB801",
+              "nome": "Sistemas de Informações Geográficas",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB502"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Elementos essenciais do SIG. Estrutura de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb801"
+            },
+            {
+              "codigo": "EB803",
+              "nome": "Controle da Poluição do Ar",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB605",
+                "ST310"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Caracterização de poluentes atmosféricos. Tipos de equipamentos de controle de poluição do ar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb803"
+            },
+            {
+              "codigo": "EB902",
+              "nome": "Direito e Legislação Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Fundamentos do direito ambiental e questões de direito ambiental internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb902"
+            }
+          ]
+        },
+        {
+          "numero": 11,
+          "rotulo": "11º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB703",
+              "nome": "Construção e Meio Ambiente",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Impactos ambientais da construção civil. Resíduos de Construção Civil: definições, gerenciamento e legislação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb703"
+            },
+            {
+              "codigo": "EB901",
+              "nome": "Modelos Computacionais para Sistemas Ambientais",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB302+EB406"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Aplicação de modelos computacionais no estudo de sistemas do meio ambiente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb901"
+            },
+            {
+              "codigo": "EB903",
+              "nome": "Avaliação dos Impactos Ambientais",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB605+EB606+EB803",
+                "EB606+ST310"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Documentação jurídica na área ambiental: conceitos, tratamentos e aplicação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb903"
+            },
+            {
+              "codigo": "EB904",
+              "nome": "Planejamento e Gestão Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB605+EB606",
+                "EB803+ST310",
+                "ST310+ST411"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Conceitos de gestão planejamento ambiental. Etapas e estrutura do planejamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb904"
+            },
+            {
+              "codigo": "EB905",
+              "nome": "Introdução ao Trabalho de Conclusão de Curso",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Definir o Plano do Trabalho do Trabalho de Conclusão de Curso, contendo a revisão bibliográfica, objetivos e metodologia sobre o trabalho a ser desenvolvido, sob a orientação de um professor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb905"
+            }
+          ]
+        },
+        {
+          "numero": 12,
+          "rotulo": "12º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "EB910",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "EB905"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Realização do Trabalho de Conclusão de Curso, com objetivo de aprofundar e aplicar os conhecimentos específicos das disciplinas, sob orientação de um professor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb910"
+            },
+            {
+              "codigo": "EB920",
+              "nome": "Estágio Supervisionado",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 10,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Realização do Estágio Supervisionado em Engenharia Ambiental, sob orientação de um professor e um supervisor na empresa ou instituição onde o estágio será desenvolvido.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb920"
+            },
+            {
+              "codigo": "EB930",
+              "nome": "Atividades Complementares",
+              "creditos": 6,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Participação em Atividades Complementares. A matrícula nesta disciplina será autorizada pela Coordenação do Curso mediante apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/eb.html#disc-eb930"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2023",
+      "titulo": "Catálogo 2023, implantação do novo PPC conforme DCN 2019 e extensão",
+      "anoReferenciaDac": 2023,
+      "anosIngresso": [
+        2023
+      ],
+      "ppcReferencia": "PPC Engenharia Ambiental 2023",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/89g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/89g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 12,
+        "prazoMinimoSemestres": 12,
+        "prazoMaximoSemestres": 18,
+        "creditosTotais": 242,
+        "cargaHorariaTotalHoras": 3630,
+        "cargaHorariaExtensaoHoras": 360,
+        "creditosExtensao": 24,
+        "creditosExtensaoObrigatoriasGrade": 24,
+        "limiteCreditosSemestre": 26,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 242 créditos, correspondentes a 3630 horas de atividades supervisionadas, que poderão ser integralizadas em 12 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 18 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 10 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 10,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 4 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 4,
+          "quantidadeOpcoes": 2,
+          "opcoes": [
+            "EB910 Trabalho de Conclusão de Curso",
+            "EB911 Trabalho de conclusão de curso: extensão"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2020-2022",
+        "resumo": "Em relação à versão anterior: 16 disciplinas incluídas na grade sugerida; 15 disciplinas removidas da grade sugerida; 2 disciplinas reposicionadas entre semestres; 7 disciplinas com carga de extensão atualizada.",
+        "disciplinasAdicionadas": [
+          "EB307 Química Sanitária e Experimental",
+          "EB308 Introdução à Extensão Universitária",
+          "EB607 Gerenciamento de Resíduos Sólidos",
+          "EB707 Sistemas de Abastecimento e Tratamento de Água",
+          "EB708 Introdução à Economia",
+          "EB709 Atmosfera: Qualidade e Monitoramento",
+          "EB806 Sistemas de Esgotamento e Tratamento de Águas Residuárias",
+          "EB807 Introdução à Administração de Organizações",
+          "EB808 Qualidade do Solo e gerenciamento de áreas contaminadas",
+          "EB810 Hidrogeologia",
+          "EB906 Ergonomia e Segurança do Trabalho",
+          "EB908 Projeto Integrador",
+          "EB928 Atividades Complementares: Extensão",
+          "EB941 Hidrologia",
+          "EB973 Drenagem Urbana",
+          "TT219 Fundamentos de Eletricidade"
+        ],
+        "disciplinasRemovidas": [
+          "EB206 Eletrotécnica Aplicada",
+          "EB304 Química Ambiental e Experimental",
+          "EB401 Comunicação e Expressão",
+          "EB603 Ciência e Tecnologia dos Materiais",
+          "EB605 Monitoramento Ambiental",
+          "EB606 Gerenciamento de Resíduos Sólidos",
+          "EB701 Hidrologia e Drenagem",
+          "EB702 Sistemas de Abastecimento e Tratamento de Água",
+          "EB703 Construção e Meio Ambiente",
+          "EB704 Economia e Finanças",
+          "EB802 Administração de Empresas",
+          "EB804 Sistemas de Esgotamento e Tratamento de Águas Residuárias",
+          "EB805 Hidrologia das Águas Subterrâneas",
+          "EB910 Trabalho de Conclusão de Curso",
+          "ST314 Segurança, Saúde e Meio Ambiente"
+        ],
+        "alteracoesSemestre": [
+          "EB403 do 6º para o 5º semestre",
+          "EB506 do 6º para o 7º semestre"
+        ],
+        "alteracoesCreditos": [
+          "EB930 de 6 para 4 créditos"
+        ],
+        "alteracoesExtensao": [
+          "EB106 de 0 para 1 créditos de extensão",
+          "EB306 de 0 para 2 créditos de extensão",
+          "EB505 de 0 para 2 créditos de extensão",
+          "EB506 de 0 para 1 créditos de extensão",
+          "EB604 de 0 para 1 créditos de extensão",
+          "EB801 de 0 para 1 créditos de extensão",
+          "EB904 de 0 para 2 créditos de extensão"
+        ]
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB101",
+              "nome": "Cálculo I",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções reais de uma variável real. Limite.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb101"
+            },
+            {
+              "codigo": "EB102",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Matrizes, Sistemas Lineares e Determinantes. Espaços Vetoriais de Dimensão Finita.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb102"
+            },
+            {
+              "codigo": "EB105",
+              "nome": "Biologia Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 1,
+                "O": 1,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Classificação dos organismos, nomenclatura. Células procarióticas e eucarióticas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb105"
+            },
+            {
+              "codigo": "EB106",
+              "nome": "Introdução à Engenharia Ambiental",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "A crise ambiental. Noções sobre poluição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb106"
+            },
+            {
+              "codigo": "EB205",
+              "nome": "Metodologia Científica e Tecnológica",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Método científico: conceitos e histórico; métodos e técnicas de pesquisa; Pesquisa: conceitos, definições e tipos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb205"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB103",
+              "nome": "Física Geral I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Cinemática do ponto. Leis de Newton.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb103"
+            },
+            {
+              "codigo": "EB104",
+              "nome": "Laboratório de Física I",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Método científico, grandezas físicas e suas medidas; Erros e Propagação de Erros; Algarismos Significativos; Método dos Mínimos Quadrados; Linearização e Gráficos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb104"
+            },
+            {
+              "codigo": "EB201",
+              "nome": "Cálculo II",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB102",
+                "ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções de várias variáveis reais. Fórmula de Taylor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb201"
+            },
+            {
+              "codigo": "EB202",
+              "nome": "Química Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Fórmulas e equações químicas. Classificação periódica e propriedades dos elementos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb202"
+            },
+            {
+              "codigo": "EB207",
+              "nome": "Microbiologia Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB105",
+                "ST107"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Diversidade Microbiana. Microbiologia da água: Poluição da água.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb207"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB203",
+              "nome": "Física Geral II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103",
+                "ST109"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Oscilações. Gravitação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb203"
+            },
+            {
+              "codigo": "EB204",
+              "nome": "Laboratório de Física II",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "EB103+EB104"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Experiências de laboratório sobre: oscilações, gravitação, ondas em meios elásticos, ondas sonoras, hidrostática e hidrodinâmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb204"
+            },
+            {
+              "codigo": "EB301",
+              "nome": "Cálculo III",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Séries numéricas e séries de funções. Equações diferenciais ordinárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb301"
+            },
+            {
+              "codigo": "EB307",
+              "nome": "Química Sanitária e Experimental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Características das águas de abastecimento. Padrões de Potabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb307"
+            },
+            {
+              "codigo": "EB308",
+              "nome": "Introdução à Extensão Universitária",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Ementa: Discute os conceitos de extensão Universitária e sua indissociabilidade do ensino e pesquisa na Universidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb308"
+            },
+            {
+              "codigo": "EB407",
+              "nome": "Climatologia",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB106"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Elementos e Fatores Climáticos. Tipos de Classificação de Climas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb407"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB303",
+              "nome": "Expressão Gráfica",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções fundamentais para o desenho técnico. Teoria das projeções ortogonais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb303"
+            },
+            {
+              "codigo": "EB305",
+              "nome": "Química Orgânica Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202",
+                "ST108"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Nomenclatura geral dos compostos orgânicos. Ácidos e bases orgânicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb305"
+            },
+            {
+              "codigo": "EB306",
+              "nome": "Ética, Educação e Ambiente",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Educação Ambiental. A relação ser Humano-Natureza e as Relações Sociais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb306"
+            },
+            {
+              "codigo": "EB404",
+              "nome": "Geologia e Pedologia",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções gerais de geologia. Identificação de rochas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb404"
+            },
+            {
+              "codigo": "EB405",
+              "nome": "Mecânica dos Sólidos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103+EB201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estática, conceitos fundamentais. Equilíbrio de um ponto material.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb405"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "EB302",
+              "nome": "Algoritmos e Programação e Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb302"
+            },
+            {
+              "codigo": "EB402",
+              "nome": "Fenômenos de Transporte",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB203"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Estática e cinemática de fluidos. Equações gerais da dinâmica dos fluidos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb402"
+            },
+            {
+              "codigo": "EB403",
+              "nome": "Estatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estatística descritiva. Probabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb403"
+            },
+            {
+              "codigo": "EB502",
+              "nome": "Topografia",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB303",
+                "ST103"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos fundamentais. Fundamentos aerofotogramétricos e fotointerpretação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb502"
+            },
+            {
+              "codigo": "EB504",
+              "nome": "Resistência dos Materiais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201+EB405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Vinculação das estruturas, definições e considerações gerais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb504"
+            },
+            {
+              "codigo": "EB807",
+              "nome": "Introdução à Administração de Organizações",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Evolução do pensamento administrativo. Ambientes em que as organizações atuam: ação administrativa e níveis organizacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb807"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB406",
+              "nome": "Cálculo Numérico",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB302",
+                "SI100"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Erro de truncamento e arredondamento. Aritmética de ponto flutuante.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb406"
+            },
+            {
+              "codigo": "EB501",
+              "nome": "Hidráulica I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Equação da Energia. Perdas distribuídas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb501"
+            },
+            {
+              "codigo": "EB503",
+              "nome": "Mecânica dos Solos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB404",
+                "EB404+ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Propriedades e índices. Identificação tactil-visual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb503"
+            },
+            {
+              "codigo": "EB941",
+              "nome": "Hidrologia",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*EB403+*EB502",
+                "*EB403+*EB935"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Ciência hidrológica. Precipitação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb941"
+            },
+            {
+              "codigo": "TT219",
+              "nome": "Fundamentos de Eletricidade",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Carga e campo elétrico. Diferença de potencial, corrente e resistência elétrica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/tt.html#disc-tt219"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB505",
+              "nome": "Ecologia Geral e Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB105"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "História da ecologia. Ecologia Evolutiva e Comportamental.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb505"
+            },
+            {
+              "codigo": "EB506",
+              "nome": "Saúde Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB207",
+                "ST207"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Conceitos de Saúde. Noções de Epidemiologia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb506"
+            },
+            {
+              "codigo": "EB601",
+              "nome": "Hidráulica II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB501"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Canais. Regimes de escoamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb601"
+            },
+            {
+              "codigo": "EB705",
+              "nome": "Recursos Energéticos e Meio Ambiente",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA425"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Recursos energéticos e matriz energética do Brasil.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb705"
+            },
+            {
+              "codigo": "EB706",
+              "nome": "Recuperação de Áreas Degradadas",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos de degradação e recuperação; ecologia florestal, restauração de processos ecológicos, procedimentos para recuperação de áreas degradadas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb706"
+            },
+            {
+              "codigo": "EB708",
+              "nome": "Introdução à Economia",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Introdução à Economia: concepções e definições.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb708"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB602",
+              "nome": "Operações Unitárias",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Operações de separação como adsorção, absorção, troca de íons, processos com membranas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb602"
+            },
+            {
+              "codigo": "EB707",
+              "nome": "Sistemas de Abastecimento e Tratamento de Água",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Abastecimento de Água; Tecnologias de Tratamento de Água; Tratamento de Água em Ciclo Completo; Desinfecção; Filtração Direta Ascendente; Filtração Direta Descendente; Dupla Filtração; Floto-Filtração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb707"
+            },
+            {
+              "codigo": "EB709",
+              "nome": "Atmosfera: Qualidade e Monitoramento",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Composição e estrutura da atmosfera. Classificação dos poluentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb709"
+            },
+            {
+              "codigo": "EB808",
+              "nome": "Qualidade do Solo e gerenciamento de áreas contaminadas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Estudo da Microbiologia e diversidade dos micro-organismos do solo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb808"
+            },
+            {
+              "codigo": "EB810",
+              "nome": "Hidrogeologia",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB404+EB407+EB502"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Recursos hídricos. Tipos de aquífero.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb810"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB604",
+              "nome": "Toxicologia Regulatória",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB304",
+                "EB305+ST405",
+                "EB307"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos básicos de toxicologia, agentes tóxicos, avaliação da toxicidade e da exposição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb604"
+            },
+            {
+              "codigo": "EB806",
+              "nome": "Sistemas de Esgotamento e Tratamento de Águas Residuárias",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB601"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Esgotamento. Alternativas para tratamento de águas residuárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb806"
+            },
+            {
+              "codigo": "EB906",
+              "nome": "Ergonomia e Segurança do Trabalho",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "O ambiente de trabalho e os riscos à saúde. Segurança e higiene ocupacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb906"
+            },
+            {
+              "codigo": "EB907",
+              "nome": "Produção Mais Limpa",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA460",
+                "EB602"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Identificação de aspectos e impactos ambientais em processos industriais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb907"
+            },
+            {
+              "codigo": "EB973",
+              "nome": "Drenagem Urbana",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*EB941"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Processos hidrológicos em bacias hidrográficas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb973"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB607",
+              "nome": "Gerenciamento de Resíduos Sólidos",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB304+EB404",
+                "EB307+EB404",
+                "ST405"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Classificação de Resíduos. Política Nacional de Resíduos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb607"
+            },
+            {
+              "codigo": "EB801",
+              "nome": "Sistemas de Informações Geográficas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB502",
+                "EB935"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Elementos essenciais do SIG. Estrutura de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb801"
+            },
+            {
+              "codigo": "EB803",
+              "nome": "Controle da Poluição do Ar",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB605",
+                "EB709",
+                "ST310"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Caracterização de poluentes atmosféricos. Tipos de equipamentos de controle de poluição do ar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb803"
+            },
+            {
+              "codigo": "EB902",
+              "nome": "Direito e Legislação Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Fundamentos do direito ambiental e questões de direito ambiental internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb902"
+            }
+          ]
+        },
+        {
+          "numero": 11,
+          "rotulo": "11º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB901",
+              "nome": "Modelos Computacionais para Sistemas Ambientais",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB406"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Aplicação de modelos computacionais no estudo de sistemas do meio ambiente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb901"
+            },
+            {
+              "codigo": "EB903",
+              "nome": "Avaliação dos Impactos Ambientais",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB606",
+                "EB607",
+                "EB803"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Documentação jurídica na área ambiental: conceitos, tratamentos e aplicação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb903"
+            },
+            {
+              "codigo": "EB904",
+              "nome": "Planejamento e Gestão Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA460",
+                "EB606",
+                "EB607"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Conceitos de gestão e planejamento ambiental.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb904"
+            },
+            {
+              "codigo": "EB905",
+              "nome": "Introdução ao Trabalho de Conclusão de Curso",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Definir o Plano do Trabalho do Trabalho de Conclusão de Curso, contendo a revisão bibliográfica, objetivos e metodologia sobre o trabalho a ser desenvolvido, sob a orientação de um professor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb905"
+            },
+            {
+              "codigo": "EB908",
+              "nome": "Projeto Integrador",
+              "creditos": 6,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 3,
+                "PE": 3
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Projeto integrador desenvolvido em equipe e sob orientação dos docentes, para aplicação dos conteúdos de forma interdisciplinar em diferentes propostas de projetos, com a problematização e levantamento de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb908"
+            }
+          ]
+        },
+        {
+          "numero": 12,
+          "rotulo": "12º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-06",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB920",
+              "nome": "Estágio Supervisionado",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 10,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Realização do Estágio Supervisionado em Engenharia Ambiental, sob orientação de um professor e um supervisor na empresa ou instituição onde o estágio será desenvolvido.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb920"
+            },
+            {
+              "codigo": "EB928",
+              "nome": "Atividades Complementares: Extensão",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Participação em Atividades Complementares de Extensão Comunitária.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb928"
+            },
+            {
+              "codigo": "EB930",
+              "nome": "Atividades Complementares",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Participação em Atividades Complementares. A matrícula nesta disciplina será autorizada pela Coordenação do Curso mediante apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/eb.html#disc-eb930"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2024-2026",
+      "titulo": "Catálogos 2024 a 2026, PPC 2023 com adequações de 2024",
+      "anoReferenciaDac": 2026,
+      "anosIngresso": [
+        2024,
+        2025,
+        2026
+      ],
+      "ppcReferencia": "PPC Engenharia Ambiental 2023 com adequações do catálogo 2024",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/89g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 12,
+        "prazoMinimoSemestres": 12,
+        "prazoMaximoSemestres": 18,
+        "creditosTotais": 242,
+        "cargaHorariaTotalHoras": 3630,
+        "cargaHorariaExtensaoHoras": 375,
+        "creditosExtensao": 25,
+        "creditosExtensaoObrigatoriasGrade": 25,
+        "limiteCreditosSemestre": 26,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 242 créditos, correspondentes a 3630 horas de atividades supervisionadas e 375 horas de atividades de extensão, que poderão ser integralizadas em 12 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 18 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 10 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 10,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2023",
+        "resumo": "Em relação à versão anterior: 1 disciplinas incluídas na grade sugerida; 1 disciplinas com carga de extensão atualizada.",
+        "disciplinasAdicionadas": [
+          "EB910 Trabalho de Conclusão de Curso"
+        ],
+        "disciplinasRemovidas": [],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": [
+          "EB806 de 0 para 1 créditos de extensão"
+        ]
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB101",
+              "nome": "Cálculo I",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções reais de uma variável real. Limite.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb101"
+            },
+            {
+              "codigo": "EB102",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Matrizes, Sistemas Lineares e Determinantes. Espaços Vetoriais de Dimensão Finita.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb102"
+            },
+            {
+              "codigo": "EB105",
+              "nome": "Biologia Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 1,
+                "O": 1,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Classificação dos organismos, nomenclatura. Células procarióticas e eucarióticas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb105"
+            },
+            {
+              "codigo": "EB106",
+              "nome": "Introdução à Engenharia Ambiental",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "A crise ambiental. Noções sobre poluição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb106"
+            },
+            {
+              "codigo": "EB205",
+              "nome": "Metodologia Científica e Tecnológica",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Método científico: conceitos e histórico; métodos e técnicas de pesquisa; Pesquisa: conceitos, definições e tipos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb205"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB103",
+              "nome": "Física Geral I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Cinemática do ponto. Leis de Newton.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb103"
+            },
+            {
+              "codigo": "EB104",
+              "nome": "Laboratório de Física I",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Método científico, grandezas físicas e suas medidas; Erros e Propagação de Erros; Algarismos Significativos; Método dos Mínimos Quadrados; Linearização e Gráficos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb104"
+            },
+            {
+              "codigo": "EB201",
+              "nome": "Cálculo II",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB102",
+                "ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Funções de várias variáveis reais. Fórmula de Taylor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb201"
+            },
+            {
+              "codigo": "EB202",
+              "nome": "Química Geral",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Fórmulas e equações químicas. Classificação periódica e propriedades dos elementos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb202"
+            },
+            {
+              "codigo": "EB207",
+              "nome": "Microbiologia Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB105",
+                "ST910"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Diversidade Microbiana. Microbiologia da água: Poluição da água.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb207"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB203",
+              "nome": "Física Geral II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103",
+                "ST109"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Oscilações. Gravitação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb203"
+            },
+            {
+              "codigo": "EB204",
+              "nome": "Laboratório de Física II",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "EB103+EB104"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Experiências de laboratório sobre: oscilações, gravitação, ondas em meios elásticos, ondas sonoras, hidrostática e hidrodinâmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb204"
+            },
+            {
+              "codigo": "EB301",
+              "nome": "Cálculo III",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Séries numéricas e séries de funções. Equações diferenciais ordinárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb301"
+            },
+            {
+              "codigo": "EB307",
+              "nome": "Química Sanitária e Experimental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Características das águas de abastecimento. Padrões de Potabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb307"
+            },
+            {
+              "codigo": "EB308",
+              "nome": "Introdução à Extensão Universitária",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Ementa: Discute os conceitos de extensão Universitária e sua indissociabilidade do ensino e pesquisa na Universidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb308"
+            },
+            {
+              "codigo": "EB407",
+              "nome": "Climatologia",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB106"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Elementos e Fatores Climáticos. Tipos de Classificação de Climas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb407"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB303",
+              "nome": "Expressão Gráfica",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções fundamentais para o desenho técnico. Teoria das projeções ortogonais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb303"
+            },
+            {
+              "codigo": "EB305",
+              "nome": "Química Orgânica Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB202",
+                "ST108"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Básicas",
+              "resumoEmenta": "Nomenclatura geral dos compostos orgânicos. Ácidos e bases orgânicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb305"
+            },
+            {
+              "codigo": "EB306",
+              "nome": "Ética, Educação e Ambiente",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Educação Ambiental. A relação ser Humano-Natureza e as Relações Sociais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb306"
+            },
+            {
+              "codigo": "EB404",
+              "nome": "Geologia e Pedologia",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Noções gerais de geologia. Identificação de rochas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb404"
+            },
+            {
+              "codigo": "EB405",
+              "nome": "Mecânica dos Sólidos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB103+EB201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estática, conceitos fundamentais. Equilíbrio de um ponto material.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb405"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "EB302",
+              "nome": "Algoritmos e Programação e Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb302"
+            },
+            {
+              "codigo": "EB402",
+              "nome": "Fenômenos de Transporte",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB203"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Estática e cinemática de fluidos. Equações gerais da dinâmica dos fluidos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb402"
+            },
+            {
+              "codigo": "EB403",
+              "nome": "Estatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Estatística descritiva. Probabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb403"
+            },
+            {
+              "codigo": "EB502",
+              "nome": "Topografia",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB303",
+                "ST103"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos fundamentais. Fundamentos aerofotogramétricos e fotointerpretação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb502"
+            },
+            {
+              "codigo": "EB504",
+              "nome": "Resistência dos Materiais I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB201+EB405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Vinculação das estruturas, definições e considerações gerais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb504"
+            },
+            {
+              "codigo": "EB807",
+              "nome": "Introdução à Administração de Organizações",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Evolução do pensamento administrativo. Ambientes em que as organizações atuam: ação administrativa e níveis organizacionais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb807"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB406",
+              "nome": "Cálculo Numérico",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB302",
+                "SI100"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Básicas",
+              "resumoEmenta": "Erro de truncamento e arredondamento. Aritmética de ponto flutuante.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb406"
+            },
+            {
+              "codigo": "EB501",
+              "nome": "Hidráulica I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Equação da Energia. Perdas distribuídas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb501"
+            },
+            {
+              "codigo": "EB503",
+              "nome": "Mecânica dos Solos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB404",
+                "EB404+ST101+ST201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Propriedades e índices. Identificação tactil-visual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb503"
+            },
+            {
+              "codigo": "EB941",
+              "nome": "Hidrologia",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*EB403+*EB502",
+                "*EB403+*EB935"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Ciência hidrológica. Precipitação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb941"
+            },
+            {
+              "codigo": "TT219",
+              "nome": "Fundamentos de Eletricidade",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Carga e campo elétrico. Diferença de potencial, corrente e resistência elétrica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tt.html#disc-tt219"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB505",
+              "nome": "Ecologia Geral e Aplicada",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB105"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "História da ecologia. Ecologia Evolutiva e Comportamental.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb505"
+            },
+            {
+              "codigo": "EB506",
+              "nome": "Saúde Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB207",
+                "ST207",
+                "ST910"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Conceitos de Saúde. Noções de Epidemiologia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb506"
+            },
+            {
+              "codigo": "EB601",
+              "nome": "Hidráulica II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB501"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Canais. Regimes de escoamento.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb601"
+            },
+            {
+              "codigo": "EB705",
+              "nome": "Recursos Energéticos e Meio Ambiente",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA425"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Recursos energéticos e matriz energética do Brasil.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb705"
+            },
+            {
+              "codigo": "EB706",
+              "nome": "Recuperação de Áreas Degradadas",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos de degradação e recuperação; ecologia florestal, restauração de processos ecológicos, procedimentos para recuperação de áreas degradadas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb706"
+            },
+            {
+              "codigo": "EB708",
+              "nome": "Introdução à Economia",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Introdução à Economia: concepções e definições.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb708"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB602",
+              "nome": "Operações Unitárias",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB402"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Operações de separação como adsorção, absorção, troca de íons, processos com membranas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb602"
+            },
+            {
+              "codigo": "EB707",
+              "nome": "Sistemas de Abastecimento e Tratamento de Água",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Abastecimento de Água; Tecnologias de Tratamento de Água; Tratamento de Água em Ciclo Completo; Desinfecção; Filtração Direta Ascendente; Filtração Direta Descendente; Dupla Filtração; Floto-Filtração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb707"
+            },
+            {
+              "codigo": "EB709",
+              "nome": "Atmosfera: Qualidade e Monitoramento",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Composição e estrutura da atmosfera. Classificação dos poluentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb709"
+            },
+            {
+              "codigo": "EB808",
+              "nome": "Qualidade do Solo e gerenciamento de áreas contaminadas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Estudo da Microbiologia e diversidade dos micro-organismos do solo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb808"
+            },
+            {
+              "codigo": "EB810",
+              "nome": "Hidrogeologia",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA450+EB502",
+                "EB404+EB407+EB502"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Recursos hídricos. Tipos de aquífero.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb810"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB604",
+              "nome": "Toxicologia Regulatória",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA450+ST108",
+                "EB304",
+                "EB305+EB307",
+                "ST911"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Conceitos básicos de toxicologia, agentes tóxicos, avaliação da toxicidade e da exposição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb604"
+            },
+            {
+              "codigo": "EB806",
+              "nome": "Sistemas de Esgotamento e Tratamento de Águas Residuárias",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB601"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Sistemas de Esgotamento. Alternativas para tratamento de águas residuárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb806"
+            },
+            {
+              "codigo": "EB906",
+              "nome": "Ergonomia e Segurança do Trabalho",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "O ambiente de trabalho e os riscos à saúde. Segurança e higiene ocupacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb906"
+            },
+            {
+              "codigo": "EB907",
+              "nome": "Produção Mais Limpa",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA460",
+                "EB602"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Identificação de aspectos e impactos ambientais em processos industriais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb907"
+            },
+            {
+              "codigo": "EB973",
+              "nome": "Drenagem Urbana",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*EB941"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Processos hidrológicos em bacias hidrográficas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb973"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB607",
+              "nome": "Gerenciamento de Resíduos Sólidos",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB304+EB404",
+                "EB307+EB404",
+                "ST405",
+                "ST912"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Saneamento Ambiental",
+              "resumoEmenta": "Classificação de Resíduos. Política Nacional de Resíduos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb607"
+            },
+            {
+              "codigo": "EB801",
+              "nome": "Sistemas de Informações Geográficas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "EB502",
+                "EB935"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Elementos essenciais do SIG. Estrutura de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb801"
+            },
+            {
+              "codigo": "EB803",
+              "nome": "Controle da Poluição do Ar",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB605",
+                "EB709",
+                "ST310"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Caracterização de poluentes atmosféricos. Tipos de equipamentos de controle de poluição do ar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb803"
+            },
+            {
+              "codigo": "EB902",
+              "nome": "Direito e Legislação Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Fundamentos do direito ambiental e questões de direito ambiental internacional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb902"
+            }
+          ]
+        },
+        {
+          "numero": 11,
+          "rotulo": "11º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "EB901",
+              "nome": "Modelos Computacionais para Sistemas Ambientais",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB406"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Aplicação de modelos computacionais no estudo de sistemas do meio ambiente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb901"
+            },
+            {
+              "codigo": "EB903",
+              "nome": "Avaliação dos Impactos Ambientais",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB606",
+                "EB607",
+                "EB803"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diagnóstico, Avaliação e Mitigação Ambiental",
+              "resumoEmenta": "Documentação jurídica na área ambiental: conceitos, tratamentos e aplicação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb903"
+            },
+            {
+              "codigo": "EB904",
+              "nome": "Planejamento e Gestão Ambiental",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA460",
+                "EB606",
+                "EB607"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Conceitos de gestão e planejamento ambiental.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb904"
+            },
+            {
+              "codigo": "EB905",
+              "nome": "Introdução ao Trabalho de Conclusão de Curso",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Definir o Plano do Trabalho do Trabalho de Conclusão de Curso, contendo a revisão bibliográfica, objetivos e metodologia sobre o trabalho a ser desenvolvido, sob a orientação de um professor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb905"
+            },
+            {
+              "codigo": "EB908",
+              "nome": "Projeto Integrador",
+              "creditos": 6,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 3,
+                "PE": 3
+              },
+              "creditosExtensao": 6,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Projeto integrador desenvolvido em equipe e sob orientação dos docentes, para aplicação dos conteúdos de forma interdisciplinar em diferentes propostas de projetos, com a problematização e levantamento de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb908"
+            }
+          ]
+        },
+        {
+          "numero": 12,
+          "rotulo": "12º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "EB910",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "EB905"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Realização do Trabalho de Conclusão de Curso, com objetivo de aprofundar e aplicar os conhecimentos específicos das disciplinas, sob orientação de um professor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb910"
+            },
+            {
+              "codigo": "EB920",
+              "nome": "Estágio Supervisionado",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 10,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA440"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Realização do Estágio Supervisionado em Engenharia Ambiental, sob orientação de um professor e um supervisor na empresa ou instituição onde o estágio será desenvolvido.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb920"
+            },
+            {
+              "codigo": "EB928",
+              "nome": "Atividades Complementares: Extensão",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Participação em Atividades Complementares de Extensão Comunitária.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb928"
+            },
+            {
+              "codigo": "EB930",
+              "nome": "Atividades Complementares",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA470"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Gestão Ambiental e Integração",
+              "resumoEmenta": "Participação em Atividades Complementares. A matrícula nesta disciplina será autorizada pela Coordenação do Curso mediante apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/eb.html#disc-eb930"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

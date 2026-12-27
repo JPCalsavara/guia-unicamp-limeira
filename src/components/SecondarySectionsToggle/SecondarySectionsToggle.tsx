@@ -3,6 +3,8 @@
 import React from 'react';
 import { ChevronDown, Layers } from 'lucide-react';
 import styles from './SecondarySectionsToggle.module.scss';
+import text from '@/content/ui/secondarySectionsToggle.json';
+import { fillTemplate } from '@/content/template';
 
 interface SecondarySectionsToggleProps {
   isOpen: boolean;
@@ -16,8 +18,8 @@ export function SecondarySectionsToggle({
   isOpen,
   onToggle,
   count,
-  title = 'Demais Tópicos da Graduação',
-  subtitle = 'Conteúdos complementares e assuntos voltados para outros momentos do curso',
+  title = text.title,
+  subtitle = text.subtitle,
 }: SecondarySectionsToggleProps) {
   return (
     <div className={styles.wrapper} style={{ order: 10 }}>
@@ -33,7 +35,7 @@ export function SecondarySectionsToggle({
           </div>
           <div className={styles.titleArea}>
             <h3 className={styles.title}>
-              {title} [{count} seções]
+              {fillTemplate(text.count, { titulo: title, total: count })}
             </h3>
             <p className={styles.subtitle}>{subtitle}</p>
           </div>
@@ -41,7 +43,7 @@ export function SecondarySectionsToggle({
 
         <div className={styles.rightAction}>
           <span className={styles.actionLabel}>
-            {isOpen ? 'Ocultar Outros Tópicos' : 'Mostrar Outros Tópicos'}
+            {isOpen ? text.hide : text.show}
           </span>
           <ChevronDown
             size={18}

@@ -8,6 +8,7 @@ import {
   readAllVotes,
   computeAggregates
 } from '@/lib/pesquisa';
+import text from '@/content/ui/api.json';
 
 export async function GET() {
   const votes = readAllVotes();
@@ -20,7 +21,7 @@ export async function POST(req: Request) {
     const body: PesquisaResposta = await req.json();
 
     if (!body.momentoCurso || !body.maiorDesafio || !body.objetivoCarreira) {
-      return NextResponse.json({ error: 'Campos obrigatorios ausentes' }, { status: 400 });
+      return NextResponse.json({ error: text.pesquisa.missingFields }, { status: 400 });
     }
 
     if (!fs.existsSync(DATA_DIR)) {
@@ -58,6 +59,6 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ success: true, aggregates });
   } catch {
-    return NextResponse.json({ error: 'Erro ao registrar voto na pesquisa' }, { status: 500 });
+    return NextResponse.json({ error: text.pesquisa.internalError }, { status: 500 });
   }
 }

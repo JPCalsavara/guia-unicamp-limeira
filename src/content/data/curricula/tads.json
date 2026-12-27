@@ -1,0 +1,2801 @@
+{
+  "id": "tads",
+  "codigoDac": "36",
+  "slugDac": "36t",
+  "nome": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+  "sigla": "TADS",
+  "modalidade": "Tecnólogo",
+  "unidade": "FT",
+  "unidadesCompartilhadas": [
+    "FT"
+  ],
+  "turno": "Noturno",
+  "janelaAnosIngresso": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "linksOficiais": {
+    "siteCursoFt": "https://www.ft.unicamp.br/pt-br/graduacao/cursos/tads",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/curriculo.html"
+  },
+  "documentosPpcLocais": [
+    "docs/projeto_pedagogico/ProjetoPedagogicoTADS2012.pdf",
+    "docs/projeto_pedagogico/PPC_TADS_2026_0.pdf"
+  ],
+  "informacoesGerais": {
+    "perfilEgresso": "Tecnólogo capacitado para analisar, projetar, documentar, implementar, testar, implantar e manter sistemas computacionais, operar bancos de dados e infraestrutura de redes, aplicar engenharia de software, matemática, estatística e aprendizado de máquina, atuando com ética e visão empreendedora em empresas, consultorias, órgãos públicos e pesquisa.",
+    "objetivos": "Oferecer formação superior tecnológica noturna com forte foco prático em desenvolvimento de software, projetos integradores com a comunidade externa e rápida inserção profissional, reduzida de sete para seis semestres a partir do catálogo 2026.",
+    "estagio": "Nos catálogos 2022 a 2025 o estudante escolhe 12 créditos entre estágio supervisionado SI917 ou TCC SI912 e SI913. No novo PPC 2026 não há disciplina obrigatória de estágio; o estágio não obrigatório é incentivado a partir de CP mínimo de 0,25 com intermediação da DEAPE e parte das horas aproveitável em SI920 Atividades Complementares.",
+    "tcc": "Nos catálogos 2022 a 2025 o TCC composto por SI912 e SI913 funciona como alternativa ao estágio SI917 no bloco eletivo II de 12 créditos. No novo PPC 2026 o TCC deixa de ser exigido e dá lugar ao SI503 Projeto Integrador e às atividades complementares SI919 e SI920.",
+    "extensao": "No catálogo 2026 totaliza 15 créditos ou 225 horas, equivalentes a 11,2 por cento da carga total de 2010 horas, distribuídos em SI406 com 2 créditos, TT060 com 4 créditos, SI503 com 4 créditos, SI919 com 4 créditos e SI800 com 1 crédito. Nos catálogos 2023 a 2025 a extensão já é obrigatória com 225 horas via SI406, SI600, SI601, TT060, SI800 e SI919. No catálogo 2022 vigora o modelo anterior com SI918.",
+    "eletivas": "No catálogo 2026 exige 6 créditos em qualquer disciplina baseada em aulas oferecida pela Unicamp, vedado o aproveitamento de estágios ou atividades complementares nessa cota. Nos catálogos 2022 a 2025 exige 6 créditos de eletivas livres mais 12 créditos no bloco de escolha entre SI917 ou SI912 e SI913.",
+    "atividadesComplementares": "No catálogo 2026 totalizam 16 créditos ou 240 horas obrigatórias, divididos em 12 créditos em SI920 Atividades Complementares e 4 créditos em SI919 Atividades Complementares de Extensão. Nos catálogos 2023 a 2025 também utilizam SI919 e SI920 conforme regulamentos da FT.",
+    "eixosFormacao": [
+      "Implementação de Sistemas de Software, 48 créditos no PPC 2026",
+      "Análise e Projeto de Sistemas de Software, 28 créditos no PPC 2026",
+      "Diversos e Atividades Complementares, 22 créditos no PPC 2026",
+      "Infraestrutura para Sistemas de Software, 16 créditos no PPC 2026",
+      "Matemática, 12 créditos no PPC 2026",
+      "Empreendedorismo, Inovação e Desenvolvimento Pessoal, 8 créditos no PPC 2026"
+    ],
+    "infraestruturaLaboratorios": [
+      "Cinco laboratórios de ensino de informática na FT, LP01, LP02, LP03, LP09 e LP10",
+      "Laboratórios de pesquisa e extensão vinculados à computação: LIAG, LaSCADo, IMAGELab, SEIS, HighPIDS, LMC e GEICon",
+      "Biblioteca Unificada FT e COTIL com acesso ao Sistema de Bibliotecas da Unicamp e biblioteca complementar da FCA, além de salas multimídia, anfiteatros, restaurante universitário e ambulatório"
+    ],
+    "observacoesPortal": [
+      "Alunos ingressantes em 2023, 2024 e 2025 seguem o catálogo de 7 semestres e 146 créditos, diferente tanto do PDF histórico de 2012 quanto da grade de 6 semestres de 2026 atualmente exibida em src/content/data/academic.json.",
+      "No catálogo 2026, o código SI503 Projeto Integrador substitui a antiga exigência de TCC ou estágio obrigatório; o texto de courseComparisonData e ftInternshipProceduresData em academic.json ainda cita SI917 sem distinguir turmas até 2025 das turmas 2026."
+    ]
+  },
+  "catalogoPorAno": {
+    "2022": "cat-2022",
+    "2023": "cat-2023-2025",
+    "2024": "cat-2023-2025",
+    "2025": "cat-2023-2025",
+    "2026": "cat-2026"
+  },
+  "versoes": [
+    {
+      "id": "cat-2022",
+      "titulo": "Catálogo 2022, sete semestres anterior à extensão de 2023",
+      "anoReferenciaDac": 2022,
+      "anosIngresso": [
+        2022
+      ],
+      "ppcReferencia": "PPC TADS 2012 com ajustes de catálogo até 2022",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/cursos/36t/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/cursos/36t/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 7,
+        "prazoMinimoSemestres": 6,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 146,
+        "cargaHorariaTotalHoras": 2190,
+        "cargaHorariaExtensaoHoras": 0,
+        "creditosExtensao": 0,
+        "creditosExtensaoObrigatoriasGrade": 0,
+        "limiteCreditosSemestre": 32,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 146 créditos, correspondentes a 2190 horas de atividades supervisionadas, que poderão ser integralizadas em 7 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 3,
+          "opcoes": [
+            "SI912 Trabalho de Conclusão de Curso I",
+            "SI913 Trabalho de Conclusão de Curso II",
+            "SI917 Estágio em Computação"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB101",
+              "nome": "Cálculo I",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Funções reais de uma variável real. Limite.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/eb.html#disc-eb101"
+            },
+            {
+              "codigo": "SI100",
+              "nome": "Algoritmos e Programação de Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si100"
+            },
+            {
+              "codigo": "SI102",
+              "nome": "Seminários I",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Participação em seminários de assuntos diversos cujo caráter prioritário é a introdução do discente à área de Computação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si102"
+            },
+            {
+              "codigo": "TT106",
+              "nome": "Organização e Arquitetura de Computadores",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Histórico do computador. Álgebra Booleana.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/tt.html#disc-tt106"
+            },
+            {
+              "codigo": "TT350",
+              "nome": "Administração de Empresas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Evolução do pensamento em administração. Tendências contemporâneas em administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/tt.html#disc-tt350"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "SI200",
+              "nome": "Algoritmos e Programação de Computadores II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Recursividade. Manipulação de arquivos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si200"
+            },
+            {
+              "codigo": "SI202",
+              "nome": "Resolução de Problemas I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100",
+                "SI101"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Atividades práticas e supervisionadas de resolução de problemas diversos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si202"
+            },
+            {
+              "codigo": "SI305",
+              "nome": "Análise de Sistemas de Informação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Introdução ao Sistema de Informação. Conceitos Gerais de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si305"
+            },
+            {
+              "codigo": "ST008",
+              "nome": "Metodologia do Trabalho Científico",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Método científico: conceitos e histórico; métodos e técnicas de pesquisa; Pesquisa: conceitos, definições e tipos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st008"
+            },
+            {
+              "codigo": "ST266",
+              "nome": "Engenharia de Software I",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100",
+                "TT130"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Produção de software. Paradigmas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st266"
+            },
+            {
+              "codigo": "TT304",
+              "nome": "Sistemas Operacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Gerenciamento de processos. Processos concorrentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/tt.html#disc-tt304"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB102",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 6,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Matemática",
+              "resumoEmenta": "Matrizes, Sistemas Lineares e Determinantes. Espaços Vetoriais de Dimensão Finita.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/eb.html#disc-eb102"
+            },
+            {
+              "codigo": "SI300",
+              "nome": "Programação Orientada a Objetos I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si300"
+            },
+            {
+              "codigo": "SI304",
+              "nome": "Engenharia de Software II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Modelagem para análise e projeto orientados a objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si304"
+            },
+            {
+              "codigo": "SI404",
+              "nome": "Introdução a Interfaces Humano-Computador",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Construção e Avaliação de Interfaces Humano-Computador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si404"
+            },
+            {
+              "codigo": "ST567",
+              "nome": "Banco de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Fundamentos de sistemas de bancos de dados e conceitos relacionados com a estrutura conceitual e lógica dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st567"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "SI201",
+              "nome": "Estrutura de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Representação e Manipulação de Dados na Memória Interna do Computador: Tabelas, Listas, Árvores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si201"
+            },
+            {
+              "codigo": "SI400",
+              "nome": "Programação Orientada a Objetos II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo complementar do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si400"
+            },
+            {
+              "codigo": "SI401",
+              "nome": "Programação para a Web",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Elaboração de páginas web. Linguagens de marcação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si401"
+            },
+            {
+              "codigo": "ST096",
+              "nome": "Ciência, Tecnologia e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA435"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Estudo de aspectos das relações entre ciência, tecnologia e sociedade ao longo da história, com ênfase na atualidade; análise de valores e ideologias envolvendo a produção e divulgação da ciência e da tecnologia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st096"
+            },
+            {
+              "codigo": "ST767",
+              "nome": "Banco de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST567"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Conceitos relacionados com a estrutura física dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st767"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "SI405",
+              "nome": "Análise de Sistemas de Informação II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Assuntos complementares sobre o tema Análise de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si405"
+            },
+            {
+              "codigo": "SI703",
+              "nome": "Governança e Planejamento Estratégico de TI",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT350"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Evolução do uso da Informática na Organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si703"
+            },
+            {
+              "codigo": "SI704",
+              "nome": "Seminários II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Participação em seminários de assuntos diversos visando complementação da formação do discente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si704"
+            },
+            {
+              "codigo": "ST568",
+              "nome": "Redes de Comunicação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Teleprocessamento, comutação e sinalização. Comutação por circuitos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st568"
+            },
+            {
+              "codigo": "ST765",
+              "nome": "Computação Gráfica",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB102+SI201",
+                "SI201+SI221",
+                "ST364+TT102"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Conceitos básicos em Computação Gráfica; Sistemas e dispositivos gráficos; áreas de processamento Digital de Imagens; sistema de cor; desenho de linhas e círculos; algoritmos de preenchimento de regiões.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st765"
+            },
+            {
+              "codigo": "TT060",
+              "nome": "Gestão de Projetos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Conceitos de subprojeto, projeto, programa, portfólio e plano estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/tt.html#disc-tt060"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "12 créditos eletivos",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI010",
+              "nome": "Estrutura de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Temas complementares em Estrutura de Dados. Atividades práticas de desenvolvimento e implementação de programas e projetos utilizando Estruturas de Dados sob orientação docente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si010"
+            },
+            {
+              "codigo": "SI700",
+              "nome": "Programação para Dispositivos Móveis",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*SI201+SI400"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo de linguagens de programação de alto nível apropriadas para criação de sistemas voltados para dispositivos móveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si700"
+            },
+            {
+              "codigo": "SI800",
+              "nome": "Empreendedorismo e Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Empreendedorismo e tipo psicológico do empreendedor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si800"
+            },
+            {
+              "codigo": "ST562",
+              "nome": "Estruturas de Arquivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201",
+                "ST364"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Dispositivos de armazenamento. Estrutura básica de armazenamento e Recuperação de Informação em Arquivos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/st.html#disc-st562"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "6 créditos eletivos e",
+              "creditos": 6,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI918",
+              "nome": "Atividades Complementares",
+              "creditos": 16,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 14,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Participação em Atividades Complementares. A aprovação nesta disciplina dependerá da apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno, de acordo com regras internas do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/si.html#disc-si918"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2023-2025",
+      "titulo": "Catálogos 2023 a 2025, sete semestres com curricularização da extensão",
+      "anoReferenciaDac": 2025,
+      "anosIngresso": [
+        2023,
+        2024,
+        2025
+      ],
+      "ppcReferencia": "PPC TADS anterior à reforma de 2026, com extensão curricularizada nos catálogos 2023 a 2025",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/cursos/36t/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/cursos/36t/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 7,
+        "prazoMinimoSemestres": 6,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 146,
+        "cargaHorariaTotalHoras": 2190,
+        "cargaHorariaExtensaoHoras": 225,
+        "creditosExtensao": 15,
+        "creditosExtensaoObrigatoriasGrade": 15,
+        "limiteCreditosSemestre": 32,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 146 créditos, correspondentes a 2190 horas de atividades supervisionadas e 225 horas de atividades de extensão, que poderão ser integralizadas em 7 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 3,
+          "opcoes": [
+            "SI912 Trabalho de Conclusão de Curso I",
+            "SI913 Trabalho de Conclusão de Curso II",
+            "SI917 Estágio em Computação"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2022",
+        "resumo": "Em relação à versão anterior: 6 disciplinas incluídas na grade sugerida; 3 disciplinas removidas da grade sugerida; 3 disciplinas com carga de extensão atualizada.",
+        "disciplinasAdicionadas": [
+          "SI203 Algoritmos e Programação de Computadores II",
+          "SI406 Atividades práticas em Interação Humano-Computador",
+          "SI600 Projeto Integrador",
+          "SI601 Estruturas de Arquivos",
+          "SI919 Atividades Complementares de Extensão",
+          "SI920 Atividades Complementares"
+        ],
+        "disciplinasRemovidas": [
+          "SI200 Algoritmos e Programação de Computadores II",
+          "SI918 Atividades Complementares",
+          "ST562 Estruturas de Arquivos"
+        ],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": [
+          "SI800 de 0 para 1 créditos de extensão",
+          "TT060 de 0 para 4 créditos de extensão",
+          "TT350 de 0 para 2 créditos de extensão"
+        ]
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB101",
+              "nome": "Cálculo I",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Funções reais de uma variável real. Limite.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/eb.html#disc-eb101"
+            },
+            {
+              "codigo": "SI100",
+              "nome": "Algoritmos e Programação de Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si100"
+            },
+            {
+              "codigo": "SI102",
+              "nome": "Seminários I",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Participação em seminários de assuntos diversos cujo caráter prioritário é a introdução do discente à área de Computação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si102"
+            },
+            {
+              "codigo": "TT106",
+              "nome": "Organização e Arquitetura de Computadores",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Histórico do computador. Álgebra Booleana.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/tt.html#disc-tt106"
+            },
+            {
+              "codigo": "TT350",
+              "nome": "Administração de Empresas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Evolução do pensamento em administração. Tendências contemporâneas em administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/tt.html#disc-tt350"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "SI202",
+              "nome": "Resolução de Problemas I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100",
+                "SI101"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Atividades práticas e supervisionadas de resolução de problemas diversos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si202"
+            },
+            {
+              "codigo": "SI203",
+              "nome": "Algoritmos e Programação de Computadores II",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Recursividade. Manipulação de arquivos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si203"
+            },
+            {
+              "codigo": "SI305",
+              "nome": "Análise de Sistemas de Informação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Introdução ao Sistema de Informação. Conceitos Gerais de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si305"
+            },
+            {
+              "codigo": "ST008",
+              "nome": "Metodologia do Trabalho Científico",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Método científico: conceitos e histórico; métodos e técnicas de pesquisa; Pesquisa: conceitos, definições e tipos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st008"
+            },
+            {
+              "codigo": "ST266",
+              "nome": "Engenharia de Software I",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100",
+                "TT130"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Produção de software. Paradigmas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st266"
+            },
+            {
+              "codigo": "TT304",
+              "nome": "Sistemas Operacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Gerenciamento de processos. Processos concorrentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/tt.html#disc-tt304"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "EB102",
+              "nome": "Geometria Analítica e Álgebra Linear",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Matemática",
+              "resumoEmenta": "Matrizes, Sistemas Lineares e Determinantes. Espaços Vetoriais de Dimensão Finita.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/eb.html#disc-eb102"
+            },
+            {
+              "codigo": "SI300",
+              "nome": "Programação Orientada a Objetos I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si300"
+            },
+            {
+              "codigo": "SI304",
+              "nome": "Engenharia de Software II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Modelagem para análise e projeto orientados a objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si304"
+            },
+            {
+              "codigo": "SI404",
+              "nome": "Introdução a Interfaces Humano-Computador",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Construção e Avaliação de Interfaces Humano-Computador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si404"
+            },
+            {
+              "codigo": "ST567",
+              "nome": "Banco de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Fundamentos de sistemas de bancos de dados e conceitos relacionados com a estrutura conceitual e lógica dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st567"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "SI201",
+              "nome": "Estrutura de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Representação e Manipulação de Dados na Memória Interna do Computador: Tabelas, Listas, Árvores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si201"
+            },
+            {
+              "codigo": "SI400",
+              "nome": "Programação Orientada a Objetos II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo complementar do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si400"
+            },
+            {
+              "codigo": "SI401",
+              "nome": "Programação para a Web",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Elaboração de páginas web. Linguagens de marcação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si401"
+            },
+            {
+              "codigo": "SI406",
+              "nome": "Atividades práticas em Interação Humano-Computador",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SI404"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Atividades práticas relacionadas à criação, avaliação e aprimoramento de interfaces humano-computador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si406"
+            },
+            {
+              "codigo": "ST096",
+              "nome": "Ciência, Tecnologia e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA435"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Estudo de aspectos das relações entre ciência, tecnologia e sociedade ao longo da história, com ênfase na atualidade; análise de valores e ideologias envolvendo a produção e divulgação da ciência e da tecnologia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st096"
+            },
+            {
+              "codigo": "ST767",
+              "nome": "Banco de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST567"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Conceitos relacionados com a estrutura física dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st767"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "SI405",
+              "nome": "Análise de Sistemas de Informação II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Assuntos complementares sobre o tema Análise de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si405"
+            },
+            {
+              "codigo": "SI703",
+              "nome": "Governança e Planejamento Estratégico de TI",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT350"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Evolução do uso da Informática na Organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si703"
+            },
+            {
+              "codigo": "SI704",
+              "nome": "Seminários II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Participação em seminários de assuntos diversos visando complementação da formação do discente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si704"
+            },
+            {
+              "codigo": "ST568",
+              "nome": "Redes de Comunicação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Teleprocessamento, comutação e sinalização. Comutação por circuitos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st568"
+            },
+            {
+              "codigo": "ST765",
+              "nome": "Computação Gráfica",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB102+SI201",
+                "SI201+SI221",
+                "ST364+TT102"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Conceitos básicos em Computação Gráfica; Sistemas e dispositivos gráficos; áreas de processamento Digital de Imagens; sistema de cor; desenho de linhas e círculos; algoritmos de preenchimento de regiões.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/st.html#disc-st765"
+            },
+            {
+              "codigo": "TT060",
+              "nome": "Gestão de Projetos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 4
+              },
+              "creditosExtensao": 4,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Conceitos de subprojeto, projeto, programa, portfólio e plano estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/tt.html#disc-tt060"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "12 créditos eletivos",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI010",
+              "nome": "Estrutura de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Temas complementares em Estrutura de Dados. Atividades práticas de desenvolvimento e implementação de programas e projetos utilizando Estruturas de Dados sob orientação docente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si010"
+            },
+            {
+              "codigo": "SI600",
+              "nome": "Projeto Integrador",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SI201+SI300+SI304+SI305+SI404+ST767+TT060"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Atividades práticas e supervisionadas de planejamento e execução de projeto que integre os conteúdos de diversas disciplinas do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si600"
+            },
+            {
+              "codigo": "SI601",
+              "nome": "Estruturas de Arquivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201",
+                "ST364"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Diversos, Estágio, TCC e Atividades Complementares",
+              "resumoEmenta": "Dispositivos de armazenamento. Estrutura básica de armazenamento e Recuperação de Informação em Arquivos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si601"
+            },
+            {
+              "codigo": "SI700",
+              "nome": "Programação para Dispositivos Móveis",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*SI201+SI400"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo de linguagens de programação de alto nível apropriadas para criação de sistemas voltados para dispositivos móveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si700"
+            },
+            {
+              "codigo": "SI800",
+              "nome": "Empreendedorismo e Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Empreendedorismo e tipo psicológico do empreendedor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si800"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "6 créditos eletivos",
+              "creditos": 6,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI919",
+              "nome": "Atividades Complementares de Extensão",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 3,
+                "PE": 1
+              },
+              "creditosExtensao": 4,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos e Atividades Complementares",
+              "resumoEmenta": "Participação em Atividades Complementares de Extensão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si919"
+            },
+            {
+              "codigo": "SI920",
+              "nome": "Atividades Complementares",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 10,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos e Atividades Complementares",
+              "resumoEmenta": "Participação em Atividades Complementares. A aprovação nesta disciplina dependerá da apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno, de acordo com regras internas do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2025/disciplinas/si.html#disc-si920"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2026",
+      "titulo": "Catálogo 2026, novo PPC noturno de seis semestres",
+      "anoReferenciaDac": 2026,
+      "anosIngresso": [
+        2026
+      ],
+      "ppcReferencia": "PPC TADS 2026, aprovado em março de 2026",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/36t/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 6,
+        "prazoMinimoSemestres": 6,
+        "prazoMaximoSemestres": 10,
+        "creditosTotais": 134,
+        "cargaHorariaTotalHoras": 2010,
+        "cargaHorariaExtensaoHoras": 225,
+        "creditosExtensao": 15,
+        "creditosExtensaoObrigatoriasGrade": 15,
+        "limiteCreditosSemestre": 32,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 134 créditos, correspondentes a 2010 horas de atividades supervisionadas e 225 horas de atividades de extensão, que poderão ser integralizadas em 6 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 10 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2023-2025",
+        "resumo": "Em relação à versão anterior: duração alterada de 7 para 6 semestres; total de créditos alterado de 146 para 134; 12 disciplinas incluídas na grade sugerida; 14 disciplinas removidas da grade sugerida; 5 disciplinas reposicionadas entre semestres.",
+        "disciplinasAdicionadas": [
+          "SI103 Laboratório de Ferramentas de Programação",
+          "SI104 Atividades Práticas de Algoritmos",
+          "SI204 Algoritmos e Programação de Computadores II",
+          "SI205 Ciência, Tecnologia e Sociedade",
+          "SI206 Engenharia de Software I",
+          "SI220 Matemática Discreta",
+          "SI306 Matemática para Ciência de Dados",
+          "SI503 Projeto Integrador",
+          "SI602 Introdução ao Aprendizado de Máquina",
+          "SI603 Processamento Paralelo e Distribuído",
+          "SI702 Inteligência Artificial",
+          "ST211 Estatística"
+        ],
+        "disciplinasRemovidas": [
+          "EB101 Cálculo I",
+          "EB102 Geometria Analítica e Álgebra Linear",
+          "SI102 Seminários I",
+          "SI202 Resolução de Problemas I",
+          "SI203 Algoritmos e Programação de Computadores II",
+          "SI600 Projeto Integrador",
+          "SI601 Estruturas de Arquivos",
+          "SI703 Governança e Planejamento Estratégico de TI",
+          "SI704 Seminários II",
+          "ST008 Metodologia do Trabalho Científico",
+          "ST096 Ciência, Tecnologia e Sociedade",
+          "ST266 Engenharia de Software I",
+          "ST765 Computação Gráfica",
+          "TT350 Administração de Empresas"
+        ],
+        "alteracoesSemestre": [
+          "SI010 do 6º para o 5º semestre",
+          "SI800 do 6º para o 2º semestre",
+          "SI919 do 7º para o 6º semestre",
+          "SI920 do 7º para o 6º semestre",
+          "TT304 do 2º para o 4º semestre"
+        ],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": []
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "SI100",
+              "nome": "Algoritmos e Programação de Computadores I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Algoritmos: representações e técnicas de construção.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si100"
+            },
+            {
+              "codigo": "SI103",
+              "nome": "Laboratório de Ferramentas de Programação",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 3,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Comandos do sistema operacional. Automatização de tarefas com scripts .",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si103"
+            },
+            {
+              "codigo": "SI104",
+              "nome": "Atividades Práticas de Algoritmos",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Definições de algoritmos. Formas de representações de algoritmos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si104"
+            },
+            {
+              "codigo": "SI220",
+              "nome": "Matemática Discreta",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Matemática",
+              "resumoEmenta": "Conjuntos. Álgebra dos conjuntos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si220"
+            },
+            {
+              "codigo": "TT106",
+              "nome": "Organização e Arquitetura de Computadores",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Histórico do computador. Álgebra Booleana.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tt.html#disc-tt106"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "SI204",
+              "nome": "Algoritmos e Programação de Computadores II",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Recursividade. Manipulação de dados estruturados e não estruturados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si204"
+            },
+            {
+              "codigo": "SI205",
+              "nome": "Ciência, Tecnologia e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Ciência, Método e Comunicação Científica; Estudo de aspectos das relações entre ciência, tecnologia e sociedade ao longo da história, com ênfase na atualidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si205"
+            },
+            {
+              "codigo": "SI206",
+              "nome": "Engenharia de Software I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Produção de software. Paradigmas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si206"
+            },
+            {
+              "codigo": "SI305",
+              "nome": "Análise de Sistemas de Informação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Introdução ao Sistema de Informação. Conceitos Gerais de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si305"
+            },
+            {
+              "codigo": "SI800",
+              "nome": "Empreendedorismo e Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Empreendedorismo e tipo psicológico do empreendedor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si800"
+            },
+            {
+              "codigo": "ST211",
+              "nome": "Estatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Matemática",
+              "resumoEmenta": "Estatística descritiva. Probabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/st.html#disc-st211"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI300",
+              "nome": "Programação Orientada a Objetos I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si300"
+            },
+            {
+              "codigo": "SI304",
+              "nome": "Engenharia de Software II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI206",
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Modelagem para análise e projeto orientados a objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si304"
+            },
+            {
+              "codigo": "SI306",
+              "nome": "Matemática para Ciência de Dados",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Matemática",
+              "resumoEmenta": "Definição, derivação e integração de funções; Vetores e Matrizes; Álgebra Matricial; Sistemas de equações lineares; Autovalores e autovetores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si306"
+            },
+            {
+              "codigo": "SI404",
+              "nome": "Introdução a Interfaces Humano-Computador",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI206",
+                "ST266"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Construção e Avaliação de Interfaces Humano-Computador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si404"
+            },
+            {
+              "codigo": "ST567",
+              "nome": "Banco de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Fundamentos de sistemas de bancos de dados e conceitos relacionados com a estrutura conceitual e lógica dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/st.html#disc-st567"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "SI201",
+              "nome": "Estrutura de Dados I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Representação e Manipulação de Dados na Memória Interna do Computador: Tabelas, Listas, Árvores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si201"
+            },
+            {
+              "codigo": "SI400",
+              "nome": "Programação Orientada a Objetos II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo complementar do Paradigma de Programação Orientada a Objetos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si400"
+            },
+            {
+              "codigo": "SI401",
+              "nome": "Programação para a Web",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI300"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Elaboração de páginas web. Linguagens de marcação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si401"
+            },
+            {
+              "codigo": "SI406",
+              "nome": "Atividades práticas em Interação Humano-Computador",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SI404"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Atividades práticas relacionadas à criação, avaliação e aprimoramento de interfaces humano-computador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si406"
+            },
+            {
+              "codigo": "ST767",
+              "nome": "Banco de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "ST567"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Conceitos relacionados com a estrutura física dos bancos de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/st.html#disc-st767"
+            },
+            {
+              "codigo": "TT304",
+              "nome": "Sistemas Operacionais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Gerenciamento de processos. Processos concorrentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tt.html#disc-tt304"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "SI010",
+              "nome": "Estrutura de Dados II",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Temas complementares em Estrutura de Dados. Atividades práticas de desenvolvimento e implementação de programas e projetos utilizando Estruturas de Dados sob orientação docente.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si010"
+            },
+            {
+              "codigo": "SI405",
+              "nome": "Análise de Sistemas de Informação II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Análise e Projeto de Sistemas de Software",
+              "resumoEmenta": "Assuntos complementares sobre o tema Análise de Sistemas de Informação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si405"
+            },
+            {
+              "codigo": "SI503",
+              "nome": "Projeto Integrador",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 2
+              },
+              "creditosExtensao": 4,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SI201+SI300+SI304+SI305+SI404+ST767"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Atividades práticas e supervisionadas de planejamento e supervisão de projeto que integre os conteúdos de diversas disciplinas do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si503"
+            },
+            {
+              "codigo": "SI702",
+              "nome": "Inteligência Artificial",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI120+SI201+SI203",
+                "SI201+SI204+SI306"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Fundamentos de IA. Agentes inteligentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si702"
+            },
+            {
+              "codigo": "ST568",
+              "nome": "Redes de Comunicação I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "TT106"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Infraestrutura para Sistemas de Software",
+              "resumoEmenta": "Teleprocessamento, comutação e sinalização. Comutação por circuitos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/st.html#disc-st568"
+            },
+            {
+              "codigo": "TT060",
+              "nome": "Gestão de Projetos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 4
+              },
+              "creditosExtensao": 4,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SI206",
+                "ST266"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Empreendedorismo, Inovação e Desenvolvimento Pessoal",
+              "resumoEmenta": "Conceitos de subprojeto, projeto, programa, portfólio e plano estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/tt.html#disc-tt060"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 32,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "SI602",
+              "nome": "Introdução ao Aprendizado de Máquina",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "EB101+EB102+SI203+ST211",
+                "SI204+SI306+ST211"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Conceitos Introdutórios de Aprendizado de Máquina.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si602"
+            },
+            {
+              "codigo": "SI603",
+              "nome": "Processamento Paralelo e Distribuído",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SI201+ST568+TT106+TT304"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Arquiteturas de computadores de alto desempenho, processadores, sistemas de memória, interconexão de computadores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si603"
+            },
+            {
+              "codigo": "SI700",
+              "nome": "Programação para Dispositivos Móveis",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*SI201+SI400"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Implementação de Sistemas de Software",
+              "resumoEmenta": "Estudo de linguagens de programação de alto nível apropriadas para criação de sistemas voltados para dispositivos móveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si700"
+            },
+            {
+              "codigo": "SI919",
+              "nome": "Atividades Complementares de Extensão",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 3,
+                "PE": 1
+              },
+              "creditosExtensao": 4,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos e Atividades Complementares",
+              "resumoEmenta": "Participação em Atividades Complementares de Extensão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si919"
+            },
+            {
+              "codigo": "SI920",
+              "nome": "Atividades Complementares",
+              "creditos": 12,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 10,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Diversos e Atividades Complementares",
+              "resumoEmenta": "Participação em Atividades Complementares. A aprovação nesta disciplina dependerá da apresentação de documentos comprobatórios da execução de atividades complementares por parte do aluno, de acordo com regras internas do curso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/si.html#disc-si920"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

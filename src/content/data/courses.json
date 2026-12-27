@@ -1,0 +1,115 @@
+{
+  "CAMPUSES": [
+    {
+      "id": "ft",
+      "shortName": "FT",
+      "name": "Faculdade de Tecnologia"
+    },
+    {
+      "id": "fca",
+      "shortName": "FCA",
+      "name": "Faculdade de Ciências Aplicadas"
+    }
+  ],
+  "COURSES": [
+    {
+      "id": "bsi",
+      "campus": "ft",
+      "shortName": "BSI",
+      "name": "Sistemas de Informação",
+      "durationSemesters": 8
+    },
+    {
+      "id": "tads",
+      "campus": "ft",
+      "shortName": "TADS",
+      "name": "Analise e Desenvolvimento de Sistemas",
+      "durationSemesters": 6,
+      "maxProfileYears": 4
+    },
+    {
+      "id": "eng-ambiental",
+      "campus": "ft",
+      "shortName": "Eng. Ambiental",
+      "name": "Engenharia Ambiental",
+      "durationSemesters": 12
+    },
+    {
+      "id": "eng-telecomunicacoes",
+      "campus": "ft",
+      "shortName": "Eng. Telecom",
+      "name": "Engenharia de Telecomunicações",
+      "durationSemesters": 10
+    },
+    {
+      "id": "eng-transportes",
+      "campus": "ft",
+      "shortName": "Eng. Transportes",
+      "name": "Engenharia de Transportes",
+      "durationSemesters": 12
+    },
+    {
+      "id": "saneamento-ambiental",
+      "campus": "ft",
+      "shortName": "TSA",
+      "name": "Tecnologia em Saneamento Ambiental",
+      "durationSemesters": 6
+    },
+    {
+      "id": "ia-ciencia-dados",
+      "campus": "ft",
+      "shortName": "IACD",
+      "name": "Inteligência Artificial e Ciência de Dados",
+      "durationSemesters": 8
+    },
+    {
+      "id": "administracao",
+      "campus": "fca",
+      "shortName": "Administração",
+      "name": "Administração",
+      "durationSemesters": 8
+    },
+    {
+      "id": "adm-publica",
+      "campus": "fca",
+      "shortName": "Adm. Pública",
+      "name": "Administração Pública",
+      "durationSemesters": 8
+    },
+    {
+      "id": "ciencias-esporte",
+      "campus": "fca",
+      "shortName": "Ciências do Esporte",
+      "name": "Ciências do Esporte",
+      "durationSemesters": 8
+    },
+    {
+      "id": "eng-manufatura",
+      "campus": "fca",
+      "shortName": "Eng. Manufatura",
+      "name": "Engenharia de Manufatura",
+      "durationSemesters": 10
+    },
+    {
+      "id": "eng-producao",
+      "campus": "fca",
+      "shortName": "Eng. Produção",
+      "name": "Engenharia de Produção",
+      "durationSemesters": 10
+    },
+    {
+      "id": "nutricao",
+      "campus": "fca",
+      "shortName": "Nutrição",
+      "name": "Nutrição",
+      "durationSemesters": 10
+    },
+    {
+      "id": "relacoes-internacionais",
+      "campus": "fca",
+      "shortName": "Relações Internacionais",
+      "name": "Relações Internacionais",
+      "durationSemesters": 8
+    }
+  ]
+}

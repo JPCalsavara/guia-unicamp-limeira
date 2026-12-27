@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import styles from './VideoModal.module.scss';
+import text from '@/content/ui/organizationDirectory.json';
 
 interface VideoModalProps {
   isOpen: boolean;
@@ -87,7 +88,7 @@ export function VideoModal({ isOpen, onClose, youtubeId, title }: VideoModalProp
             type="button"
             onClick={onClose}
             className={styles.closeBtn}
-            aria-label="Fechar janela de video institucional"
+            aria-label={text.pitch.closeAriaLabel}
           >
             <X size={20} aria-hidden="true" />
           </button>

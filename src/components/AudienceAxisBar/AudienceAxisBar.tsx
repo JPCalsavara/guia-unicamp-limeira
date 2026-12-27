@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { GraduationCap, Compass, FlaskConical, Award, ArrowRight } from 'lucide-react';
 import { audienceProfiles, type AudienceProfileId } from '@/data/audienceProfiles';
 import styles from './AudienceAxisBar.module.scss';
+import text from '@/content/ui/audienceAxisBar.json';
 
 const profileIcons: Record<AudienceProfileId, React.ReactNode> = {
   'futuro-ingressante': <Compass size={22} aria-hidden="true" />,
@@ -17,16 +18,16 @@ export function AudienceAxisBar() {
   return (
     <section className={styles.wrapper} aria-labelledby="audience-axis-title">
       <div className={styles.intro}>
-        <span className={styles.badge}>Perfil e Eixos Tematicos</span>
+        <span className={styles.badge}>{text.badge}</span>
         <h2 id="audience-axis-title" className={styles.title}>
-          Escolha seu Perfil e Siga pelos Eixos Estaveis do Portal
+          {text.title}
         </h2>
         <p className={styles.subtitle}>
-          Cada cartao combina o seu momento na graduacao com os eixos tematicos fixos do topo do portal, levando direto ao primeiro passo recomendado.
+          {text.subtitle}
         </p>
       </div>
 
-      <ul className={styles.grid} role="group" aria-label="Perfis de publico do portal">
+      <ul className={styles.grid} role="group" aria-label={text.listAriaLabel}>
         {audienceProfiles.map((profile) => {
           const firstAnchor = profile.anchors[0];
           return (

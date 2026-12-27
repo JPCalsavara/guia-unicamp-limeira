@@ -41,7 +41,8 @@ function determineBumpType(commitsLog, mergeSubject) {
     combined.includes('feat:') ||
     combined.includes('feature:') ||
     combined.includes('feature/') ||
-    combined.includes('feat/')
+    combined.includes('feat/') ||
+    /\bfeat(?:ure)?\s+\d+:/.test(combined)
   ) {
     return 'minor';
   }

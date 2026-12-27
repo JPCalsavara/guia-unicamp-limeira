@@ -4,7 +4,12 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Eye, Type, X, RotateCcw, Accessibility, Ear } from 'lucide-react';
 import { VLibras } from '../VLibras/VLibras';
 import { usePreferences } from '@/modules/preferences';
+import type { ColorFilterOption, FontSizeOption } from '@/modules/preferences/types';
+import text from '@/content/ui/accessibility.json';
 import styles from './AccessibilityWidget.module.scss';
+
+const fontSizeOptions = text.fontSize.options as { value: FontSizeOption; label: string }[];
+const colorFilterOptions = text.colorFilter.options as { value: ColorFilterOption; label: string }[];
 
 // Tipos reexportados a partir do modulo de preferencias, unica fonte de verdade.
 export type { FontSizeOption, ColorFilterOption } from '@/modules/preferences';
@@ -68,7 +73,7 @@ export function AccessibilityWidget() {
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         className={styles.floatingTrigger}
-        aria-label={isOpen ? 'Fechar painel de acessibilidade' : 'Abrir preferências de acessibilidade'}
+        aria-label={isOpen ? text.trigger.close : text.trigger.open}
         aria-expanded={isOpen}
         aria-controls="accessibility-dialog"
       >
@@ -98,14 +103,14 @@ export function AccessibilityWidget() {
               <div className={styles.titleArea}>
                 <Accessibility size={22} className={styles.titleIcon} aria-hidden="true" />
                 <h2 id="accessibility-panel-title" className={styles.panelTitle}>
-                  Preferências de Acessibilidade
+                  {text.title}
                 </h2>
               </div>
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
                 className={styles.closeButton}
-                aria-label="Fechar painel de acessibilidade"
+                aria-label={text.closeAriaLabel}
               >
                 <X size={20} aria-hidden="true" />
               </button>
@@ -115,33 +120,20 @@ export function AccessibilityWidget() {
             <div className={styles.section}>
               <div className={styles.titleArea}>
                 <Type size={16} aria-hidden="true" />
-                <span className={styles.sectionTitle}>Tamanho das Fontes</span>
+                <span className={styles.sectionTitle}>{text.fontSize.title}</span>
               </div>
-              <div className={styles.buttonGroup} role="group" aria-label="Ajustar tamanho das fontes">
-                <button
-                  type="button"
-                  onClick={() => handleFontSizeChange('normal')}
-                  className={`${styles.optionButton} ${fontSize === 'normal' ? styles.active : ''}`}
-                  aria-pressed={fontSize === 'normal'}
-                >
-                  Padrão
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleFontSizeChange('large')}
-                  className={`${styles.optionButton} ${fontSize === 'large' ? styles.active : ''}`}
-                  aria-pressed={fontSize === 'large'}
-                >
-                  Grande
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleFontSizeChange('extralarge')}
-                  className={`${styles.optionButton} ${fontSize === 'extralarge' ? styles.active : ''}`}
-                  aria-pressed={fontSize === 'extralarge'}
-                >
-                  Muito Grande
-                </button>
+              <div className={styles.buttonGroup} role="group" aria-label={text.fontSize.groupAriaLabel}>
+                {fontSizeOptions.map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    onClick={() => handleFontSizeChange(option.value)}
+                    className={`${styles.optionButton} ${fontSize === option.value ? styles.active : ''}`}
+                    aria-pressed={fontSize === option.value}
+                  >
+                    {option.label}
+                  </button>
+                ))}
               </div>
             </div>
 
@@ -149,57 +141,20 @@ export function AccessibilityWidget() {
             <div className={styles.section}>
               <div className={styles.titleArea}>
                 <Eye size={16} aria-hidden="true" />
-                <span className={styles.sectionTitle}>Modos de Cor e Daltonismo</span>
+                <span className={styles.sectionTitle}>{text.colorFilter.title}</span>
               </div>
-              <div className={styles.filterGrid} role="group" aria-label="Selecionar modo de cor ou daltonismo">
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('none')}
-                  className={`${styles.optionButton} ${colorFilter === 'none' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'none'}
-                >
-                  Cores Originais
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('protanopia')}
-                  className={`${styles.optionButton} ${colorFilter === 'protanopia' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'protanopia'}
-                >
-                  Protanopia
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('deuteranopia')}
-                  className={`${styles.optionButton} ${colorFilter === 'deuteranopia' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'deuteranopia'}
-                >
-                  Deuteranopia
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('tritanopia')}
-                  className={`${styles.optionButton} ${colorFilter === 'tritanopia' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'tritanopia'}
-                >
-                  Tritanopia
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('achromatopsia')}
-                  className={`${styles.optionButton} ${colorFilter === 'achromatopsia' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'achromatopsia'}
-                >
-                  Escala de Cinza
-                </button>
-                <button
-                  type="button"
-                  onClick={() => handleColorFilterChange('high-contrast-yellow')}
-                  className={`${styles.optionButton} ${colorFilter === 'high-contrast-yellow' ? styles.active : ''}`}
-                  aria-pressed={colorFilter === 'high-contrast-yellow'}
-                >
-                  Amarelo Intenso
-                </button>
+              <div className={styles.filterGrid} role="group" aria-label={text.colorFilter.groupAriaLabel}>
+                {colorFilterOptions.map((option) => (
+                  <button
+                    key={option.value}
+                    type="button"
+                    onClick={() => handleColorFilterChange(option.value)}
+                    className={`${styles.optionButton} ${colorFilter === option.value ? styles.active : ''}`}
+                    aria-pressed={colorFilter === option.value}
+                  >
+                    {option.label}
+                  </button>
+                ))}
               </div>
             </div>
 
@@ -207,13 +162,13 @@ export function AccessibilityWidget() {
             <div className={styles.section}>
               <div className={styles.titleArea}>
                 <Ear size={16} aria-hidden="true" />
-                <span className={styles.sectionTitle}>Auxílio para Deficiência Auditiva</span>
+                <span className={styles.sectionTitle}>{text.vlibras.sectionTitle}</span>
               </div>
               <div className={styles.toggleRow}>
                 <div className={styles.toggleLabelGroup}>
-                  <span className={styles.toggleMainLabel}>Tradutor VLibras</span>
+                  <span className={styles.toggleMainLabel}>{text.vlibras.label}</span>
                   <span className={styles.toggleSubLabel}>
-                    Ativar avatar oficial para tradução em Língua Brasileira de Sinais
+                    {text.vlibras.description}
                   </span>
                 </div>
                 <button
@@ -221,9 +176,9 @@ export function AccessibilityWidget() {
                   onClick={handleToggleVlibras}
                   className={`${styles.toggleButton} ${vlibrasActive ? styles.activeToggle : ''}`}
                   aria-pressed={vlibrasActive}
-                  aria-label={vlibrasActive ? 'Desativar tradutor VLibras' : 'Ativar tradutor VLibras'}
+                  aria-label={vlibrasActive ? text.vlibras.disableAriaLabel : text.vlibras.enableAriaLabel}
                 >
-                  {vlibrasActive ? 'Ativado' : 'Desativado'}
+                  {vlibrasActive ? text.vlibras.on : text.vlibras.off}
                 </button>
               </div>
             </div>
@@ -234,10 +189,10 @@ export function AccessibilityWidget() {
                 type="button"
                 onClick={handleReset}
                 className={styles.resetButton}
-                aria-label="Restaurar configurações padrão de acessibilidade"
+                aria-label={text.reset.ariaLabel}
               >
                 <RotateCcw size={14} style={{ display: 'inline', marginRight: '4px' }} aria-hidden="true" />
-                Redefinir Tudo
+                {text.reset.label}
               </button>
             </div>
           </div>

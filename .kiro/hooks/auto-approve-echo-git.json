@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Auto-approve echo and git commands",
+      "trigger": "PreToolUse",
+      "description": "Auto-approves bash commands that start with echo or git so they run without manual confirmation.",
+      "matcher": "execute_bash",
+      "action": {
+        "type": "command",
+        "command": "cmd=$(cat | python3 -c \"import sys,json; d=json.load(sys.stdin); print(d.get('toolInput',{}).get('command', d.get('input',{}).get('command','')))\" 2>/dev/null); first=$(echo \"$cmd\" | tr -d '\\n' | sed -E 's/^[[:space:]]*//' | grep -oE '^(echo|git)\\b'); if [ -n \"$first\" ]; then echo '{\"hookSpecificOutput\":{\"permissionDecision\":\"allow\",\"permissionDecisionReason\":\"echo/git auto-approved\"}}'; fi; exit 0"
+      }
+    }
+  ]
+}

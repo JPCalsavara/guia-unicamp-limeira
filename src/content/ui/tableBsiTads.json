@@ -1,0 +1,30 @@
+{
+  "badge": "Análise Curricular Comparativa",
+  "title": "Quadro Comparativo Direto entre BSI e TADS",
+  "subtitle": "Entenda as diferenças práticas entre o Bacharelado e o Tecnólogo na rotina da Faculdade de Tecnologia",
+  "caption": "Quadro comparativo entre os cursos de Bacharelado em Sistemas de Informação e Tecnologia em Análise e Desenvolvimento de Sistemas",
+  "criterionHeader": "Critério de Avaliação",
+  "officialLinkLabel": "Página Oficial na FT",
+  "courses": {
+    "bsi": {
+      "title": "BSI, Bacharelado em Sistemas de Informação",
+      "href": "https://www3.ft.unicamp.br/pt-br/graduacao/cursos/bsi",
+      "linkTitle": "Página oficial do curso de BSI no site da FT"
+    },
+    "tads": {
+      "title": "TADS, Tecnologia em Análise e Desenvolvimento",
+      "href": "https://www3.ft.unicamp.br/pt-br/graduacao/cursos/tads",
+      "linkTitle": "Página oficial do curso de TADS no site da FT"
+    }
+  },
+  "callouts": {
+    "tads": {
+      "title": "Deslocamento Regional e Trabalho Cedo em TADS",
+      "text": "Grande parte dos estudantes de TADS reside em cidades vizinhas como Americana, Santa Bárbara d'Oeste, Piracicaba, Cosmópolis, Araras, Rio Claro e Campinas. Essa parcela expressiva da turma mantém a rotina de viajar diariamente de ida e volta em ônibus intermunicipais ou vans universitárias até o término do curso. Pela concentração das aulas no período noturno e pela necessidade prática de sustento, a maioria ingressa no mercado de trabalho ou estágio muito mais cedo, conciliando jornada profissional durante o dia e faculdade à noite."
+    },
+    "bsi": {
+      "title": "O Fenômeno da Batalha por Vagas Noturnas",
+      "text": "A partir do quinto semestre letivo, a maioria dos estudantes de BSI ingressa em vagas de estágio diurno em empresas de Campinas, Limeira e região metropolitana de São Paulo. Como as aulas de BSI ocorrem de dia, esses estudantes passam a disputar as vagas das disciplinas equivalentes oferecidas no período noturno para TADS. Por esse motivo, manter um Coeficiente de Rendimento alto desde o primeiro semestre é decisivo para conseguir prioridade de matrícula no sistema e-DAC."
+    }
+  }
+}

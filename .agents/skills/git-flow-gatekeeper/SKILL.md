@@ -1,6 +1,6 @@
 ---
 name: git-flow-gatekeeper
-description: Orquestra o ciclo git-flow completo com branch baseada na ADR 0003 e ADR 0010, executa a suite de testes e o AI Gatekeeper, vincula e cria o Pull Request formal no GitHub para a branch dev e conduz a promocao para a branch main aplicando Squash and Merge.
+description: Orquestra o ciclo git-flow completo com branch baseada na ADR 0003 e ADR 0010, executa a suite de testes e o AI Gatekeeper, integra branches de trabalho em dev como commit unico simplificado via Squash and Merge e conduz a promocao de dev para main via Merge Commit.
 ---
 
 # Skill Git-Flow Gatekeeper
@@ -33,14 +33,15 @@ Esta skill coordena o fluxo de entrega continua de codigo integrando testes auto
 - O texto do corpo do PR deve conter obrigatoriamente a declaracao `Closes #ID` e respeitar a ADR 0001.
 - A esteira de CI do GitHub Actions bloqueia automaticamente qualquer tentativa de direcionar branches de funcionalidade diretamente para a branch main.
 
-### 6. Homologacao e Squash and Merge em Dev
+### 6. Homologacao e Commit Unico Simplificado em Dev
 - Acompanhe a esteira de CI no GitHub Actions com os testes e o parecer do Gatekeeper.
-- Realize o Squash and Merge na branch dev e descarte a branch temporaria:
+- Realize o Squash and Merge na branch dev para consolidar toda a branch de trabalho em um unico commit simplificado e descarte a branch temporaria:
   `gh pr merge <numero-pr> --squash --delete-branch`
 
-### 7. Promocao de Dev para Main e Geracao de Release
+### 7. Promocao de Dev para Main via Merge Commit e Geracao de Release
 - Apos a conclusao e homologacao das entregas na branch dev, abra um Pull Request formal com origem em dev e destino em main:
   `gh pr create --base main --head dev --title "release: promocao de dev para main" --body "..."`
 - Aguarde a conclusao dos testes e do parecer do Gatekeeper.
-- Realize a mesclagem na main via Squash and Merge.
+- Realize a mesclagem na main obrigatoriamente via Merge Commit, sem Squash and Merge, para preservar o historico limpo de dev e a ancestralidade comum entre as branches:
+  `gh pr merge <numero-pr> --merge`
 - O pipeline no GitHub Actions detectara a atualizacao na main e publicara o novo release oficial com tag SemVer.

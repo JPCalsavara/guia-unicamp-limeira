@@ -1,0 +1,110 @@
+{
+  "badge": "Matriz Curricular por Curso e Catálogo",
+  "title": "Grades Curriculares Oficiais da FT e da FCA",
+  "fixedCourseTitle": "Grade Curricular Oficial de {curso}",
+  "subtitle": "Consulte a distribuição de créditos, códigos, vetores, pré-requisitos e carga de extensão conforme o catálogo do seu ano de ingresso. Clique em qualquer disciplina para ver o resumo da ementa e acessar o Caderno de Horários ou o Catálogo oficial da DAC.",
+  "campusSelectorLabel": "Unidade em Limeira",
+  "campusSelectorAriaLabel": "Filtrar grades curriculares por unidade FT ou FCA",
+  "campusLabels": {
+    "ft": "FT · Faculdade de Tecnologia",
+    "fca": "FCA · Faculdade de Ciências Aplicadas"
+  },
+  "tabsAriaLabel": "Selecione o curso para visualizar a grade curricular",
+  "versionSelectorLabel": "Catálogo por ano de ingresso",
+  "versionSelectorAriaLabel": "Selecione o catálogo conforme o ano de ingresso",
+  "versionSingleLabel": "Catálogo vigente",
+  "versionTabMeta": "{semestres} sem · {creditos} cr",
+  "enfaseSelectorLabel": "Trilha ou ênfase de aprofundamento",
+  "enfaseSelectorAriaLabel": "Selecione o núcleo comum ou uma ênfase do curso",
+  "enfaseCommonLabel": "Núcleo Comum, {creditos} cr",
+  "fcaNoticeTitle": "Grade específica de {curso} em preparação",
+  "fcaNoticeDescription": "O curso salvo no seu perfil pertence à FCA e sua matriz ainda está em coleta. Enquanto isso, consulte diretamente o catálogo oficial da DAC ou explore abaixo as grades já mapeadas dos sete cursos da FT.",
+  "fcaNoticeLinkLabel": "Abrir Catálogos Oficiais da DAC",
+  "fcaNoticeHref": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+  "summary": {
+    "shift": "Turno",
+    "duration": "Integralização",
+    "durationValue": "{sugerida} semestres, máximo {maxima}",
+    "workload": "Carga total",
+    "workloadValue": "{creditos} créditos, {horas}h",
+    "extension": "Extensão",
+    "extensionValue": "{creditos} cr, {horas}h",
+    "extensionNone": "Regra anterior à extensão obrigatória",
+    "semesterLimit": "Limite semestral",
+    "semesterLimitValue": "Até {limite} créditos",
+    "dacLinkLabel": "Catálogo DAC {ano}"
+  },
+  "diffLabel": "Mudanças frente à versão anterior:",
+  "semesterCredits": "{creditos} créditos",
+  "subjectCredits": "{creditos} cr",
+  "expandAriaLabel": "Expandir detalhes da disciplina {codigo}",
+  "collapseAriaLabel": "Recolher detalhes da disciplina {codigo}",
+  "types": {
+    "obrigatoria": "Obrigatória",
+    "eletiva": "Eletiva",
+    "extensao": "Extensão",
+    "pratica": "Prática",
+    "tcc": "TCC",
+    "estagio": "Estágio"
+  },
+  "details": {
+    "prerequisites": "Pré-requisitos",
+    "noPrerequisites": "Sem pré-requisito",
+    "vector": "Vetor semanal",
+    "vectorHelpAriaLabel": "Ver significado das siglas do vetor semanal",
+    "vectorLegendTitle": "Significado do vetor semanal DAC",
+    "vectorLegendIntro": "Horas semanais por tipo de atividade durante quinze semanas letivas.",
+    "vectorHours": "{horas}h por semana",
+    "vectorLegend": {
+      "T": {
+        "label": "Teoria",
+        "description": "Aulas expositivas teóricas em sala de aula"
+      },
+      "P": {
+        "label": "Prática",
+        "description": "Exercícios e atividades práticas supervisionadas"
+      },
+      "L": {
+        "label": "Laboratório",
+        "description": "Aulas práticas em laboratório técnico ou de informática"
+      },
+      "O": {
+        "label": "Orientação",
+        "description": "Projetos e atividades orientadas fora da sala de aula"
+      },
+      "D": {
+        "label": "Distância",
+        "description": "Atividades realizadas a distância em ambiente virtual"
+      },
+      "OE": {
+        "label": "Orientação de Extensão",
+        "description": "Orientação docente em ações de extensão com a comunidade externa"
+      },
+      "PE": {
+        "label": "Prática de Extensão",
+        "description": "Prática direta em ações de extensão voltadas à sociedade"
+      }
+    },
+    "axis": "Eixo de formação",
+    "offering": "Oferecimento",
+    "extensionCredits": "Extensão na disciplina",
+    "extensionCreditsValue": "{creditos} créditos",
+    "syllabus": "Resumo da ementa",
+    "scheduleLink": "Caderno de Horários DAC",
+    "catalogLink": "Ementa no Catálogo DAC"
+  },
+  "catalog": {
+    "general": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G",
+    "subject": "https://www.dac.unicamp.br/portal/caderno-de-horarios/{ano}/{periodo}/S/G/{unidade}/{codigo}"
+  },
+  "rulesTitle": "Regras de Integralização de {sigla}, {turmas}",
+  "rulesSubtitle": "Síntese das exigências oficiais de estágio, TCC, extensão, eletivas e atividades complementares para este curso.",
+  "rulesLabels": {
+    "estagio": "Estágio supervisionado",
+    "tcc": "Trabalho de Conclusão de Curso",
+    "extensao": "Curricularização da extensão",
+    "eletivas": "Disciplinas eletivas",
+    "atividadesComplementares": "Atividades complementares"
+  },
+  "electiveBlocksTitle": "Blocos de eletivas no catálogo {ano}"
+}

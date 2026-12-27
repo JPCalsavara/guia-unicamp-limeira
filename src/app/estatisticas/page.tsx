@@ -16,6 +16,8 @@ import {
 import { PesquisaAggregates } from '@/lib/pesquisa';
 
 import styles from './estatisticas.module.scss';
+import text from '@/content/ui/estatisticas.json';
+import { fillTemplate } from '@/content/template';
 
 interface TimeSeriesPoint {
   label: string;
@@ -68,18 +70,15 @@ interface StatsResponse {
 
 
 
-const TIME_PERIODS: Array<{ key: '24h' | '7d' | '30d' | '6m' | '1y'; label: string }> = [
-  { key: '24h', label: '24 Horas' },
-  { key: '7d', label: '1 Semana' },
-  { key: '30d', label: '1 Mês' },
-  { key: '6m', label: '6 Meses' },
-  { key: '1y', label: '1 Ano' },
-];
+type PeriodKey = '24h' | '7d' | '30d' | '6m' | '1y';
+
+const TIME_PERIODS = text.periods.items as Array<{ key: PeriodKey; label: string }>;
+const fallback = text.fallback;
 
 export default function EstatisticasPage() {
   const [data, setData] = useState<StatsResponse | null>(null);
   const [loading, setLoading] = useState(true);
-  const [selectedPeriod, setSelectedPeriod] = useState<'24h' | '7d' | '30d' | '6m' | '1y'>('24h');
+  const [selectedPeriod, setSelectedPeriod] = useState<PeriodKey>('24h');
 
   useEffect(() => {
     fetchStats();
@@ -100,19 +99,15 @@ export default function EstatisticasPage() {
   };
 
   const currentPeriod = data?.timeSeries?.[selectedPeriod];
-  const displayViews = currentPeriod?.totalViews ?? data?.metrics.totalViews ?? 85;
-  const displayVisitors = currentPeriod?.visitors ?? data?.metrics.estimatedVisitors ?? 32;
-  const displayDwell = currentPeriod?.avgDwellSeconds ?? data?.metrics.avgDwellSeconds ?? 118;
-  const displayInteraction = currentPeriod?.interactionRatePct ?? data?.metrics.interactionRatePct ?? 82;
+  const displayViews = currentPeriod?.totalViews ?? data?.metrics.totalViews ?? fallback.totalViews;
+  const displayVisitors = currentPeriod?.visitors ?? data?.metrics.estimatedVisitors ?? fallback.visitors;
+  const displayDwell = currentPeriod?.avgDwellSeconds ?? data?.metrics.avgDwellSeconds ?? fallback.avgDwellSeconds;
+  const displayInteraction = currentPeriod?.interactionRatePct ?? data?.metrics.interactionRatePct ?? fallback.interactionRatePct;
 
-  const chartPoints = currentPeriod?.chart ?? [
-    { label: '00h a 04h', views: 6, visitors: 2 },
-    { label: '04h a 08h', views: 8, visitors: 4 },
-    { label: '08h a 12h', views: 26, visitors: 11 },
-    { label: '12h a 16h', views: 22, visitors: 8 },
-    { label: '16h a 20h', views: 15, visitors: 5 },
-    { label: '20h a 24h', views: 8, visitors: 2 },
-  ];
+  const chartPoints = currentPeriod?.chart ?? fallback.chart;
+
+  const mobilePct = data?.devices.mobilePct ?? fallback.mobilePct;
+  const desktopPct = data?.devices.desktopPct ?? fallback.desktopPct;
 
   const maxVal = Math.max(1, ...chartPoints.map((p) => Math.max(p.views, p.visitors)));
 
@@ -127,21 +122,21 @@ export default function EstatisticasPage() {
         >
           <div className={styles.headerBadge}>
             <BarChart3 size={16} />
-            <span>Metricas Publicas e Termometro Discente</span>
+            <span>{text.header.badge}</span>
           </div>
 
           <h1 className={styles.pageTitle}>
-            Estatisticas em Producao e Indicadores Discentes
+            {text.header.title}
           </h1>
 
           <p className={styles.pageDescription}>
-            Acompanhe em tempo real a audiencia do Guia de Sobrevivencia da FT, as secoes mais consultadas pelos alunos e os indicadores consolidados da comunidade academica.
+            {text.header.description}
           </p>
         </motion.div>
       </section>
 
       {/* Seletor de Período Temporal */}
-      <div className={styles.periodTabs} role="tablist" aria-label="Selecione a janela de tempo das estatísticas">
+      <div className={styles.periodTabs} role="tablist" aria-label={text.periods.ariaLabel}>
         {TIME_PERIODS.map((period) => (
           <button
             key={period.key}
@@ -160,77 +155,77 @@ export default function EstatisticasPage() {
       <section id="metricas-audiencia" className={styles.metricsGrid}>
         <div className={styles.metricCard}>
           <div className={styles.metricHeader}>
-            <span className={styles.metricLabel}>Visualizações no Período</span>
+            <span className={styles.metricLabel}>{text.metrics.views.label}</span>
             <div className={styles.metricIconWrap}>
               <Eye size={18} />
             </div>
           </div>
           <span className={styles.metricValue}>
-            {loading ? '...' : displayViews.toLocaleString('pt-BR')}
+            {loading ? text.loading : displayViews.toLocaleString('pt-BR')}
           </span>
-          <span className={styles.metricHelper}>Páginas e tópicos consultados</span>
+          <span className={styles.metricHelper}>{text.metrics.views.helper}</span>
         </div>
 
         <div className={styles.metricCard}>
           <div className={styles.metricHeader}>
-            <span className={styles.metricLabel}>Visitantes no Período</span>
+            <span className={styles.metricLabel}>{text.metrics.visitors.label}</span>
             <div className={styles.metricIconWrap}>
               <Users size={18} />
             </div>
           </div>
           <span className={styles.metricValue}>
-            {loading ? '...' : displayVisitors.toLocaleString('pt-BR')}
+            {loading ? text.loading : displayVisitors.toLocaleString('pt-BR')}
           </span>
-          <span className={styles.metricHelper}>Estudantes e pesquisadores</span>
+          <span className={styles.metricHelper}>{text.metrics.visitors.helper}</span>
         </div>
 
         <div className={styles.metricCard}>
           <div className={styles.metricHeader}>
-            <span className={styles.metricLabel}>Permanência Média</span>
+            <span className={styles.metricLabel}>{text.metrics.dwell.label}</span>
             <div className={styles.metricIconWrap}>
               <Clock size={18} />
             </div>
           </div>
           <span className={styles.metricValue}>
-            {loading ? '...' : `${displayDwell}s`}
+            {loading ? text.loading : fillTemplate(text.metrics.dwell.value, { valor: displayDwell })}
           </span>
-          <span className={styles.metricHelper}>Tempo dedicado por conteúdo</span>
+          <span className={styles.metricHelper}>{text.metrics.dwell.helper}</span>
         </div>
 
         <div className={styles.metricCard}>
           <div className={styles.metricHeader}>
-            <span className={styles.metricLabel}>Taxa de Interação</span>
+            <span className={styles.metricLabel}>{text.metrics.interaction.label}</span>
             <div className={styles.metricIconWrap}>
               <Flame size={18} />
             </div>
           </div>
           <span className={styles.metricValue}>
-            {loading ? '...' : `${displayInteraction}%`}
+            {loading ? text.loading : fillTemplate(text.metrics.interaction.value, { valor: displayInteraction })}
           </span>
-          <span className={styles.metricHelper}>Cliques em links e simuladores</span>
+          <span className={styles.metricHelper}>{text.metrics.interaction.helper}</span>
         </div>
       </section>
 
       {/* Gráfico de Evolução da Audiência */}
-      <section className={styles.chartCard} aria-label="Gráfico de evolução da audiência">
+      <section className={styles.chartCard} aria-label={text.chart.ariaLabel}>
         <div className={styles.chartHeader}>
           <div className={styles.chartTitleGroup}>
             <h2 className={styles.chartTitle}>
               <BarChart3 size={20} aria-hidden="true" />
-              <span>Evolução da Audiência no Período de {TIME_PERIODS.find((p) => p.key === selectedPeriod)?.label}</span>
+              <span>{fillTemplate(text.chart.title, { periodo: TIME_PERIODS.find((p) => p.key === selectedPeriod)?.label ?? '' })}</span>
             </h2>
             <p className={styles.chartSubtitle}>
-              Distribuição de visualizações e visitantes únicos computados em produção
+              {text.chart.subtitle}
             </p>
           </div>
           <div className={styles.chartLegend}>
             <div className={styles.legendItem}>
               <span className={styles.legendSquareViews} aria-hidden="true" />
-              <span>Visualizações</span>
+              <span>{text.chart.legendViews}</span>
             </div>
             <div className={styles.legendItem}>
               <span className={styles.legendSquareVisitors} aria-hidden="true" />
-              <span>Visitantes</span>
+              <span>{text.chart.legendVisitors}</span>
             </div>
           </div>
         </div>
@@ -244,7 +239,7 @@ export default function EstatisticasPage() {
               <div
                 key={index}
                 className={styles.chartBarGroup}
-                title={`${point.label}: ${point.views} visualizações, ${point.visitors} visitantes`}
+                title={fillTemplate(text.chart.barTitle, { rotulo: point.label, visualizacoes: point.views, visitantes: point.visitors })}
               >
                 <div className={styles.barPair}>
                   <div
@@ -277,9 +272,9 @@ export default function EstatisticasPage() {
           <div className={styles.cardHeader}>
             <Smartphone size={22} className={styles.headerIcon} />
             <div>
-              <h2 className={styles.cardTitle}>Acesso por Tipo de Dispositivo</h2>
+              <h2 className={styles.cardTitle}>{text.devices.title}</h2>
               <p className={styles.cardSubtitle}>
-                Proporção de estudantes navegando via celular versus computador
+                {text.devices.subtitle}
               </p>
             </div>
           </div>
@@ -288,30 +283,30 @@ export default function EstatisticasPage() {
             <div className={styles.distributionBar}>
               <div
                 className={styles.mobileSegment}
-                style={{ width: `${data?.devices.mobilePct ?? 54}%` }}
-                title={`Mobile: ${data?.devices.mobilePct ?? 54}%`}
+                style={{ width: `${mobilePct}%` }}
+                title={fillTemplate(text.devices.mobileTitle, { pct: mobilePct })}
               />
               <div
                 className={styles.desktopSegment}
-                style={{ width: `${data?.devices.desktopPct ?? 46}%` }}
-                title={`Desktop: ${data?.devices.desktopPct ?? 46}%`}
+                style={{ width: `${desktopPct}%` }}
+                title={fillTemplate(text.devices.desktopTitle, { pct: desktopPct })}
               />
             </div>
 
             <div className={styles.distributionLegend}>
               <div className={styles.legendItem}>
                 <span className={`${styles.legendDot} ${styles.green}`} />
-                <span>Smartphones e Tablets: <strong>{data?.devices.mobilePct ?? 54}%</strong></span>
+                <span>{text.devices.mobileLegend} <strong>{mobilePct}%</strong></span>
               </div>
               <div className={styles.legendItem}>
                 <span className={`${styles.legendDot} ${styles.blue}`} />
-                <span>Computadores de Mesa: <strong>{data?.devices.desktopPct ?? 46}%</strong></span>
+                <span>{text.devices.desktopLegend} <strong>{desktopPct}%</strong></span>
               </div>
             </div>
           </div>
 
           <p className={styles.cardSubtitle} style={{ marginTop: 'auto', paddingTop: '1rem', fontStyle: 'italic' }}>
-            A alta proporção móvel fundamenta a presença das novas pílulas de navegação rápida exclusivas para telas compactas.
+            {text.devices.note}
           </p>
         </div>
 
@@ -320,25 +315,19 @@ export default function EstatisticasPage() {
           <div className={styles.cardHeader}>
             <Flame size={22} className={styles.headerIcon} />
             <div>
-              <h2 className={styles.cardTitle}>Tópicos Mais Consultados na FT</h2>
+              <h2 className={styles.cardTitle}>{text.topTopics.title}</h2>
               <p className={styles.cardSubtitle}>
-                Assuntos com maior interesse e tempo de leitura no portal
+                {text.topTopics.subtitle}
               </p>
             </div>
           </div>
 
           <div className={styles.topList}>
-            {(data?.topTopics ?? [
-              { title: 'BSI versus TADS: Matriz Comparativa', views: 820, avgDwellSeconds: 120 },
-              { title: 'Modelo de Currículo em LaTeX ATS', views: 760, avgDwellSeconds: 180 },
-              { title: 'Sazonalidade e Feiras de Estágio', views: 690, avgDwellSeconds: 110 },
-              { title: 'Estágio versus Trainee e Júnior', views: 640, avgDwellSeconds: 140 },
-              { title: 'Cálculo e o Efeito Cascata de Prog 1', views: 580, avgDwellSeconds: 150 },
-            ]).slice(0, 5).map((topic, idx) => (
+            {(data?.topTopics ?? fallback.topTopics).slice(0, 5).map((topic, idx) => (
               <div key={idx} className={styles.topListItem}>
-                <span className={styles.topListRank}>#{idx + 1}</span>
+                <span className={styles.topListRank}>{fillTemplate(text.topTopics.rank, { posicao: idx + 1 })}</span>
                 <span className={styles.topListTitle}>{topic.title}</span>
-                <span className={styles.topListMeta}>{topic.views} acessos</span>
+                <span className={styles.topListMeta}>{fillTemplate(text.topTopics.views, { acessos: topic.views })}</span>
               </div>
             ))}
           </div>
@@ -350,9 +339,9 @@ export default function EstatisticasPage() {
         <div className={styles.cardHeader}>
           <Compass size={24} className={styles.headerIcon} />
           <div>
-            <h2 className={styles.cardTitle}>Termometro Discente: Indicadores da FT</h2>
+            <h2 className={styles.cardTitle}>{text.survey.title}</h2>
             <p className={styles.cardSubtitle}>
-              Mapeamento de anseios, momentos no curso e desafios observados na comunidade academica da Faculdade de Tecnologia da Unicamp.
+              {text.survey.subtitle}
             </p>
           </div>
         </div>
@@ -360,16 +349,16 @@ export default function EstatisticasPage() {
         {/* Exibicao dos Percentuais Consolidados Observados */}
         <div style={{ marginTop: '1.5rem' }}>
           <h3 className={styles.cardTitle} style={{ fontSize: '1.1rem', marginBottom: '0.5rem' }}>
-            Resultados Consolidados da Comunidade Discente
+            {text.survey.resultsTitle}
           </h3>
           <p className={styles.cardSubtitle} style={{ marginBottom: '1.5rem' }}>
-            Total de {data?.pesquisa.totalVotos ?? 10} respostas consolidadas no termometro da FT
+            {fillTemplate(text.survey.total, { total: data?.pesquisa.totalVotos ?? fallback.totalVotos })}
           </p>
 
           <div className={styles.surveyResultsGrid}>
             {/* Momento no Curso */}
             <div className={styles.surveyResultCard}>
-              <span className={styles.surveyResultTitle}>Momento no Curso</span>
+              <span className={styles.surveyResultTitle}>{text.survey.momento}</span>
               {data?.pesquisa.momentoCurso && Object.entries(data.pesquisa.momentoCurso).map(([k, item]) => (
                 <div key={k} className={styles.resultBarWrapper}>
                   <div className={styles.resultBarLabelRow}>
@@ -385,7 +374,7 @@ export default function EstatisticasPage() {
 
             {/* Maior Desafio */}
             <div className={styles.surveyResultCard}>
-              <span className={styles.surveyResultTitle}>Maior Desafio Universitário</span>
+              <span className={styles.surveyResultTitle}>{text.survey.desafio}</span>
               {data?.pesquisa.maiorDesafio && Object.entries(data.pesquisa.maiorDesafio).map(([k, item]) => (
                 <div key={k} className={styles.resultBarWrapper}>
                   <div className={styles.resultBarLabelRow}>
@@ -401,7 +390,7 @@ export default function EstatisticasPage() {
 
             {/* Objetivo de Carreira */}
             <div className={styles.surveyResultCard}>
-              <span className={styles.surveyResultTitle}>Objetivo de Carreira</span>
+              <span className={styles.surveyResultTitle}>{text.survey.objetivo}</span>
               {data?.pesquisa.objetivoCarreira && Object.entries(data.pesquisa.objetivoCarreira).map(([k, item]) => (
                 <div key={k} className={styles.resultBarWrapper}>
                   <div className={styles.resultBarLabelRow}>

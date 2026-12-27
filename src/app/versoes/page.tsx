@@ -4,11 +4,10 @@ import { Tag, GitBranch, ExternalLink, HeartHandshake, Mail, Github, CheckCircle
 import { versionsData } from '@/data/versions';
 import { PROJECT_SUPPORT_EMAIL, PROJECT_CONTRIBUTING_URL } from '@/data/contacts';
 import styles from './versoes.module.scss';
+import text from '@/content/ui/versoes.json';
+import { fillTemplate } from '@/content/template';
 
-export const metadata = {
-  title: 'Historico de Versoes e Apoio | Guia FT',
-  description: 'Acompanhe o historico de versoes, notas de lancamento e descubra formas de apoiar o desenvolvimento continuo do Guia de Sobrevivencia da FT Unicamp.',
-};
+export const metadata = text.metadata;
 
 export default function VersoesPage() {
   return (
@@ -16,16 +15,16 @@ export default function VersoesPage() {
       <header className={styles.pageHeader}>
         <div className={styles.headerBadge}>
           <Tag size={14} aria-hidden="true" />
-          <span>Releases e Ciclo Semantico</span>
+          <span>{text.header.badge}</span>
         </div>
-        <h1 className={styles.pageTitle}>Historico de Versoes do Projeto</h1>
+        <h1 className={styles.pageTitle}>{text.header.title}</h1>
         <p className={styles.pageDescription}>
-          Consulte o registro cronologico de cada atualizacao publicada no Guia de Sobrevivencia da FT, com melhorias, adicoes de conteudo e correcoes validadas pela comunidade academica da Faculdade de Tecnologia da Unicamp.
+          {text.header.description}
         </p>
       </header>
 
       {/* Linha do Tempo das Versões */}
-      <section className={styles.timeline} aria-label="Linha do tempo de versoes">
+      <section className={styles.timeline} aria-label={text.timelineAriaLabel}>
         {versionsData.map((rel) => (
           <article key={rel.tag} className={styles.timelineItem}>
             <div className={styles.timelineMarker} aria-hidden="true" />
@@ -56,9 +55,9 @@ export default function VersoesPage() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.githubLink}
-                aria-label={`Ver release ${rel.tag} no GitHub em nova janela`}
+                aria-label={fillTemplate(text.releaseLink.ariaLabel, { tag: rel.tag })}
               >
-                <span>Ver release completa no GitHub</span>
+                <span>{text.releaseLink.label}</span>
                 <ExternalLink size={13} aria-hidden="true" />
               </a>
             </div>
@@ -67,24 +66,24 @@ export default function VersoesPage() {
       </section>
 
       {/* Seção Como Apoiar e Colaborar */}
-      <section className={styles.supportSection} aria-label="Como apoiar o projeto">
+      <section className={styles.supportSection} aria-label={text.support.ariaLabel}>
         <div className={styles.supportHeader}>
           <HeartHandshake size={28} className={styles.supportIcon} aria-hidden="true" />
           <div>
-            <h2 className={styles.supportTitle}>Como Apoiar e Ajudar o Projeto</h2>
+            <h2 className={styles.supportTitle}>{text.support.title}</h2>
           </div>
         </div>
 
         <p className={styles.supportDesc}>
-          O Guia de Sobrevivencia da FT e uma iniciativa estudantil de codigo aberto feita por alunos e para alunos da Unicamp. Seu apoio e essencial para manter o catalogo atualizado, corrigir links quebrados e enriquecer os roteiros academicos.
+          {text.support.description}
         </p>
 
         <div className={styles.supportGrid}>
           <div className={styles.supportCard}>
             <div>
-              <h3 className={styles.supportCardTitle}>Contribuir com Codigo ou Conteudo</h3>
+              <h3 className={styles.supportCardTitle}>{text.support.contribute.title}</h3>
               <p className={styles.supportCardText}>
-                Abra uma issue para sugerir novos recursos, relatar correcoes ou enviar um Pull Request no repositorio oficial do projeto.
+                {text.support.contribute.text}
               </p>
             </div>
             <a
@@ -94,23 +93,23 @@ export default function VersoesPage() {
               className={styles.supportActionSecondary}
             >
               <Github size={16} aria-hidden="true" />
-              <span>Abrir Repositorio no GitHub</span>
+              <span>{text.support.contribute.action}</span>
             </a>
           </div>
 
           <div className={styles.supportCard}>
             <div>
-              <h3 className={styles.supportCardTitle}>Canal de Apoio e Contato Institucional</h3>
+              <h3 className={styles.supportCardTitle}>{text.support.contact.title}</h3>
               <p className={styles.supportCardText}>
-                Envie suas sugestoes, correcoes de disciplinas, duvidas ou propostas de colaboracao institucional diretamente por email.
+                {text.support.contact.text}
               </p>
             </div>
             <a
-              href={`mailto:${PROJECT_SUPPORT_EMAIL}?subject=Apoio%20ao%20Guia%20de%20Sobrevivencia%20FT`}
+              href={`mailto:${PROJECT_SUPPORT_EMAIL}?subject=${encodeURIComponent(text.support.contact.emailSubject)}`}
               className={styles.supportActionBtn}
             >
               <Mail size={16} aria-hidden="true" />
-              <span>Enviar Email de Contato Institucional</span>
+              <span>{text.support.contact.action}</span>
             </a>
           </div>
         </div>

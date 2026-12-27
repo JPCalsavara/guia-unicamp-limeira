@@ -1,5 +1,6 @@
 import React from 'react';
 import { describe, it, expect, beforeEach, vi } from 'vitest';
+import { readPreferencesCookie } from '../modules/preferences/prefsCookie';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { headerNavSections } from '../data/headerTopics';
 import {
@@ -70,7 +71,7 @@ describe('Calculos e Tipagem de Perfil do Estudante', () => {
     expect(COURSE_MAX_SEMESTERS.bsi).toBe(8);
     expect(COURSE_MAX_SEMESTERS.tads).toBe(6);
     expect(COURSE_MAX_YEARS.bsi).toBe(4);
-    expect(COURSE_MAX_YEARS.tads).toBe(3);
+    expect(COURSE_MAX_YEARS.tads).toBe(4);
   });
 });
 
@@ -100,7 +101,7 @@ describe('Contexto de Perfil do Estudante', () => {
     localStorage.clear();
   });
 
-  it('deve inicializar com valores nulos e persistir alteracoes no localStorage', () => {
+  it('deve inicializar com valores nulos e persistir alteracoes no cookie de preferencias', () => {
     render(
       <StudentProfileProvider>
         <ProfileConsumerTestComponent />
@@ -118,14 +119,13 @@ describe('Contexto de Perfil do Estudante', () => {
     expect(screen.getByTestId('semester-display').textContent).toBe('2');
     expect(screen.getByTestId('stage-display').textContent).toBe('calouro');
 
-    const stored = JSON.parse(localStorage.getItem('ft_student_profile') || '{}');
+    const stored = readPreferencesCookie();
     expect(stored.course).toBe('bsi');
     expect(stored.year).toBe(1);
-    expect(stored.stage).toBe('calouro');
 
     fireEvent.click(screen.getByText('Limpar'));
     expect(screen.getByTestId('course-display').textContent).toBe('nenhum');
-    expect(localStorage.getItem('ft_student_profile')).toBeNull();
+    expect(readPreferencesCookie().course).toBeUndefined();
   });
 });
 
@@ -146,9 +146,10 @@ describe('Componente StudentProfileModal', () => {
     expect(screen.getByText('BSI')).toBeDefined();
     expect(screen.getByText('TADS')).toBeDefined();
 
-    // Clica em TADS para ajustar anos
+    // Clica em TADS para ajustar anos, incluindo 4o Ano de catalogos anteriores a 2026
     fireEvent.click(screen.getByText('TADS'));
     expect(screen.getByText('3º Ano')).toBeDefined();
+    expect(screen.getByText('4º Ano')).toBeDefined();
 
     // Clica em Salvar
     fireEvent.click(screen.getByText('Salvar Preferência'));

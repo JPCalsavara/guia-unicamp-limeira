@@ -17,20 +17,15 @@ import {
   AcademicMilestone
 } from '@/data/academicCalendar';
 import styles from './AcademicCalendar.module.scss';
+import text from '@/content/ui/academicCalendar.json';
+import { fillTemplate } from '@/content/template';
 
 interface CategoryFilterOption {
   key: string;
   label: string;
 }
 
-const CATEGORY_OPTIONS: CategoryFilterOption[] = [
-  { key: 'all', label: 'Todos os Marcos' },
-  { key: 'matricula', label: 'Matricula e Turmas' },
-  { key: 'aulas', label: 'Aulas e Recesso' },
-  { key: 'trancamento', label: 'Trancamento' },
-  { key: 'avaliacoes', label: 'Avaliacoes e Notas' },
-  { key: 'conclusao', label: 'Conclusao e Formatura' },
-];
+const CATEGORY_OPTIONS: CategoryFilterOption[] = text.categories;
 
 export function AcademicCalendar() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -61,10 +56,10 @@ export function AcademicCalendar() {
         <div className={styles.canonicalTitleArea}>
           <h3 className={styles.canonicalTitle}>
             <Calendar size={20} aria-hidden="true" />
-            Fontes Canonicas e Calendario Oficial da DAC
+            {text.canonical.title}
           </h3>
           <p className={styles.canonicalSubtitle}>
-            Conforme a ADR 0004, datas operacionais e prazos pontuais sao atualizados dinamicamente pelos orgaos centrais da Unicamp. Consulte os enderecos oficiais abaixo para acessar o calendario integral em tempo real e o regimento vigente.
+            {text.canonical.subtitle}
           </p>
         </div>
 
@@ -76,7 +71,7 @@ export function AcademicCalendar() {
               target="_blank"
               rel="noopener noreferrer"
               className={styles.canonicalCard}
-              title={`Acessar ${resource.title}`}
+              title={fillTemplate(text.canonical.cardTitle, { titulo: resource.title })}
             >
               <div>
                 <div className={styles.canonicalCardHeader}>
@@ -96,14 +91,14 @@ export function AcademicCalendar() {
           <input
             type="text"
             className={styles.searchInput}
-            placeholder="Pesquisar por marco academico, matricula, trancamento ou exames..."
+            placeholder={text.search.placeholder}
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
-            aria-label="Filtrar marcos academicos por palavra chave"
+            aria-label={text.search.ariaLabel}
           />
         </div>
 
-        <div className={styles.filtersBar} role="group" aria-label="Filtro por categoria de marcos academicos">
+        <div className={styles.filtersBar} role="group" aria-label={text.filtersAriaLabel}>
           {CATEGORY_OPTIONS.map((opt) => (
             <button
               key={opt.key}
@@ -118,13 +113,13 @@ export function AcademicCalendar() {
         </div>
 
         <span className={styles.resultsCount}>
-          Exibindo {filteredMilestones.length} de {academicMilestonesData.length} marcos semestrais
+          {fillTemplate(text.resultsCount, { visiveis: filteredMilestones.length, total: academicMilestonesData.length })}
         </span>
       </div>
 
       {filteredMilestones.length === 0 ? (
         <div className={styles.emptyState}>
-          Nenhum marco academico correspondente aos criterios informados foi localizado.
+          {text.empty}
         </div>
       ) : (
         <div className={styles.milestonesGrid}>
@@ -135,7 +130,7 @@ export function AcademicCalendar() {
                   <span className={styles.categoryTag}>{milestone.categoryLabel}</span>
                   <span className={styles.periodBadge}>
                     <Clock size={12} aria-hidden="true" />
-                    Ciclo Semestral
+                    {text.card.period}
                   </span>
                 </div>
 
@@ -143,19 +138,19 @@ export function AcademicCalendar() {
                 <p className={styles.milestoneDesc}>{milestone.description}</p>
 
                 <div className={styles.guidanceBox}>
-                  <span className={styles.boxLabel}>Epoca Habitual</span>
+                  <span className={styles.boxLabel}>{text.card.typicalPeriod}</span>
                   <span className={styles.boxText}>{milestone.typicalPeriod}</span>
                 </div>
 
                 <div className={styles.guidanceBox}>
-                  <span className={styles.boxLabel}>Procedimento no e-DAC</span>
+                  <span className={styles.boxLabel}>{text.card.actionGuidance}</span>
                   <span className={styles.boxText}>{milestone.actionGuidance}</span>
                 </div>
 
                 <div className={styles.riskBox}>
                   <span className={styles.riskLabel}>
                     <AlertTriangle size={12} style={{ display: 'inline', marginRight: 4, verticalAlign: 'middle' }} aria-hidden="true" />
-                    Risco Critico
+                    {text.card.criticalRisk}
                   </span>
                   <span className={styles.boxText}>{milestone.criticalRisk}</span>
                 </div>
@@ -168,7 +163,7 @@ export function AcademicCalendar() {
                   rel="noopener noreferrer"
                   className={styles.officialLink}
                 >
-                  Regulamento na DAC
+                  {text.card.officialLink}
                   <ExternalLink size={13} aria-hidden="true" />
                 </a>
               </div>

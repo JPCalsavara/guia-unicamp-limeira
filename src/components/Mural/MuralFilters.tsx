@@ -4,6 +4,7 @@ import React from 'react';
 import { Search } from 'lucide-react';
 import { muralCategories, muralSortOptions } from '@/data/mural';
 import styles from './mural.module.scss';
+import text from '@/content/ui/mural.json';
 
 interface MuralFiltersProps {
   searchTerm: string;
@@ -23,23 +24,23 @@ export function MuralFilters({
   onSortChange
 }: MuralFiltersProps) {
   return (
-    <section className={styles.filters} aria-label="Filtros e busca do mural de duvidas">
+    <section className={styles.filters} aria-label={text.filters.ariaLabel}>
       <div className={styles.filtersRow}>
         <div className={styles.searchBox}>
           <Search size={18} className={styles.searchIcon} aria-hidden="true" />
           <input
             type="text"
             className={styles.searchInput}
-            placeholder="Buscar no mural por assunto ou palavra-chave"
+            placeholder={text.filters.placeholder}
             value={searchTerm}
             onChange={(event) => onSearchChange(event.target.value)}
-            aria-label="Buscar no mural de duvidas"
+            aria-label={text.filters.inputAriaLabel}
           />
         </div>
 
         <div className={styles.selectGroup}>
           <label htmlFor="mural-filtro-categoria" className={styles.selectLabel}>
-            Categoria
+            {text.form.categoryLabel}
           </label>
           <select
             id="mural-filtro-categoria"
@@ -57,7 +58,7 @@ export function MuralFilters({
 
         <div className={styles.selectGroup}>
           <label htmlFor="mural-filtro-ordenacao" className={styles.selectLabel}>
-            Ordenar por
+            {text.filters.sortLabel}
           </label>
           <select
             id="mural-filtro-ordenacao"

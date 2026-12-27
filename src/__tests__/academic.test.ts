@@ -44,20 +44,24 @@ describe('Dados Acadêmicos e Integralização', () => {
     const path = await import('path');
     const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/academico/page.tsx'), 'utf8');
     const carreiraPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/carreira/page.tsx'), 'utf8');
+    const journeyPage = fs.readFileSync(
+      path.resolve(process.cwd(), 'src/components/layout/JourneyGuidePage/JourneyGuidePage.tsx'),
+      'utf8'
+    );
 
-    expect(academicoPage).toContain('JourneyFilter');
-    expect(academicoPage).toContain('onSelectStage={setJourneyStage}');
-    expect(academicoPage).toContain('highlightStage');
+    // As duas paginas delegam a jornada ao componente compartilhado
+    expect(academicoPage).toContain('JourneyGuidePage');
+    expect(carreiraPage).toContain('JourneyGuidePage');
 
-    expect(carreiraPage).toContain('JourneyFilter');
-    expect(carreiraPage).toContain('onSelectStage={setJourneyStage}');
-    expect(carreiraPage).toContain('highlightStage');
+    expect(journeyPage).toContain('JourneyFilter');
+    expect(journeyPage).toContain('onSelectStage={setJourneyStage}');
+    expect(journeyPage).toContain('highlightStage');
   });
 
   it('deve conter o alerta crítico de Programacao 1 tranca a grade', async () => {
     const fs = await import('fs');
     const path = await import('path');
-    const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/app/academico/page.tsx'), 'utf8');
+    const academicoPage = fs.readFileSync(path.resolve(process.cwd(), 'src/content/base/pages/academico.json'), 'utf8');
 
     expect(academicoPage).toContain('alerta-prog1-tranca-tudo');
     expect(academicoPage).toContain('Programação 1 Tranca Toda a Grade de TI');
@@ -68,11 +72,17 @@ describe('Dados Acadêmicos e Integralização', () => {
   it('deve conter links dinamicos para o Caderno de Horarios da DAC no CurriculumGrids', async () => {
     const fs = await import('fs');
     const path = await import('path');
-    const gridComponent = fs.readFileSync(path.resolve(process.cwd(), 'src/components/CurriculumGrids/CurriculumGrids.tsx'), 'utf8');
+    // O componente monta a URL a partir do modelo guardado no conteudo
+    const gridComponent = [
+      'src/components/CurriculumGrids/CurriculumGrids.tsx',
+      'src/content/ui/curriculumGrids.json',
+    ]
+      .map((file) => fs.readFileSync(path.resolve(process.cwd(), file), 'utf8'))
+      .join('\n');
 
     expect(gridComponent).toContain('caderno-de-horarios');
     expect(gridComponent).toContain('getFullYear');
-    expect(gridComponent).toContain('/S/G/FT/');
+    expect(gridComponent).toContain('/S/G/{unidade}/{codigo}');
     expect(gridComponent).toContain('target="_blank"');
     expect(gridComponent).toContain('rel="noopener noreferrer"');
   });

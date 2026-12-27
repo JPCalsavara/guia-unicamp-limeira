@@ -1,8 +1,9 @@
 'use client';
 
 import React from 'react';
-import { Compass, GraduationCap, TrendingUp, Award } from 'lucide-react';
 import styles from './JourneyFilter.module.scss';
+import text from '@/content/ui/journeyFilter.json';
+import { resolveIcon, type IconKey } from '@/content/icons';
 
 export type JourneyStage = 'all' | 'calouro' | 'meio' | 'formando';
 
@@ -17,39 +18,10 @@ interface StageOption {
   label: string;
   badge: string;
   description: string;
-  icon: React.ComponentType<{ size?: number; className?: string; 'aria-hidden'?: boolean | 'true' | 'false' }>;
+  icon: IconKey;
 }
 
-const stages: StageOption[] = [
-  {
-    key: 'all',
-    label: 'Visão Geral',
-    badge: 'Todos os Semestres',
-    description: 'Acesse o conteúdo integral sem filtros de momento',
-    icon: Compass,
-  },
-  {
-    key: 'calouro',
-    label: 'Calouro',
-    badge: '1º e 2º Semestres',
-    description: 'Matrícula, adaptação, cálculo e monitorias de apoio',
-    icon: GraduationCap,
-  },
-  {
-    key: 'meio',
-    label: 'Meio de Curso',
-    badge: '3º ao 6º Semestre',
-    description: 'Iniciação científica, intercâmbio e certificações',
-    icon: TrendingUp,
-  },
-  {
-    key: 'formando',
-    label: 'Formando',
-    badge: '7º e 8º Semestres',
-    description: 'Estágio obrigatório, horas complementares e TCC',
-    icon: Award,
-  },
-];
+const stages: StageOption[] = text.stages as StageOption[];
 
 export function JourneyFilter({ currentStage, onSelectStage, pageContext }: JourneyFilterProps) {
   const handleStageClick = (stageKey: JourneyStage) => {
@@ -67,20 +39,18 @@ export function JourneyFilter({ currentStage, onSelectStage, pageContext }: Jour
   };
 
   return (
-    <section className={styles.journeyContainer} aria-label="Seletor de momento na graduação">
+    <section className={styles.journeyContainer} aria-label={text.ariaLabel}>
       <div className={styles.journeyHeader}>
-        <span className={styles.journeyTag}>Trilha por Momento Acadêmico</span>
-        <h2 className={styles.journeyTitle}>Qual é a sua fase atual na Faculdade de Tecnologia?</h2>
+        <span className={styles.journeyTag}>{text.tag}</span>
+        <h2 className={styles.journeyTitle}>{text.title}</h2>
         <p className={styles.journeySubtitle}>
-          {pageContext === 'academico'
-            ? 'Selecione sua etapa para destacar os procedimentos acadêmicos, monitorias e oportunidades mais relevantes para o seu semestre.'
-            : 'Selecione sua etapa para direcionar seu currículo, estágios, certificações na nuvem e preparação profissional.'}
+          {text.subtitle[pageContext]}
         </p>
       </div>
 
-      <div className={styles.stageGrid} role="group" aria-label="Opções de momento da graduação">
+      <div className={styles.stageGrid} role="group" aria-label={text.optionsAriaLabel}>
         {stages.map((stage) => {
-          const Icon = stage.icon;
+          const Icon = resolveIcon(stage.icon);
           const isActive = currentStage === stage.key;
 
           return (

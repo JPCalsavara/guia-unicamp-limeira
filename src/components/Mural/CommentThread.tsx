@@ -3,6 +3,8 @@ import { ChevronDown, MessageCircle } from 'lucide-react';
 import type { MuralAnswer, MuralComment } from '@/data/mural';
 import { OfficialAnswer } from './OfficialAnswer';
 import styles from './mural.module.scss';
+import { fillTemplate } from '@/content/template';
+import text from '@/content/ui/mural.json';
 
 interface CommentThreadProps {
   comments: MuralComment[];
@@ -12,11 +14,7 @@ interface CommentThreadProps {
 export function CommentThread({ comments, officialAnswer }: CommentThreadProps) {
   const total = comments.length;
   const resumo =
-    total === 0
-      ? 'Ver discussao da comunidade'
-      : total === 1
-        ? 'Ver 1 comentario da comunidade'
-        : `Ver ${total} comentarios da comunidade`;
+    total === 0 ? text.thread.none : total === 1 ? text.thread.one : fillTemplate(text.thread.many, { total });
 
   return (
     <details className={styles.thread}>
@@ -48,7 +46,7 @@ export function CommentThread({ comments, officialAnswer }: CommentThreadProps) 
           </ul>
         ) : (
           <p className={styles.commentEmpty}>
-            Ainda nao ha comentarios da comunidade para esta duvida.
+            {text.thread.empty}
           </p>
         )}
       </div>
