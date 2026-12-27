@@ -1,0 +1,4913 @@
+{
+  "id": "nutricao",
+  "codigoDac": "107",
+  "slugDac": "107g",
+  "nome": "Bacharelado em Nutrição",
+  "sigla": "Nutrição",
+  "modalidade": "Bacharelado",
+  "unidade": "FCA",
+  "unidadesCompartilhadas": [
+    "FCA"
+  ],
+  "turno": "Integral",
+  "janelaAnosIngresso": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ],
+  "linksOficiais": {
+    "siteCursoFca": "https://www2.fca.unicamp.br/graduacao/cursos/nutricao/",
+    "ppcOficialPdf": "https://www2.fca.unicamp.br/wp-content/uploads/sites/76/2025/11/ProjetoPedagogico_Nutricao_2023_v.abril_compressed.pdf",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/107g/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/107g/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/107g/curriculo.html"
+  },
+  "documentosPpcLocais": [],
+  "informacoesGerais": {
+    "perfilEgresso": "Nutricionista com formação generalista, humanista e crítica, capacitado para atuar pela segurança alimentar e atenção dietética na promoção, manutenção e recuperação da saúde e na prevenção de doenças de indivíduos e coletividades, pautado por princípios éticos e leitura crítica da realidade socioeconômica.",
+    "objetivos": "Formar nutricionistas em período integral com domínio integrado das áreas de Nutrição Clínica, Nutrição em Saúde Coletiva, Ciência dos Alimentos e Gestão de Unidades de Alimentação e Nutrição, articulando o Núcleo Geral Comum, o Núcleo Comum da Saúde e o Núcleo Específico de Nutrição.",
+    "estagio": "Estágio curricular obrigatório com carga de 870 horas ou 54 créditos distribuídos no nono e décimo semestres, exigindo Coeficiente de Progressão mínimo de 0,75 e cobrindo obrigatoriamente as três grandes áreas profissionais: Nutrição Clínica, Nutrição em Saúde Coletiva e Unidades de Alimentação e Nutrição.",
+    "tcc": "Obrigatório na disciplina SL800 Trabalho de Conclusão de Curso com 3 créditos ou 45 horas de orientação a partir do oitavo semestre, podendo assumir formato de pesquisa científica, projeto aplicado ou revisão orientada por docentes da FCA e colaboradores credenciados.",
+    "extensao": "Totaliza 360 horas ou 24 créditos nos catálogos vigentes, combinando disciplinas obrigatórias com carga de extensão e o bloco eletivo IV de 2 créditos com as opções NT006 Atividades Complementares de Extensão I, NT007 Atividades Complementares de Extensão II, NT710 Dietoterapia Ambulatorial ou disciplinas EX.",
+    "eletivas": "Nos catálogos 2024 a 2027 exige 22 créditos eletivos divididos em quatro blocos: 4 créditos livres na Unicamp, dois blocos de 8 créditos em humanidades NC e 2 créditos no bloco IV de extensão e prática ambulatorial.",
+    "atividadesComplementares": "Cumpridas por meio de projetos de extensão em alimentação e saúde, NT006 e NT007, iniciação científica, ligas acadêmicas da saúde, clínica-escola e monitorias PAD.",
+    "eixosFormacao": [
+      "Núcleo Geral Comum e Humanidades da FCA",
+      "Núcleo Comum da Saúde e Ciências Biológicas",
+      "Ciência dos Alimentos e Gestão de UAN",
+      "Nutrição Clínica e Dietoterapia",
+      "Nutrição em Saúde Coletiva",
+      "Estágio, TCC e Integração Profissional"
+    ],
+    "infraestruturaLaboratorios": [
+      "Laboratórios didáticos e de pesquisa da FCA em Técnica Dietética, Bromatologia e Análise de Alimentos, Microbiologia, Bioquímica, Avaliação Nutricional e Nutrição Experimental",
+      "Convênios e campos de estágio supervisionado em hospitais, rede pública de saúde, prefeituras, ambulatórios e Unidades de Alimentação e Nutrição na região de Limeira e Campinas",
+      "Biblioteca Prof. Daniel Hogan da FCA integrada ao Sistema de Bibliotecas da Unicamp SBU, com acervo multidisciplinar e áreas de estudo individual e em grupo",
+      "Sete laboratórios de ensino, dois laboratórios de informática didática, salas de aula com recursos multimídia, auditórios e espaços de convivência no Campus II de Limeira",
+      "Restaurante Universitário, atendimento de apoio ao discente e acesso compartilhado aos serviços de permanência estudantil da Unicamp em Limeira"
+    ],
+    "observacoesPortal": [
+      "DIVERGÊNCIA CRÍTICA EM courses.json: Nutrição está cadastrada com durationSemesters igual a 8 em src/content/data/courses.json, mas o curso possui oficialmente 10 semestres sugeridos e prazo máximo de 16 semestres nos catálogos DAC, com o quinto ano dedicado aos estágios obrigatórios de 870 horas.",
+      "Entre 2020 e 2024 o curso passou de 252 créditos para 238 em 2022 e 236 a partir de 2023, oficializando 10 semestres na integralização DAC a partir do Catálogo 2024."
+    ]
+  },
+  "catalogoPorAno": {
+    "2020": "cat-2020-2021",
+    "2021": "cat-2020-2021",
+    "2022": "cat-2022",
+    "2023": "cat-2023",
+    "2024": "cat-2024-2027",
+    "2025": "cat-2024-2027",
+    "2026": "cat-2024-2027",
+    "2027": "cat-2024-2027"
+  },
+  "versoes": [
+    {
+      "id": "cat-2020-2021",
+      "titulo": "Catálogos 2020 e 2021, 252 créditos anterior à reorganização curricular de 2022",
+      "anoReferenciaDac": 2021,
+      "anosIngresso": [
+        2020,
+        2021
+      ],
+      "ppcReferencia": "PPC Nutrição FCA vigente nos catálogos DAC 2020 e 2021",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/107g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/107g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 10,
+        "prazoMinimoSemestres": 9,
+        "prazoMaximoSemestres": 16,
+        "creditosTotais": 252,
+        "cargaHorariaTotalHoras": 3780,
+        "cargaHorariaExtensaoHoras": 0,
+        "creditosExtensao": 0,
+        "creditosExtensaoObrigatoriasGrade": 0,
+        "limiteCreditosSemestre": 43,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 252 créditos, correspondentes a 3780 horas de atividades supervisionadas, que poderão ser integralizadas em 9 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 16 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "NC--- Qualquer disciplina de Graduação da Unicamp com o código NC---"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NT100",
+              "nome": "Nutrição: Ciência e Profissão",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimento do processo histórico constitutivo da Nutrição como Ciência e da Nutrição como profissão, análise histórica da emergência e evolução dos cursos de Nutrição em nível superior e da atuação do profissional nutricionista.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt100"
+            },
+            {
+              "codigo": "NT103",
+              "nome": "Composição de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceitos de química geral e experimental. Propriedades da água, atividade de água e seus efeitos na estabilidade de alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt103"
+            },
+            {
+              "codigo": "SL105",
+              "nome": "Biologia Celular e Molecular",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Organização molecular da célula. Estrutura e função do núcleo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl105"
+            },
+            {
+              "codigo": "SL109",
+              "nome": "Anatomia e Histologia Aplicadas à Nutrição",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Oferecimento de treinamento teórico-prático em anatomia e histologia dos sistemas nervoso, muscular esquelético, circulatório, respiratório, urinário, digestório, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl109"
+            },
+            {
+              "codigo": "SL110",
+              "nome": "Saúde e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Relação saúde e sociedade nos diferentes momentos históricos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl110"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 28,
+          "disciplinas": [
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Contingência e probabilidade no mundo contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NT204",
+              "nome": "Análise de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "NT103"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Noções de química analítica e quantitativa. Preparo e padronização de amostras e soluções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt204"
+            },
+            {
+              "codigo": "NT205",
+              "nome": "Microbiologia e Higiene dos Alimentos I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL105"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Micro-organismos de importância em alimentos: patogênicos, deterioradores, ou empregados para obtenção de produtos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt205"
+            },
+            {
+              "codigo": "NT210",
+              "nome": "Bioquímica",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Equilíbrio ácido-base e sistema tampão. Estrutura e metabolismo de carboidratos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt210"
+            },
+            {
+              "codigo": "NT306",
+              "nome": "Metodologia de Pesquisa Aplicada à Nutrição",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Construção do conhecimento. História da ciência e abordagem crítica de sua evolução.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt306"
+            },
+            {
+              "codigo": "SL108",
+              "nome": "Fisiologia Humana I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL106",
+                "SL109"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo da fisiologia humana do sistema nervoso e a sua relação com os diferentes sistemas orgânicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl108"
+            },
+            {
+              "codigo": "SL205",
+              "nome": "Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL104",
+                "SL110"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Campo e história da Saúde Coletiva. Políticas e modelos assistenciais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl205"
+            },
+            {
+              "codigo": "SL209",
+              "nome": "Matemática para Ciências da Saúde",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Funções de uma variável. Aspectos gráficos de funções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl209"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc301"
+            },
+            {
+              "codigo": "NT305",
+              "nome": "Microbiologia e Higiene dos Alimentos II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT205"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Plano de amostragem. Micro-organismos indicadores.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt305"
+            },
+            {
+              "codigo": "NT402",
+              "nome": "Técnica Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*NT103"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Sistematização dos procedimentos e das técnicas adequadas para a aquisição, seleção, conservação, preparação e armazenamento dos alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt402"
+            },
+            {
+              "codigo": "SL208",
+              "nome": "Fisiologia Humana II",
+              "creditos": 6,
+              "vetor": {
+                "T": 5,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CP307+SL108+SL206",
+                "NT210+SL108+SL109"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo de fisiologia humana, abordando do ponto de vista funcional os sistemas cardiovascular, respiratório, digestório, urinário, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl208"
+            },
+            {
+              "codigo": "SL303",
+              "nome": "Estatística e Bioestatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL209"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Revisão de estatística descritiva. Probabilidade e Regra de Bayes no contexto da bioestatística.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl303"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 23,
+          "disciplinas": [
+            {
+              "codigo": "NT202",
+              "nome": "Parasitologia",
+              "creditos": 3,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo de protozoários e helmintos parasitos humanos de interesse médico, que sejam veiculados pela água, solo ou alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt202"
+            },
+            {
+              "codigo": "NT304",
+              "nome": "Tecnologia de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT204"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceito de Tecnologia de Alimentos. Principais alterações em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt304"
+            },
+            {
+              "codigo": "NT405",
+              "nome": "Nutrição e Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*NT402+*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos de alimentos, alimentação e nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt405"
+            },
+            {
+              "codigo": "NT503",
+              "nome": "Epidemiologia Aplicada à Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos básicos de Epidemiologia; História Natural da Doença.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt503"
+            },
+            {
+              "codigo": "NT600",
+              "nome": "Avaliação do Estado Nutricional",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Determinantes do estado nutricional da população.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt600"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT407",
+              "nome": "Planejamento em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*NT305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos e caracterização acerca da organização e funcionamento da Alimentação Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt407"
+            },
+            {
+              "codigo": "NT408",
+              "nome": "Metodologias Pedagógicas em Saúde",
+              "creditos": 3,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Fundamentos teóricos e práticos de metodologias pedagógicas para o trabalho em saúde.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt408"
+            },
+            {
+              "codigo": "NT508",
+              "nome": "Nutrição e Dietética nos Ciclos da Vida",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT600"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos básicos da alimentação e nutrição em situações fisiológicas: Nutrição e planejamento da dieta do pré-escolar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt508"
+            },
+            {
+              "codigo": "NT509",
+              "nome": "Farmacologia Aplicada à Nutrição",
+              "creditos": 3,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT203+*NT405",
+                "NT210+*NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo da interação fármaco-nutrientes. Efeito dos fármacos sobre biodisponibilidade de macro e micro-nutrientes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt509"
+            },
+            {
+              "codigo": "NT603",
+              "nome": "Avaliação do Consumo Alimentar",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Métodos de inquérito alimentar. Validade, reprodutibilidade e fontes de erro na avaliação do consumo alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt603"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "NC100",
+              "nome": "Ética e Cidadania",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Reflexão teórico-crítica da ética, da moral e da cidadania no mundo contemporâneo; origens da ética; a relação entre a moral e a ética; os costumes, os hábitos, as virtudes; direito e deveres cidadãos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc100"
+            },
+            {
+              "codigo": "NT507",
+              "nome": "Segurança Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT503",
+                "SL500"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Fome, Segurança Alimentar e Nutricional, SAN, e Direito Humano à Alimentação Adequada, DHAA.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt507"
+            },
+            {
+              "codigo": "NT511",
+              "nome": "Gestão em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT407"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Gestão de Restaurantes Comerciais e de Unidades de Alimentação e Nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt511"
+            },
+            {
+              "codigo": "NT512",
+              "nome": "Educação Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT408+NT600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Fundamentos teóricos e históricos da Educação Alimentar e Nutricional no Brasil e no Mundo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt512"
+            },
+            {
+              "codigo": "NT606",
+              "nome": "Nutrição Materno-Infantil",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT603"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Avaliação e recomendações para planejamento de atividades de orientação nutricional para mulheres no ciclo gravídico-puerperal e o bebê no primeiro ano de vida.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt606"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT607",
+              "nome": "Dietoterapia I",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Conceitos de dietoterapia. Terapia nutricional enteral e parenteral.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt607"
+            },
+            {
+              "codigo": "NT608",
+              "nome": "Fisiopatologia da Nutrição I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Introdução à imunologia e reação inflamatória.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt608"
+            },
+            {
+              "codigo": "NT610",
+              "nome": "Nutrição em Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT507+NT508+NT603"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Transição Nutricional. Epidemiologia Nutricional: caracterização e análise do padrão alimentar e dos distúrbios nutricionais com implicações em Saúde Coletiva, sobrepeso/obesidade, desnutrição, anemia, deficiência de vitamina A.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt610"
+            },
+            {
+              "codigo": "NT611",
+              "nome": "Psicologia da Nutrição I",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT512"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimentos básicos em psicologia. Subjetividade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt611"
+            },
+            {
+              "codigo": "NT801",
+              "nome": "Nutrigenômica",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "AA450"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Implicações éticas, legais e sociais da nutrigenômica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt801"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT706",
+              "nome": "Psicologia e Nutrição II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT607+NT611"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Instrumentalização do nutricionista para a escuta psicológica na sua prática.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt706"
+            },
+            {
+              "codigo": "NT707",
+              "nome": "Dietoterapia II",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT607"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Dietoterapia na obesidade, nos distúrbios alimentares, no diabetes mellitus, nas doenças cardiovasculares, na síndrome metabólica, nas doenças renais, nas doenças pulmonares, nas anemias, e na síndrome da imunodeficiência adquirida - AIDS.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt707"
+            },
+            {
+              "codigo": "NT708",
+              "nome": "Fisiopatologia da Nutrição II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT608"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Fisiopatologia de doenças associadas à nutrição: obesidade, magreza, distúrbios alimentares, diabetes mellitus, doenças cardiovasculares, síndrome metabólica, doenças renais, pulmonares.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt708"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 43,
+          "disciplinas": [
+            {
+              "codigo": "NT900",
+              "nome": "Estágio em Nutrição Clínica",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio desenvolvido em hospitais, clínicas e ambulatórios, onde os alunos aplicam os conhecimentos teóricos da dietoterapia nas unidades de internação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt900"
+            },
+            {
+              "codigo": "NT901",
+              "nome": "Estágio em Nutrição e Saúde Coletiva",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio em Ambulatórios de Especialidades, na Atenção Básica à Saúde, em Instituições de Atenção à Saúde, em Programas de Alimentação Escolar e em equipamentos de Segurança Alimentar e Nutricional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt901"
+            },
+            {
+              "codigo": "SL800",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 3,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 3,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA465"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Trabalho Monográfico a ser conduzido pelo aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/sl.html#disc-sl800"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "NT902",
+              "nome": "Estágio em Unidades de Alimentação e Nutrição",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina prática conduzida sob a forma de estágio em Unidades de Alimentação que aplicam métodos e técnicas de gerenciamento para o atendimento nutricional de grupos populacionais sadios.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nt.html#disc-nt902"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2022",
+      "titulo": "Catálogo 2022, atualização para 238 créditos com introdução de NT211 e NT212",
+      "anoReferenciaDac": 2022,
+      "anosIngresso": [
+        2022
+      ],
+      "ppcReferencia": "PPC Nutrição FCA atualizado no Catálogo DAC 2022",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/cursos/107g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/cursos/107g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 10,
+        "prazoMinimoSemestres": 9,
+        "prazoMaximoSemestres": 16,
+        "creditosTotais": 238,
+        "cargaHorariaTotalHoras": 3570,
+        "cargaHorariaExtensaoHoras": 0,
+        "creditosExtensao": 0,
+        "creditosExtensaoObrigatoriasGrade": 0,
+        "limiteCreditosSemestre": 43,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 238 créditos, correspondentes a 3570 horas de atividades supervisionadas, que poderão ser integralizadas em 9 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 16 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "NC--- Qualquer disciplina de Graduação da Unicamp com o código NC---"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2020-2021",
+        "resumo": "Em relação à versão anterior: total de créditos alterado de 252 para 238; 2 disciplinas incluídas na grade sugerida; 6 disciplinas removidas da grade sugerida; 1 disciplinas reposicionadas entre semestres; 3 disciplinas com carga de créditos ajustada.",
+        "disciplinasAdicionadas": [
+          "NT211 Psicologia da Nutrição",
+          "NT212 Microbiologia e Higiene dos Alimentos"
+        ],
+        "disciplinasRemovidas": [
+          "NT205 Microbiologia e Higiene dos Alimentos I",
+          "NT305 Microbiologia e Higiene dos Alimentos II",
+          "NT408 Metodologias Pedagógicas em Saúde",
+          "NT611 Psicologia da Nutrição I",
+          "NT706 Psicologia e Nutrição II",
+          "NT801 Nutrigenômica"
+        ],
+        "alteracoesSemestre": [
+          "SL800 do 9º para o 8º semestre"
+        ],
+        "alteracoesCreditos": [
+          "NT900 de 20 para 18 créditos",
+          "NT901 de 20 para 18 créditos",
+          "NT902 de 20 para 18 créditos"
+        ],
+        "alteracoesExtensao": []
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NT100",
+              "nome": "Nutrição: Ciência e Profissão",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimento do processo histórico constitutivo da Nutrição como Ciência e da Nutrição como profissão, análise histórica da emergência e evolução dos cursos de Nutrição em nível superior e da atuação do profissional nutricionista.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt100"
+            },
+            {
+              "codigo": "NT103",
+              "nome": "Composição de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceitos de química geral e experimental. Propriedades da água, atividade de água e seus efeitos na estabilidade de alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt103"
+            },
+            {
+              "codigo": "SL105",
+              "nome": "Biologia Celular e Molecular",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Organização molecular da célula. Estrutura e função do núcleo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl105"
+            },
+            {
+              "codigo": "SL109",
+              "nome": "Anatomia e Histologia Aplicadas à Nutrição",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Oferecimento de treinamento teórico-prático em anatomia e histologia dos sistemas nervoso, muscular esquelético, circulatório, respiratório, urinário, digestório, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl109"
+            },
+            {
+              "codigo": "SL110",
+              "nome": "Saúde e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Relação saúde e sociedade nos diferentes momentos históricos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl110"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Contingência e probabilidade no mundo contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NT204",
+              "nome": "Análise de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "NT103"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Noções de química analítica e quantitativa. Preparo e padronização de amostras e soluções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt204"
+            },
+            {
+              "codigo": "NT210",
+              "nome": "Bioquímica",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Equilíbrio ácido-base e sistema tampão. Estrutura e metabolismo de carboidratos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt210"
+            },
+            {
+              "codigo": "NT306",
+              "nome": "Metodologia de Pesquisa Aplicada à Nutrição",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Construção do conhecimento. História da ciência e abordagem crítica de sua evolução.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt306"
+            },
+            {
+              "codigo": "SL108",
+              "nome": "Fisiologia Humana I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL106",
+                "SL109"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo da fisiologia humana do sistema nervoso e a sua relação com os diferentes sistemas orgânicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl108"
+            },
+            {
+              "codigo": "SL205",
+              "nome": "Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL104",
+                "SL110"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Campo e história da Saúde Coletiva. Políticas e modelos assistenciais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl205"
+            },
+            {
+              "codigo": "SL209",
+              "nome": "Matemática para Ciências da Saúde",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Funções de uma variável. Aspectos gráficos de funções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl209"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 29,
+          "disciplinas": [
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nc.html#disc-nc301"
+            },
+            {
+              "codigo": "NT212",
+              "nome": "Microbiologia e Higiene dos Alimentos",
+              "creditos": 7,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 2,
+                "O": 1,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL105"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Microrganismos de importância em alimentos: patogênicos, deterioradores, e empregados para obtenção de produtos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt212"
+            },
+            {
+              "codigo": "NT402",
+              "nome": "Técnica Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*NT103"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Sistematização dos procedimentos e das técnicas adequadas para a aquisição, seleção, conservação, preparação e armazenamento dos alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt402"
+            },
+            {
+              "codigo": "SL208",
+              "nome": "Fisiologia Humana II",
+              "creditos": 6,
+              "vetor": {
+                "T": 5,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "CP307+SL108+SL206",
+                "NT210+SL108+SL109"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo de fisiologia humana, abordando do ponto de vista funcional os sistemas cardiovascular, respiratório, digestório, urinário, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl208"
+            },
+            {
+              "codigo": "SL303",
+              "nome": "Estatística e Bioestatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL209"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Revisão de estatística descritiva. Probabilidade e Regra de Bayes no contexto da bioestatística.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl303"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 27,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT202",
+              "nome": "Parasitologia",
+              "creditos": 3,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo de protozoários e helmintos parasitos humanos de interesse médico, que sejam veiculados pela água, solo ou alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt202"
+            },
+            {
+              "codigo": "NT304",
+              "nome": "Tecnologia de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT204"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceito de Tecnologia de Alimentos. Principais alterações em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt304"
+            },
+            {
+              "codigo": "NT405",
+              "nome": "Nutrição e Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*NT402+*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos de alimentos, alimentação e nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt405"
+            },
+            {
+              "codigo": "NT503",
+              "nome": "Epidemiologia Aplicada à Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos básicos de Epidemiologia; História Natural da Doença.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt503"
+            },
+            {
+              "codigo": "NT600",
+              "nome": "Avaliação do Estado Nutricional",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Determinantes do estado nutricional da população.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt600"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT407",
+              "nome": "Planejamento em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT212",
+                "*NT305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos e caracterização acerca da organização e funcionamento da Alimentação Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt407"
+            },
+            {
+              "codigo": "NT508",
+              "nome": "Nutrição e Dietética nos Ciclos da Vida",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT600"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos básicos da alimentação e nutrição em situações fisiológicas: Nutrição e planejamento da dieta do pré-escolar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt508"
+            },
+            {
+              "codigo": "NT509",
+              "nome": "Farmacologia Aplicada à Nutrição",
+              "creditos": 3,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT203+*NT405",
+                "NT210+*NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo da interação fármaco-nutrientes. Efeito dos fármacos sobre biodisponibilidade de macro e micro-nutrientes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt509"
+            },
+            {
+              "codigo": "NT603",
+              "nome": "Avaliação do Consumo Alimentar",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Métodos de inquérito alimentar. Validade, reprodutibilidade e fontes de erro na avaliação do consumo alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt603"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "NC100",
+              "nome": "Ética e Cidadania",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Reflexão teórico-crítica da ética, da moral e da cidadania no mundo contemporâneo; origens da ética; a relação entre a moral e a ética; os costumes, os hábitos, as virtudes; direito e deveres cidadãos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nc.html#disc-nc100"
+            },
+            {
+              "codigo": "NT507",
+              "nome": "Segurança Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT503",
+                "SL500"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Fome, Segurança Alimentar e Nutricional, SAN, e Direito Humano à Alimentação Adequada, DHAA.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt507"
+            },
+            {
+              "codigo": "NT511",
+              "nome": "Gestão em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT407"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Gestão de Restaurantes Comerciais e de Unidades de Alimentação e Nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt511"
+            },
+            {
+              "codigo": "NT512",
+              "nome": "Educação Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Fundamentos teóricos e históricos da Educação Alimentar e Nutricional no Brasil e no Mundo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt512"
+            },
+            {
+              "codigo": "NT606",
+              "nome": "Nutrição Materno-Infantil",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT603"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Avaliação e recomendações para planejamento de atividades de orientação nutricional para mulheres no ciclo gravídico-puerperal e o bebê no primeiro ano de vida.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt606"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT607",
+              "nome": "Dietoterapia I",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Conceitos de dietoterapia. Terapia nutricional enteral e parenteral.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt607"
+            },
+            {
+              "codigo": "NT608",
+              "nome": "Fisiopatologia da Nutrição I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Introdução à imunologia e reação inflamatória.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt608"
+            },
+            {
+              "codigo": "NT610",
+              "nome": "Nutrição em Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT507+NT508+NT603"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Transição Nutricional. Epidemiologia Nutricional: caracterização e análise do padrão alimentar e dos distúrbios nutricionais com implicações em Saúde Coletiva, sobrepeso/obesidade, desnutrição, anemia, deficiência de vitamina A.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt610"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT211",
+              "nome": "Psicologia da Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimentos básicos em psicologia. Subjetividade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt211"
+            },
+            {
+              "codigo": "NT707",
+              "nome": "Dietoterapia II",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 3,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT607"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Dietoterapia na obesidade, nos distúrbios alimentares, no diabetes mellitus, nas doenças cardiovasculares, na síndrome metabólica, nas doenças renais, nas doenças pulmonares, nas anemias, e na síndrome da imunodeficiência adquirida - AIDS.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt707"
+            },
+            {
+              "codigo": "NT708",
+              "nome": "Fisiopatologia da Nutrição II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT608"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Fisiopatologia de doenças associadas à nutrição: obesidade, magreza, distúrbios alimentares, diabetes mellitus, doenças cardiovasculares, síndrome metabólica, doenças renais, pulmonares.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt708"
+            },
+            {
+              "codigo": "SL800",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 3,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 3,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Trabalho Monográfico a ser conduzido pelo aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/sl.html#disc-sl800"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 36,
+          "disciplinas": [
+            {
+              "codigo": "NT900",
+              "nome": "Estágio em Nutrição Clínica",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio desenvolvido em hospitais, clínicas e ambulatórios, onde os alunos aplicam os conhecimentos teóricos da dietoterapia nas unidades de internação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt900"
+            },
+            {
+              "codigo": "NT901",
+              "nome": "Estágio em Nutrição e Saúde Coletiva",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio em Ambulatórios de Especialidades, na Atenção Básica à Saúde, em Instituições de Atenção à Saúde, em Programas de Alimentação Escolar e em equipamentos de Segurança Alimentar e Nutricional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt901"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "NT902",
+              "nome": "Estágio em Unidades de Alimentação e Nutrição",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina prática conduzida sob a forma de estágio em Unidades de Alimentação que aplicam métodos e técnicas de gerenciamento para o atendimento nutricional de grupos populacionais sadios.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2022/disciplinas/nt.html#disc-nt902"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2023",
+      "titulo": "Catálogo 2023, 236 créditos com curricularização da extensão e blocos de humanidades NC",
+      "anoReferenciaDac": 2023,
+      "anosIngresso": [
+        2023
+      ],
+      "ppcReferencia": "PPC Nutrição FCA 2023 com curricularização da extensão",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/107g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/107g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 10,
+        "prazoMinimoSemestres": 9,
+        "prazoMaximoSemestres": 16,
+        "creditosTotais": 236,
+        "cargaHorariaTotalHoras": 3540,
+        "cargaHorariaExtensaoHoras": 330,
+        "creditosExtensao": 22,
+        "creditosExtensaoObrigatoriasGrade": 22,
+        "limiteCreditosSemestre": 43,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 236 créditos, correspondentes a 3540 horas de atividades supervisionadas, que poderão ser integralizadas em 9 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 16 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 6 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 6,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2022",
+        "resumo": "Em relação à versão anterior: total de créditos alterado de 238 para 236; carga total de extensão alterada de 0h para 330h; 1 disciplinas removidas da grade sugerida; 3 disciplinas com carga de créditos ajustada; 20 disciplinas com carga de extensão atualizada.",
+        "disciplinasAdicionadas": [],
+        "disciplinasRemovidas": [
+          "NC100 Ética e Cidadania"
+        ],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [
+          "NC103 de 6 para 4 créditos",
+          "NC104 de 2 para 4 créditos",
+          "NC301 de 6 para 4 créditos"
+        ],
+        "alteracoesExtensao": [
+          "NC103 de 0 para 1 créditos de extensão",
+          "NC301 de 0 para 1 créditos de extensão",
+          "NT202 de 0 para 1 créditos de extensão",
+          "NT210 de 0 para 1 créditos de extensão",
+          "NT212 de 0 para 1 créditos de extensão",
+          "NT402 de 0 para 1 créditos de extensão",
+          "NT405 de 0 para 1 créditos de extensão",
+          "NT407 de 0 para 1 créditos de extensão",
+          "NT508 de 0 para 1 créditos de extensão",
+          "NT512 de 0 para 2 créditos de extensão",
+          "NT600 de 0 para 1 créditos de extensão",
+          "NT603 de 0 para 1 créditos de extensão",
+          "NT606 de 0 para 2 créditos de extensão",
+          "NT610 de 0 para 1 créditos de extensão",
+          "NT707 de 0 para 1 créditos de extensão",
+          "NT708 de 0 para 1 créditos de extensão",
+          "SL108 de 0 para 1 créditos de extensão",
+          "SL110 de 0 para 1 créditos de extensão",
+          "SL205 de 0 para 1 créditos de extensão",
+          "SL208 de 0 para 1 créditos de extensão"
+        ]
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NT100",
+              "nome": "Nutrição: Ciência e Profissão",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimento do processo histórico constitutivo da Nutrição como Ciência e da Nutrição como profissão, discussão sobre o perfil do profissional nutricionista em suas áreas de atuação no mercado atual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt100"
+            },
+            {
+              "codigo": "NT103",
+              "nome": "Composição de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceitos de química geral e experimental. Propriedades da água, atividade de água e seus efeitos na estabilidade de alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt103"
+            },
+            {
+              "codigo": "SL105",
+              "nome": "Biologia Celular e Molecular",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Descrição de aspectos estruturais e funcionais de células e suas organelas; com ênfase na caracterização de processos celulares em nível molecular de eucariotos e integração com metodologias experimentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl105"
+            },
+            {
+              "codigo": "SL109",
+              "nome": "Anatomia e Histologia Aplicadas à Nutrição",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Oferecimento de treinamento teórico-prático em anatomia e histologia dos sistemas nervoso, muscular esquelético, circulatório, respiratório, urinário, digestório, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl109"
+            },
+            {
+              "codigo": "SL110",
+              "nome": "Saúde e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Relação saúde e sociedade nos diferentes momentos históricos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl110"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Contingência e probabilidade no mundo contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NT204",
+              "nome": "Análise de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "NT103"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Importância da análise de alimentos Conceitos de química analítica e química quantitativa Tratamento qualitativo e quantitativo de dados experimentais Preparo e padronização de soluções Titulação Técnicas de amostragem e de.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt204"
+            },
+            {
+              "codigo": "NT210",
+              "nome": "Bioquímica",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Equilíbrio ácido-base e sistema tampão. Estrutura e metabolismo de carboidratos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt210"
+            },
+            {
+              "codigo": "NT306",
+              "nome": "Metodologia de Pesquisa Aplicada à Nutrição",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Construção do conhecimento. História da ciência e abordagem crítica de sua evolução.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt306"
+            },
+            {
+              "codigo": "SL108",
+              "nome": "Fisiologia Humana I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL106",
+                "SL109"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo da fisiologia humana do sistema nervoso e a sua relação com os diferentes sistemas orgânicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl108"
+            },
+            {
+              "codigo": "SL205",
+              "nome": "Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL104",
+                "SL110"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Campo e história da Saúde Coletiva. Políticas e modelos assistenciais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl205"
+            },
+            {
+              "codigo": "SL209",
+              "nome": "Matemática para Ciências da Saúde",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Funções de uma variável. Aspectos gráficos de funções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl209"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 27,
+          "disciplinas": [
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc301"
+            },
+            {
+              "codigo": "NT212",
+              "nome": "Microbiologia e Higiene dos Alimentos",
+              "creditos": 7,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL105"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Fatores que interferem no crescimento de microrganismos em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt212"
+            },
+            {
+              "codigo": "NT402",
+              "nome": "Técnica Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 3,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*NT103"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Sistematização dos processos de seleção, utilização e classificação dos alimentos em seus agrupamentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt402"
+            },
+            {
+              "codigo": "SL208",
+              "nome": "Fisiologia Humana II",
+              "creditos": 6,
+              "vetor": {
+                "T": 5,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "CP307+SL108+SL206",
+                "NT210+SL108+SL109"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo de fisiologia humana, abordando do ponto de vista funcional os sistemas cardiovascular, respiratório, digestório, urinário, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl208"
+            },
+            {
+              "codigo": "SL303",
+              "nome": "Estatística e Bioestatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL209"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Revisão de estatística descritiva. Probabilidade e Regra de Bayes no contexto da bioestatística.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl303"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 27,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT202",
+              "nome": "Parasitologia",
+              "creditos": 3,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo de protozoários e helmintos parasitos humanos de interesse médico, que sejam veiculados pela água, solo ou alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt202"
+            },
+            {
+              "codigo": "NT304",
+              "nome": "Tecnologia de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT204"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceito de Tecnologia de Alimentos. Principais alterações em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt304"
+            },
+            {
+              "codigo": "NT405",
+              "nome": "Nutrição e Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*NT402+*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos de alimentos, alimentação, nutrientes e padrão alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt405"
+            },
+            {
+              "codigo": "NT503",
+              "nome": "Epidemiologia Aplicada à Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos básicos de Epidemiologia; História Natural da Doença.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt503"
+            },
+            {
+              "codigo": "NT600",
+              "nome": "Avaliação do Estado Nutricional",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Determinantes do estado nutricional da população.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt600"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT407",
+              "nome": "Planejamento em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT212",
+                "*NT305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos e caracterização acerca da organização e funcionamento da Alimentação Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt407"
+            },
+            {
+              "codigo": "NT508",
+              "nome": "Nutrição e Dietética nos Ciclos da Vida",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT405+NT600"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Introdução ao desenvolvimento de condutas; Planejamento de dietas, avaliação e prescrição qualitativa e quantitativa de dietas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt508"
+            },
+            {
+              "codigo": "NT509",
+              "nome": "Farmacologia Aplicada à Nutrição",
+              "creditos": 3,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT203+*NT405",
+                "NT210+*NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo da interação fármaco-nutrientes. Efeito dos fármacos sobre biodisponibilidade de macro e micro-nutrientes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt509"
+            },
+            {
+              "codigo": "NT603",
+              "nome": "Avaliação do Consumo Alimentar",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Métodos de inquérito alimentar. Validade, reprodutibilidade e fontes de erro na avaliação do consumo alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt603"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT507",
+              "nome": "Segurança Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT503",
+                "SL500"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Fome, Soberania, Segurança e Insegurança Alimentar e Nutricional, IAN/SAN, Segurança e Insegurança Hídrica, SH/IH, Direito Humano à Água e à Alimentação Adequada, DHA/DHAA.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt507"
+            },
+            {
+              "codigo": "NT511",
+              "nome": "Gestão em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT407"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Gestão de Restaurantes Comerciais e de Unidades de Alimentação e Nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt511"
+            },
+            {
+              "codigo": "NT512",
+              "nome": "Educação Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 1
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT508"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Fundamentos teóricos e históricos da educação alimentar e nutricional no Brasil e no mundo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt512"
+            },
+            {
+              "codigo": "NT606",
+              "nome": "Nutrição Materno-Infantil",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 1
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT508+NT603"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Avaliação e recomendações para planejamento de atividades de orientação nutricional para mulheres no ciclo gravídico-puerperal e para o bebê nos dois primeiros anos de vida.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt606"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT607",
+              "nome": "Dietoterapia I",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Conceitos e objetivos da dietoterapia. Triagem e avaliação nutricional de pacientes internados: exame clínico, bioquímico, antropométrico e anamnese alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt607"
+            },
+            {
+              "codigo": "NT608",
+              "nome": "Fisiopatologia da Nutrição I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Introdução à imunologia e reação inflamatória.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt608"
+            },
+            {
+              "codigo": "NT610",
+              "nome": "Nutrição em Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT507+NT508+NT603"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Evidências científicas, legislação, caracterização, análise e avaliação de políticas, programas, estratégias, ações e intervenções em Alimentação, Nutrição e Saúde Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt610"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT211",
+              "nome": "Psicologia da Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimentos básicos em psicologia. Subjetividade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt211"
+            },
+            {
+              "codigo": "NT707",
+              "nome": "Dietoterapia II",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT607"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Dietoterapia na obesidade, nos distúrbios alimentares, no diabetes mellitus, nas doenças cardiovasculares, na síndrome metabólica, nas doenças renais, nas doenças pulmonares, nas anemias, e na síndrome da imunodeficiência adquirida - AIDS.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt707"
+            },
+            {
+              "codigo": "NT708",
+              "nome": "Fisiopatologia da Nutrição II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT608"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Fisiopatologia de doenças associadas à nutrição: obesidade, magreza, distúrbios alimentares, diabetes mellitus, doenças cardiovasculares, síndrome metabólica, doenças renais, pulmonares.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt708"
+            },
+            {
+              "codigo": "SL800",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 3,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 3,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Trabalho Monográfico a ser conduzido pelo aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/sl.html#disc-sl800"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 36,
+          "disciplinas": [
+            {
+              "codigo": "NT900",
+              "nome": "Estágio em Nutrição Clínica",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio desenvolvido em hospitais, clínicas e ambulatórios, onde os alunos aplicam os conhecimentos teóricos da dietoterapia nas unidades de internação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt900"
+            },
+            {
+              "codigo": "NT901",
+              "nome": "Estágio em Nutrição e Saúde Coletiva",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio em Ambulatórios de Especialidades, na Atenção Básica à Saúde, em Instituições de Atenção à Saúde, em Programas de Alimentação Escolar e em equipamentos de Segurança Alimentar e Nutricional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt901"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "NT902",
+              "nome": "Estágio em Unidades de Alimentação e Nutrição",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina prática conduzida sob a forma de estágio em Unidades de Alimentação que aplicam métodos e técnicas de gerenciamento para o atendimento nutricional de grupos populacionais sadios.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nt.html#disc-nt902"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2024-2027",
+      "titulo": "Catálogos 2024 a 2027, 10 semestres oficiais, 236 créditos, 360 horas de extensão e bloco IV com NT006 e NT007",
+      "anoReferenciaDac": 2027,
+      "anosIngresso": [
+        2024,
+        2025,
+        2026,
+        2027
+      ],
+      "ppcReferencia": "PPC Nutrição FCA 2023 consolidado em 10 semestres nos catálogos DAC 2024 a 2027",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/107g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/107g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 10,
+        "prazoMinimoSemestres": 10,
+        "prazoMaximoSemestres": 16,
+        "creditosTotais": 236,
+        "cargaHorariaTotalHoras": 3540,
+        "cargaHorariaExtensaoHoras": 360,
+        "creditosExtensao": 24,
+        "creditosExtensaoObrigatoriasGrade": 22,
+        "limiteCreditosSemestre": 43,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 236 créditos, correspondentes a 3540 horas de atividades supervisionadas e 360 horas de atividades de extensão, que poderão ser integralizadas em 10 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 16 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 4 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 4,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas IV",
+          "regra": "O aluno deve obter 2 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 2,
+          "quantidadeOpcoes": 4,
+          "opcoes": [
+            "EX--- Qualquer disciplina de Graduação da Unicamp com o código EX---",
+            "NT006 Atividades Complementares de Extensão I",
+            "NT007 Atividades Complementares de Extensão II",
+            "NT710 Dietoterapia Ambulatorial"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2023",
+        "resumo": "Em relação à versão anterior: carga total de extensão alterada de 330h para 360h.",
+        "disciplinasAdicionadas": [],
+        "disciplinasRemovidas": [],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": []
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NT100",
+              "nome": "Nutrição: Ciência e Profissão",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimento do processo histórico constitutivo da Nutrição como Ciência e da Nutrição como profissão, discussão sobre o perfil do profissional nutricionista em suas áreas de atuação no mercado atual.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt100"
+            },
+            {
+              "codigo": "NT103",
+              "nome": "Composição de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceitos de química geral e experimental. Propriedades da água, atividade de água e seus efeitos na estabilidade de alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt103"
+            },
+            {
+              "codigo": "SL105",
+              "nome": "Biologia Celular e Molecular",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Descrição de aspectos estruturais e funcionais de células e suas organelas; com ênfase na caracterização de processos celulares em nível molecular de eucariotos e integração com metodologias experimentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl105"
+            },
+            {
+              "codigo": "SL109",
+              "nome": "Anatomia e Histologia Aplicadas à Nutrição",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Oferecimento de treinamento teórico-prático em anatomia e histologia dos sistemas nervoso, muscular esquelético, circulatório, respiratório, urinário, digestório, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl109"
+            },
+            {
+              "codigo": "SL110",
+              "nome": "Saúde e Sociedade",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Relação saúde e sociedade nos diferentes momentos históricos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl110"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Dados e informação no mundo contemporâneo. A informação estatística e o dilúvio de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NT204",
+              "nome": "Análise de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 4,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "pratica",
+              "preRequisitos": [
+                "NT103"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Importância da análise de alimentos Conceitos de química analítica e química quantitativa Tratamento qualitativo e quantitativo de dados experimentais Preparo e padronização de soluções Titulação Técnicas de amostragem e de.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt204"
+            },
+            {
+              "codigo": "NT210",
+              "nome": "Bioquímica",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Equilíbrio ácido-base e sistema tampão. Estrutura e metabolismo de carboidratos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt210"
+            },
+            {
+              "codigo": "NT306",
+              "nome": "Metodologia de Pesquisa Aplicada à Nutrição",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Construção do conhecimento. História da ciência e abordagem crítica de sua evolução.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt306"
+            },
+            {
+              "codigo": "SL108",
+              "nome": "Fisiologia Humana I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL106",
+                "SL109"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo da fisiologia humana do sistema nervoso e a sua relação com os diferentes sistemas orgânicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl108"
+            },
+            {
+              "codigo": "SL205",
+              "nome": "Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL104",
+                "SL110"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Campo e história da Saúde Coletiva. Políticas e modelos assistenciais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl205"
+            },
+            {
+              "codigo": "SL209",
+              "nome": "Matemática para Ciências da Saúde",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Funções de uma variável. Aspectos gráficos de funções.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl209"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 27,
+          "disciplinas": [
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc301"
+            },
+            {
+              "codigo": "NT212",
+              "nome": "Microbiologia e Higiene dos Alimentos",
+              "creditos": 7,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "SL105"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Fatores que interferem no crescimento de microrganismos em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt212"
+            },
+            {
+              "codigo": "NT402",
+              "nome": "Técnica Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 3,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*NT103"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Sistematização dos processos de seleção, utilização e classificação dos alimentos em seus agrupamentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt402"
+            },
+            {
+              "codigo": "SL208",
+              "nome": "Fisiologia Humana II",
+              "creditos": 6,
+              "vetor": {
+                "T": 5,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "CP307+SL108+SL206",
+                "NT210+SL108+SL109"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Estudo de fisiologia humana, abordando do ponto de vista funcional os sistemas cardiovascular, respiratório, digestório, urinário, endócrino e reprodutor.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl208"
+            },
+            {
+              "codigo": "SL303",
+              "nome": "Estatística e Bioestatística",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL209"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum da Saúde e Ciências Biológicas",
+              "resumoEmenta": "Revisão de estatística descritiva. Probabilidade e Regra de Bayes no contexto da bioestatística.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl303"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 27,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT202",
+              "nome": "Parasitologia",
+              "creditos": 3,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo de protozoários e helmintos parasitos humanos de interesse médico, que sejam veiculados pela água, solo ou alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt202"
+            },
+            {
+              "codigo": "NT304",
+              "nome": "Tecnologia de Alimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT204"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Ciência dos Alimentos e Gestão de UAN",
+              "resumoEmenta": "Conceito de Tecnologia de Alimentos. Principais alterações em alimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt304"
+            },
+            {
+              "codigo": "NT405",
+              "nome": "Nutrição e Dietética",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*NT402+*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conceitos de alimentos, alimentação, nutrientes e padrão alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt405"
+            },
+            {
+              "codigo": "NT503",
+              "nome": "Epidemiologia Aplicada à Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "SL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos básicos de Epidemiologia; História Natural da Doença.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt503"
+            },
+            {
+              "codigo": "NT600",
+              "nome": "Avaliação do Estado Nutricional",
+              "creditos": 6,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 2,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "*SL208"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Determinantes do estado nutricional da população.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt600"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT407",
+              "nome": "Planejamento em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT212",
+                "*NT305"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Conceitos e caracterização acerca da organização e funcionamento da Alimentação Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt407"
+            },
+            {
+              "codigo": "NT508",
+              "nome": "Nutrição e Dietética nos Ciclos da Vida",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT405+NT600"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Introdução ao desenvolvimento de condutas; Planejamento de dietas, avaliação e prescrição qualitativa e quantitativa de dietas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt508"
+            },
+            {
+              "codigo": "NT509",
+              "nome": "Farmacologia Aplicada à Nutrição",
+              "creditos": 3,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT203+*NT405",
+                "NT210+*NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Estudo da interação fármaco-nutrientes. Efeito dos fármacos sobre biodisponibilidade de macro e micro-nutrientes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt509"
+            },
+            {
+              "codigo": "NT603",
+              "nome": "Avaliação do Consumo Alimentar",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT405"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Métodos de inquérito alimentar. Validade, reprodutibilidade e fontes de erro na avaliação do consumo alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt603"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 20,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT507",
+              "nome": "Segurança Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT503",
+                "SL500"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Fome, Soberania, Segurança e Insegurança Alimentar e Nutricional, IAN/SAN, Segurança e Insegurança Hídrica, SH/IH, Direito Humano à Água e à Alimentação Adequada, DHA/DHAA.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt507"
+            },
+            {
+              "codigo": "NT511",
+              "nome": "Gestão em Alimentação Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT405+NT407"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Gestão de Restaurantes Comerciais e de Unidades de Alimentação e Nutrição.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt511"
+            },
+            {
+              "codigo": "NT512",
+              "nome": "Educação Alimentar e Nutricional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT508"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Fundamentos teóricos e históricos da educação alimentar e nutricional no Brasil e no mundo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt512"
+            },
+            {
+              "codigo": "NT606",
+              "nome": "Nutrição Materno-Infantil",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 2
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT508+NT603"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Avaliação e recomendações para planejamento de atividades de orientação nutricional para mulheres no ciclo gravídico-puerperal e para o bebê nos dois primeiros anos de vida.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt606"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT607",
+              "nome": "Dietoterapia I",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Conceitos e objetivos da dietoterapia. Triagem e avaliação nutricional de pacientes internados: exame clínico, bioquímico, antropométrico e anamnese alimentar.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt607"
+            },
+            {
+              "codigo": "NT608",
+              "nome": "Fisiopatologia da Nutrição I",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NT508+NT600+NT603+SL208"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Introdução à imunologia e reação inflamatória.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt608"
+            },
+            {
+              "codigo": "NT610",
+              "nome": "Nutrição em Saúde Coletiva",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT507+NT508+NT603"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Nutrição em Saúde Coletiva",
+              "resumoEmenta": "Evidências científicas, legislação, caracterização, análise e avaliação de políticas, programas, estratégias, ações e intervenções em Alimentação, Nutrição e Saúde Coletiva.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt610"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 19,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "NT211",
+              "nome": "Psicologia da Nutrição",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Formação Específica em Nutrição",
+              "resumoEmenta": "Conhecimentos básicos em psicologia. Subjetividade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt211"
+            },
+            {
+              "codigo": "NT707",
+              "nome": "Dietoterapia II",
+              "creditos": 6,
+              "vetor": {
+                "T": 3,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT607"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Dietoterapia na obesidade, nos distúrbios alimentares, no diabetes mellitus, nas doenças cardiovasculares, na síndrome metabólica, nas doenças renais, nas doenças pulmonares, nas anemias, e na síndrome da imunodeficiência adquirida - AIDS.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt707"
+            },
+            {
+              "codigo": "NT708",
+              "nome": "Fisiopatologia da Nutrição II",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NT608"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Nutrição Clínica e Dietoterapia",
+              "resumoEmenta": "Fisiopatologia de doenças associadas à nutrição: obesidade, magreza, distúrbios alimentares, diabetes mellitus, doenças cardiovasculares, síndrome metabólica, doenças renais, pulmonares.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt708"
+            },
+            {
+              "codigo": "SL800",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 3,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 3,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Trabalho Monográfico a ser conduzido pelo aluno.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/sl.html#disc-sl800"
+            }
+          ]
+        },
+        {
+          "numero": 9,
+          "rotulo": "9º Semestre",
+          "totalCreditos": 36,
+          "disciplinas": [
+            {
+              "codigo": "NT900",
+              "nome": "Estágio em Nutrição Clínica",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio desenvolvido em hospitais, clínicas e ambulatórios, onde os alunos aplicam os conhecimentos teóricos da dietoterapia nas unidades de internação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt900"
+            },
+            {
+              "codigo": "NT901",
+              "nome": "Estágio em Nutrição e Saúde Coletiva",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio em Ambulatórios de Especialidades, na Atenção Básica à Saúde, em Instituições de Atenção à Saúde, em Programas de Alimentação Escolar e em equipamentos de Segurança Alimentar e Nutricional.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt901"
+            }
+          ]
+        },
+        {
+          "numero": 10,
+          "rotulo": "10º Semestre",
+          "totalCreditos": 18,
+          "disciplinas": [
+            {
+              "codigo": "NT902",
+              "nome": "Estágio em Unidades de Alimentação e Nutrição",
+              "creditos": 18,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 16,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "NT511+NT610+NT707+NT708"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Disciplina prática conduzida sob a forma de estágio em unidades de alimentação que aplicam métodos e técnicas de gerenciamento para o atendimento nutricional de grupos populacionais sadios.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nt.html#disc-nt902"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4330 @@
+{
+  "id": "administracao",
+  "codigoDac": "109",
+  "slugDac": "109g",
+  "nome": "Bacharelado em Administração",
+  "sigla": "Administração",
+  "modalidade": "Bacharelado",
+  "unidade": "FCA",
+  "unidadesCompartilhadas": [
+    "FCA"
+  ],
+  "turno": "Noturno",
+  "janelaAnosIngresso": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ],
+  "linksOficiais": {
+    "siteCursoFca": "https://www2.fca.unicamp.br/graduacao/cursos/administracao/",
+    "ppcOficialPdf": "https://www2.fca.unicamp.br/wp-content/uploads/sites/76/2025/11/FCA_ProjetoPedagogico_Administracao_2023_v.abril_compressed.pdf",
+    "catalogosDac": "https://www.dac.unicamp.br/portal/graduacao/catalogos-de-cursos",
+    "catalogoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/109g/index.html",
+    "gradeMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/109g/sugestao.html",
+    "curriculoPlenoMaisRecente": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/109g/curriculo.html"
+  },
+  "documentosPpcLocais": [],
+  "informacoesGerais": {
+    "perfilEgresso": "Bacharel em Administração com compreensão crítica das transformações contemporâneas e sólida capacidade gerencial para elaborar estratégias, liderar equipes e propor soluções inovadoras em organizações públicas, privadas e do terceiro setor, articulando negócios, economia, sociologia, política, direito e métodos quantitativos.",
+    "objetivos": "Formar administradores no período noturno com domínio das teorias e práticas administrativas, visão sistêmica das organizações e consciência ética, social e ambiental para tomada de decisão em ambientes complexos.",
+    "estagio": "Estágio curricular obrigatório na disciplina GL704 Estágio em Administração com 20 créditos e carga mínima de 300 horas, previsto para o quarto ano do curso e condicionado a Coeficiente de Progressão mínimo de 0,75. Estágios não obrigatórios seguem as normativas da FCA e da DEAPE.",
+    "tcc": "Obrigatório na disciplina GL710 Trabalho de Conclusão de Curso com 8 créditos ou 120 horas, desenvolvido a partir do sétimo semestre com encontros presenciais, orientação docente coletiva e elaboração de projeto integrador aplicado a problemas reais das organizações.",
+    "extensao": "A partir do catálogo 2023 incorpora curricularização da extensão universitária, consolidada nos catálogos 2026 e 2027 em 315 horas ou 21 créditos, combinando disciplinas obrigatórias com carga de extensão e opções nos blocos do Núcleo Geral Comum NC.",
+    "eletivas": "Nos catálogos 2023 a 2026 exige 44 créditos eletivos divididos em quatro blocos: 20 créditos de eletivas específicas em gestão, 8 créditos livres na Unicamp e dois blocos de 8 créditos de humanidades NC. No catálogo 2027 soma 36 créditos eletivos: 16 créditos em gestão com prefixos AG, CG, ER, GL, LE, MG ou PG, 4 créditos livres na Unicamp e 16 créditos nos dois blocos NC.",
+    "atividadesComplementares": "O catálogo 2027 formaliza a disciplina obrigatória GL828 Atividades Complementares em Administração com 2 créditos. Nos catálogos anteriores a complementação acadêmica ocorre por iniciação científica, monitorias, empresas juniores, ligas estudantis e eletivas livres.",
+    "eixosFormacao": [
+      "Núcleo Geral Comum e Humanidades da FCA",
+      "Núcleo Comum de Gestão e Organizações",
+      "Núcleo Específico de Administração e Negócios",
+      "Economia, Contabilidade, Finanças e Direito",
+      "Métodos Quantitativos, Finanças e Operações",
+      "Estágio, TCC e Integração Profissional"
+    ],
+    "infraestruturaLaboratorios": [
+      "Laboratórios de ensino e informática da FCA voltados a simulações empresariais, análise quantitativa, finanças e gestão de dados",
+      "Ecossistema estudantil da FCA com empresas juniores, ligas de mercado financeiro, marketing, empreendedorismo e consultoria",
+      "Biblioteca Prof. Daniel Hogan da FCA integrada ao Sistema de Bibliotecas da Unicamp SBU, com acervo multidisciplinar e áreas de estudo individual e em grupo",
+      "Sete laboratórios de ensino, dois laboratórios de informática didática, salas de aula com recursos multimídia, auditórios e espaços de convivência no Campus II de Limeira",
+      "Restaurante Universitário, atendimento de apoio ao discente e acesso compartilhado aos serviços de permanência estudantil da Unicamp em Limeira"
+    ],
+    "observacoesPortal": [
+      "O curso de Administração 109g substituiu a partir de 2014 os antigos bacharelados de Gestão do Agronegócio 103, Gestão de Comércio Internacional 104 e Gestão de Empresas 105, que não existem mais nos catálogos DAC desde 2021, mas ainda constam indevidamente em src/content/data/courses.json.",
+      "O portal já registra 8 semestres para Administração em courses.json, em acordo com a DAC, porém ainda não exibe a matriz curricular interativa nem diferencia os catálogos de 2021 a 2022, 2023 a 2025, 2026 e a reforma de 210 créditos de 2027."
+    ]
+  },
+  "catalogoPorAno": {
+    "2021": "cat-2021-2022",
+    "2022": "cat-2021-2022",
+    "2023": "cat-2023-2025",
+    "2024": "cat-2023-2025",
+    "2025": "cat-2023-2025",
+    "2026": "cat-2026",
+    "2027": "cat-2027"
+  },
+  "versoes": [
+    {
+      "id": "cat-2021-2022",
+      "titulo": "Catálogos 2021 e 2022, anterior à curricularização da extensão de 2023",
+      "anoReferenciaDac": 2021,
+      "anosIngresso": [
+        2021,
+        2022
+      ],
+      "ppcReferencia": "PPC Administração FCA vigente antes da curricularização da extensão de 2023",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/109g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/cursos/109g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 202,
+        "cargaHorariaTotalHoras": 3030,
+        "cargaHorariaExtensaoHoras": 0,
+        "creditosExtensao": 0,
+        "creditosExtensaoObrigatoriasGrade": 0,
+        "limiteCreditosSemestre": 46,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 202 créditos, correspondentes a 3030 horas de atividades supervisionadas, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "NC--- Qualquer disciplina de Graduação da Unicamp com o código NC---"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 20 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 20,
+          "quantidadeOpcoes": 5,
+          "opcoes": [
+            "AG--- Qualquer disciplina de Graduação da Unicamp com o código AG---",
+            "CG--- Qualquer disciplina de Graduação da Unicamp com o código CG---",
+            "GL--- Qualquer disciplina de Graduação da Unicamp com o código GL---",
+            "MG--- Qualquer disciplina de Graduação da Unicamp com o código MG---",
+            "PG--- Qualquer disciplina de Graduação da Unicamp com o código PG---"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 12 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 12,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": null,
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "GL100",
+              "nome": "Matemática I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de matemática elementar. Funções e modelos matemáticos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl100"
+            },
+            {
+              "codigo": "GL102",
+              "nome": "Integridade Acadêmica e Metodologia Científica",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Integridade acadêmica. Boas práticas na vida acadêmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl102"
+            },
+            {
+              "codigo": "GL203",
+              "nome": "Contabilidade I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Finalidades pelas quais se usa Contabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl203"
+            },
+            {
+              "codigo": "GL403",
+              "nome": "Instituições de Direito",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Origens e conceito do Direito. Direito como regulador da vida social.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl403"
+            },
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NC400",
+              "nome": "Noções de Administração e Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Gestão e administração. Perfil e funções do administrador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc400"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL201",
+              "nome": "Matemática II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL100"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Definição de derivada. Regras de derivação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl201"
+            },
+            {
+              "codigo": "GL300",
+              "nome": "Contabilidade II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL203"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estrutura das Demonstrações Contábeis segundo o pronunciamento do CPC 00.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl300"
+            },
+            {
+              "codigo": "GL302",
+              "nome": "Evolução do Pensamento em Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Discutir as principais teorias sobre a administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl302"
+            },
+            {
+              "codigo": "GL608",
+              "nome": "Administração de Sistemas de Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Tecnologia da Informação: conceitos fundamentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl608"
+            },
+            {
+              "codigo": "MG400",
+              "nome": "Direito para Administração I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O Direito Empresarial no Brasil: Conceito e regime jurídico da empresa mercantil; Atividade empresarial.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg400"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL202",
+              "nome": "Microeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A Ciência Econômica. O papel da microeconomia na Ciência Econômica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl202"
+            },
+            {
+              "codigo": "LE702",
+              "nome": "Gestão de Recursos Humanos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Políticas e práticas da gestão de pessoas nas organizações públicas e privadas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/le.html#disc-le702"
+            },
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Contingência e probabilidade no mundo contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/nc.html#disc-nc301"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ER401",
+              "nome": "Pesquisa Operacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "A pesquisa operacional como método de apoio à decisão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/er.html#disc-er401"
+            },
+            {
+              "codigo": "GL200",
+              "nome": "Matemática Financeira",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "O valor da moeda no tempo. Capitalização simples.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl200"
+            },
+            {
+              "codigo": "GL303",
+              "nome": "Estatística para Administração",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201+NC104"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de probabilidade e aplicações. Variáveis aleatórias discretas e contínuas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl303"
+            },
+            {
+              "codigo": "GL603",
+              "nome": "Mercado, Concorrência e Competitividade",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL202"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Construção de vantagens competitivas. Dimensões, formas e dinamismo da concorrência.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl603"
+            },
+            {
+              "codigo": "MG500",
+              "nome": "Gestão de Operações",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Tipos e evolução de sistemas de produção. Gestão de operações em serviços.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg500"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL507",
+              "nome": "Macroeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Ementa: Dimensão histórica e social da economia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl507"
+            },
+            {
+              "codigo": "GL600",
+              "nome": "Estudos de Mercado e Marketing",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Evolução do pensamento em marketing. Relação do marketing com as outras funções da organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl600"
+            },
+            {
+              "codigo": "GL601",
+              "nome": "Estratégia e Planejamento",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O processo de planejamento. Conceitos, metodologias e ferramentas de planejamento estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl601"
+            },
+            {
+              "codigo": "MG501",
+              "nome": "Administração Financeira I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL200"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Introdução às finanças corporativas. Papel do gestor financeiro.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg501"
+            },
+            {
+              "codigo": "MG600",
+              "nome": "Gestão da Cadeia de Suprimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "LE409+LE703",
+                "MG500"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Fundamentos de logística e de logística integrada.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg600"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "ER201",
+              "nome": "Gestão Sustentável",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Conceito de gestão sustentável e desenvolvimento sustentável.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/er.html#disc-er201"
+            },
+            {
+              "codigo": "GL502",
+              "nome": "Economia Brasileira",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL507"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A inserção da economia brasileira no mundo desde o séc.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl502"
+            },
+            {
+              "codigo": "GL609",
+              "nome": "Comportamento do Consumidor",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O consumidor: perspectivas e pontos de vistas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl609"
+            },
+            {
+              "codigo": "MG601",
+              "nome": "Administração Financeira II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "MG501"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Orçamento de Capital. Projeções de receitas, custos e despesas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg601"
+            },
+            {
+              "codigo": "MG813",
+              "nome": "Gestão da Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Inovação como instrumento de concorrência. Tipos de inovação: condicionantes e impactos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg813"
+            },
+            {
+              "codigo": "MG900",
+              "nome": "Empreendedorismo",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O empreendimento e o empreendedor. Tipos de empreendimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg900"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "14 créditos eletivos",
+              "creditos": 14,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL710",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 8,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 4,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Orientação, supervisão e avaliação do Estágio realizado nas Organizações.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl710"
+            },
+            {
+              "codigo": "MG811",
+              "nome": "Direito para Administração II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Direito do Trabalho: conceito, características.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/mg.html#disc-mg811"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 40,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "16 créditos eletivos",
+              "creditos": 16,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL304",
+              "nome": "Métodos Quantitativos Aplicados",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Apresentação e estudos de casos importantes de aplicação de métodos quantitativos em Administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl304"
+            },
+            {
+              "codigo": "GL704",
+              "nome": "Estágio em Administração",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA475"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio supervisionado em atividades de gestão em organizações privadas ou públicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl704"
+            },
+            {
+              "codigo": "GL803",
+              "nome": "Temas Contemporâneos de Direito",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Política Nacional das relações de consumo. Da Qualidade de Produtos e Serviços, da Prevenção e da Reparação dos Danos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2021/disciplinas/gl.html#disc-gl803"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2023-2025",
+      "titulo": "Catálogos 2023 a 2025, com curricularização da extensão e blocos de humanidades NC",
+      "anoReferenciaDac": 2023,
+      "anosIngresso": [
+        2023,
+        2024,
+        2025
+      ],
+      "ppcReferencia": "PPC Administração FCA 2023 com extensão curricularizada e 204 créditos",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/109g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/cursos/109g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 204,
+        "cargaHorariaTotalHoras": 3060,
+        "cargaHorariaExtensaoHoras": 315,
+        "creditosExtensao": 21,
+        "creditosExtensaoObrigatoriasGrade": 21,
+        "limiteCreditosSemestre": 46,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 204 créditos, correspondentes a 3060 horas de atividades supervisionadas, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 20 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 20,
+          "quantidadeOpcoes": 5,
+          "opcoes": [
+            "AG--- Qualquer disciplina de Graduação da Unicamp com o código AG---",
+            "CG--- Qualquer disciplina de Graduação da Unicamp com o código CG---",
+            "GL--- Qualquer disciplina de Graduação da Unicamp com o código GL---",
+            "MG--- Qualquer disciplina de Graduação da Unicamp com o código MG---",
+            "PG--- Qualquer disciplina de Graduação da Unicamp com o código PG---"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas IV",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2021-2022",
+        "resumo": "Em relação à versão anterior: total de créditos alterado de 202 para 204; carga total de extensão alterada de 0h para 315h; 1 disciplinas incluídas na grade sugerida; 1 disciplinas removidas da grade sugerida; 4 disciplinas com carga de créditos ajustada; 10 disciplinas com carga de extensão atualizada.",
+        "disciplinasAdicionadas": [
+          "GL510 MODELO DE NEGÓCIOS SUSTENTÁVEIS"
+        ],
+        "disciplinasRemovidas": [
+          "GL803 Temas Contemporâneos de Direito"
+        ],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [
+          "MG900 de 2 para 4 créditos",
+          "NC103 de 6 para 4 créditos",
+          "NC104 de 2 para 4 créditos",
+          "NC301 de 6 para 4 créditos"
+        ],
+        "alteracoesExtensao": [
+          "ER201 de 0 para 2 créditos de extensão",
+          "GL600 de 0 para 1 créditos de extensão",
+          "GL601 de 0 para 1 créditos de extensão",
+          "GL608 de 0 para 2 créditos de extensão",
+          "GL710 de 0 para 8 créditos de extensão",
+          "LE702 de 0 para 2 créditos de extensão",
+          "MG900 de 0 para 2 créditos de extensão",
+          "NC103 de 0 para 1 créditos de extensão",
+          "NC301 de 0 para 1 créditos de extensão",
+          "NC400 de 0 para 1 créditos de extensão"
+        ]
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL100",
+              "nome": "Matemática I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de matemática elementar. Funções e modelos matemáticos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl100"
+            },
+            {
+              "codigo": "GL102",
+              "nome": "Integridade Acadêmica e Metodologia Científica",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Integridade acadêmica. Boas práticas na vida acadêmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl102"
+            },
+            {
+              "codigo": "GL203",
+              "nome": "Contabilidade I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Finalidades pelas quais se usa Contabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl203"
+            },
+            {
+              "codigo": "GL403",
+              "nome": "Instituições de Direito",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Origens e conceito do Direito. Direito como regulador da vida social.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl403"
+            },
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NC400",
+              "nome": "Noções de Administração e Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Gestão e administração. Perfil e funções do administrador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc400"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL201",
+              "nome": "Matemática II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Definição de derivada. Regras de derivação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl201"
+            },
+            {
+              "codigo": "GL300",
+              "nome": "Contabilidade II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL203"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estrutura das Demonstrações Contábeis segundo o pronunciamento do CPC 00.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl300"
+            },
+            {
+              "codigo": "GL302",
+              "nome": "Evolução do Pensamento em Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Discutir as principais teorias sobre a administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl302"
+            },
+            {
+              "codigo": "GL608",
+              "nome": "Administração de Sistemas de Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Tecnologia da Informação: conceitos fundamentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl608"
+            },
+            {
+              "codigo": "MG400",
+              "nome": "Direito para Administração I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O Direito Empresarial no Brasil: Conceito e regime jurídico da empresa mercantil; Atividade empresarial.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg400"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL202",
+              "nome": "Microeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A Ciência Econômica. O papel da microeconomia na Ciência Econômica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl202"
+            },
+            {
+              "codigo": "LE702",
+              "nome": "Gestão de Recursos Humanos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Políticas e práticas da gestão de pessoas nas organizações públicas e privadas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/le.html#disc-le702"
+            },
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Contingência e probabilidade no mundo contemporâneo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/nc.html#disc-nc301"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ER401",
+              "nome": "Pesquisa Operacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "A pesquisa operacional como método de apoio à decisão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/er.html#disc-er401"
+            },
+            {
+              "codigo": "GL200",
+              "nome": "Matemática Financeira",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "O valor da moeda no tempo. Capitalização simples.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl200"
+            },
+            {
+              "codigo": "GL303",
+              "nome": "Estatística para Administração",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de probabilidade e aplicações. Variáveis aleatórias discretas e contínuas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl303"
+            },
+            {
+              "codigo": "GL603",
+              "nome": "Mercado, Concorrência e Competitividade",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL202"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Construção de vantagens competitivas. Dimensões, formas e dinamismo da concorrência.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl603"
+            },
+            {
+              "codigo": "MG500",
+              "nome": "Gestão de Operações",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Tipos e evolução de sistemas de produção. Gestão de operações em serviços.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg500"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL507",
+              "nome": "Macroeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Ementa: Dimensão histórica e social da economia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl507"
+            },
+            {
+              "codigo": "GL600",
+              "nome": "Estudos de Mercado e Marketing",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 1,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Evolução do pensamento em marketing. Relação do marketing com as outras funções da organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl600"
+            },
+            {
+              "codigo": "GL601",
+              "nome": "Estratégia e Planejamento",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O processo de planejamento. Conceitos, metodologias e ferramentas de planejamento estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl601"
+            },
+            {
+              "codigo": "MG501",
+              "nome": "Administração Financeira I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201",
+                "LE203"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Introdução às finanças corporativas. Papel do gestor financeiro.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg501"
+            },
+            {
+              "codigo": "MG600",
+              "nome": "Gestão da Cadeia de Suprimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "LE409+LE703",
+                "MG500"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Fundamentos de logística e de logística integrada.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg600"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "ER201",
+              "nome": "Gestão Sustentável",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Conceitos de gestão sustentável e desenvolvimento sustentável.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/er.html#disc-er201"
+            },
+            {
+              "codigo": "GL502",
+              "nome": "Economia Brasileira",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL507"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A inserção da economia brasileira no mundo desde o séc.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl502"
+            },
+            {
+              "codigo": "GL609",
+              "nome": "Comportamento do Consumidor",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O consumidor: perspectivas e pontos de vistas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl609"
+            },
+            {
+              "codigo": "MG601",
+              "nome": "Administração Financeira II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "MG501"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Orçamento de Capital. Projeções de receitas, custos e despesas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg601"
+            },
+            {
+              "codigo": "MG813",
+              "nome": "Gestão da Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Inovação como instrumento de concorrência. Tipos de inovação: condicionantes e impactos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg813"
+            },
+            {
+              "codigo": "MG900",
+              "nome": "Empreendedorismo",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O empreendimento e o empreendedor. Tipos de empreendimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg900"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "14 créditos eletivos",
+              "creditos": 14,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL710",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 4,
+                "PE": 4
+              },
+              "creditosExtensao": 8,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Orientação, supervisão e avaliação do Estágio realizado nas Organizações.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl710"
+            },
+            {
+              "codigo": "MG811",
+              "nome": "Direito para Administração II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Direito do Trabalho: conceito, características.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/mg.html#disc-mg811"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 42,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "16 créditos eletivos",
+              "creditos": 16,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL304",
+              "nome": "Métodos Quantitativos Aplicados",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Apresentação e estudos de casos importantes de aplicação de métodos quantitativos em Administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl304"
+            },
+            {
+              "codigo": "GL510",
+              "nome": "MODELO DE NEGÓCIOS SUSTENTÁVEIS",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Definições e dimensões de modelos de negócio sustentáveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl510"
+            },
+            {
+              "codigo": "GL704",
+              "nome": "Estágio em Administração",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA475"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio supervisionado em atividades de gestão em organizações privadas ou públicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2023/disciplinas/gl.html#disc-gl704"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2026",
+      "titulo": "Catálogo 2026, substituição de LE702 por MG308 mantendo 204 créditos",
+      "anoReferenciaDac": 2026,
+      "anosIngresso": [
+        2026
+      ],
+      "ppcReferencia": "PPC Administração FCA 2023 com ajuste curricular no Catálogo DAC 2026",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/109g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/109g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 204,
+        "cargaHorariaTotalHoras": 3060,
+        "cargaHorariaExtensaoHoras": 315,
+        "creditosExtensao": 21,
+        "creditosExtensaoObrigatoriasGrade": 21,
+        "limiteCreditosSemestre": 46,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 204 créditos, correspondentes a 3060 horas de atividades supervisionadas e 315 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 20 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 20,
+          "quantidadeOpcoes": 5,
+          "opcoes": [
+            "AG--- Qualquer disciplina de Graduação da Unicamp com o código AG---",
+            "CG--- Qualquer disciplina de Graduação da Unicamp com o código CG---",
+            "GL--- Qualquer disciplina de Graduação da Unicamp com o código GL---",
+            "MG--- Qualquer disciplina de Graduação da Unicamp com o código MG---",
+            "PG--- Qualquer disciplina de Graduação da Unicamp com o código PG---"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas IV",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2023-2025",
+        "resumo": "Em relação à versão anterior: 1 disciplinas incluídas na grade sugerida; 1 disciplinas removidas da grade sugerida.",
+        "disciplinasAdicionadas": [
+          "MG308 Gestão de Recursos Humanos"
+        ],
+        "disciplinasRemovidas": [
+          "LE702 Gestão de Recursos Humanos"
+        ],
+        "alteracoesSemestre": [],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": []
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL100",
+              "nome": "Matemática I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de matemática elementar. Funções e modelos matemáticos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl100"
+            },
+            {
+              "codigo": "GL102",
+              "nome": "Integridade Acadêmica e Metodologia Científica",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Integridade acadêmica. Boas práticas na vida acadêmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl102"
+            },
+            {
+              "codigo": "GL203",
+              "nome": "Contabilidade I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Finalidades pelas quais se usa Contabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl203"
+            },
+            {
+              "codigo": "GL403",
+              "nome": "Instituições de Direito",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Origens e conceito do Direito. Direito como regulador da vida social.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl403"
+            },
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/nc.html#disc-nc103"
+            },
+            {
+              "codigo": "NC400",
+              "nome": "Noções de Administração e Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Gestão e administração. Perfil e funções do administrador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/nc.html#disc-nc400"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "4 créditos eletivos",
+              "creditos": 4,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL201",
+              "nome": "Matemática II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Definição de derivada. Regras de derivação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl201"
+            },
+            {
+              "codigo": "GL300",
+              "nome": "Contabilidade II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL203"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estrutura das Demonstrações Contábeis segundo o pronunciamento do CPC 00.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl300"
+            },
+            {
+              "codigo": "GL302",
+              "nome": "Evolução do Pensamento em Gestão",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Discutir as principais teorias sobre a administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl302"
+            },
+            {
+              "codigo": "GL608",
+              "nome": "Administração de Sistemas de Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Tecnologia da Informação: conceitos fundamentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl608"
+            },
+            {
+              "codigo": "MG400",
+              "nome": "Direito para Administração I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O Direito Empresarial no Brasil: Conceito e regime jurídico da empresa mercantil; Atividade empresarial.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg400"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "8 créditos eletivos",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL202",
+              "nome": "Microeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A Ciência Econômica. O papel da microeconomia na Ciência Econômica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl202"
+            },
+            {
+              "codigo": "MG308",
+              "nome": "Gestão de Recursos Humanos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Esta disciplina aborda os fundamentos da Gestão de Recursos Humanos, com foco na integração entre a estratégia organizacional e a gestão de pessoas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg308"
+            },
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Dados e informação no mundo contemporâneo. A informação estatística e o dilúvio de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/nc.html#disc-nc301"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "ER401",
+              "nome": "Pesquisa Operacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "A pesquisa operacional como método de apoio à decisão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/er.html#disc-er401"
+            },
+            {
+              "codigo": "GL200",
+              "nome": "Matemática Financeira",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "O valor da moeda no tempo. Capitalização simples.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl200"
+            },
+            {
+              "codigo": "GL303",
+              "nome": "Estatística para Administração",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de probabilidade e aplicações. Variáveis aleatórias discretas e contínuas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl303"
+            },
+            {
+              "codigo": "GL603",
+              "nome": "Mercado, Concorrência e Competitividade",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL202"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Construção de vantagens competitivas. Dimensões, formas e dinamismo da concorrência.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl603"
+            },
+            {
+              "codigo": "MG500",
+              "nome": "Gestão de Operações",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Tipos e evolução de sistemas de produção. Gestão de operações em serviços.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg500"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL507",
+              "nome": "Macroeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Ementa: Dimensão histórica e social da economia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl507"
+            },
+            {
+              "codigo": "GL600",
+              "nome": "Estudos de Mercado e Marketing",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 1,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Evolução do pensamento em marketing. Relação do marketing com as outras funções da organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl600"
+            },
+            {
+              "codigo": "GL601",
+              "nome": "Estratégia e Planejamento",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O processo de planejamento. Conceitos, metodologias e ferramentas de planejamento estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl601"
+            },
+            {
+              "codigo": "MG501",
+              "nome": "Administração Financeira I",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201",
+                "LE203"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Introdução às finanças corporativas. Papel do gestor financeiro.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg501"
+            },
+            {
+              "codigo": "MG600",
+              "nome": "Gestão da Cadeia de Suprimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "LE409+LE703",
+                "MG500"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Fundamentos de logística e de logística integrada.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg600"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-03",
+              "nome": "2 créditos eletivos",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "ER201",
+              "nome": "Gestão Sustentável",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "NC400"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Conceitos de gestão sustentável e desenvolvimento sustentável.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/er.html#disc-er201"
+            },
+            {
+              "codigo": "GL502",
+              "nome": "Economia Brasileira",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL507"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A inserção da economia brasileira no mundo desde o séc.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl502"
+            },
+            {
+              "codigo": "GL609",
+              "nome": "Comportamento do Consumidor",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O consumidor: perspectivas e pontos de vistas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl609"
+            },
+            {
+              "codigo": "MG601",
+              "nome": "Administração Financeira II",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "MG501"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Orçamento de Capital. Projeções de receitas, custos e despesas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg601"
+            },
+            {
+              "codigo": "MG813",
+              "nome": "Gestão da Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Inovação como instrumento de concorrência. Tipos de inovação: condicionantes e impactos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg813"
+            },
+            {
+              "codigo": "MG900",
+              "nome": "Empreendedorismo",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O empreendimento e o empreendedor. Tipos de empreendimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg900"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ELET-04",
+              "nome": "14 créditos eletivos",
+              "creditos": 14,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL710",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 4,
+                "PE": 4
+              },
+              "creditosExtensao": 8,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Orientação, supervisão e avaliação do Estágio realizado nas Organizações.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl710"
+            },
+            {
+              "codigo": "MG811",
+              "nome": "Direito para Administração II",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Direito do Trabalho: conceito, características.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/mg.html#disc-mg811"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 42,
+          "disciplinas": [
+            {
+              "codigo": "ELET-05",
+              "nome": "16 créditos eletivos",
+              "creditos": 16,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL304",
+              "nome": "Métodos Quantitativos Aplicados",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Apresentação e estudos de casos importantes de aplicação de métodos quantitativos em Administração.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl304"
+            },
+            {
+              "codigo": "GL510",
+              "nome": "MODELO DE NEGÓCIOS SUSTENTÁVEIS",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Definições e dimensões de modelos de negócio sustentáveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl510"
+            },
+            {
+              "codigo": "GL704",
+              "nome": "Estágio em Administração",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 2,
+                "L": 0,
+                "O": 18,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio supervisionado em atividades de gestão em organizações privadas ou públicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/gl.html#disc-gl704"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-2027",
+      "titulo": "Catálogo 2027, reformulação para 210 créditos com atualização do núcleo de gestão e atividades complementares",
+      "anoReferenciaDac": 2027,
+      "anosIngresso": [
+        2027
+      ],
+      "ppcReferencia": "Atualização curricular de Administração FCA no Catálogo DAC 2027",
+      "urlCatalogoDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/109g/index.html",
+      "urlGradeDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/cursos/109g/sugestao.html",
+      "integralizacao": {
+        "duracaoSugeridaSemestres": 8,
+        "prazoMinimoSemestres": 8,
+        "prazoMaximoSemestres": 12,
+        "creditosTotais": 210,
+        "cargaHorariaTotalHoras": 3150,
+        "cargaHorariaExtensaoHoras": 315,
+        "creditosExtensao": 21,
+        "creditosExtensaoObrigatoriasGrade": 21,
+        "limiteCreditosSemestre": 46,
+        "textoOficialDac": "Para graduar-se neste curso, o aluno deverá obter o total de 210 créditos, correspondentes a 3150 horas de atividades supervisionadas e 315 horas de atividades de extensão, que poderão ser integralizadas em 8 semestres, conforme proposta oferecida pela unidade para o cumprimento do currículo pleno, sendo o prazo máximo de integralização 12 semestres."
+      },
+      "regrasEletivas": [
+        {
+          "bloco": "Disciplinas eletivas I",
+          "regra": "O aluno deve obter 16 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 16,
+          "quantidadeOpcoes": 7,
+          "opcoes": [
+            "AG--- Qualquer disciplina de Graduação da Unicamp com o código AG---",
+            "CG--- Qualquer disciplina de Graduação da Unicamp com o código CG---",
+            "ER--- Qualquer disciplina de Graduação da Unicamp com o código ER---",
+            "GL--- Qualquer disciplina de Graduação da Unicamp com o código GL---",
+            "LE--- Qualquer disciplina de Graduação da Unicamp com o código LE---",
+            "MG--- Qualquer disciplina de Graduação da Unicamp com o código MG---",
+            "PG--- Qualquer disciplina de Graduação da Unicamp com o código PG---"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas II",
+          "regra": "O aluno deve obter 4 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 4,
+          "quantidadeOpcoes": 1,
+          "opcoes": [
+            "Qualquer disciplina oferecida pela Unicamp"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas III",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 10,
+          "opcoes": [
+            "NC001 Tópicos Especiais em Humanidades I",
+            "NC003 Tópicos Especiais em Humanidades III",
+            "NC005 Tópicos Especiais em Humanidades V",
+            "NC007 Tópicos Especiais em Humanidades VII",
+            "NC100 Ética e Cidadania",
+            "NC112 Linguagens e discursividades",
+            "NC202 Sociedade e Ambiente",
+            "NC222 Ciência e sociedade",
+            "NC223 Tecnologia e sociedade",
+            "NC224 Biologia e cultura"
+          ]
+        },
+        {
+          "bloco": "Disciplinas eletivas IV",
+          "regra": "O aluno deve obter 8 créditos dentre as disciplinas listadas abaixo.",
+          "creditosExigidos": 8,
+          "quantidadeOpcoes": 18,
+          "opcoes": [
+            "NC002 Tópicos Especiais em Humanidades II",
+            "NC004 Tópicos Especiais em Humanidades IV",
+            "NC006 Tópicos Especiais em Humanidades VI",
+            "NC008 Tópicos Especiais em Humanidades VIII",
+            "NC010 Cinema e Percepção Pública da Ciência",
+            "NC013 Fenomenologia, Ciência e Geografia",
+            "NC016 Aplicações em Ciências Humanas e Sociais",
+            "NC017 Urbanização e Dinâmicas de Uso e Cobertura de Terra",
+            "NC019 Sociedade da Informação",
+            "NC020 O Utilitarismo e seus Críticos",
+            "NC021 Etnografia e Interdisciplinaridade",
+            "NC022 Quartas Interdisciplinares: Seminários de Pesquisa",
+            "NC023 Estudos de Laboratório",
+            "NC024 Fundamentos e Metodologias de Extensão Universitária",
+            "NC502 Lógica",
+            "NC504 Debates Interdisciplinares em metabolismo, movimento e alimentação",
+            "NC505 Debates Interdisciplinares em políticas, institucionalidades e inovação",
+            "NC506 Debates Interdisciplinares em processos técnicos e tecnologias"
+          ]
+        }
+      ],
+      "diferencasEmRelacaoAnterior": {
+        "versaoAnteriorId": "cat-2026",
+        "resumo": "Em relação à versão anterior: total de créditos alterado de 204 para 210; 14 disciplinas incluídas na grade sugerida; 10 disciplinas removidas da grade sugerida; 8 disciplinas reposicionadas entre semestres.",
+        "disciplinasAdicionadas": [
+          "ER411 Modelagem e Tomada de Decisão",
+          "GL210 Contabilidade",
+          "GL211 Direito para Administração",
+          "GL220 Fundamentos do Processo Administrativo",
+          "GL310 Pensamento Administrativo Clássico e Contemporâneo",
+          "GL314 Análise de Dados e Inteligência Artificial Aplicada",
+          "GL320 Contabilidade Gerencial",
+          "GL501 Mercado Financeiro e de Capitais",
+          "GL520 Temas Contemporâneos em Gestão de Pessoas",
+          "GL802 Comportamento Organizacional",
+          "GL823 Gestão de Marcas",
+          "GL828 Atividades Complementares em Administração",
+          "MG511 Finanças de Curto Prazo",
+          "MG611 Finanças de Longo Prazo"
+        ],
+        "disciplinasRemovidas": [
+          "ER401 Pesquisa Operacional",
+          "GL203 Contabilidade I",
+          "GL300 Contabilidade II",
+          "GL302 Evolução do Pensamento em Gestão",
+          "GL304 Métodos Quantitativos Aplicados",
+          "MG400 Direito para Administração I",
+          "MG501 Administração Financeira I",
+          "MG601 Administração Financeira II",
+          "MG811 Direito para Administração II",
+          "NC400 Noções de Administração e Gestão"
+        ],
+        "alteracoesSemestre": [
+          "ER201 do 6º para o 4º semestre",
+          "GL200 do 4º para o 3º semestre",
+          "GL510 do 8º para o 6º semestre",
+          "GL600 do 5º para o 3º semestre",
+          "GL609 do 6º para o 4º semestre",
+          "MG500 do 4º para o 5º semestre",
+          "MG600 do 5º para o 6º semestre",
+          "MG900 do 6º para o 5º semestre"
+        ],
+        "alteracoesCreditos": [],
+        "alteracoesExtensao": []
+      },
+      "semestres": [
+        {
+          "numero": 1,
+          "rotulo": "1º Semestre",
+          "totalCreditos": 22,
+          "disciplinas": [
+            {
+              "codigo": "GL100",
+              "nome": "Matemática I",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de matemática elementar. Funções e modelos matemáticos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl100"
+            },
+            {
+              "codigo": "GL102",
+              "nome": "Integridade Acadêmica e Metodologia Científica",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Integridade acadêmica. Boas práticas na vida acadêmica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl102"
+            },
+            {
+              "codigo": "GL210",
+              "nome": "Contabilidade",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Finalidades pelas quais se usa Contabilidade.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl210"
+            },
+            {
+              "codigo": "GL310",
+              "nome": "Pensamento Administrativo Clássico e Contemporâneo",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Idade Positiva. Sociedade Industrial.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl310"
+            },
+            {
+              "codigo": "GL403",
+              "nome": "Instituições de Direito",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Origens e conceito do Direito. Direito como regulador da vida social.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl403"
+            },
+            {
+              "codigo": "NC103",
+              "nome": "Natureza e Tecnologia na Sociedade Contemporânea",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "A sociedade contemporânea, seus fundamentos históricos, sociais e culturais e suas problemáticas latentes.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc103"
+            }
+          ]
+        },
+        {
+          "numero": 2,
+          "rotulo": "2º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "GL201",
+              "nome": "Matemática II",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Definição de derivada. Regras de derivação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl201"
+            },
+            {
+              "codigo": "GL211",
+              "nome": "Direito para Administração",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL403"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estudo dos fundamentos do Direito aplicados à Administração, com ênfase nas relações empresariais, societárias, trabalhistas e tributárias.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl211"
+            },
+            {
+              "codigo": "GL220",
+              "nome": "Fundamentos do Processo Administrativo",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Origens, Conceitos e Desdobramentos do Processo Administrativo.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl220"
+            },
+            {
+              "codigo": "GL320",
+              "nome": "Contabilidade Gerencial",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL210"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estrutura das Demonstrações Contábeis segundo o pronunciamento do CPC 00.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl320"
+            },
+            {
+              "codigo": "GL608",
+              "nome": "Administração de Sistemas de Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Tecnologia da Informação: conceitos fundamentais.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl608"
+            },
+            {
+              "codigo": "GL802",
+              "nome": "Comportamento Organizacional",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Fundamentos do comportamento individual, personalidade, emoções, valores, percepção, aprendizagem, fundamentos do comportamento de grupo, comunicação, equipes, conflitos, diversidade, e comportamento organizacional, poder e cultura.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl802"
+            }
+          ]
+        },
+        {
+          "numero": 3,
+          "rotulo": "3º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "GL200",
+              "nome": "Matemática Financeira",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "O valor da moeda no tempo. Capitalização simples.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl200"
+            },
+            {
+              "codigo": "GL202",
+              "nome": "Microeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A Ciência Econômica. O papel da microeconomia na Ciência Econômica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl202"
+            },
+            {
+              "codigo": "GL600",
+              "nome": "Estudos de Mercado e Marketing",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 1,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Evolução do pensamento em marketing. Relação do marketing com as outras funções da organização.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl600"
+            },
+            {
+              "codigo": "MG308",
+              "nome": "Gestão de Recursos Humanos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Esta disciplina aborda os fundamentos da Gestão de Recursos Humanos, com foco na integração entre a estratégia organizacional e a gestão de pessoas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg308"
+            },
+            {
+              "codigo": "NC104",
+              "nome": "Introdução à Ciência dos Dados e à Informação",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Dados e informação no mundo contemporâneo. A informação estatística e o dilúvio de dados.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc104"
+            },
+            {
+              "codigo": "NC301",
+              "nome": "Filosofia e Ciências Humanas",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 1,
+                "PE": 0
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Geral Comum e Humanidades",
+              "resumoEmenta": "Introdução ao pensamento humanista, em uma perspectiva filosófica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/nc.html#disc-nc301"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "rotulo": "4º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "ER201",
+              "nome": "Gestão Sustentável",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "GL220",
+                "NC400",
+                "PG021"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Conceitos de gestão sustentável e desenvolvimento sustentável.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/er.html#disc-er201"
+            },
+            {
+              "codigo": "ER411",
+              "nome": "Modelagem e Tomada de Decisão",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "A pesquisa operacional como método aplicado de apoio à decisão.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/er.html#disc-er411"
+            },
+            {
+              "codigo": "GL303",
+              "nome": "Estatística para Administração",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Métodos Quantitativos, Finanças e Operações",
+              "resumoEmenta": "Revisão de probabilidade e aplicações. Variáveis aleatórias discretas e contínuas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl303"
+            },
+            {
+              "codigo": "GL603",
+              "nome": "Mercado, Concorrência e Competitividade",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL202"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Construção de vantagens competitivas. Dimensões, formas e dinamismo da concorrência.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl603"
+            },
+            {
+              "codigo": "GL609",
+              "nome": "Comportamento do Consumidor",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O consumidor: perspectivas e pontos de vistas.Segmentação de Mercado e análise demográfica.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl609"
+            },
+            {
+              "codigo": "GL823",
+              "nome": "Gestão de Marcas",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL600"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "A disciplina de Gestão de Marcas tem como objetivo fornecer aos estudantes uma compreensão aprofundada dos princípios teóricos e práticos envolvidos na criação.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl823"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "rotulo": "5º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "GL507",
+              "nome": "Macroeconomia",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Ementa: Dimensão histórica e social da economia.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl507"
+            },
+            {
+              "codigo": "GL520",
+              "nome": "Temas Contemporâneos em Gestão de Pessoas",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Nesta disciplina, os alunos aprofundarão seus conhecimentos em temas avançados de Gestão de Recursos Humanos, com foco na Gestão da Diversidade e Qualidade de Vida no trabalho, incluindo a discussão de Espiritualidade nas Organizações.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl520"
+            },
+            {
+              "codigo": "GL601",
+              "nome": "Estratégia e Planejamento",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 1
+              },
+              "creditosExtensao": 1,
+              "tipo": "extensao",
+              "preRequisitos": [
+                "GL220",
+                "NC400"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "O processo de planejamento. Conceitos, metodologias e ferramentas de planejamento estratégico.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl601"
+            },
+            {
+              "codigo": "MG500",
+              "nome": "Gestão de Operações",
+              "creditos": 6,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Tipos e evolução de sistemas de produção. Gestão de operações em serviços.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg500"
+            },
+            {
+              "codigo": "MG511",
+              "nome": "Finanças de Curto Prazo",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL201",
+                "LE203"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Introdução às finanças corporativas. Papel do gestor financeiro.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg511"
+            },
+            {
+              "codigo": "MG900",
+              "nome": "Empreendedorismo",
+              "creditos": 4,
+              "vetor": {
+                "T": 1,
+                "P": 0,
+                "L": 1,
+                "O": 0,
+                "D": 0,
+                "OE": 2,
+                "PE": 0
+              },
+              "creditosExtensao": 2,
+              "tipo": "extensao",
+              "preRequisitos": [],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "O empreendimento e o empreendedor. Tipos de empreendimentos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg900"
+            }
+          ]
+        },
+        {
+          "numero": 6,
+          "rotulo": "6º Semestre",
+          "totalCreditos": 24,
+          "disciplinas": [
+            {
+              "codigo": "GL314",
+              "nome": "Análise de Dados e Inteligência Artificial Aplicada",
+              "creditos": 2,
+              "vetor": {
+                "T": 1,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL303"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Aplicação prática de Inteligência Artificial, Ciência de Dados e ferramentas analíticas para suporte à tomada de decisão em gestão de ambientes privados e públicos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl314"
+            },
+            {
+              "codigo": "GL501",
+              "nome": "Mercado Financeiro e de Capitais",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "Estrutura do sistema financeiro brasileiro. Instrumentos de atuação do Banco Central.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl501"
+            },
+            {
+              "codigo": "GL502",
+              "nome": "Economia Brasileira",
+              "creditos": 4,
+              "vetor": {
+                "T": 3,
+                "P": 1,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL507"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Economia, Contabilidade, Finanças e Direito",
+              "resumoEmenta": "A inserção da economia brasileira no mundo desde o séc.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl502"
+            },
+            {
+              "codigo": "GL510",
+              "nome": "MODELO DE NEGÓCIOS SUSTENTÁVEIS",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Comum de Gestão e Organizações",
+              "resumoEmenta": "Definições e dimensões de modelos de negócio sustentáveis.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl510"
+            },
+            {
+              "codigo": "MG600",
+              "nome": "Gestão da Cadeia de Suprimentos",
+              "creditos": 4,
+              "vetor": {
+                "T": 2,
+                "P": 2,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "LE409+LE703",
+                "MG500"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Fundamentos de logística e de logística integrada.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg600"
+            },
+            {
+              "codigo": "MG611",
+              "nome": "Finanças de Longo Prazo",
+              "creditos": 4,
+              "vetor": {
+                "T": 4,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "MG511"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Orçamento de Capital. Projeções de receitas, custos e despesas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg611"
+            },
+            {
+              "codigo": "MG813",
+              "nome": "Gestão da Inovação",
+              "creditos": 2,
+              "vetor": {
+                "T": 2,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [
+                "GL601"
+              ],
+              "oferecimento": "2º Período - períodos pares",
+              "eixo": "Núcleo Específico de Administração e Negócios",
+              "resumoEmenta": "Inovação como instrumento de concorrência. Tipos de inovação: condicionantes e impactos.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/mg.html#disc-mg813"
+            }
+          ]
+        },
+        {
+          "numero": 7,
+          "rotulo": "7º Semestre",
+          "totalCreditos": 26,
+          "disciplinas": [
+            {
+              "codigo": "ELET-01",
+              "nome": "16 créditos eletivos",
+              "creditos": 16,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL710",
+              "nome": "Trabalho de Conclusão de Curso",
+              "creditos": 8,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 4,
+                "PE": 4
+              },
+              "creditosExtensao": 8,
+              "tipo": "tcc",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "1º Período - períodos ímpares",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Orientação, supervisão e avaliação do Estágio realizado nas Organizações.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl710"
+            },
+            {
+              "codigo": "GL828",
+              "nome": "Atividades Complementares em Administração",
+              "creditos": 2,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 2,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "obrigatoria",
+              "preRequisitos": [],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Reconhecimento e integralização de atividades acadêmicas, científicas, culturais, profissionais que complementam a formação do administrador.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl828"
+            }
+          ]
+        },
+        {
+          "numero": 8,
+          "rotulo": "8º Semestre",
+          "totalCreditos": 40,
+          "disciplinas": [
+            {
+              "codigo": "ELET-02",
+              "nome": "20 créditos eletivos e",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 0,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "eletiva",
+              "preRequisitos": [],
+              "oferecimento": "Conforme oferta semestral da Unicamp",
+              "eixo": "Flexibilidade Curricular e Eletivas",
+              "resumoEmenta": "Créditos a serem integralizados em disciplinas eletivas conforme as regras do bloco correspondente no catálogo do ano de ingresso.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/index.html"
+            },
+            {
+              "codigo": "GL704",
+              "nome": "Estágio em Administração",
+              "creditos": 20,
+              "vetor": {
+                "T": 0,
+                "P": 0,
+                "L": 0,
+                "O": 20,
+                "D": 0,
+                "OE": 0,
+                "PE": 0
+              },
+              "creditosExtensao": 0,
+              "tipo": "estagio",
+              "preRequisitos": [
+                "AA460"
+              ],
+              "oferecimento": "Todos os períodos",
+              "eixo": "Estágio, TCC e Integração Profissional",
+              "resumoEmenta": "Estágio supervisionado em atividades de gestão em organizações privadas ou públicas.",
+              "urlDac": "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2027/disciplinas/gl.html#disc-gl704"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
