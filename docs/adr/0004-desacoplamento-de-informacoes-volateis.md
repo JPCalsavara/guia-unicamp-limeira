@@ -14,7 +14,8 @@ Todos os textos, componentes e estruturas de dados do projeto devem seguir os se
 2. O guia deve limitar-se a explicar a finalidade, as regras gerais de funcionamento e as instruções conceituais de acesso aos serviços oferecidos.
 3. Para consulta de dados dinâmicos, a interface deve disponibilizar hiperlinks direcionados exclusivamente para as páginas oficiais e fontes canônicas mantidas pela Diretoria Acadêmica, pela Prefeitura Universitária ou pela Faculdade de Tecnologia.
 4. Catálogos estruturados de dados no sistema devem armazenar apenas metadados estáveis, como títulos de serviços, orientações de uso, categorias e os endereços das fontes oficiais.
-5. As revisões de código devem verificar preventivamente se novos textos ou edições não reintroduzem dados voláteis codificados diretamente nas telas.
+5. **Adendo de Ingestão Oficial Automatizada**: Fica permitida a geração de snapshots estruturados em JSON exclusivamente a partir de páginas públicas oficiais da Unicamp, como o Calendário Escolar da Graduação da DAC e o Caderno de Horários público da DAC, desde que atendidas quatro exigências obrigatórias: coleta automatizada por script versionado e auditável em `scripts/`, exibição visível da data da última sincronização na interface, manutenção obrigatória do link direto para a fonte oficial da DAC e proibição permanente de transcrição manual hardcoded em textos estáticos.
+6. As revisões de código devem verificar preventivamente se novos textos ou edições não reintroduzem dados voláteis codificados manualmente diretamente nas telas.
 
 ## Consequências
 
