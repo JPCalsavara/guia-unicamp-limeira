@@ -93,7 +93,7 @@ describe('Componente WelcomeQuizModal', () => {
       </StudentProfileProvider>
     );
 
-    expect(screen.getByText('Boas vindas ao Guia FT')).toBeDefined();
+    expect(screen.getByText('Boas vindas ao Guia Unicamp Limeira')).toBeDefined();
     expect(screen.getByText('Em qual faculdade voce estuda')).toBeDefined();
     expect(screen.getByText('Passo 1 de 5')).toBeDefined();
     expect(screen.getByText('FT, Faculdade de Tecnologia')).toBeDefined();
@@ -194,6 +194,6 @@ describe('Componente WelcomeQuizModal', () => {
       </StudentProfileProvider>
     );
 
-    expect(screen.queryByText('Boas vindas ao Guia FT')).toBeNull();
+    expect(screen.queryByText('Boas vindas ao Guia Unicamp Limeira')).toBeNull();
   });
 });

@@ -1,10 +1,10 @@
 {
   "ariaLabel": "Rodapé institucional",
   "brand": {
-    "title": "Guia FT",
+    "title": "Guia Limeira",
     "subtitle": "Unicamp",
-    "description": "Plataforma de orientação acadêmica e carreira organizada para a comunidade discente da Faculdade de Tecnologia da Universidade Estadual de Campinas, Campus 1 Limeira.",
-    "madeWith": "Construído para a comunidade acadêmica da FT"
+    "description": "Plataforma de orientação acadêmica, grades curriculares e carreira organizada para a comunidade discente da Unicamp em Limeira, abrangendo FT e FCA.",
+    "madeWith": "Construído para a comunidade acadêmica da Unicamp Limeira"
   },
   "externalAriaLabel": "{label} em nova janela",
   "columns": [
@@ -47,7 +47,7 @@
       ]
     }
   ],
-  "disclaimer": "Guia do Calouro da Faculdade de Tecnologia da Unicamp. Este material é mantido de forma colaborativa e não substitui as normas oficiais publicadas pela Diretoria Acadêmica da Unicamp.",
+  "disclaimer": "Guia Unicamp Limeira para estudantes da FT e da FCA. Este material é mantido de forma colaborativa e não substitui as normas oficiais publicadas pela Diretoria Acadêmica da Unicamp.",
   "bugReport": {
     "before": "Encontrou algum link quebrado ou bug? Envie uma mensagem pelo Google Chat institucional para",
     "after": "para reportar problemas e solicitar correções."

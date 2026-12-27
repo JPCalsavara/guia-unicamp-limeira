@@ -1,38 +1,45 @@
-# Guia do Estudante da Faculdade de Tecnologia da Unicamp
+# Guia Unicamp Limeira, FT e FCA
 
-Portal informativo, academico e de integracao estudantil desenvolvido para os graduandos da Faculdade de Tecnologia da Unicamp, com enfase nos cursos de Bacharelado em Sistemas de Informação e Tecnologia em Analise e Desenvolvimento de Sistemas.
+Portal informativo, acadêmico e de integração estudantil desenvolvido de forma colaborativa para os graduandos dos campi da Unicamp em Limeira, cobrindo os catorze cursos oficiais da **Faculdade de Tecnologia FT** no Campus I e da **Faculdade de Ciências Aplicadas FCA** no Campus II.
 
-A plataforma foi projetada com arquitetura mobile first, conformidade de acessibilidade digital nivel AA das diretrizes WCAG e diretrizes arquiteturais estritas registradas em decisoes de projeto.
+A plataforma adota arquitetura de monólito modular orientada a domínios em Next.js e TypeScript, design mobile-first, acessibilidade digital WCAG nível AA, temas visuais por curso e conformidade estrita com as decisões arquiteturais registradas em `docs/adr/`.
 
 ---
 
-## 1. Como Rodar o Site
+## 1. Como Rodar o Projeto Localmente
 
-### Pre-requisitos
-- Node.js versao 18 ou superior.
+### Pré-requisitos
+- Node.js versão 20 ou superior.
 - Gerenciador de pacotes npm.
-- Docker instalado, opcional, caso deseje executar os scripts de ciencia de dados e graficos sem instalar Python e bibliotecas no sistema operacional.
+- Docker opcional, caso deseje executar os scripts de análise estatística de telemetria sem instalar Python localmente.
 
 ### Passo a Passo
 
-1. Instalar as dependencias do projeto:
+1. Clone o repositório e configure o arquivo de ambiente local:
 ```bash
-npm install
+git clone https://github.com/JPCalsavara/guia-unicamp-limeira.git
+cd guia-unicamp-limeira
+cp .env.example .env.local
 ```
 
-2. Executar em modo de desenvolvimento:
+2. Instale as dependências:
+```bash
+npm ci
+```
+
+3. Execute em modo de desenvolvimento:
 ```bash
 npm run dev
 ```
-Acesse `http://localhost:3000` no seu navegador para visualizar a aplicacao.
+Acesse `http://localhost:3000` no navegador. Nenhuma chave de API externa é obrigatória para desenvolver ou executar os testes localmente.
 
-3. Executar a suite de testes automatizados:
+4. Execute a suíte de testes automatizados e o linter:
 ```bash
 npm test
+npm run lint
 ```
-A suite valida conformidade com as decisoes arquiteturais, integridade dos dados curriculares de BSI e TADS, funcionamento dos links canonicos e mecanismos de busca vetorial.
 
-4. Compilar e rodar a versao de producao:
+5. Compile e rode a versão de produção:
 ```bash
 npm run build
 npm start
@@ -40,103 +47,71 @@ npm start
 
 ---
 
-## 2. Estrutura das Informacoes e do Projeto
+## 2. Rotas e Módulos do Portal
 
-### Modulos de Conteudo do Portal
+- `/`: Página inicial com diagnóstico rápido de perfil FT e FCA, atalhos por momento da graduação e destaques do campus.
+- `/calouros`: Guia de acolhimento para ingressantes em Limeira, cobrindo matrícula, moradia, Restaurante Universitário, transporte circular, fretado Linha 84, carteirinha digital e bolsas DEAPE.
+- `/academico`: Grades curriculares oficiais dos 14 cursos da FT e da FCA por ano de ingresso com seletor de unidade, popup do vetor semanal DAC, calculadora de horas complementares, coeficientes CR e CP, monitoria PAD, iniciação científica, TCC e intercâmbio DERI.
+- `/cursos` e `/cursos/[slug]`: Índice geral e páginas dedicadas para todos os 7 cursos da FT e os 7 cursos da FCA com perfil do egresso, grade oficial, laboratórios e links canônicos da DAC.
+- `/campus`: Infraestrutura física dos Campi I e II de Limeira, biblioteca, RU, organizações estudantis, parceiros locais e contatos institucionais.
+- `/carreira`: Estágio curricular e extracurricular, trilha de processos seletivos, pesquisa de mercado e modelos de currículo em LaTeX.
+- `/estudos-ia`: Boas práticas e prompts acadêmicos para o uso responsável de Inteligência Artificial na graduação.
+- `/duvidas`: Central de dúvidas frequentes e mural interativo da comunidade.
+- `/links`: Diretório unificado de sistemas oficiais da Unicamp, DAC, FT, FCA e acesso direto às páginas dos 14 cursos.
+- `/componentes`, `/estatisticas` e `/versoes`: Biblioteca interativa de componentes, telemetria agregada e histórico de versões do portal.
 
-- `/calouros`: Guia de acolhimento e sobrevivencia para ingressantes, englobando moradia estudantil em Limeira, funcionamento do Restaurante Universitario, linhas do circular, carteirinha DAC e suporte social.
-- `/academico`: Informacoes estruturais dos cursos de computação da FT, comparativo entre BSI e TADS, explicacao matematica dos coeficientes CR e CP, regras da monitoria PAD com bolsa e voluntaria, linha do tempo da Iniciacao Cientifica PIBIC e FAPESP, aproveitamento de artigo publicado como substituto de monografia no TCC e intercambio pela DERI.
-- `/campus`: Infraestrutura física do campus de Limeira, mapas de blocos, laboratorios de informatica, biblioteca, refeitorio e unidades de atendimento a saude.
-- `/carreira`: Programas de estagio curricular obrigatorio e nao obrigatorio, convenios do SAE, feiras de recrutamento, trilhas tecnicas recomendadas e modelos de curriculo em LaTeX.
-- `/estudos-ia`: Referenciais formativos e boas praticas para o emprego etico, crítico e produtivo de ferramentas de Inteligência Artificial nos estudos de graduacao.
-- `/links`: Diretorio centralizado com hiperlinks canonicos que apontam diretamente para os portais oficiais da Unicamp, evitando dados volateis obsoletos.
+---
 
-### Organizacao de Diretorios
+## 3. Organização de Diretórios
 
-```
-guia-sobrevivencia-ft/
-├── data/
-│   ├── analytics_snapshot.json    # Amostra de métricas de trafego
-│   └── telemetry_events.json      # Registro de interacoes por componente
+```text
+guia-unicamp-limeira/
+├── CONTEXT-MAP.md                 # Mapa dos quatro macro-dominios do portal
+├── CONTEXT.md                     # Glossario canonico de dominio FT e FCA
+├── CONTRIBUTING.md                # Guia de contribuicao, ADR 0001 e Git Flow
+├── CODE_OF_CONDUCT.md             # Codigo de conduta da comunidade
+├── LICENSE                        # Licenca MIT para o codigo-fonte
+├── CONTENT-LICENSE.md             # Licenca CC BY-SA 4.0 para conteudo editorial
+├── .env.example                   # Modelo de variaveis de ambiente locais
 ├── docs/
-│   └── adr/                       # Registro de decisoes arquiteturais de 0001 a 0007
-├── scripts/
-│   ├── analisar_telemetria.py     # Script de ciencia de dados para correlacao e graficos
-│   ├── analytics_optimizer.py     # Otimizador continuo de rotas baseado em métricas
-│   └── vectorize-search.mjs       # Indexador de busca vetorial semantica
-├── src/
-│   ├── app/                       # Rotas e paginas da aplicacao no padrao App Router
-│   │   ├── api/telemetry/         # Endpoint serverless para recebimento de telemetria
-│   │   ├── academico/             # Pagina de orientacao curricular e regras da DAC
-│   │   ├── calouros/              # Pagina de acolhimento de ingressantes
-│   │   ├── campus/                # Pagina com dados e mapa do campus de Limeira
-│   │   ├── carreira/              # Pagina sobre estagio, curriculo e mercado
-│   │   ├── estudos-ia/            # Pagina de guias e prompts para graduandos
-│   │   └── links/                 # Catalogo de links institucionais canonicos
-│   ├── components/                # Componentes reutilizaveis de interface
-│   ├── data/                      # Estruturas de dados tipadas em TypeScript
-│   ├── hooks/                     # Custom hooks, incluindo useTopicTracker
-│   └── styles/                    # Folhas de estilo modulares em SCSS
-└── CONTEXT.md                     # Glossario do domínio e relacao das ADRs
+│   ├── adr/                       # Decisoes arquiteturais de 0001 a 0015
+│   ├── agents/                    # Guias operacionais para agentes e colaboradores
+│   ├── planejamento/              # Templates de coleta de cursos e planos
+│   ├── projeto_pedagogico/        # JSONs e relatorios oficiais dos PPCs FT e FCA
+│   └── rfcs/                      # Especificacoes tecnicas por macro-dominio
+├── scripts/                       # Vetorizacao de busca, auto-release e analytics
+└── src/
+    ├── app/                       # Rotas App Router do Next.js e APIs serverless
+    ├── components/                # Componentes reutilizaveis com SCSS Modules
+    ├── content/                   # Conteudo editorial, cursos, grades e temas em JSON
+    ├── data/                      # Adaptadores tipados e contratos de dados
+    ├── modules/                   # Modulos profundos de preferencias, tema e biblioteca UI
+    ├── services/                  # Motor de busca hibrido local e adaptador Gemini
+    └── styles/                    # Design tokens, modo escuro e mixins responsivos
 ```
 
 ---
 
-## 3. Como Rodar e Visualizar os Analytics
+## 4. Fluxo de Contribuição e Governança Open Source
 
-O projeto conta com uma arquitetura de telemetria hibrida, combinando observabilidade na nuvem com processamento analitico local:
+Este projeto é aberto à comunidade estudantil da Unicamp sob licenciamento duplo: código-fonte sob **MIT** conforme `LICENSE` e conteúdo editorial sob **CC BY-SA 4.0** conforme `CONTENT-LICENSE.md`.
 
-1. **Em Producao na Vercel:** O Vercel Analytics e o Speed Insights monitoram em tempo real visitantes unicos, volume por rota, distribuicao de navegadores e sinais vitais da web sem coletar dados sensiveis dos alunos.
-2. **No Navegador e Celular:** O hook nativo `useTopicTracker` monitora o campo de visao do estudante via IntersectionObserver, registrando secoes lidas por mais de dois segundos, profundidade de rolagem e cliques em modelos de e-mail.
-3. **No Servidor:** Os eventos sao enviados em segundo plano para `/api/telemetry` e gravados em `data/telemetry_events.json`.
+Consulte `CONTRIBUTING.md` antes de abrir um Pull Request. Em resumo:
+- Branches de trabalho partem sempre de `dev` e são integradas em `dev` via **Squash and Merge** como commit único simplificado, conforme a ADR 0003 e a ADR 0010.
+- A promoção de `dev` para `main` ocorre via **Merge Commit** após validação do `AI Quality Gatekeeper`, publicando automaticamente o release SemVer.
 
-### Executando a Analise Estatistica e Gerando os Graficos
+---
 
-#### Metodo Recomendado: Via Script Shell e Container Docker Leve
-Para rodar a analise com Pandas e Matplotlib sem precisar instalar Python ou pacotes no computador, basta executar o script shell pronto ou o atalho do npm:
+## 5. Telemetria e Otimização Contínua
 
-```bash
-./scripts/run_analytics_docker.sh
-```
-
-Ou alternativamente:
+O portal combina **Vercel Analytics** em produção com eventos anônimos de leitura por seção em `/api/telemetry`, conforme a ADR 0006 e a ADR 0007. Para gerar os gráficos analíticos localmente via Docker:
 
 ```bash
 npm run analytics:docker
 ```
 
-#### Metodo Alternativo: Via Ambiente Virtual Python Local
-Caso prefira rodar diretamente no seu ambiente Linux:
+Para executar o diagnóstico de rotas que gera `src/data/analyticsInsights.json`:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install pandas matplotlib
-python3 scripts/analisar_telemetria.py
+npm run analytics:optimize
 ```
-
-### O que o Script Analisa e Responde
-
-O script processa os dados de telemetria e responde estatisticamente quais assuntos sao mais vistos e quais sao as causas do engajamento:
-- **Efeito de Posicao na Pagina:** Calcula a correlacao entre profundidade de rolagem e tempo de leitura para diferenciar conteúdos vistos por estarem no topo daqueles buscados intencionalmente.
-- **Engajamento Ativo:** Mede a correlacao entre o tempo de permanencia no cartao e a acao pratica de copiar modelos de e-mail de PAD e Iniciacao Cientifica.
-- **Perfil Mobile:** Compara o comportamento de leitura e retencao entre telas de celulares e computadores.
-
-### Localizacao dos Graficos Gerados
-
-As figuras geradas em alta resolucao sao salvas automaticamente no diretorio `scratch/graficos/`:
-1. `scratch/graficos/ranking_assuntos_e_retencao.png`: Grafico de barras comparando volume bruto de acessos com o tempo mediano de leitura por assunto.
-2. `scratch/graficos/correlacao_engajamento.png`: Matriz de correlacao de Pearson com mapa de calor relacionando as variaveis de uso.
-3. `scratch/graficos/comportamento_mobile_vs_desktop.png`: Distribuicao proporcional de acessos por tipo de dispositivo em cada topico.
-
----
-
-## 4. Otimizacao Continua Baseada em Metricas
-
-Para rodar o diagnostico estrategico de rotas que gera o arquivo `src/data/analyticsInsights.json`:
-
-```bash
-python3 scripts/analytics_optimizer.py
-```
-
-Esse script classifica rotas de alta demanda e rotas que necessitam de maior exposicao visual na interface, conforme a ADR 0006.

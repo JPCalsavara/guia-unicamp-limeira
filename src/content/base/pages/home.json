@@ -3,10 +3,10 @@
   "hero": {
     "badge": {
       "icon": "graduation-cap",
-      "label": "Faculdade de Tecnologia da Unicamp, Campus 1 Limeira"
+      "label": "Unicamp Limeira · FT e FCA"
     },
-    "title": "Guia do Estudante da Faculdade de Tecnologia",
-    "description": "Orientações diretas sobre normas acadêmicas da DAC, conciliação de estágios em tecnologia, ferramentas de produtividade para os estudos e integração à vida universitária na FT.",
+    "title": "Guia do Estudante da Unicamp Limeira",
+    "description": "Orientações diretas sobre normas acadêmicas da DAC, grades oficiais dos catorze cursos da FT e da FCA, estágios, ferramentas de estudo e integração à vida universitária em Limeira.",
     "actions": [
       {
         "label": "Guia do Calouro e Ingressante",
