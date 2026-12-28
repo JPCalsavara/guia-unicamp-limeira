@@ -1,8 +1,8 @@
 // Componente de servidor incluido no head do layout raiz.
 // Entrega o CSS de todos os temas e um script curto que marca o html com o
 // modo de cor e o tema do curso salvos antes da primeira pintura, evitando o
-// piscar do tema base. No modo escuro o tema do curso fica marcado, mas o CSS
-// dos temas nao vale, pois os temas de curso existem so no modo claro.
+// piscar do tema base. No modo escuro o tema do curso segue marcado: forma e
+// tipografia do tema valem, e as cores dele dao lugar as do modo escuro.
 import React from 'react';
 import { PREFS_COOKIE } from '@/modules/preferences/prefsCookie';
 import { buildThemeCss, COLOR_MODE_ATTRIBUTE, DARK_MODE_VALUE, THEME_ATTRIBUTE } from './css';

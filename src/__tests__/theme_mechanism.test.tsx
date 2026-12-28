@@ -12,6 +12,7 @@ import {
   COLOR_MODE_ATTRIBUTE,
   DARK_MODE_VALUE,
   buildThemeCss,
+  appliesInDarkMode,
   ThemeStyles,
   getThemeIdForCourse,
   validateTheme,
@@ -139,14 +140,47 @@ describe('Mecanismo de temas, registro', () => {
 });
 
 describe('Mecanismo de temas, modo escuro unico', () => {
-  it('nenhum seletor de tema de curso vale no modo escuro', () => {
-    const css = buildThemeCss(THEMES);
-    const selectors = css.split('{').slice(0, -1).map((chunk) => chunk.split('}').pop()!.trim());
-    selectors.forEach((group) => {
-      group.split(',').forEach((selector) => {
-        expect(selector.trim().startsWith(`:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}'])`)).toBe(true);
-      });
+  const LIGHT_ROOT = `:root:not([${COLOR_MODE_ATTRIBUTE}='${DARK_MODE_VALUE}'])`;
+
+  function blocks(css: string) {
+    return css.split('}').filter((chunk) => chunk.includes('{')).map((chunk) => {
+      const [selector, body] = chunk.split('{');
+      return { selectors: selector.split(',').map((item) => item.trim()), body };
     });
+  }
+
+  it('nenhuma cor de tema de curso vale no modo escuro', () => {
+    blocks(buildThemeCss(THEMES)).forEach(({ selectors, body }) => {
+      const lightOnly = selectors.every((selector) => selector.startsWith(LIGHT_ROOT));
+      if (lightOnly) return;
+      expect(body).not.toMatch(/#[0-9a-f]{3,8}\b|rgba?\(/i);
+      expect(body).not.toMatch(/^\s*--color-[a-z-]+:/m);
+      expect(body).not.toMatch(/--shadow-|-shadow:/);
+    });
+  });
+
+  it('forma e tipografia do tema valem tambem no modo escuro', () => {
+    const shape = blocks(buildThemeCss(THEMES)).find(
+      ({ selectors }) => selectors[0] === `:root[${THEME_ATTRIBUTE}='engenharias']`,
+    )!;
+    expect(shape.selectors).toContain(`:root [${THEME_ATTRIBUTE}='engenharias']`);
+    expect(shape.body).toContain('--font-sans: var(--font-ibm-plex-sans)');
+    expect(shape.body).toContain('--radius-md: 0.25rem;');
+    expect(shape.body).toContain('--section-icon-padding: 0.5rem;');
+    expect(shape.body).toContain('--section-header-border: 2px solid var(--color-brand-border);');
+    expect(shape.body).toContain('--section-icon-bg: var(--color-accent-soft);');
+    expect(shape.body).toContain('font-family: var(--font-sans);');
+  });
+
+  it('classifica os tokens entre os dois modos', () => {
+    expect(appliesInDarkMode('--radius-md', '1rem')).toBe(true);
+    expect(appliesInDarkMode('--font-sans', 'var(--font-nunito), sans-serif')).toBe(true);
+    expect(appliesInDarkMode('--navbar-stripe', '4px solid var(--color-brand)')).toBe(true);
+    expect(appliesInDarkMode('--navbar-stripe', '4px solid #123456')).toBe(false);
+    expect(appliesInDarkMode('--section-icon-bg', 'var(--color-brand-soft)')).toBe(true);
+    expect(appliesInDarkMode('--section-icon-bg', '#e1f0e6')).toBe(false);
+    expect(appliesInDarkMode('--color-success', 'var(--color-brand)')).toBe(false);
+    expect(appliesInDarkMode('--shadow-md', 'none')).toBe(false);
   });
 
   it('o script anterior a pintura aplica o modo escuro salvo e o tema do curso', () => {

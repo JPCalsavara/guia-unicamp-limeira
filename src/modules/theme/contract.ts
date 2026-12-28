@@ -68,6 +68,24 @@ export const DERIVED_TOKENS: Partial<Record<ThemableToken, string>> = {
   '--color-success': 'var(--color-accent)',
 };
 
+// Separa forma e tipografia, que valem nos dois modos, das cores, que valem
+// so no modo claro. O modo escuro e unico e troca apenas as cores, entao um
+// token entra no escuro quando nao carrega cor propria do tema:
+//   fontes e medidas sempre entram;
+//   bordas entram quando a cor delas e uma referencia a token;
+//   tokens de componente do tipo cor entram quando apontam para um token
+//   semantico --color-*, que no escuro resolve para a cor escura;
+//   tokens --color-*, cores literais e sombras ficam so no claro.
+const SEMANTIC_COLOR_REF = /^var\(--color-[a-z0-9-]+\)$/;
+
+export function appliesInDarkMode(name: ThemableToken, value: string): boolean {
+  const kind = THEMABLE_TOKENS[name];
+  if (kind === 'font' || kind === 'length') return true;
+  if (kind === 'border') return !value.includes('#');
+  if (kind === 'color') return !name.startsWith('--color-') && SEMANTIC_COLOR_REF.test(value);
+  return false;
+}
+
 export interface ThemeDefinition {
   id: string;
   name: string;
