@@ -32,7 +32,7 @@ Glossário canônico de domínio do portal **Guia Unicamp Limeira**, abrangendo 
 ### Identidade Visual, Temas e Interface
 - **Azul Institucional e Verde Institucional:** Paleta base da plataforma no modo claro, com contraste verificado em WCAG nível AA.
 - **Temas por Curso:** Personalização cromática e tipográfica por curso e grupo de cursos no modo claro, definida em `src/content/themes/` conforme a ADR 0014.
-- **Modo Escuro Único:** Modo opcional escolhido na navegação e salvo no cookie de preferências, único para todos os cursos conforme a ADR 0015.
+- **Modo Escuro Único:** Modo opcional escolhido na navegação e salvo no cookie de preferências, único para todos os cursos conforme a ADR 0015. Troca apenas as cores; forma e tipografia seguem o tema do curso.
 - **Hero Section de Primeira Dobra:** Seção inicial da página que preenche a abertura da janela junto com o cabeçalho.
 
 ### Dados, Conteúdo e Conformidade
